@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "content_root": "1.6/Better Architect Menu",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Keys.xml",
+      "renamed": "Keyed/Keys__Better_Architect_Menu.xml"
+    },
+    {
+      "content_root": "1.6/Bubbles",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Keys.xml",
+      "renamed": "Keyed/Keys__Bubbles.xml"
+    },
+    {
+      "content_root": "1.6/Common Sense",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JobDef/JobDef.xml",
+      "renamed": "DefInjected/JobDef/JobDef__Common_Sense.xml"
+    },
+    {
+      "content_root": "1.6/Layered Wall Destruction",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JobDef/JobDef.xml",
+      "renamed": "DefInjected/JobDef/JobDef__Layered_Wall_Destruction.xml"
+    },
+    {
+      "content_root": "1.6/Layered Wall Destruction",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/ThingDef.xml",
+      "renamed": "DefInjected/ThingDef/ThingDef__Layered_Wall_Destruction.xml"
+    },
+    {
+      "content_root": "1.6/Layered Wall Destruction/CombatExtended",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/ThingDef.xml",
+      "renamed": "DefInjected/ThingDef/ThingDef__Layered_Wall_Destruction-CombatExtended.xml"
+    },
+    {
+      "content_root": "1.6/Melee Animation",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ApparelLayerDef/ApparelLayerDef.xml",
+      "renamed": "DefInjected/ApparelLayerDef/ApparelLayerDef__1.6-Melee_Animation.xml"
+    },
+    {
+      "content_root": "1.6/Melee Animation",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JobDef/JobDef.xml",
+      "renamed": "DefInjected/JobDef/JobDef__1.6-Melee_Animation.xml"
+    },
+    {
+      "content_root": "1.6/Melee Animation",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/ThingDef.xml",
+      "renamed": "DefInjected/ThingDef/ThingDef__1.6-Melee_Animation.xml"
+    },
+    {
+      "content_root": "1.6/Melee Animation",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Keys.xml",
+      "renamed": "Keyed/Keys__1.6-Melee_Animation.xml"
+    },
+    {
+      "content_root": "1.6/Simple Utilities Ceiling",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/ThingDef.xml",
+      "renamed": "DefInjected/ThingDef/ThingDef__Simple_Utilities_Ceiling.xml"
+    },
+    {
+      "content_root": "1.6/Simple Utilities Fridge",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/ThingDef.xml",
+      "renamed": "DefInjected/ThingDef/ThingDef__Simple_Utilities_Fridge.xml"
+    },
+    {
+      "content_root": "1.6/Simple Utilities Wall",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/ThingDef.xml",
+      "renamed": "DefInjected/ThingDef/ThingDef__Simple_Utilities_Wall.xml"
+    },
+    {
+      "content_root": "1.6/Under Where",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ApparelLayerDef/ApparelLayerDef.xml",
+      "renamed": "DefInjected/ApparelLayerDef/ApparelLayerDef__Under_Where.xml"
+    },
+    {
+      "content_root": "1.6/Under Where",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/ThingDef.xml",
+      "renamed": "DefInjected/ThingDef/ThingDef__Under_Where.xml"
+    },
+    {
+      "content_root": "1.6/Yayo's Animation",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Keys.xml",
+      "renamed": "Keyed/Keys__1.6-Yayo_s_Animation.xml"
+    },
+    {
+      "content_root": "1.7/[NL] Facial Animation - WIP",
+      "language": "ChineseSimplified",
+      "original": "Keyed/English.xml",
+      "renamed": "Keyed/English__NL_Facial_Animation_-_WIP.xml"
+    },
+    {
+      "content_root": "1.7/Adaptive Storage Framework",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Keys.xml",
+      "renamed": "Keyed/Keys__Adaptive_Storage_Framework.xml"
+    },
+    {
+      "content_root": "1.7/Alpha Animals",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/HediffDef/Hediffs_Global_Misc.xml",
+      "renamed": "DefInjected/HediffDef/Hediffs_Global_Misc__Alpha_Animals.xml"
+    },
+    {
+      "content_root": "1.7/Alpha Animals",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/IncidentDef/Incidents_Map_Misc.xml",
+      "renamed": "DefInjected/IncidentDef/Incidents_Map_Misc__Alpha_Animals.xml"
+    },
+    {
+      "content_root": "1.7/Alpha Animals",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingCategoryDef/ThingCategories.xml",
+      "renamed": "DefInjected/ThingCategoryDef/ThingCategories__Alpha_Animals.xml"
+    },
+    {
+      "content_root": "1.7/Alpha Animals",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/Filth_Various.xml",
+      "renamed": "DefInjected/ThingDef/Filth_Various__Alpha_Animals.xml"
+    },
+    {
+      "content_root": "1.7/Architect Menu Optimizer",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Settings.xml",
+      "renamed": "Keyed/Settings__Architect_Menu_Optimizer.xml"
+    },
+    {
+      "content_root": "1.7/Davai's Sorted Categories",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingCategoryDef/ThingCategories.xml",
+      "renamed": "DefInjected/ThingCategoryDef/ThingCategories__Davai_s_Sorted_Categories.xml"
+    },
+    {
+      "content_root": "1.7/Dub's Paint Shop",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JobDef/Jobs_Work.xml",
+      "renamed": "DefInjected/JobDef/Jobs_Work__Dub_s_Paint_Shop.xml"
+    },
+    {
+      "content_root": "1.7/Dub's Paint Shop",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorkGiverDef/WorkGivers.xml",
+      "renamed": "DefInjected/WorkGiverDef/WorkGivers__Dub_s_Paint_Shop.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/DesignationCategoryDef/DesignationCategories.xml",
+      "renamed": "DefInjected/DesignationCategoryDef/DesignationCategories__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JoyKindDef/JoyGivers.xml",
+      "renamed": "DefInjected/JoyKindDef/JoyGivers__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RecipeDef/Recipes_Production.xml",
+      "renamed": "DefInjected/RecipeDef/Recipes_Production__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ResearchProjectDef/ResearchProjects_Hygiene.xml",
+      "renamed": "DefInjected/ResearchProjectDef/ResearchProjects_Hygiene__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ResearchTabDef/ResearchProjects_Hygiene.xml",
+      "renamed": "DefInjected/ResearchTabDef/ResearchProjects_Hygiene__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingCategoryDef/ThingCategories.xml",
+      "renamed": "DefInjected/ThingCategoryDef/ThingCategories__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/BuildingsA_Pipes.xml",
+      "renamed": "DefInjected/ThingDef/BuildingsA_Pipes__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/BuildingsE_Heating.xml",
+      "renamed": "DefInjected/ThingDef/BuildingsE_Heating__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/Filth_Various.xml",
+      "renamed": "DefInjected/ThingDef/Filth_Various__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/Items_Resource_Stuff.xml",
+      "renamed": "DefInjected/ThingDef/Items_Resource_Stuff__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Bad Hygiene",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorkGiverDef/WorkGivers.xml",
+      "renamed": "DefInjected/WorkGiverDef/WorkGivers__Dubs_Bad_Hygiene.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Central Heating",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ResearchProjectDef/ResearchProjects_Hygiene.xml",
+      "renamed": "DefInjected/ResearchProjectDef/ResearchProjects_Hygiene__Dubs_Central_Heating.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Central Heating",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ResearchTabDef/ResearchProjects_Hygiene.xml",
+      "renamed": "DefInjected/ResearchTabDef/ResearchProjects_Hygiene__Dubs_Central_Heating.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Central Heating",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/BuildingsA_Pipes.xml",
+      "renamed": "DefInjected/ThingDef/BuildingsA_Pipes__Dubs_Central_Heating.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Central Heating",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/BuildingsE_Heating.xml",
+      "renamed": "DefInjected/ThingDef/BuildingsE_Heating__Dubs_Central_Heating.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Mint Menus",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/MainButtonDef/MainButtons.xml",
+      "renamed": "DefInjected/MainButtonDef/MainButtons__Dubs_Mint_Menus.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Performance Analyzer",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/MainButtonDef/MainButton.xml",
+      "renamed": "DefInjected/MainButtonDef/MainButton__Dubs_Performance_Analyzer.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Performance Analyzer",
+      "language": "ChineseSimplified",
+      "original": "Keyed/English.xml",
+      "renamed": "Keyed/English__Dubs_Performance_Analyzer.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Rimatomics",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/DesignationCategoryDef/DesignationCategories.xml",
+      "renamed": "DefInjected/DesignationCategoryDef/DesignationCategories__Dubs_Rimatomics.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Rimatomics",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/HediffDef/Hediffs_Global_Misc.xml",
+      "renamed": "DefInjected/HediffDef/Hediffs_Global_Misc__Dubs_Rimatomics.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Rimatomics",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JobDef/Jobs_Work.xml",
+      "renamed": "DefInjected/JobDef/Jobs_Work__Dubs_Rimatomics.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Rimatomics",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/MainButtonDef/MainButtons.xml",
+      "renamed": "DefInjected/MainButtonDef/MainButtons__Dubs_Rimatomics.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Rimatomics",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RecipeDef/Recipes_Production.xml",
+      "renamed": "DefInjected/RecipeDef/Recipes_Production__Dubs_Rimatomics.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Rimatomics",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingCategoryDef/ThingCategories.xml",
+      "renamed": "DefInjected/ThingCategoryDef/ThingCategories__Dubs_Rimatomics.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Rimatomics",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorkGiverDef/WorkGivers.xml",
+      "renamed": "DefInjected/WorkGiverDef/WorkGivers__Dubs_Rimatomics.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Rimatomics",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorkTypeDef/WorkGivers.xml",
+      "renamed": "DefInjected/WorkTypeDef/WorkGivers__Dubs_Rimatomics.xml"
+    },
+    {
+      "content_root": "1.7/Dubs Rimatomics",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorldObjectDef/WorldObjects.xml",
+      "renamed": "DefInjected/WorldObjectDef/WorldObjects__Dubs_Rimatomics.xml"
+    },
+    {
+      "content_root": "1.7/Loading Progress/Common",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Settings.xml",
+      "renamed": "Keyed/Settings__Loading_Progress-Common.xml"
+    },
+    {
+      "content_root": "1.7/Melee Animation",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JobDef/Jobs.xml",
+      "renamed": "DefInjected/JobDef/Jobs__1.7-Melee_Animation.xml"
+    },
+    {
+      "content_root": "1.7/Melee Animation",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JoyKindDef/JoyGivers.xml",
+      "renamed": "DefInjected/JoyKindDef/JoyGivers__1.7-Melee_Animation.xml"
+    },
+    {
+      "content_root": "1.7/Melee Animation",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Keys.xml",
+      "renamed": "Keyed/Keys__1.7-Melee_Animation.xml"
+    },
+    {
+      "content_root": "1.7/Missile Girl - Performance Mod",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/MainButtonDef/MainButton.xml",
+      "renamed": "DefInjected/MainButtonDef/MainButton__Missile_Girl_-_Performance_Mod.xml"
+    },
+    {
+      "content_root": "1.7/Missile Girl - Performance Mod/Common",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Translations.xml",
+      "renamed": "Keyed/Translations__Missile_Girl_-_Performance_Mod-Common.xml"
+    },
+    {
+      "content_root": "1.7/Pick Up And Haul",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Translations.xml",
+      "renamed": "Keyed/Translations__Pick_Up_And_Haul.xml"
+    },
+    {
+      "content_root": "1.7/Rimefeller",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/DesignationCategoryDef/DesignationCategories.xml",
+      "renamed": "DefInjected/DesignationCategoryDef/DesignationCategories__Rimefeller.xml"
+    },
+    {
+      "content_root": "1.7/Rimefeller",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/IncidentDef/Incidents_Map_Misc.xml",
+      "renamed": "DefInjected/IncidentDef/Incidents_Map_Misc__Rimefeller.xml"
+    },
+    {
+      "content_root": "1.7/Rimefeller",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/RecipeDef/Recipes_Production.xml",
+      "renamed": "DefInjected/RecipeDef/Recipes_Production__Rimefeller.xml"
+    },
+    {
+      "content_root": "1.7/Rimefeller",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingCategoryDef/ThingCategories.xml",
+      "renamed": "DefInjected/ThingCategoryDef/ThingCategories__Rimefeller.xml"
+    },
+    {
+      "content_root": "1.7/Rimefeller",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/BuildingsA_Pipes.xml",
+      "renamed": "DefInjected/ThingDef/BuildingsA_Pipes__Rimefeller.xml"
+    },
+    {
+      "content_root": "1.7/Rimefeller",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/Filth_Various.xml",
+      "renamed": "DefInjected/ThingDef/Filth_Various__Rimefeller.xml"
+    },
+    {
+      "content_root": "1.7/Rimefeller",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/ThingDef/Items_Resource_Stuff.xml",
+      "renamed": "DefInjected/ThingDef/Items_Resource_Stuff__Rimefeller.xml"
+    },
+    {
+      "content_root": "1.7/Rimefeller",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorkGiverDef/WorkGivers.xml",
+      "renamed": "DefInjected/WorkGiverDef/WorkGivers__Rimefeller.xml"
+    },
+    {
+      "content_root": "1.7/Rimefeller",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorkTypeDef/WorkGivers.xml",
+      "renamed": "DefInjected/WorkTypeDef/WorkGivers__Rimefeller.xml"
+    },
+    {
+      "content_root": "1.7/Vehicle Framework",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/DesignationCategoryDef/DesignationCategories.xml",
+      "renamed": "DefInjected/DesignationCategoryDef/DesignationCategories__Vehicle_Framework.xml"
+    },
+    {
+      "content_root": "1.7/Vehicle Framework",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/WorldObjectDef/WorldObjects.xml",
+      "renamed": "DefInjected/WorldObjectDef/WorldObjects__Vehicle_Framework.xml"
+    },
+    {
+      "content_root": "1.7/Vehicle Framework",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Settings.xml",
+      "renamed": "Keyed/Settings__Vehicle_Framework.xml"
+    },
+    {
+      "content_root": "1.7/We Are United",
+      "language": "ChineseSimplified",
+      "original": "DefInjected/JobDef/Jobs.xml",
+      "renamed": "DefInjected/JobDef/Jobs__We_Are_United.xml"
+    },
+    {
+      "content_root": "1.7/We Are United",
+      "language": "ChineseSimplified",
+      "original": "Keyed/English.xml",
+      "renamed": "Keyed/English__We_Are_United.xml"
+    },
+    {
+      "content_root": "1.7/Yayo's Animation",
+      "language": "ChineseSimplified",
+      "original": "Keyed/Keys.xml",
+      "renamed": "Keyed/Keys__1.7-Yayo_s_Animation.xml"
+    }
+  ],
+  "language": "ChineseSimplified"
+}
