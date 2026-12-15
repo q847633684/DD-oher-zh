@@ -1,0 +1,79 @@
+key,text,tag,file,type
+AA_GreaterVileSpit.label,greater vile spit,label,AbilityDef/Abilities_BlackEmpress.xml,def
+AA_GreaterVileSpit.description,"Eject a flow of vile noxious spit that poisons fleshy targets, while acting as a powerful acid against mechanoids, dissolving their plasteels carapaces.",description,AbilityDef/Abilities_BlackEmpress.xml,def
+AA_MechanoidRendingClaws.label,mechanoid rending claws,label,HediffDef/Hediffs_Attacks_Insectors.xml,def
+AA_MechanoidRendingClaws.description,"Razor-sharp claws specially designed to tear through metal and electronics, inflicting extra EMP damage to mechanoids, temporarily disrupting their systems and causing additional electrical damage.",description,HediffDef/Hediffs_Attacks_Insectors.xml,def
+AA_MechanoidRendingClaws.comps.0.tools.0.label,mechanoid rending claws,label,HediffDef/Hediffs_Attacks_Insectors.xml,def
+AA_MechDisruption.label,mech disruption,label,HediffDef/Hediffs_Global_Misc_Mechanoids.xml,def
+AA_MechDisruption.description,"This mechanoid's targeting, speed and agility are being dirupted by a nearby bio mechanoid disruptor building.",description,HediffDef/Hediffs_Global_Misc_Mechanoids.xml,def
+AA_EcholocativeFeedbackLoop.label,echolocative feedback loop,label,HediffDef/Hediffs_Health_Insectors.xml,def
+AA_EcholocativeFeedbackLoop.description,"This person relies on echolocation instead of regular sight but environmental factors such as loud explosions can cause a debilitating feedback loop, causing sensory overload and confusion and driving them into a catatonic state.",description,HediffDef/Hediffs_Health_Insectors.xml,def
+VFEI2_BlackEmpressSpawn.label,black empress spawn,label,HediffDef/Hediffs_Reproduction_BlackEmpress.xml,def
+VFEI2_BlackEmpressSpawn.description,"A gestating, insectoid spawn. Starting from a small egg, it will quickly absorb nutrients and grow, slowly causing more pain to the host. It will quickly take control of the nervous system, grow, and extend throughout the host's body until it is ready to emerge through the rib cage, ultimately killing the host. During its growth, the spawn absorbs memories of the host, which will make the insectoid friendly to your colony.",description,HediffDef/Hediffs_Reproduction_BlackEmpress.xml,def
+VFEI2_BlackEmpressSpawn.stages.0.label,egg,label,HediffDef/Hediffs_Reproduction_BlackEmpress.xml,def
+VFEI2_BlackEmpressSpawn.stages.1.label,larva,label,HediffDef/Hediffs_Reproduction_BlackEmpress.xml,def
+VFEI2_BlackEmpressSpawn.stages.2.label,pupa,label,HediffDef/Hediffs_Reproduction_BlackEmpress.xml,def
+VFEI2_BlackEmpressSpawn.stages.3.label,juvenile,label,HediffDef/Hediffs_Reproduction_BlackEmpress.xml,def
+AA_PhotosensitiveExoskeleton.label,sunlight disorientation,label,MentalStateDef/MentalStates_Special_Insectors.xml,def
+AA_PhotosensitiveExoskeleton.beginLetterLabel,disoriented in sunlight,beginLetterLabel,MentalStateDef/MentalStates_Special_Insectors.xml,def
+AA_PhotosensitiveExoskeleton.beginLetter,{0} is disoriented in sunlight.,beginLetter,MentalStateDef/MentalStates_Special_Insectors.xml,def
+AA_PhotosensitiveExoskeleton.recoveryMessage,{0} is no longer disoriented in sunlight.,recoveryMessage,MentalStateDef/MentalStates_Special_Insectors.xml,def
+AA_PhotosensitiveExoskeleton.baseInspectLine,Mental state: Disoriented in sunlight,baseInspectLine,MentalStateDef/MentalStates_Special_Insectors.xml,def
+VFEI2_AdministerBlackPherocore.label,administer Black pherocore,label,RecipeDef/Recipes_Surgery_Misc_GrowBlackEmpress.xml,def
+VFEI2_AdministerBlackPherocore.description,Administer Black pherocore to convert this person into a Black Empress.,description,RecipeDef/Recipes_Surgery_Misc_GrowBlackEmpress.xml,def
+VFEI2_AdministerBlackPherocore.jobString,Administering Black pherocore to convert this person into a Black Empress.,jobString,RecipeDef/Recipes_Surgery_Misc_GrowBlackEmpress.xml,def
+AA_BlackCreep.label,black creep,label,TerrainDef/Terrain_Floors_Insectoids.xml,def
+AA_BlackCreep.description,"A unique form of cracked soil, devoid of any minerals and nutrition, created around the insectoid infested areas. Supports insectoid structures and significantly hinders non-insectoid movement.",description,TerrainDef/Terrain_Floors_Insectoids.xml,def
+VFEI2_AA_BlackHive.label,black hive,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+VFEI2_AA_BlackHive.description,"A hive of giant insects of the Black Hive geneline. If activated, it will spawn additional insects and hives over time, as well as valuable black insect jelly. May explode if damaged.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+VFEI2_AA_ArtificialBlackHive.label,artificial black hive,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+VFEI2_AA_ArtificialBlackHive.description,"An artificially constructed hive of giant insects. It is capable of spawning various Black Hive geneline insectoids over time, as well as some amount of black insect jelly. It requires regular maintenance, and constructing too many hives near each other will increase the maintenance required.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+VFEI2_BlackInsectoidCocoon.label,black insectoid cocoon,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+VFEI2_BlackInsectoidCocoon.description,"These jelly cocoons keep black swarmlings safe from fire, extreme temperatures, and other threats while they undergo a metamorphosis process. After some time has passed, the cocoon will burst, releasing a fully grown insectoid.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_DarkLargeGlowPod.label,large dark glow pod,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_DarkLargeGlowPod.description,A large darklight pod produced by giant insects. Glows under its own light and does not perish with time. Needs to be constructed on the creep.,description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_DarkGlowPodFormation.label,dark glow pod formation,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_DarkGlowPodFormation.description,A large cluster of darklight pods produced by giant insects. Glows under its own light and does not perish with time. Needs to be constructed on the creep.,description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackJellyMorpher.label,black jelly morpher,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackJellyMorpher.description,"An exotic, pulsating bioformation that forces attached insect jelly to undergo a chemical process that changes it into black jelly. Produced by giant insects. Needs to be constructed on the creep and requires refueling with insect jelly in order to produce the black variant.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_FreezePod.label,freeze pod,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_FreezePod.description,"A bioluminescent pod produced by giant insects. Glows under its own light for a long time, then dies. Seems to emanate a chilling cold.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackDefiler.label,black defiler,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackDefiler.description,"A small mound serving as the entrance to an expansive deephive cluster below ground, topped by the emergence of a black defiler insectoid. This creature is capable of vomiting huge amounts of vile spit towards nearby enemies, provided it is regularly fed with insect jelly. If starved, the mound will gradually deteriorate. Once completely deteriorated, the black defiler will retreat back into the deephive tunnels.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackDefiler_Gun.label,black defiler,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackDefiler_Gun.description,"A small mound serving as the entrance to an expansive deephive cluster below ground, topped by the emergence of a black defiler insectoid. This creature is capable of vomiting huge amounts of vile spit towards nearby enemies, provided it is regularly fed with insect jelly. This spit will cause toxic damage to fleshy targets, but a dangerous acidic damage over time to mechanoids. If starved, the mound will gradually deteriorate. Once completely deteriorated, the black defiler will retreat back into the deephive tunnels.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackDefiler_Projectile.label,black defiler projectile,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackJellyWall.label,black jelly wall,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackJellyWall.description,"An impassable, hard wall made from black jelly, constructed by the worker caste of an insectoid geneline. Capable of holding up a roof. More resistant than a normal insect jelly wall, but still a bit flammable.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_FoamBelcher.label,foam belcher,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_FoamBelcher.description,"An organic, firefoam pod produced by giant insects. When it senses fire, the pod sprays a fire-retardant foam in a cone. Contrary to basic foam pods it won't be destroyed after some time, but needs to be built on the creep. Needs insect jelly to work.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_FoamBelcher_Gun.label,foam belcher,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_FoamBelcher_Gun.description,"An organic, firefoam pod produced by giant insects. When it senses fire, the pod sprays a fire-retardant foam in a cone. Contrary to basic foam pods it won't be destroyed after some time, but needs to be built on the creep. Needs insect jelly to work.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BioMechDisruptor.label,bio mech disruptor,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BioMechDisruptor.description,"Basically a biological version of a mech disruptor. Any mechanoids in its effect radius will have reduced agility, movement and targeting skill.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackCreeper.label,black creeper,label,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+AA_BlackCreeper.description,"A hive-like structure created by giant insects. It converts already created creep into black creep, which is identical stat and mechanics wise. Use this merely for aesthetics. Contrary to normal creepers they won't even generate jelly once they are done, and they will work much faster.",description,ThingDef/Buildings_Insectoid_AlphaAnimals.xml,def
+VFEI2_Thumper_BlackEmpress.label,black empress thumper,label,ThingDef/Buildings_Thumper_AlphaAnimals.xml,def
+VFEI2_Thumper_BlackEmpress.description,"A vibration-producing thumper device. When activated, it starts emitting powerful thump pulses, which will attract an insectoid black empress to attack with its escorts. If you can defeat her, you can collect a special pherocore from her corpse. The thumps destabilise the thumper, so this building can only be used once.",description,ThingDef/Buildings_Thumper_AlphaAnimals.xml,def
+VFEI2_PherocoreBlack.label,black pherocore,label,ThingDef/Items_Exotic_AlphaAnimals.xml,def
+VFEI2_PherocoreBlack.description,A pheromone controlling micro-organ. It is necessary to construct certain types of insectoid hives. Pherocores have been embedded deep into the brains of geneline leaders which allowed ancient civilizations to control the hives.\n\nThis pherocore belongs to the mechanoid hunting geneline known as the Black Hive.,description,ThingDef/Items_Exotic_AlphaAnimals.xml,def
+AA_GreaterBlackHiveBolt.label,greater vile spit,label,ThingDef/Animal_Projectiles_BlackEmpress.xml,def
+AA_FilthSlimyPuke.label,vile spit residue,label,ThingDef/Filth_Various_BlackEmpress.xml,def
+AA_Filth_BlackJelly.label,black jelly smear,label,ThingDef/Filth_Various_BlackEmpress.xml,def
+VFEI2_BlackEmpress.label,black empress,label,ThingDef/Races_BlackEmpress.xml,def
+VFEI2_BlackEmpress.description,"An incredibly rare and monstrously large insectoid of the Black Hive geneline. Unlike its Sorne counterpart, the black empress is not worried about creating offspring, feeling more concerned about acting as an absolute nightmare in close quarters combat. She can tear through heavy armour as if it wasn't there, but what makes her particularly dangerous is her ability to absolutely melt any mechanoids it encounters with a ranged spit attack. Upon death, it’s possible to extract a Black Hive pherocore from her body.",description,ThingDef/Races_BlackEmpress.xml,def
+VFEI2_BlackEmpress.tools.0.label,head claw,label,ThingDef/Races_BlackEmpress.xml,def
+VFEI2_BlackEmpress.tools.1.label,front claw,label,ThingDef/Races_BlackEmpress.xml,def
+VFEI2_BlackEmpress.tools.2.label,head,label,ThingDef/Races_BlackEmpress.xml,def
+VFEI2_BlackEmpress.label,black empress,label,PawnKindDef/Races_BlackEmpress.xml,def
+VFEI2_BlackQueen.label,black insectoid queen,label,ThingDef/Races_BlackQueen.xml,def
+VFEI2_BlackQueen.description,"A giant, genetically-engineered insectoid responsible for creating new Black Hive spawn. A mother to the insects in her hive, a black queen doesn’t do heavy work, and tries to avoid combat if possible. As massive as an adult thrumbo, the queen instils fear in most opponents. Her thick chitinous armour makes her hard to kill, whilst long, deadly blades can tear through plasteel shielding in seconds. Despite being quite slow in open terrain, an insectoid black queen is capable of creating new black swarmlings at a rapid pace, and should never be allowed to settle down.\n\n<color=#E5E54C>Gameplay effect:</color> The Black Queen regenerates health.",description,ThingDef/Races_BlackQueen.xml,def
+VFEI2_BlackQueen.tools.0.label,head claw,label,ThingDef/Races_BlackQueen.xml,def
+VFEI2_BlackQueen.tools.1.label,head,label,ThingDef/Races_BlackQueen.xml,def
+VFEI2_BlackQueen.label,black insectoid queen,label,PawnKindDef/Races_BlackQueen.xml,def
+VFEI2_BlackSwarmling.label,black swarmlings,label,ThingDef/Races_BlackSwarmling.xml,def
+VFEI2_BlackSwarmling.description,"The juvenile form of Black Hive insectoids, black swarmlings are more or less harmless, slow and easy to kill. After some time has passed, they undergo a metamorphosis, forming a cocoon from which an adult Black Hive insectoid will emerge. There is no way to tell what kind of insect will crawl out of its cocoon.",description,ThingDef/Races_BlackSwarmling.xml,def
+VFEI2_BlackSwarmling.tools.0.label,mouth,label,ThingDef/Races_BlackSwarmling.xml,def
+VFEI2_BlackSwarmling.label,black swarmlings,label,PawnKindDef/Races_BlackSwarmling.xml,def
+AA_PhotosensitiveExoskeleton.stages.0.label,disoriented in sunlight,label,ThoughtDef/Thoughts_Memory_Misc_Insectors.xml,def
+AA_PhotosensitiveExoskeleton.stages.0.description,What? Where am I? What was I doing?,description,ThoughtDef/Thoughts_Memory_Misc_Insectors.xml,def

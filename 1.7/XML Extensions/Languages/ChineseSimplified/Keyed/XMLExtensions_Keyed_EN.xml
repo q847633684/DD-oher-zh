@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Add a main button for opening the XML Extensions mod settings menu?-->
+  <XmlExtensions_AddMainButton>Add a main button for opening the XML Extensions mod settings menu?</XmlExtensions_AddMainButton>
+  <!--EN: Adds a main button that opens this alternate mod settings menu-->
+  <XmlExtensions_AddMainButtonTip>Adds a main button that opens this alternate mod settings menu</XmlExtensions_AddMainButtonTip>
+  <!--EN: Apply-->
+  <XmlExtensions_Apply>Apply</XmlExtensions_Apply>
+  <!--EN: B-->
+  <XmlExtensions_B>B</XmlExtensions_B>
+  <!--EN: Are you sure you want to delete all unused keys from every mod?-->
+  <XmlExtensions_ConfirmResetAll>Are you sure you want to delete all unused keys from every mod?</XmlExtensions_ConfirmResetAll>
+  <!--EN: Are you sure?-->
+  <XmlExtensions_Confirmation>Are you sure?</XmlExtensions_Confirmation>
+  <!--EN: Are you sure you want to delete every unused key of the current mod?-->
+  <XmlExtensions_ConfirmationResetMod>Are you sure you want to delete every unused key of the current mod?</XmlExtensions_ConfirmationResetMod>
+  <!--EN: Delete-->
+  <XmlExtensions_Delete>Delete</XmlExtensions_Delete>
+  <!--EN: Delete all {0} unused keys-->
+  <XmlExtensions_DeleteAllUnusedKeys>Delete all {0} unused keys</XmlExtensions_DeleteAllUnusedKeys>
+  <!--EN: Delete {0} keys-->
+  <XmlExtensions_DeleteKeys>Delete {0} keys</XmlExtensions_DeleteKeys>
+  <!--EN: G-->
+  <XmlExtensions_G>G</XmlExtensions_G>
+  <!--EN: Right-click a mod to pin it-->
+  <XmlExtensions_HowToPin>Right-click a mod to pin it</XmlExtensions_HowToPin>
+  <!--EN: Currently inactive mods:-->
+  <XmlExtensions_InactiveMods>Currently inactive mods:</XmlExtensions_InactiveMods>
+  <!--EN: XML Extensions-->
+  <XmlExtensions_Label>XML Extensions</XmlExtensions_Label>
+  <!--EN: Mod settings for-->
+  <XmlExtensions_ModSettingsFor>Mod settings for</XmlExtensions_ModSettingsFor>
+  <!--EN: No extra settings at the moment-->
+  <XmlExtensions_NoExtraSettings>No extra settings at the moment</XmlExtensions_NoExtraSettings>
+  <!--EN: Open-->
+  <XmlExtensions_Open>Open</XmlExtensions_Open>
+  <!--EN: Pin mod-->
+  <XmlExtensions_Pin>Pin mod</XmlExtensions_Pin>
+  <!--EN: R-->
+  <XmlExtensions_R>R</XmlExtensions_R>
+  <!--EN: Reset Settings-->
+  <XmlExtensions_ResetSettings>Reset Settings</XmlExtensions_ResetSettings>
+  <!--EN: {0} Result(s)-->
+  <XmlExtensions_SearchResults>{0} Result(s)</XmlExtensions_SearchResults>
+  <!--EN: Selected mod's unused keys:-->
+  <XmlExtensions_SelectedModUnusedKeys>Selected mod's unused keys:</XmlExtensions_SelectedModUnusedKeys>
+  <!--EN: Add "+" button to open the XML Extensions mod settings menu?-->
+  <XmlExtensions_ShowSettingsButton>Add "+" button to open the XML Extensions mod settings menu?</XmlExtensions_ShowSettingsButton>
+  <!--EN: If enabled, a small "+" button will appear next to the vanilla Mod options button which will quickly open this alternate mod settings menu-->
+  <XmlExtensions_ShowSettingsButtonTip>If enabled, a small "+" button will appear next to the vanilla Mod options button which will quickly open this alternate mod settings menu</XmlExtensions_ShowSettingsButtonTip>
+  <!--EN: Unpin mod-->
+  <XmlExtensions_Unpin>Unpin mod</XmlExtensions_Unpin>
+  <!--EN: View unused settings-->
+  <XmlExtensions_ViewUnusedSettings>View unused settings</XmlExtensions_ViewUnusedSettings>
+</LanguageData>

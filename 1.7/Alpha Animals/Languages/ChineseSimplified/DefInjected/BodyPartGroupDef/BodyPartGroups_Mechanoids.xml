@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: mechanoid claws-->
+  <AA_MechaClaws.label>mechanoid claws</AA_MechaClaws.label>
+  <!--EN: mechanoid claw-->
+  <AA_MechaClaws.labelShort>mechanoid claw</AA_MechaClaws.labelShort>
+  <!--EN: snout blade-->
+  <AA_NoseBlade.label>snout blade</AA_NoseBlade.label>
+  <!--EN: snout blade-->
+  <AA_NoseBlade.labelShort>snout blade</AA_NoseBlade.labelShort>
+  <!--EN: wing blades-->
+  <AA_WingBlades.label>wing blades</AA_WingBlades.label>
+  <!--EN: wing blade-->
+  <AA_WingBlades.labelShort>wing blade</AA_WingBlades.labelShort>
+</LanguageData>

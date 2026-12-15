@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: boarding air vehicle-->
+  <VF_BoardAirVehicle.label>boarding air vehicle</VF_BoardAirVehicle.label>
+  <!--EN: boarding land vehicle-->
+  <VF_BoardLandVehicle.label>boarding land vehicle</VF_BoardLandVehicle.label>
+  <!--EN: boarding sea vehicle-->
+  <VF_BoardSeaVehicle.label>boarding sea vehicle</VF_BoardSeaVehicle.label>
+  <!--EN: boarding universal vehicle-->
+  <VF_BoardUniversalVehicle.label>boarding universal vehicle</VF_BoardUniversalVehicle.label>
+  <!--EN: boarded air vehicle-->
+  <VF_BoardedAirVehicle.label>boarded air vehicle</VF_BoardedAirVehicle.label>
+  <!--EN: boarded land vehicle-->
+  <VF_BoardedLandVehicle.label>boarded land vehicle</VF_BoardedLandVehicle.label>
+  <!--EN: boarded sea vehicle-->
+  <VF_BoardedSeaVehicle.label>boarded sea vehicle</VF_BoardedSeaVehicle.label>
+  <!--EN: boarded universal vehicle-->
+  <VF_BoardedUniversalVehicle.label>boarded universal vehicle</VF_BoardedUniversalVehicle.label>
+</LanguageData>

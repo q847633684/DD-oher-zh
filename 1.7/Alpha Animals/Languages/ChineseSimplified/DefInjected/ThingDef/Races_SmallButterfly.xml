@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A flutter of small butterflies. Completely harmless.-->
+  <AA_SmallButterfly.description>A flutter of small butterflies. Completely harmless.</AA_SmallButterfly.description>
+  <!--EN: small butterflies-->
+  <AA_SmallButterfly.label>small butterflies</AA_SmallButterfly.label>
+  <!--EN: mandibles-->
+  <AA_SmallButterfly.tools.0.label>mandibles</AA_SmallButterfly.tools.0.label>
+</LanguageData>

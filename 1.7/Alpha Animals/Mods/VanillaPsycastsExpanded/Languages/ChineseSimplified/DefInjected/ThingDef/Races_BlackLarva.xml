@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The juvenile form of a black hive insectoid, larva are harmless, slow and easy to kill. After some time has passed, it undergoes a metamorphosis, turning into an adult black hive insectoid. There is no way to tell what kind of insect will crawl out of its cocoon.-->
+  <AA_BlackLarvae.description>The juvenile form of a black hive insectoid, larva are harmless, slow and easy to kill. After some time has passed, it undergoes a metamorphosis, turning into an adult black hive insectoid. There is no way to tell what kind of insect will crawl out of its cocoon.</AA_BlackLarvae.description>
+  <!--EN: black larvae-->
+  <AA_BlackLarvae.label>black larvae</AA_BlackLarvae.label>
+  <!--EN: head claw-->
+  <AA_BlackLarvae.tools.0.label>head claw</AA_BlackLarvae.tools.0.label>
+</LanguageData>

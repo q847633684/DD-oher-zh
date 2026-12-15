@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Base altitude-->
+  <Bubbles.AltitudeBase>Base altitude</Bubbles.AltitudeBase>
+  <!--EN: Maximum visible altitude-->
+  <Bubbles.AltitudeMax>Maximum visible altitude</Bubbles.AltitudeMax>
+  <!--EN: Auto hide at speed-->
+  <Bubbles.AutoHideSpeed>Auto hide at speed</Bubbles.AutoHideSpeed>
+  <!--EN: Off-->
+  <Bubbles.AutoHideSpeedOff>Off</Bubbles.AutoHideSpeedOff>
+  <!--EN: Background color-->
+  <Bubbles.Background>Background color</Bubbles.Background>
+  <!--EN: Background color (when selected)-->
+  <Bubbles.BackgroundSelected>Background color (when selected)</Bubbles.BackgroundSelected>
+  <!--EN: Show animal interactions-->
+  <Bubbles.DoAnimals>Show animal interactions</Bubbles.DoAnimals>
+  <!--EN: Show when drafted-->
+  <Bubbles.DoDrafted>Show when drafted</Bubbles.DoDrafted>
+  <!--EN: Show for other factions-->
+  <Bubbles.DoNonPlayer>Show for other factions</Bubbles.DoNonPlayer>
+  <!--EN: Show colored text-->
+  <Bubbles.DoTextColors>Show colored text</Bubbles.DoTextColors>
+  <!--EN: Ticks to fade-->
+  <Bubbles.FadeLength>Ticks to fade</Bubbles.FadeLength>
+  <!--EN: Ticks to start fade-->
+  <Bubbles.FadeStart>Ticks to start fade</Bubbles.FadeStart>
+  <!--EN: Font size-->
+  <Bubbles.FontSize>Font size</Bubbles.FontSize>
+  <!--EN: Foreground color-->
+  <Bubbles.Foreground>Foreground color</Bubbles.Foreground>
+  <!--EN: Foreground color (when selected)-->
+  <Bubbles.ForegroundSelected>Foreground color (when selected)</Bubbles.ForegroundSelected>
+  <!--EN: Must be heard by player-controlled-->
+  <Bubbles.HearingCheck>Must be heard by player-controlled</Bubbles.HearingCheck>
+  <!--EN: Hearing range-->
+  <Bubbles.HearingRange>Hearing range</Bubbles.HearingRange>
+  <!--EN: Hold shift and click on the Bubble toggle icon to access these settings in-game.-->
+  <Bubbles.NonWindow>Hold shift and click on the Bubble toggle icon to access these settings in-game.</Bubbles.NonWindow>
+  <!--EN: Offset direction-->
+  <Bubbles.OffsetDirection>Offset direction</Bubbles.OffsetDirection>
+  <!--EN: Down|Left|Up|Right-->
+  <Bubbles.OffsetDirections>Down|Left|Up|Right</Bubbles.OffsetDirections>
+  <!--EN: Spacing-->
+  <Bubbles.OffsetSpacing>Spacing</Bubbles.OffsetSpacing>
+  <!--EN: Offset from label-->
+  <Bubbles.OffsetStart>Offset from label</Bubbles.OffsetStart>
+  <!--EN: Mouseover opacity-->
+  <Bubbles.OpacityHover>Mouseover opacity</Bubbles.OpacityHover>
+  <!--EN: Starting opacity-->
+  <Bubbles.OpacityStart>Starting opacity</Bubbles.OpacityStart>
+  <!--EN: Text padding X-->
+  <Bubbles.PaddingX>Text padding X</Bubbles.PaddingX>
+  <!--EN: Text padding Y-->
+  <Bubbles.PaddingY>Text padding Y</Bubbles.PaddingY>
+  <!--EN: Maximum per pawn-->
+  <Bubbles.PawnMax>Maximum per pawn</Bubbles.PawnMax>
+  <!--EN: Reset to default-->
+  <Bubbles.ResetToDefault>Reset to default</Bubbles.ResetToDefault>
+  <!--EN: Maximum scale-->
+  <Bubbles.ScaleMax>Maximum scale</Bubbles.ScaleMax>
+  <!--EN: Show Bubbles-->
+  <Bubbles.Toggle>Show Bubbles</Bubbles.Toggle>
+  <!--EN: Maximum width-->
+  <Bubbles.WidthMax>Maximum width</Bubbles.WidthMax>
+</LanguageData>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Cannot merge aerial vehicles.-->
+  <VF_CantMergeAerialVehicle>Cannot merge aerial vehicles.</VF_CantMergeAerialVehicle>
+  <!--EN: Unable to move.-->
+  <VF_CaravanCantMove>Unable to move.</VF_CaravanCantMove>
+  <!--EN: Unable to reach map edge.-->
+  <VF_CaravanCantReachExit>Unable to reach map edge.</VF_CaravanCantReachExit>
+  <!--EN: Caravaning disabled.-->
+  <VF_CaravanDisabled>Caravaning disabled.</VF_CaravanDisabled>
+  <!--EN: Must have at least 1 vehicle selected in order to choose a route.-->
+  <VF_CaravanMustHaveAtLeastOneVehicle>Must have at least 1 vehicle selected in order to choose a route.</VF_CaravanMustHaveAtLeastOneVehicle>
+  <!--EN: Not enough Pawns selected to set sail. Need {0}-->
+  <VF_CaravanMustHaveEnoughPawnsToOperate>Not enough Pawns selected to set sail. Need {0}</VF_CaravanMustHaveEnoughPawnsToOperate>
+  <!--EN: Not enough space on ships to house all pawns.-->
+  <VF_CaravanMustHaveEnoughSpaceOnShip>Not enough space on ships to house all pawns.</VF_CaravanMustHaveEnoughSpaceOnShip>
+  <!--EN: Cargo-->
+  <VF_Caravan_Cargo>Cargo</VF_Caravan_Cargo>
+  <!--EN: Dismounted-->
+  <VF_Caravan_Dismounted>Dismounted</VF_Caravan_Dismounted>
+  <!--EN: Amount of tiles traveled in 1 day.-->
+  <VF_Caravan_MoveSpeed>Amount of tiles traveled in 1 day.</VF_Caravan_MoveSpeed>
+  <!--EN: Cannot attack {0} while docked.-->
+  <VF_CommandAttackDockDisable>Cannot attack {0} while docked.</VF_CommandAttackDockDisable>
+  <!--EN: Stash vehicles-->
+  <VF_CommandDisembark>Stash vehicles</VF_CommandDisembark>
+  <!--EN: Leave all vehicles behind and go on foot.  Vehicles will remain on the world map for up to 20-30 days.-->
+  <VF_CommandDisembarkDesc>Leave all vehicles behind and go on foot.  Vehicles will remain on the world map for up to 20-30 days.</VF_CommandDisembarkDesc>
+  <!--EN: Cannot disembark, tile is impassable for colonists.-->
+  <VF_CommandDisembarkImpassableBiome>Cannot disembark, tile is impassable for colonists.</VF_CommandDisembarkImpassableBiome>
+  <!--EN: Form Vehicle Caravan-->
+  <VF_CommandFormVehicleCaravan>Form Vehicle Caravan</VF_CommandFormVehicleCaravan>
+  <!--EN: Form caravan with vehicles included.-->
+  <VF_CommandFormVehicleCaravanDesc>Form caravan with vehicles included.</VF_CommandFormVehicleCaravanDesc>
+  <!--EN: Reform Vehicle Caravan-->
+  <VF_CommandReformVehicleCaravan>Reform Vehicle Caravan</VF_CommandReformVehicleCaravan>
+  <!--EN: Reform vehicle caravan with vehicles selected.-->
+  <VF_CommandReformVehicleCaravanDesc>Reform vehicle caravan with vehicles selected.</VF_CommandReformVehicleCaravanDesc>
+  <!--EN: Cannot trade with {0}. Must dock boat first-->
+  <VF_CommandTradeDockDisable>Cannot trade with {0}. Must dock boat first</VF_CommandTradeDockDisable>
+  <!--EN: Items to Take-->
+  <VF_DockToCaravan>Items to Take</VF_DockToCaravan>
+  <!--EN: Biome impassable for this vehicle.-->
+  <VF_ImpassableBiome>Biome impassable for this vehicle.</VF_ImpassableBiome>
+  <!--EN: Multiplier from off road: {0}-->
+  <VF_MultiplierFromOffRoad>Multiplier from off road: {0}</VF_MultiplierFromOffRoad>
+  <!--EN: Multiplier from road: {0}-->
+  <VF_MultiplierFromRoad>Multiplier from road: {0}</VF_MultiplierFromRoad>
+  <!--EN: Recover vehicles-->
+  <VF_RecoverVehicles>Recover vehicles</VF_RecoverVehicles>
+  <!--EN: VehicleDefs-->
+  <VF_RoutePlannerToggleVehicleDefs>VehicleDefs</VF_RoutePlannerToggleVehicleDefs>
+  <!--EN: Vehicles-->
+  <VF_RoutePlannerToggleVehicles>Vehicles</VF_RoutePlannerToggleVehicles>
+  <!--EN: Sailing-->
+  <VF_Sailing>Sailing</VF_Sailing>
+  <!--EN: Show Properties-->
+  <VF_ShowVehicleProperties>Show Properties</VF_ShowVehicleProperties>
+  <!--EN: Repair Vehicles-->
+  <VF_ToggleRepairVehicle>Repair Vehicles</VF_ToggleRepairVehicle>
+  <!--EN: Rest and perform repairs on vehicles inside the caravan-->
+  <VF_ToggleRepairVehicleDesc>Rest and perform repairs on vehicles inside the caravan</VF_ToggleRepairVehicleDesc>
+</LanguageData>

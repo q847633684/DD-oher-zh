@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: This large, genetically-engineered insectoid is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Ravager was conceived as a space-bound bioweapon. Drop pods filled to the brim with Ravagers would be launched towards unsuspecting mechanoid ships, and the fearsome insectoids would rip through the ship's plating and lay waste to any mechanoid inside. Ravagers proved to be too unreliable, though, and the geneline was scrapped.\n\nSeveral Ravagers can be seen today in derelict spaceships, stations and asteroids, as well as aimlessly roaming the countryside throughout the Rim. They are mostly adapted to their solitary life in space.\n\n<color=#E5E54C>Gameplay effect:</color> Causes additional damage when fighting against mechanoids.-->
+  <AA_Ravager.description>This large, genetically-engineered insectoid is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Ravager was conceived as a space-bound bioweapon. Drop pods filled to the brim with Ravagers would be launched towards unsuspecting mechanoid ships, and the fearsome insectoids would rip through the ship's plating and lay waste to any mechanoid inside. Ravagers proved to be too unreliable, though, and the geneline was scrapped.\n\nSeveral Ravagers can be seen today in derelict spaceships, stations and asteroids, as well as aimlessly roaming the countryside throughout the Rim. They are mostly adapted to their solitary life in space.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; Causes additional damage when fighting against mechanoids.</AA_Ravager.description>
+  <!--EN: ravager-->
+  <AA_Ravager.label>ravager</AA_Ravager.label>
+  <!--EN: triple maw-->
+  <AA_Ravager.tools.0.label>triple maw</AA_Ravager.tools.0.label>
+  <!--EN: head-->
+  <AA_Ravager.tools.1.label>head</AA_Ravager.tools.1.label>
+</LanguageData>

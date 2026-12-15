@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Shock goats are domesticated cattle, renowned for their capacity to store static electricity on their bony structures, and releasing it as a defensive measure. Interestingly enough, the shock goat has characteristics common to many other Rim species, such as three pairs of eyes, and characteristics typical of Earth goats, such as the horns. This points to the conclusion that shock goats are actually a fertile cross-bred of two different creatures, created in the past by some human colony, and released in the wild for unknown reason.\n\nWhatever the mystery behind their origins, nowadays they are commonly seen in farming communities in several Rim worlds, because they produce decent amounts of milk.-->
+  <AA_ShockGoat.description>Shock goats are domesticated cattle, renowned for their capacity to store static electricity on their bony structures, and releasing it as a defensive measure. Interestingly enough, the shock goat has characteristics common to many other Rim species, such as three pairs of eyes, and characteristics typical of Earth goats, such as the horns. This points to the conclusion that shock goats are actually a fertile cross-bred of two different creatures, created in the past by some human colony, and released in the wild for unknown reason.\n\nWhatever the mystery behind their origins, nowadays they are commonly seen in farming communities in several Rim worlds, because they produce decent amounts of milk.</AA_ShockGoat.description>
+  <!--EN: shock goat-->
+  <AA_ShockGoat.label>shock goat</AA_ShockGoat.label>
+  <!--EN: left hoof-->
+  <AA_ShockGoat.tools.0.label>left hoof</AA_ShockGoat.tools.0.label>
+  <!--EN: right hoof-->
+  <AA_ShockGoat.tools.1.label>right hoof</AA_ShockGoat.tools.1.label>
+  <!--EN: horns-->
+  <AA_ShockGoat.tools.3.label>horns</AA_ShockGoat.tools.3.label>
+</LanguageData>

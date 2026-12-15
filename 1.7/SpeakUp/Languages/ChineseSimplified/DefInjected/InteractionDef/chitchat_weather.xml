@@ -1,0 +1,563 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: hunting with fog-->
+  <HuntWithFog.label>大雾狩猎</HuntWithFog.label>
+  <HuntWithFog.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry-&gt;Who knows, [recipient]... If I feel like it, I might give it a try anyway.-->
+    <li>r_logentry-&gt;谁知道呢,[RECIPIENT_nameDef]。如果我喜欢，我可能会试一试。</li>
+    <!--EN: r_logentry(INITIATOR_shooting_level&lt;5,INITIATOR_animals_level&lt;5)-&gt;You're right, [recipient] — no hunting for me today. Too bad.-->
+    <li>r_logentry(INITIATOR_shooting_level&lt;5,INITIATOR_animals_level&lt;5)-&gt; 你说得对,[RECIPIENT_nameDef]-今天不追捕我.太糟糕了。</li>
+    <!--EN: r_logentry(INITIATOR_shooting_level&gt;=5,INITIATOR_animals_level&gt;=5)-&gt;[recipient], a skilled hunter like me doesn't need to wait for the perfect weather to hunt.-->
+    <li>r_logentry(INITIATOR_shooting_level&gt;=5,INITIATOR_animals_level&gt;=5)-&gt;[RECIPIENT_nameDef],像我这样熟练的猎人不需要等到好天气才去狩猎。</li>
+  </HuntWithFog.logRulesInitiator.rulesStrings>
+  <!--EN: weather — stuck indoors-->
+  <StuckIndoors.label>天气-幽居的室内</StuckIndoors.label>
+  <StuckIndoors.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,INITIATOR_trait==undergrounder,priority=2)-&gt;[i_undergrounder]-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,INITIATOR_trait==undergrounder,priority=2)-&gt;[i_undergrounder]</li>
+    <!--EN: i_undergrounder(RECIPIENT_trait==undergrounder,priority=1)-&gt;I totally agree with you, [recipient]!-->
+    <li>i_undergrounder(RECIPIENT_trait==undergrounder,priority=1)-&gt; 我完全同意你,[RECIPIENT_nameDef]！</li>
+    <!--EN: i_undergrounder-&gt;I don't really care about what's the weather like out there, [recipient]...-->
+    <li>i_undergrounder-&gt;我不在意外面的天气如何,[RECIPIENT_nameDef]...</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,INITIATOR_thoughtDefName==NeedOutdoors,priority=1)-&gt;Me too, [recipient].-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,INITIATOR_thoughtDefName==NeedOutdoors,priority=1)-&gt; 我也是,[RECIPIENT_nameDef]。</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;I can tell you — we're having a [weather].-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt; 我可以告诉你 -- 我们有一个[weather]。</li>
+    <!--EN: weather(WEATHER==clear,priority=1)-&gt;[dayperiod_adj] [DAYPERIOD]-->
+    <li>weather(WEATHER==clear,priority=1)-&gt;[dayperiod_adj][DAYPERIOD]</li>
+    <!--EN: dayperiod_adj(DAYPERIOD==morning)-&gt;sunny-->
+    <li>dayperiod_adj(DAYPERIOD==morning)-&gt; 晴</li>
+    <!--EN: dayperiod_adj(DAYPERIOD==afternoon)-&gt;sunny-->
+    <li>dayperiod_adj(DAYPERIOD==afternoon)-&gt; 晴</li>
+    <!--EN: dayperiod_adj(DAYPERIOD==evening)-&gt;starry-->
+    <li>dayperiod_adj(DAYPERIOD==evening)-&gt; 繁星</li>
+    <!--EN: dayperiod_adj(DAYPERIOD==night)-&gt;starry-->
+    <li>dayperiod_adj(DAYPERIOD==night)-&gt; 繁星</li>
+    <!--EN: weather(WEATHER==fog,priority=1)-&gt;foggy [DAYPERIOD]-->
+    <li>weather(WEATHER==fog,priority=1)-&gt; 有雾的[DAYPERIOD]</li>
+    <!--EN: weather(WEATHER==rain,priority=1)-&gt;rainy [DAYPERIOD]-->
+    <li>weather(WEATHER==rain,priority=1)-&gt; 雨中[DAYPERIOD]</li>
+    <!--EN: weather(WEATHER==foggy rain,priority=1)-&gt;foggy and rainy [DAYPERIOD]-->
+    <li>weather(WEATHER==foggy rain,priority=1)-&gt; 大雾多雨[DAYPERIOD]</li>
+    <!--EN: weather(WEATHER==hard snow,priority=1)-&gt;snowstorm-->
+    <li>weather(WEATHER==hard snow,priority=1)-&gt; 暴风雪</li>
+    <!--EN: weather(WEATHER==gentle snow,priority=1)-&gt;snowy [DAYPERIOD]-->
+    <li>weather(WEATHER==gentle snow,priority=1)-&gt; 雪[DAYPERIOD]</li>
+    <!--EN: weather-&gt;[WEATHER]-->
+    <li>weather-&gt;[WEATHER]</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+  </StuckIndoors.logRulesInitiator.rulesStrings>
+  <!--EN: clear weather — good temp — not entombed-->
+  <WeatherClearGoodtempNotEntombed.label>晴朗天气-良好的温度-未被埋葬</WeatherClearGoodtempNotEntombed.label>
+  <WeatherClearGoodtempNotEntombed.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion(INITIATOR_trait==undergrounder,OUTDOORS==No,priority=2)-&gt;[i_undergrounder]-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
+    <!--EN: i_undergrounder-&gt;I don't really care about what's the weather like out there, [recipient]...-->
+    <li>good_opinion(INITIATOR_trait==undergrounder,OUTDOORS==No,priority=2)-&gt;[i_undergrounder]</li>
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==NeedOutdoors,priority=1)-&gt;I wish I had a chance to go outside and see it for myself!-->
+    <li>i_undergrounder-&gt;我不在意外面的天气如何,[RECIPIENT_nameDef]...</li>
+    <!--EN: good_opinion-&gt;[yes], [recipient]. [outside_inside]-->
+    <li>good_opinion(INITIATOR_thoughtDefName==NeedOutdoors,priority=1)-&gt; 我希望我有机会出去亲眼看看!</li>
+    <!--EN: outside_inside(OUTDOORS==Yes)-&gt;[temperature]-->
+    <li>good_opinion-&gt;[yes],[RECIPIENT_nameDef]。[outside_inside]</li>
+    <!--EN: temperature(TEMPERATURE&gt;30,TEMPERATURE&lt;=44)-&gt;It's a very hot [DAYPERIOD], but it's still enjoyable.-->
+    <li>outside_inside(OUTDOORS==Yes)-&gt;[temperature]</li>
+    <!--EN: temperature(TEMPERATURE&gt;26,TEMPERATURE&lt;=30)-&gt;A warm, clear [DAYPERIOD] is a blessing!-->
+    <li>temperature(TEMPERATURE&gt;30,TEMPERATURE&lt;=44)-&gt; 这是一个非常性感的[DAYPERIOD],但仍然是愉悦的。</li>
+    <!--EN: temperature(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt;Not too hot, not too cold — a perfect [DAYPERIOD]!-->
+    <li>temperature(TEMPERATURE&gt;26,TEMPERATURE&lt;=30)-&gt; 一个温暖的，清晰的[DAYPERIOD]是一种祝福!</li>
+    <!--EN: temperature(TEMPERATURE&gt;5,TEMPERATURE&lt;16)-&gt;A bit chilly, but a [nice] [DAYPERIOD] still.-->
+    <li>temperature(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt; 不太喜欢性感的,不太冷-完美[DAYPERIOD]不!</li>
+    <!--EN: temperature(TEMPERATURE&gt;=0,TEMPERATURE&lt;=5)-&gt;But this cold is almost numbing[plants1]-->
+    <li>temperature(TEMPERATURE&gt;5,TEMPERATURE&lt;16)-&gt; 有点冷，但是[nice][DAYPERIOD]安静。</li>
+    <!--EN: temperature(TEMPERATURE&gt;=-10,TEMPERATURE&lt;0)-&gt;But it's freezing[plants2]-->
+    <li>temperature(TEMPERATURE&gt;=0,TEMPERATURE&lt;=5)-&gt; 但是这个寒冷几乎是麻木的[plants1]</li>
+    <!--EN: plants1(INITIATOR_plants_level&lt;5)-&gt;!-->
+    <li>temperature(TEMPERATURE&gt;=-10,TEMPERATURE&lt;0)-&gt; 但它的冻僵了[plants2]</li>
+    <!--EN: plants2(INITIATOR_plants_level&lt;5)-&gt;!-->
+    <li>plants1(INITIATOR_plants_level&lt;5)-&gt;!</li>
+    <!--EN: plants1(INITIATOR_plants_level&gt;=5)-&gt; — and plants in the open will grow much slower.-->
+    <li>plants2(INITIATOR_plants_level&lt;5)-&gt;!</li>
+    <!--EN: plants2(INITIATOR_plants_level&gt;=5)-&gt; — and plants in the open might even freeze and die!-->
+    <li>plants1(INITIATOR_plants_level&gt;=5)-&gt;-并且露天植物的生长速度要慢得多。</li>
+    <!--EN: outside_inside(OUTDOORS==No)-&gt;[outside]-->
+    <li>plants2(INITIATOR_plants_level&gt;=5)-&gt;-而且露天的植物甚至会被冻死!</li>
+    <!--EN: outside-&gt;It certainly helps to have such a [nice] weather!-->
+    <li>outside_inside(OUTDOORS==No)-&gt;[outside]</li>
+    <!--EN: outside-&gt;This [nice] weather is good for us!-->
+    <li>outside-&gt;拥有这样的房子当然会有所帮助[nice]天气!</li>
+    <!--EN: nice-&gt;nice-->
+    <li>outside-&gt;这个[nice]天气对我们都有好处!</li>
+    <!--EN: nice-&gt;good-->
+    <li>nice-&gt;友好的</li>
+    <!--EN: nice-&gt;pleasant-->
+    <li>nice-&gt;良好</li>
+    <!--EN: nice-&gt;wonderful-->
+    <li>nice-&gt;愉悦</li>
+    <!--EN: nice-&gt;fair-->
+    <li>nice-&gt;美妙</li>
+    <!--EN: nice-&gt;fine-->
+    <li>nice-&gt;美丽的</li>
+    <!--EN: yes-&gt;yes-->
+    <li>nice-&gt;最高精致</li>
+    <!--EN: yes-&gt;you're right-->
+    <li>yes-&gt;是</li>
+    <!--EN: yes-&gt;I agree with you-->
+    <li>yes-&gt;你说得对</li>
+  </WeatherClearGoodtempNotEntombed.logRulesInitiator.rulesStrings>
+  <!--EN: drystorm — good temp — indoors-->
+  <WeatherDrystormGoodtempIndoors.label>干枯风暴-良好的温度-室内</WeatherDrystormGoodtempIndoors.label>
+  <WeatherDrystormGoodtempIndoors.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;I heard it too, [recipient]! But I don't hear any rain — we might be in for a wildfire!-->
+    <li>r_logentry-&gt;[good_opinion]</li>
+    <!--EN: good_opinion-&gt;Yes, [recipient] - quite a loud one! Let's hope no wildfires are started!-->
+    <li>good_opinion-&gt;我也听到了,[RECIPIENT_nameDef]！但是我没有听到下雨的声音 -- 我们可能要遭遇一场野火!</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;Thunders — the majestic roar of Nature!-->
+    <li>good_opinion-&gt;是的,[RECIPIENT_nameDef]-声音很大!希望没有引发野火!</li>
+    <!--EN: good_opinion(INITIATOR_trait==tortured artist)-&gt;Nature's perfectly expressing my internal turmoil right now.-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 雷声-大自然的雄伟咆哮!</li>
+    <!--EN: good_opinion(INITIATOR_trait==wimp)-&gt;I'm scared of thunders!-->
+    <li>good_opinion(INITIATOR_trait==tortured artist)-&gt; 大自然完美地表达了我此刻的内心动荡。</li>
+    <!--EN: good_opinion-&gt;The way the thunder rumbles in your chest — I [thunder_love_hate] it!-->
+    <li>good_opinion(INITIATOR_trait==wimp)-&gt; 我很怕雷声!</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==pyromaniac)-&gt;love-->
+    <li>good_opinion-&gt;雷声在你胸口震动的样子-我[thunder_love_hate]它!</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==wimp)-&gt;hate-->
+    <li>thunder_love_hate(INITIATOR_trait==pyromaniac)-&gt; 爱</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==wimp)-&gt;fear-->
+    <li>thunder_love_hate(INITIATOR_trait==wimp)-&gt; 恨</li>
+  </WeatherDrystormGoodtempIndoors.logRulesInitiator.rulesStrings>
+  <!--EN: drystorm — good temp — outdoors-->
+  <WeatherDrystormGoodtempOutdoors.label>干枯风暴-良好的室外温度</WeatherDrystormGoodtempOutdoors.label>
+  <WeatherDrystormGoodtempOutdoors.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Yes, [recipient] — let's hope it rains soon, or we'll have wildfires!-->
+    <li>r_logentry-&gt;[good_opinion]</li>
+    <!--EN: good_opinion-&gt;Mmm... maybe I'd better get inside — I don't want to get struck by lightning!-->
+    <li>good_opinion-&gt;是的,[RECIPIENT_nameDef]-我们希望快点下雨，否则就会有野火!</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;Yes! I love lightnings!-->
+    <li>good_opinion-&gt;嗯…… 也许我最好进去 -- 我不想被闪电击中!</li>
+    <!--EN: good_opinion(INITIATOR_trait==wimp)-&gt;Aww! I'm going inside — it's too dangerous out here!-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 是的!我喜欢光照!</li>
+  </WeatherDrystormGoodtempOutdoors.logRulesInitiator.rulesStrings>
+  <!--EN: fog — good temp — not entombed-->
+  <WeatherFogGoodtempNotEntombed.label>雾-良好的温度-未埋葬</WeatherFogGoodtempNotEntombed.label>
+  <WeatherFogGoodtempNotEntombed.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion(DAYPERIOD==morning)-&gt;At least the sunlight helps a little.-->
+    <li>r_logentry-&gt;[good_opinion]</li>
+    <!--EN: good_opinion(DAYPERIOD==morning)-&gt;With some luck, daylight should soon get rid of this fog.-->
+    <li>good_opinion(DAYPERIOD==morning)-&gt; 至少阳光有所帮助。</li>
+    <!--EN: good_opinion(DAYPERIOD==afternoon)-&gt;Let's hope this fog ends before evening — it really makes it difficult to see things.-->
+    <li>good_opinion(DAYPERIOD==morning)-&gt; 如果运气的话，日光应该会很快消散这雾。</li>
+    <!--EN: good_opinion(DAYPERIOD==evening)-&gt;Foggy evenings are perfect for trouble — [inside_outside].-->
+    <li>good_opinion(DAYPERIOD==afternoon)-&gt; 让我们希望这场雾在晚上之前结束 -- 它真的让我们很难看清事物。</li>
+    <!--EN: good_opinion(DAYPERIOD==night)-&gt;Foggy nights are perfect for trouble — [inside_outside].-->
+    <li>good_opinion(DAYPERIOD==evening)-&gt; 有雾的夜晚是麻烦的完美-[inside_outside]。</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;I heard that bonfires help to dissipate fog.-->
+    <li>good_opinion(DAYPERIOD==night)-&gt; 有雾的夜晚是麻烦的完美-[inside_outside]。</li>
+    <!--EN: inside_outside(OUTDOORS==Yes)-&gt;maybe we should get inside-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 我听说篝火有助于驱散雾。</li>
+    <!--EN: inside_outside(OUTDOORS==No)-&gt;maybe we should stay inside-->
+    <li>inside_outside(OUTDOORS==Yes)-&gt; 也许我们应该进去</li>
+  </WeatherFogGoodtempNotEntombed.logRulesInitiator.rulesStrings>
+  <!--EN: fog — too smart-->
+  <WeatherFogToosmart.label>雾-过于聪明</WeatherFogToosmart.label>
+  <WeatherFogToosmart.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==too smart)-&gt;Correct, yet I do believe you wouldn't be able to determine its type. Well, I can: it's a [fog_type] fog.-->
+    <li>r_logentry(INITIATOR_trait==too smart)-&gt; 正确，但我相信你无法确定它的类型。嗯，我可以: 这是一个[fog_type]大雾中。</li>
+    <!--EN: fog_type(DAYPERIOD==evening)-&gt;radiation-->
+    <li>fog_type(DAYPERIOD==evening)-&gt; 辐射</li>
+    <!--EN: fog_type(DAYPERIOD==night)-&gt;ground-->
+    <li>fog_type(DAYPERIOD==night)-&gt; 地面</li>
+    <!--EN: fog_type-&gt;freezing-->
+    <li>fog_type-&gt;过冷</li>
+    <!--EN: fog_type-&gt;frontal-->
+    <li>fog_type-&gt;正面</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&gt;=10)-&gt;That is indeed a correct definition for fog.-->
+    <li>r_logentry(INITIATOR_intellectual_level&gt;=10)-&gt; 这确实是雾的正确定义。</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&gt;=5,INITIATOR_intellectual_level&lt;10)-&gt;Mmm... yes, you are correct.-->
+    <li>r_logentry(INITIATOR_intellectual_level&gt;=5,INITIATOR_intellectual_level&lt;10)-&gt; 嗯... 是的，你是对的。</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&lt;5)-&gt;Err... what was that again?-->
+    <li>r_logentry(INITIATOR_intellectual_level&lt;5)-&gt; 错误... 那是什么来着？</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&lt;5)-&gt;Wait — fog is... what!?-->
+    <li>r_logentry(INITIATOR_intellectual_level&lt;5)-&gt; 等待-雾是..什么!？</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_passion==Minor)-&gt;That's quite interesting!-->
+    <li>r_logentry(INITIATOR_intellectual_passion==Minor)-&gt; 有趣的是!</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_passion==Major)-&gt;Fascinating!-->
+    <li>r_logentry(INITIATOR_intellectual_passion==Major)-&gt; 迷人!</li>
+  </WeatherFogToosmart.logRulesInitiator.rulesStrings>
+  <!--EN: fog — trait — wimp-->
+  <WeatherFogWimp.label>雾-特性-畏缩者</WeatherFogWimp.label>
+  <WeatherFogWimp.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==brawler,INITIATOR_opinion&lt;10)-&gt;Come on, [recipient] — stop being such a sissy! It's just fog!-->
+    <li>r_logentry(INITIATOR_trait==brawler,INITIATOR_opinion&lt;10)-&gt; 快点,[RECIPIENT_nameDef]Xstop真是个胆小鬼!雾霾!</li>
+    <!--EN: r_logentry(INITIATOR_trait==brawler,INITIATOR_opinion&gt;=15)-&gt;Don't worry, [recipient] — if that happens, I'll just smash it out of existence!-->
+    <li>r_logentry(INITIATOR_trait==brawler,INITIATOR_opinion&gt;=15)-&gt; 别担心,[RECIPIENT_nameDef]-如果这种情况发生，我就把它砸死!</li>
+    <!--EN: r_logentry(INITIATOR_trait==wimp,priority=1)-&gt;You're right, [recipient] — this fog scares the hell out of me too!-->
+    <li>r_logentry(INITIATOR_trait==wimp,priority=1)-&gt; 你说得对,[RECIPIENT_nameDef]-这雾太厉害了地狱也从我身上跑出来!</li>
+    <!--EN: r_logentry(INITIATOR_trait==wimp,INITIATOR_opinion&gt;=15,priority=1)-&gt;In that case, my dear [recipient], we'll just make a run for it!-->
+    <li>r_logentry(INITIATOR_trait==wimp,INITIATOR_opinion&gt;=15,priority=1)-&gt; 在这种情况下，亲爱的[RECIPIENT_nameDef],我们跑啊!</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;10)-&gt;[recipient], don't be such a crybaby! It's fog — just fog!-->
+    <li>r_logentry(INITIATOR_opinion&lt;10)-&gt;[RECIPIENT_nameDef],不要爱哭!是雾-只是雾!</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=15)-&gt;No need to be afraid, [recipient]. It's just normal fog.-->
+    <li>r_logentry(INITIATOR_opinion&gt;=15)-&gt; 不需要害怕,[RECIPIENT_nameDef]。普通的雾。</li>
+    <!--EN: r_logentry-&gt;This fog could actually hide some danger, [recipient] — especially at night...-->
+    <li>r_logentry-&gt;这场雾实际上可能会隐藏一些危险,[RECIPIENT_nameDef]-尤其是在晚上...</li>
+    <!--EN: r_logentry-&gt;Once I heard a story where [story]-->
+    <li>r_logentry-&gt;有一次我听到一个故事，在那里[story]</li>
+    <!--EN: story-&gt;long dead bodies shambled through the fog to feast on the living.-->
+    <li>story-&gt;长长的尸体在迷雾中蹒跚翻腾，以活人为食。</li>
+    <!--EN: story-&gt;people got forever trapped in the fog and slowly starved to death.-->
+    <li>story-&gt;人们得到永远被困在雾中，慢慢饿死。</li>
+    <!--EN: story-&gt;an intelligent and evil fog tricked people into entering it — and then sucked their souls.-->
+    <li>story-&gt;一股聪慧邪恶的迷雾诱使人们进入其中 -- 然后汲取了他们的灵魂。</li>
+    <!--EN: story-&gt;a mysterious fog suddenly transported you to an alien strange world...-->
+    <li>story-&gt;一股神秘的迷雾将你带到了另一个奇异的世界……</li>
+    <!--EN: story-&gt;this peaceful village was surrounded by a spooky fog and then everyone started killing each other...-->
+    <li>story-&gt;这个和平的村庄被诡异的迷雾所包围，然后每个人都开始自相残杀.</li>
+    <!--EN: story-&gt;this strange fog set in and started slowly dissolving people, buildings — until nothing was left!-->
+    <li>story-&gt;这场诡异的迷雾使它消散了所有的人和建筑，直到完全消散。</li>
+  </WeatherFogWimp.logRulesInitiator.rulesStrings>
+  <!--EN: hard snow — good temp — not entombed-->
+  <WeatherHardsnowGoodtempNotEntombed.label>大雪-良好的温度-未埋葬</WeatherHardsnowGoodtempNotEntombed.label>
+  <WeatherHardsnowGoodtempNotEntombed.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;We're in for some heavy snow shoveling, it seems...-->
+    <li>r_logentry-&gt;[good_opinion]</li>
+    <!--EN: good_opinion(OUTDOORS==No)-&gt;Let's keep the doors closed — so that we can keep warm indoors!-->
+    <li>good_opinion-&gt;似乎是下了大雪……</li>
+    <!--EN: good_opinion(OUTDOORS==Yes)-&gt;[outdoors]-->
+    <li>good_opinion(OUTDOORS==No)-&gt; 让我们把门关好 -- 这样我们就可以在室内取暖了!</li>
+    <!--EN: outdoors-&gt;And this wind — I feel it cutting my face!-->
+    <li>good_opinion(OUTDOORS==Yes)-&gt;[outdoors]</li>
+    <!--EN: outdoors-&gt;I can't keep my eyes open... too much snow in my face...-->
+    <li>outdoors-&gt;还有这风 -- 我感觉它在划破我的脸!</li>
+    <!--EN: outdoors-&gt;Walking is getting difficult out here... I'm getting stuck...-->
+    <li>outdoors-&gt;我的眼睛睁不开...雪太多了...</li>
+    <!--EN: outdoors(INITIATOR_trait==sickly,TEMPERATURE&lt;10)-&gt;I must get back inside at once — I don't want to catch a cold or worse.-->
+    <li>outdoors-&gt;在这里行走变得越来越困难...我要被困住了...</li>
+    <!--EN: outdoors(INITIATOR_trait==wimp,TEMPERATURE&lt;10)-&gt;I should get back inside — I wouldn't like to catch a cold or something.-->
+    <li>outdoors(INITIATOR_trait==sickly,TEMPERATURE&lt;10)-&gt; 我必须马上回到里面 -- 我不想感冒或者更坏。</li>
+  </WeatherHardsnowGoodtempNotEntombed.logRulesInitiator.rulesStrings>
+  <!--EN: rain — good temperature — indoors-->
+  <WeatherRainGoodtempIndoors.label>雨-良好的温度-室内</WeatherRainGoodtempIndoors.label>
+  <WeatherRainGoodtempIndoors.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;I hope I won't need to do any task outside.-->
+    <li>r_logentry-&gt;[good_opinion]</li>
+    <!--EN: good_opinion(INITIATOR_trait==depressive)-&gt;Rain pouring into my soul, drowning any chance of happiness.-->
+    <li>good_opinion-&gt;我希望我不需要在外面做任何事情。</li>
+    <!--EN: good_opinion(INITIATOR_trait==gourmand)-&gt;I hope this humidity won't set back the cooking and ruin our next meals.-->
+    <li>good_opinion(INITIATOR_trait==depressive)-&gt; 雨涌入我的灵魂，淹没了任何幸福的机会。</li>
+    <!--EN: good_opinion(INITIATOR_trait==night owl)-&gt;The sound of rain is so calming, especially at night.-->
+    <li>good_opinion(INITIATOR_trait==gourmand)-&gt; 我希望这种潮湿的环境不会影响烹饪进度，也不会毁掉我们的下一份食物。</li>
+    <!--EN: good_opinion(INITIATOR_trait==nudist)-&gt;I wish we could get out there and feel the gentle drops on our naked skin.-->
+    <li>good_opinion(INITIATOR_trait==night owl)-&gt; 雨声是如此平静，尤其是在晚上。</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;I just don't like rain.-->
+    <li>good_opinion(INITIATOR_trait==nudist)-&gt; 我希望我们能出去感受温柔的雨滴在我们的裸体贴身。</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;Hope it stops soon — I prefer dry weather.-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 我就是不喜欢雨。</li>
+    <!--EN: good_opinion(INITIATOR_trait==undergrounder)-&gt;It's so good being inside!-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 希望它能尽快停下来 -- 我更喜欢干旱的天气。</li>
+    <!--EN: good_opinion(INITIATOR_trait==sickly,TEMPERATURE&lt;16)-&gt;If I go outside, I'm bound to catch a cold or worse.-->
+    <li>good_opinion(INITIATOR_trait==undergrounder)-&gt; 呆在里面真好!</li>
+    <!--EN: good_opinion(INITIATOR_trait==wimp,TEMPERATURE&lt;16)-&gt;If I go outside, I'll catch a cold for sure.-->
+    <li>good_opinion(INITIATOR_trait==sickly,TEMPERATURE&lt;16)-&gt; 如果我出去，我是绑住的感冒或更严重。</li>
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==sick,TEMPERATURE&lt;16)-&gt;This cold, wet weather will slow down my healing for sure...-->
+    <li>good_opinion(INITIATOR_trait==wimp,TEMPERATURE&lt;16)-&gt; 如果我出去，我肯定会感冒的。</li>
+    <!--EN: good_opinion(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt;Luckily we're inside, all set and cozy.-->
+    <li>good_opinion(INITIATOR_thoughtDefName==sick,TEMPERATURE&lt;16)-&gt; 这个寒冷潮湿的天气肯定会减慢我的治愈速度.</li>
+    <!--EN: good_opinion(TEMPERATURE&gt;26)-&gt;It's so hot in here I'd rather stay out there in the rain to cool down!-->
+    <li>good_opinion(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt; 幸运的是，我们都在里面，一切都很舒适。</li>
+    <!--EN: good_opinion(INITIATOR_plants_level&gt;=5)-&gt;A gentle rain like this is great for the plants out there.-->
+    <li>good_opinion(TEMPERATURE&gt;26)-&gt; 就是这样性感的在这里，我宁愿在雨中待在外面降温!</li>
+    <!--EN: good_opinion(INITIATOR_plants_level&gt;=5,INITIATOR_trait==lazy)-&gt;A gentle rain like this means I won't have to water the fields — good!-->
+    <li>good_opinion(INITIATOR_plants_level&gt;=5)-&gt; 像这样的小雨对外面的植物来说是很棒的。</li>
+    <!--EN: good_opinion(INITIATOR_plants_passion==Minor)-&gt;Rain is Nature's blessing for all the thirsty plants.-->
+    <li>good_opinion(INITIATOR_plants_level&gt;=5,INITIATOR_trait==lazy)-&gt; 像这样的小雨意味着我不用给田野浇水 -- 好!</li>
+    <!--EN: good_opinion(INITIATOR_plants_passion==Major)-&gt;Such a gentle rain is just perfect for the fields!-->
+    <li>good_opinion(INITIATOR_plants_passion==Minor)-&gt; 雨是大自然对所有口渴植物的祝福。</li>
+  </WeatherRainGoodtempIndoors.logRulesInitiator.rulesStrings>
+  <!--EN: rain — good temperature — outdoors-->
+  <WeatherRainGoodtempOutdoors.label>雨-良好的温度-室外</WeatherRainGoodtempOutdoors.label>
+  <WeatherRainGoodtempOutdoors.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Go on, [recipient]. [comment]-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
+    <!--EN: comment(INITIATOR_jobDefName==GotoWander)-&gt;[wandering]-->
+    <li>good_opinion-&gt;继续,[RECIPIENT_nameDef]。[comment]</li>
+    <!--EN: comment(INITIATOR_jobDefName==Wait_Wander)-&gt;[wandering]-->
+    <li>comment(INITIATOR_jobDefName==GotoWander)-&gt;[wandering]</li>
+    <!--EN: comment(INITIATOR_jobDefName==BuildRoof)-&gt;[building]-->
+    <li>comment(INITIATOR_jobDefName==Wait_Wander)-&gt;[wandering]</li>
+    <!--EN: comment(INITIATOR_jobDefName==FinishFrame)-&gt;[building]-->
+    <li>comment(INITIATOR_jobDefName==BuildRoof)-&gt;[building]</li>
+    <!--EN: comment(INITIATOR_jobDefName==Clean)-&gt;I'll just finish cleaning here [get_inside]-->
+    <li>comment(INITIATOR_jobDefName==FinishFrame)-&gt;[building]</li>
+    <!--EN: comment(INITIATOR_jobDefName==CutPlant)-&gt;I'll just finish cutting this plant here [get_inside]-->
+    <li>comment(INITIATOR_jobDefName==Clean)-&gt; 我就在这里清理干净[get_inside]</li>
+    <!--EN: comment(INITIATOR_jobDefName==Sow)-&gt;I'll just finish sowing the fields here [get_inside]-->
+    <li>comment(INITIATOR_jobDefName==CutPlant)-&gt; 我就在这里割完这种植物吧[get_inside]</li>
+    <!--EN: comment(INITIATOR_jobDefName==HaulToContainer)-&gt;[hauling]-->
+    <li>comment(INITIATOR_jobDefName==Sow)-&gt; 我就在这里播种完毕[get_inside]</li>
+    <!--EN: comment(INITIATOR_jobDefName==HaulToCell)-&gt;[hauling]-->
+    <li>comment(INITIATOR_jobDefName==HaulToContainer)-&gt;[hauling]</li>
+    <!--EN: comment(INITIATOR_jobDefName==Hunt)-&gt;I'll hunt something for us to eat first — [rain_hunt]-->
+    <li>comment(INITIATOR_jobDefName==HaulToCell)-&gt;[hauling]</li>
+    <!--EN: comment(INITIATOR_jobDefName==Ingest)-&gt;I'll just finish eating this [get_inside]-->
+    <li>comment(INITIATOR_jobDefName==Hunt)-&gt; 我去猎点东西给我们先吃-[rain_hunt]</li>
+    <!--EN: comment(INITIATOR_jobDefName==Skygaze)-&gt;[relaxing]-->
+    <li>comment(INITIATOR_jobDefName==Ingest)-&gt; 我就把这个吃了[get_inside]</li>
+    <!--EN: comment(INITIATOR_jobDefName==SocialRelax)-&gt;[relaxing]-->
+    <li>comment(INITIATOR_jobDefName==Skygaze)-&gt;[relaxing]</li>
+    <!--EN: comment(INITIATOR_trait==depressive)-&gt;Indoors... outdoors... what does it matter... it's all the same bleak life...-->
+    <li>comment(INITIATOR_jobDefName==SocialRelax)-&gt;[relaxing]</li>
+    <!--EN: comment(INITIATOR_trait==sickly,TEMPERATURE&lt;16)-&gt;[do_the_same] — I don't want to catch a cold or worse.-->
+    <li>comment(INITIATOR_trait==depressive)-&gt; 在室内... 室外 ..这有什么关系...都是这种黯淡的生活...</li>
+    <!--EN: comment(INITIATOR_trait==wimp,TEMPERATURE&lt;16)-&gt;[do_the_same] — I wouldn't like to catch a cold or something.-->
+    <li>comment(INITIATOR_trait==sickly,TEMPERATURE&lt;16)-&gt;[do_the_same]-我不想感冒或者更糟糕.</li>
+    <!--EN: comment(INITIATOR_thoughtDefName==sick,TEMPERATURE&lt;16)-&gt;[do_the_same] — I'm sick already and I don't want to get worse.-->
+    <li>comment(INITIATOR_trait==wimp,TEMPERATURE&lt;16)-&gt;[do_the_same]-我不想感冒什么的.</li>
+    <!--EN: comment(TEMPERATURE&gt;=30)-&gt;Although I must say this rain is quite refreshing in this hellish heat!-->
+    <li>comment(INITIATOR_thoughtDefName==sick,TEMPERATURE&lt;16)-&gt;[do_the_same]-我已经生病了，我不想恶化。</li>
+    <!--EN: comment(TEMPERATURE&lt;=5)-&gt;[do_the_same] — it's freezing out here!-->
+    <li>comment(TEMPERATURE&gt;=30)-&gt; 虽然我必须说这场雨在这地狱般的高温下是相当清新的!</li>
+    <!--EN: comment(INITIATOR_trait==pyromaniac)-&gt;[do_the_same] — I just don't like rain.-->
+    <li>comment(TEMPERATURE&lt;=5)-&gt;[do_the_same]-外面要冻僵了!</li>
+    <!--EN: comment(INITIATOR_trait==pyromaniac)-&gt;Hope it stops soon — I prefer dry weather.-->
+    <li>comment(INITIATOR_trait==pyromaniac)-&gt;[do_the_same]-我只是不喜欢雨.</li>
+    <!--EN: comment(INITIATOR_trait==undergrounder)-&gt;[do_the_same] — it's so good being inside!-->
+    <li>comment(INITIATOR_trait==pyromaniac)-&gt; 希望它能尽快停下来 -- 我更喜欢干旱的天气。</li>
+    <!--EN: comment-&gt;-->
+    <li>comment(INITIATOR_trait==undergrounder)-&gt;[do_the_same]-在里面真好!</li>
+    <!--EN: building-&gt;I'll just finish building this [get_inside]-->
+    <li>comment-&gt;</li>
+    <!--EN: hauling-&gt;I'll just take this where it needs to be [get_inside]-->
+    <li>building-&gt;我会把这个造完[get_inside]</li>
+    <!--EN: rain_hunt(INITIATOR_animals_level&gt;=5,INITIATOR_shooting_level&gt;=5,priority=1)-&gt;this rain shouldn't be a problem for me.-->
+    <li>hauling-&gt;我要把这个拿到需要的地方[get_inside]</li>
+    <!--EN: rain_hunt-&gt;although this rain could make things harder for me.-->
+    <li>rain_hunt(INITIATOR_animals_level&gt;=5,INITIATOR_shooting_level&gt;=5,priority=1)-&gt; 这场雨对我来说应该不是问题。</li>
+    <!--EN: relaxing-&gt;I'll be chilling out here a bit [get_inside]-->
+    <li>rain_hunt-&gt;虽然这场雨会让我的生活变得更加艰难。</li>
+    <!--EN: wandering-&gt;I'll take a relaxing stroll in the rain [get_inside]-->
+    <li>relaxing-&gt;我会有点冷[get_inside]</li>
+    <!--EN: do_the_same-&gt;I'll do the same soon enough-->
+    <li>wandering-&gt;我会在雨中散步放松[get_inside]</li>
+    <!--EN: get_inside-&gt;and I'll get inside.-->
+    <li>do_the_same-&gt;我很快就会这么做</li>
+    <!--EN: get_inside-&gt;and I'll go back inside.-->
+    <li>get_inside-&gt;我要进去了。</li>
+  </WeatherRainGoodtempOutdoors.logRulesInitiator.rulesStrings>
+  <!--EN: gentle snow — too smart-->
+  <WeatherSnowToosmart.label>温柔的雪-机灵</WeatherSnowToosmart.label>
+  <WeatherSnowToosmart.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==too smart)-&gt;Correct — yet I bet you wouldn't know that its main constituent shapes, from which combinations may occur, are needle, column, plate, and rime.-->
+    <li>r_logentry(INITIATOR_trait==too smart)-&gt; 正确 -- 然而我敢打赌你不会知道它的主要组成形状是针、柱、板和雾面，可能会发生组合。</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&gt;=10)-&gt;That is indeed a correct definition for a snowflake.-->
+    <li>r_logentry(INITIATOR_intellectual_level&gt;=10)-&gt; 对于一片雪花，这的确是一个正确的定义。</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&gt;=5,INITIATOR_intellectual_level&lt;10)-&gt;Mmm... yes, you are correct.-->
+    <li>r_logentry(INITIATOR_intellectual_level&gt;=5,INITIATOR_intellectual_level&lt;10)-&gt; 嗯... 是的，你是对的。</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&lt;5)-&gt;Err... what was that again?-->
+    <li>r_logentry(INITIATOR_intellectual_level&lt;5)-&gt; 错误... 那是什么来着？</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&lt;5)-&gt;Wait — snow... flakes are... what!?-->
+    <li>r_logentry(INITIATOR_intellectual_level&lt;5)-&gt; 等待-雪.薄片是...什么!？</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_passion==Minor)-&gt;That's quite interesting!-->
+    <li>r_logentry(INITIATOR_intellectual_passion==Minor)-&gt; 有趣的是!</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_passion==Major)-&gt;Fascinating!-->
+    <li>r_logentry(INITIATOR_intellectual_passion==Major)-&gt; 迷人!</li>
+  </WeatherSnowToosmart.logRulesInitiator.rulesStrings>
+  <!--EN: hard snow — too smart-->
+  <WeatherSnowstormToosmart.label>大雪纷飞-机灵过人</WeatherSnowstormToosmart.label>
+  <WeatherSnowstormToosmart.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_trait==too smart)-&gt;Correct, yet I bet you wouldn't know that a ground blizzard is a weather condition where snow is not falling but loose snow on the ground is lifted and blown by strong winds.-->
+    <li>r_logentry(INITIATOR_trait==too smart)-&gt; 正确，然而我打赌你不会知道地面暴风雪是一种没有下雪了，但是地面上的雪被强风吹走的天气条件。</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&gt;=10)-&gt;That is indeed a correct definition for a winter storm.-->
+    <li>r_logentry(INITIATOR_intellectual_level&gt;=10)-&gt; 对于冬季风暴来说，这的确是一个正确的定义。</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&gt;=5,INITIATOR_intellectual_level&lt;10)-&gt;Mmm... yes, you are correct.-->
+    <li>r_logentry(INITIATOR_intellectual_level&gt;=5,INITIATOR_intellectual_level&lt;10)-&gt; 嗯... 是的，你是对的。</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&lt;5)-&gt;Err... what was that again?-->
+    <li>r_logentry(INITIATOR_intellectual_level&lt;5)-&gt; 错误... 那是什么来着？</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&lt;5)-&gt;Wait — winter... storm is... what!?-->
+    <li>r_logentry(INITIATOR_intellectual_level&lt;5)-&gt; 等待-冬天.暴风雨正在...什么!？</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_passion==Minor)-&gt;That's quite interesting!-->
+    <li>r_logentry(INITIATOR_intellectual_passion==Minor)-&gt; 有趣的是!</li>
+    <!--EN: r_logentry(INITIATOR_intellectual_passion==Major)-&gt;Fascinating!-->
+    <li>r_logentry(INITIATOR_intellectual_passion==Major)-&gt; 迷人!</li>
+  </WeatherSnowstormToosmart.logRulesInitiator.rulesStrings>
+  <!--EN: gentle snow — good temp — not entombed-->
+  <WeatherSoftsnowGoodtempNotEntombed.label>轻柔的雪-良好的温度-未埋葬</WeatherSoftsnowGoodtempNotEntombed.label>
+  <WeatherSoftsnowGoodtempNotEntombed.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion(INITIATOR_trait==lazy)-&gt;It shouldn't be enough to need shoveling — nice!-->
+    <li>r_logentry-&gt;[good_opinion]</li>
+    <!--EN: good_opinion(INITIATOR_trait==slothful)-&gt;I'm glad it's not enough to need shoveling — nice!-->
+    <li>good_opinion(INITIATOR_trait==lazy)-&gt; 光有铲是不够的-很好!</li>
+    <!--EN: good_opinion(INITIATOR_intellectual_passion!=None)-&gt;With every falling flake, a unique spark of interest falls from the skies.-->
+    <li>good_opinion(INITIATOR_trait==slothful)-&gt; 我很高兴这还不够，不需要铲!</li>
+    <!--EN: good_opinion(INITIATOR_plants_passion!=None)-&gt;Nature is full of genius and divinity — not a snowflake escapes its fashioning hand.-->
+    <li>good_opinion(INITIATOR_intellectual_passion!=None)-&gt; 随着每一片薄片坠落，一道独特的有趣的火花从天而降。</li>
+    <!--EN: good_opinion(INITIATOR_trait==kind)-&gt;Kindness is like snow. It beautifies everything it covers.-->
+    <li>good_opinion(INITIATOR_plants_passion!=None)-&gt; 自然充满了天才和圣洁 -- 没有一片雪花能逃脱它的时尚之手。</li>
+    <!--EN: good_opinion(INITIATOR_trait==ascetic)-&gt;To appreciate the beauty of a snowflake it is necessary to stand out in the cold.-->
+    <li>good_opinion(INITIATOR_trait==kind)-&gt; 善良就像雪一样。它美化了它所覆盖的一切。</li>
+    <!--EN: good_opinion-&gt;When it snows, one may either shovel or make snow angels [optimist_pessimist]-->
+    <li>good_opinion(INITIATOR_trait==ascetic)-&gt; 要欣赏雪花的美丽，有必要在寒冷中脱颖而出。</li>
+    <!--EN: optimist_pessimist(INITIATOR_trait==optimist)-&gt; — I prefer making snow angels!-->
+    <li>good_opinion-&gt;下雪时，可以铲雪或制造雪天使[optimist_pessimist]</li>
+    <!--EN: optimist_pessimist(INITIATOR_trait==sanguine)-&gt; — I obviously prefer making snow angels!-->
+    <li>optimist_pessimist(INITIATOR_trait==optimist)-&gt;-我更喜欢做雪天使!</li>
+    <!--EN: optimist_pessimist(INITIATOR_trait==pessimist)-&gt; — in fact, we always end up shoveling...-->
+    <li>optimist_pessimist(INITIATOR_trait==sanguine)-&gt;-我显然更喜欢做雪天使!</li>
+    <!--EN: optimist_pessimist(INITIATOR_trait==depressive)-&gt; — in fact, we're all doomed to the shovel...-->
+    <li>optimist_pessimist(INITIATOR_trait==pessimist)-&gt;-事实上，我们总是以铲东西告终.</li>
+    <!--EN: optimist_pessimist(INITIATOR_mood&lt;0.4)-&gt; — today I feel more like shoveling...-->
+    <li>optimist_pessimist(INITIATOR_trait==depressive)-&gt;-事实上，我们都注定要被铁锹.</li>
+    <!--EN: optimist_pessimist(INITIATOR_mood&gt;=0.4)-&gt; — today I feel more like making snow angels!-->
+    <li>optimist_pessimist(INITIATOR_mood&lt;0.4)-&gt;-今天我感觉更像在铲东西...</li>
+    <!--EN: good_opinion(INITIATOR_trait==night owl)-&gt;Snow falling soundlessly in the middle of the night will always fill my heart with sweet clarity.-->
+    <li>optimist_pessimist(INITIATOR_mood&gt;=0.4)-&gt;-今天我感觉更像是在制造雪天使!</li>
+    <!--EN: good_opinion(INITIATOR_social_passion!=None)-&gt;Snowflakes are one of nature's most fragile things, but just look what they can do when they stick together!-->
+    <li>good_opinion(INITIATOR_trait==night owl)-&gt; 半夜无声的大雪将永远让我的心充满甜美而清晰。</li>
+    <!--EN: good_opinion(INITIATOR_mood&gt;=0.7)-&gt;I can't wait to build a snowman!-->
+    <li>good_opinion(INITIATOR_social_passion!=None)-&gt; 雪花是大自然中最脆弱的东西之一，但只要看看它们粘在一起能做些什么就对了!</li>
+    <!--EN: good_opinion(INITIATOR_mood&gt;=0.4)-&gt;A snow blanketed landscape is so nice!-->
+    <li>good_opinion(INITIATOR_mood&gt;=0.7)-&gt; 我迫不及待地想要堆雪人!</li>
+    <!--EN: good_opinion(INITIATOR_mood&lt;0.4)-&gt;Snow...? Whatever, [recipient]... whatever...-->
+    <li>good_opinion(INITIATOR_mood&gt;=0.4)-&gt; 积雪的风景真好!</li>
+    <!--EN: good_opinion(OUTDOORS==Yes)-&gt;[outdoors]-->
+    <li>good_opinion(INITIATOR_mood&lt;0.4)-&gt; 雪...？无论如何,[RECIPIENT_nameDef]...无论如何...</li>
+    <!--EN: outdoors(INITIATOR_mood&gt;=0.4)-&gt;Snowflakes are so beautiful!-->
+    <li>good_opinion(OUTDOORS==Yes)-&gt;[outdoors]</li>
+    <!--EN: outdoors(INITIATOR_mood&lt;0.4)-&gt;Damn snowflakes in the eyes...-->
+    <li>outdoors(INITIATOR_mood&gt;=0.4)-&gt; 雪花是如此美丽!</li>
+    <!--EN: outdoors(INITIATOR_trait==sickly,TEMPERATURE&lt;10)-&gt;I must get back inside at once — I don't want to catch a cold or worse.-->
+    <li>outdoors(INITIATOR_mood&lt;0.4)-&gt; 该死的雪花在眼睛里.</li>
+    <!--EN: outdoors(INITIATOR_trait==wimp,TEMPERATURE&lt;10)-&gt;I should get back inside — I wouldn't like to catch a cold or something.-->
+    <li>outdoors(INITIATOR_trait==sickly,TEMPERATURE&lt;10)-&gt; 我必须马上回到里面 -- 我不想感冒或者更坏。</li>
+  </WeatherSoftsnowGoodtempNotEntombed.logRulesInitiator.rulesStrings>
+  <!--EN: storm — good temp — indoors-->
+  <WeatherStormGoodtempIndoors.label>暴风雨-良好的温度-室内</WeatherStormGoodtempIndoors.label>
+  <WeatherStormGoodtempIndoors.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Whoa — that thunder was loud!-->
+    <li>r_logentry-&gt;[good_opinion]</li>
+    <!--EN: good_opinion-&gt;This rain's so loud on the roof!-->
+    <li>good_opinion-&gt;哇哦 -- 雷声太响了!</li>
+    <!--EN: good_opinion-&gt;It seems the heavens have opened out there!-->
+    <li>good_opinion-&gt;屋顶下的雨好大!</li>
+    <!--EN: good_opinion-&gt;I hope I won't need to do any task outside — I'd immediately get all drenched in this storm!-->
+    <li>good_opinion-&gt;天空似乎已经敞开!</li>
+    <!--EN: good_opinion(INITIATOR_trait==gourmand)-&gt;I hope this humidity won't set back the cooking and ruin our next meals.-->
+    <li>good_opinion-&gt;我希望我不需要在外面做任何任务 -- 我会立刻在这场风暴中全身湿透!</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;Thunders — the majestic roar of Nature!-->
+    <li>good_opinion(INITIATOR_trait==gourmand)-&gt; 我希望这种潮湿的环境不会影响烹饪进度，也不会毁掉我们的下一份食物。</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;I just don't like rain.-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 雷声-大自然的雄伟咆哮!</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;Hope it stops soon — I prefer dry weather.-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 我就是不喜欢雨。</li>
+    <!--EN: good_opinion(INITIATOR_trait==tortured artist)-&gt;Nature's perfectly expressing my internal turmoil right now.-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 希望它能尽快停下来 -- 我更喜欢干旱的天气。</li>
+    <!--EN: good_opinion(INITIATOR_trait==wimp)-&gt;I'm scared of thunders!-->
+    <li>good_opinion(INITIATOR_trait==tortured artist)-&gt; 大自然完美地表达了我此刻的内心动荡。</li>
+    <!--EN: good_opinion(INITIATOR_trait==wimp,TEMPERATURE&lt;16)-&gt;If I go outside, I'll catch a cold for sure.-->
+    <li>good_opinion(INITIATOR_trait==wimp)-&gt; 我很怕雷声!</li>
+    <!--EN: good_opinion(INITIATOR_trait==sickly,TEMPERATURE&lt;16)-&gt;If I go outside, I'm bound to catch a cold or worse.-->
+    <li>good_opinion(INITIATOR_trait==wimp,TEMPERATURE&lt;16)-&gt; 如果我出去，我肯定会感冒的。</li>
+    <!--EN: good_opinion(INITIATOR_trait==undergrounder)-&gt;It's so good being inside!-->
+    <li>good_opinion(INITIATOR_trait==sickly,TEMPERATURE&lt;16)-&gt; 如果我出去，我是绑住的感冒或更严重。</li>
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==sick,TEMPERATURE&lt;16)-&gt;This cold, wet weather will slow down my healing for sure...-->
+    <li>good_opinion(INITIATOR_trait==undergrounder)-&gt; 呆在里面真好!</li>
+    <!--EN: good_opinion(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt;Luckily we're inside, all set and cozy.-->
+    <li>good_opinion(INITIATOR_thoughtDefName==sick,TEMPERATURE&lt;16)-&gt; 这个寒冷潮湿的天气肯定会减慢我的治愈速度.</li>
+    <!--EN: good_opinion(INITIATOR_plants_level&gt;=5)-&gt;Let's hope no lightning hits our fields!-->
+    <li>good_opinion(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt; 幸运的是，我们都在里面，一切都很舒适。</li>
+    <!--EN: good_opinion(INITIATOR_plants_level&gt;=5,INITIATOR_trait==lazy)-&gt;At least, I won't have to water the fields — good!-->
+    <li>good_opinion(INITIATOR_plants_level&gt;=5)-&gt; 让我们希望没有闪电击中我们的领域!</li>
+    <!--EN: good_opinion-&gt;The way the thunder rumbles in your chest — I [thunder_love_hate] it!-->
+    <li>good_opinion(INITIATOR_plants_level&gt;=5,INITIATOR_trait==lazy)-&gt; 至少，我不用给田野浇水 -- 好!</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==brawler)-&gt;love-->
+    <li>good_opinion-&gt;雷声在你胸口震动的样子-我[thunder_love_hate]它!</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==bloodlust)-&gt;love-->
+    <li>thunder_love_hate(INITIATOR_trait==brawler)-&gt; 爱</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==wimp)-&gt;hate-->
+    <li>thunder_love_hate(INITIATOR_trait==bloodlust)-&gt; 爱</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==wimp)-&gt;fear-->
+    <li>thunder_love_hate(INITIATOR_trait==wimp)-&gt; 恨</li>
+  </WeatherStormGoodtempIndoors.logRulesInitiator.rulesStrings>
+  <!--EN: storm — good temp — outdoors-->
+  <WeatherStormGoodtempOutdoors.label>暴风雨-良好的室外温度</WeatherStormGoodtempOutdoors.label>
+  <WeatherStormGoodtempOutdoors.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;I'd better get inside — I don't want to get struck by lightning!-->
+    <li>r_logentry-&gt;[good_opinion]</li>
+    <!--EN: good_opinion-&gt;Damn, I'm getting all drenched here...-->
+    <li>good_opinion-&gt;我最好进去-我不想被闪电击中!</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;Thunders — the majestic roar of Nature!-->
+    <li>good_opinion-&gt;该死的，我浑身湿透了...</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;I just hate rain!-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 雷声-大自然的雄伟咆哮!</li>
+    <!--EN: good_opinion(INITIATOR_trait==wimp)-&gt;I'm scared of storms!-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 我就是讨厌雨!</li>
+    <!--EN: good_opinion-&gt;The way the thunder rumbles in your chest — I [thunder_love_hate] it!-->
+    <li>good_opinion(INITIATOR_trait==wimp)-&gt; 我害怕暴风雨!</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==pyromaniac)-&gt;love-->
+    <li>good_opinion-&gt;雷声在你胸口震动的样子-我[thunder_love_hate]它!</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==wimp)-&gt;hate-->
+    <li>thunder_love_hate(INITIATOR_trait==pyromaniac)-&gt; 爱</li>
+    <!--EN: thunder_love_hate(INITIATOR_trait==wimp)-&gt;fear-->
+    <li>thunder_love_hate(INITIATOR_trait==wimp)-&gt; 恨</li>
+  </WeatherStormGoodtempOutdoors.logRulesInitiator.rulesStrings>
+  <!--EN: wimp — thunder-->
+  <WimpThunder.label>懦弱的雷霆</WimpThunder.label>
+  <WimpThunder.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Calm down, [recipient] — it's just a normal thunderstorm!-->
+    <li>r_logentry-&gt;[good_opinion]</li>
+    <!--EN: good_opinion(INITIATOR_trait==brawler)-&gt;Grow up, [recipient]! It's just a normal thunderstorm!-->
+    <li>good_opinion-&gt;冷静点,[RECIPIENT_nameDef]-这只是一场普通的雷雨!</li>
+    <!--EN: good_opinion(INITIATOR_trait==kind,priority=1)-&gt;There, there — I'm here for you, [recipient]!-->
+    <li>good_opinion(INITIATOR_trait==brawler)-&gt; 长大后,[RECIPIENT_nameDef]！只是一场普通的雷雨!</li>
+    <!--EN: good_opinion(INITIATOR_trait==pyromaniac)-&gt;Why so scared? Lightnings and thunders are so fascinating!-->
+    <li>good_opinion(INITIATOR_trait==kind,priority=1)-&gt; 那里，那里-我在这里陪着你,[RECIPIENT_nameDef]！</li>
+    <!--EN: good_opinion(INITIATOR_trait==wimp)-&gt;Aww, [recipient]! I'm scared too!-->
+    <li>good_opinion(INITIATOR_trait==pyromaniac)-&gt; 为什么这么害怕？闪电和雷声真是迷人!</li>
+  </WimpThunder.logRulesInitiator.rulesStrings>
+</LanguageData>

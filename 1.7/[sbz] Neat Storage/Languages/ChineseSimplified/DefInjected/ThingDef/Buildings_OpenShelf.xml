@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: An open shelf that can hold up to 12 stacks of various items.-->
+  <sbz_OpenShelf.description>An open shelf that can hold up to 12 stacks of various items.</sbz_OpenShelf.description>
+  <!--EN: open shelf-->
+  <sbz_OpenShelf.label>open shelf</sbz_OpenShelf.label>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: shadow charger-->
+  <AA_ShadowCharger.label>shadow charger</AA_ShadowCharger.label>
+  <!--EN: shadow charger calf-->
+  <AA_ShadowCharger.lifeStages.0.label>shadow charger calf</AA_ShadowCharger.lifeStages.0.label>
+  <!--EN: shadow charger calves-->
+  <AA_ShadowCharger.lifeStages.0.labelPlural>shadow charger calves</AA_ShadowCharger.lifeStages.0.labelPlural>
+</LanguageData>

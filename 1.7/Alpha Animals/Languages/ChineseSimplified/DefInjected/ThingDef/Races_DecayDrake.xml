@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Decay Drakes are large, winged flightless lizards that inhabit places with an abundance of vegetation. Decay Drakes release a nauseous cocktail of volatile pheromones that quickly accelerates the rotting process of plants, turning vegetation around them into mounds of fermented organic matter. They will consume these and usually get incredibly drunk in the process. Interestingly, the creature has four separate livers in order to process the huge amounts of alcohol.\n\nThey aren't easy to domesticate, but if they can be coerced to accept humans, they might be useful hunting companions, specially if provided with alcohol...\n\nHuman beings have been known to consume the rotting vegetation in desperate times, but most people would rather starve.-->
+  <AA_DecayDrake.description>Decay Drakes are large, winged flightless lizards that inhabit places with an abundance of vegetation. Decay Drakes release a nauseous cocktail of volatile pheromones that quickly accelerates the rotting process of plants, turning vegetation around them into mounds of fermented organic matter. They will consume these and usually get incredibly drunk in the process. Interestingly, the creature has four separate livers in order to process the huge amounts of alcohol.\n\nThey aren't easy to domesticate, but if they can be coerced to accept humans, they might be useful hunting companions, specially if provided with alcohol...\n\nHuman beings have been known to consume the rotting vegetation in desperate times, but most people would rather starve.</AA_DecayDrake.description>
+  <!--EN: decay drake-->
+  <AA_DecayDrake.label>decay drake</AA_DecayDrake.label>
+  <!--EN: left claw-->
+  <AA_DecayDrake.tools.0.label>left claw</AA_DecayDrake.tools.0.label>
+  <!--EN: right claw-->
+  <AA_DecayDrake.tools.1.label>right claw</AA_DecayDrake.tools.1.label>
+  <!--EN: razorfangs-->
+  <AA_DecayDrake.tools.2.label>razorfangs</AA_DecayDrake.tools.2.label>
+  <!--EN: head-->
+  <AA_DecayDrake.tools.3.label>head</AA_DecayDrake.tools.3.label>
+</LanguageData>

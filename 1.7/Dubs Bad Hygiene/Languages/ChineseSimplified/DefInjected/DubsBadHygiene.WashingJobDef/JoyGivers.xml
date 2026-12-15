@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: swimming-->
+  <DBHGoSwimming.reportString>游泳。</DBHGoSwimming.reportString>
+  <!--EN: swimming-->
+  <DBHSwimPoolTiles.reportString>swimming</DBHSwimPoolTiles.reportString>
+  <!--EN: using sauna-->
+  <DBHUseSauna.reportString>使用桑拿</DBHUseSauna.reportString>
+  <!--EN: relaxing-->
+  <UseHotTub.reportString>放松。</UseHotTub.reportString>
+</LanguageData>

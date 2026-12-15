@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>DD-个人汉化-ZH</name>
+	<author>dayday</author>
+	<supportedVersions>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<packageId>other.CHT.DD</packageId>
+	<modDependencies>
+		<li><packageId>dubwise.dubsperformanceanalyzer.steam</packageId><displayName>Dubs Performance Analyzer</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>dubwise.dubsappareltweaks</packageId><displayName>Dubs Apparel Tweaks</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>dubwise.dubsmintmenus</packageId><displayName>Dubs Mint Menus</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+
+		<li><packageId>owlchemist.simplefx.smoke2</packageId><displayName>Simple FX Smoke 2</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>owlchemist.simplefx.splashes</packageId><displayName>Simple FX Splashes</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>atlas.simplefx.vapor.revaporized</packageId><displayName>Simple FX Vapor Revaporized</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>owlchemist.toggleableoverlays</packageId><displayName>Toggleable Overlays</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>owlchemist.toggleablereadouts</packageId><displayName>Toggleable Readouts</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>owlchemist.ceilingutilities</packageId><displayName>Ceiling Utilities</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>owlchemist.fridgeutilities</packageId><displayName>Fridge Utilities</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>owlchemist.wallutilities</packageId><displayName>Wall Utilities</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>owlchemist.scatteredflames</packageId><displayName>Scattered Flames</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>owlchemist.permeableterrain</packageId><displayName>Permeable Terrain</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+
+		<li><packageId>malistaticy.underwhere</packageId><displayName>Under Where</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>lucifer.realisticrooms</packageId><displayName>Realistic Rooms</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>co.uk.epicguru.meleeanimation</packageId><displayName>Melee Animation</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+		<li><packageId>jaxe.bubbles</packageId><displayName>Bubbles</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
+	</modDependencies>
+	<loadAfter>
+		<li>dubwise.dubsperformanceanalyzer.steam</li>
+		<li>dubwise.dubsappareltweaks</li>
+		<li>dubwise.dubsmintmenus</li>
+
+		<li>owlchemist.simplefx.smoke2</li>
+		<li>owlchemist.simplefx.splashes</li>
+		<li>atlas.simplefx.vapor.revaporized</li>
+		<li>owlchemist.toggleableoverlays</li>
+		<li>owlchemist.toggleablereadouts</li>
+		<li>owlchemist.ceilingutilities</li>
+		<li>owlchemist.fridgeutilities</li>
+		<li>owlchemist.wallutilities</li>
+		<li>owlchemist.scatteredflames</li>
+		<li>owlchemist.permeableterrain</li>
+
+		<li>malistaticy.underwhere</li><!-- 正常-->
+		<li>lucifer.realisticrooms</li><!-- 正常-->
+		<li>mehni.pickupandhaul</li><!-- 不进行添加-->
+		<li>co.uk.epicguru.meleeanimation</li><!-- 正常-->
+		<li>jaxe.bubbles</li><!-- 正常-->
+		<li>jpt.speakup</li><!-- 正常-->
+	 </loadAfter>
+    <description>
+		目前支援MOD:
+		mod-Armor Racks
+		mod-Better Pawn Control
+		mod-Character Editor
+		mod-Clean Pathfinding 2
+		mod-Door Mat
+		mod-Dubs Bad Hygiene
+		mod-Dubs Skylights
+		mod-Pick Up And Haul
+		mod-Realistic Rooms Rewritten
+		mod-RPG Style Inventory
+		mod-ear Up And Go
+		mod-Smart Medicine
+		mod-Smoked meat
+		mod-SpeakUp
+		mod-We Are United
+		mod-What's That Mod
+		mod-While You're Up
+	</description>
+
+</ModMetaData>

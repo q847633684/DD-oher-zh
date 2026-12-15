@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The Agaripod is a subspecies of the Wildpod that has grown in the secluded environment of a Mycotic Jungle. Its body is covered by Agarilux mushrooms that seem to be in a state of symbiosis. The Agaripod is almost impervious to gunfire, with bullets simply being absorbed into its mass without doing much damage, but very weak to fire. Interestingly, it reproduces asexually by releasing clumps of spores every few weeks, so its children are completely wild and independent of it, with no concept of parenthood. Note that asexual creatures can't be sterilized.\n\nAlthough risky, the Agaripod can be hunted or farmed for decent amounts of edible raw agarilux, which can be eaten raw and lasts a bit more than regular fungus.-->
+  <AA_Agaripod.description>The Agaripod is a subspecies of the Wildpod that has grown in the secluded environment of a Mycotic Jungle. Its body is covered by Agarilux mushrooms that seem to be in a state of symbiosis. The Agaripod is almost impervious to gunfire, with bullets simply being absorbed into its mass without doing much damage, but very weak to fire. Interestingly, it reproduces asexually by releasing clumps of spores every few weeks, so its children are completely wild and independent of it, with no concept of parenthood. Note that asexual creatures can't be sterilized.\n\nAlthough risky, the Agaripod can be hunted or farmed for decent amounts of edible raw agarilux, which can be eaten raw and lasts a bit more than regular fungus.</AA_Agaripod.description>
+  <!--EN: agaripod-->
+  <AA_Agaripod.label>agaripod</AA_Agaripod.label>
+  <!--EN: left paw-->
+  <AA_Agaripod.tools.0.label>left paw</AA_Agaripod.tools.0.label>
+  <!--EN: right paw-->
+  <AA_Agaripod.tools.1.label>right paw</AA_Agaripod.tools.1.label>
+  <!--EN: head-->
+  <AA_Agaripod.tools.3.label>head</AA_Agaripod.tools.3.label>
+</LanguageData>

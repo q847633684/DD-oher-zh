@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The Animus Vox is a small canine with latent psionic abilities. Like all canines, it is quite intelligent for an animal, but not intelligent enough to properly use psionics. It will however quickly bond with human beings and reach with its mind to make happy everyone that treats it well.\n\nAnimus Voxes can often be seen on the Rim as pets, though some wander the wilderness, looking for someone to bond to.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
+  <AA_AnimusVox.description>The Animus Vox is a small canine with latent psionic abilities. Like all canines, it is quite intelligent for an animal, but not intelligent enough to properly use psionics. It will however quickly bond with human beings and reach with its mind to make happy everyone that treats it well.\n\nAnimus Voxes can often be seen on the Rim as pets, though some wander the wilderness, looking for someone to bond to.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_AnimusVox.description>
+  <!--EN: animus vox-->
+  <AA_AnimusVox.label>animus vox</AA_AnimusVox.label>
+  <!--EN: left claw-->
+  <AA_AnimusVox.tools.0.label>left claw</AA_AnimusVox.tools.0.label>
+  <!--EN: right claw-->
+  <AA_AnimusVox.tools.1.label>right claw</AA_AnimusVox.tools.1.label>
+  <!--EN: head-->
+  <AA_AnimusVox.tools.3.label>head</AA_AnimusVox.tools.3.label>
+</LanguageData>

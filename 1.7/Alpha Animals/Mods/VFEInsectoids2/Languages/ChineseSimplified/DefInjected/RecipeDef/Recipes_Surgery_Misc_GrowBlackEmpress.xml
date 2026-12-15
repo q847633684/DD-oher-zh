@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Administer Black pherocore to convert this person into a Black Empress.-->
+  <VFEI2_AdministerBlackPherocore.description>Administer Black pherocore to convert this person into a Black Empress.</VFEI2_AdministerBlackPherocore.description>
+  <!--EN: Administering Black pherocore to convert this person into a Black Empress.-->
+  <VFEI2_AdministerBlackPherocore.jobString>Administering Black pherocore to convert this person into a Black Empress.</VFEI2_AdministerBlackPherocore.jobString>
+  <!--EN: administer Black pherocore-->
+  <VFEI2_AdministerBlackPherocore.label>administer Black pherocore</VFEI2_AdministerBlackPherocore.label>
+</LanguageData>

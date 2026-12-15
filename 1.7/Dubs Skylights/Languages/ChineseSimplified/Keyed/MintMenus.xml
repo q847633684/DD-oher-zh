@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Close on select-->
+  <AutoCloseArchitect>Close on select</AutoCloseArchitect>
+  <!--EN: Closes the architect menu when a designator is selected-->
+  <AutoCloseArchitectDesc>Closes the architect menu when a designator is selected</AutoCloseArchitectDesc>
+  <!--EN: Auto focus search box-->
+  <AutoFocusSearch>Auto focus search box</AutoFocusSearch>
+  <!--EN: Automatically focus the search box to start typing each time the build menu is opened-->
+  <AutoFocusSearchDesc>Automatically focus the search box to start typing each time the build menu is opened</AutoFocusSearchDesc>
+  <!--EN: Searchable words include:\n\nAny words in bill labels or product labels e.g. pants\n\nStuff categories e.g. leather\n\nBody part groups e.g. head\n\nTags e.g. industrial\n\nLayers e.g. overhead-->
+  <BillSearchTip>Searchable words include:\n\nAny words in bill labels or product labels e.g. pants\n\nStuff categories e.g. leather\n\nBody part groups e.g. head\n\nTags e.g. industrial\n\nLayers e.g. overhead</BillSearchTip>
+  <!--EN: Box Width-->
+  <BoxSizeX>Box Width</BoxSizeX>
+  <!--EN: Box Height-->
+  <BoxSizeY>Box Height</BoxSizeY>
+  <!--EN: Enable Resource pinning-->
+  <EnablePinningResources>Enable Resource pinning</EnablePinningResources>
+  <!--EN: Ctrl click on things in the resource readout to pin them to the top (category mode only)-->
+  <EnablePinningResourcesTip>Ctrl click on things in the resource readout to pin them to the top (category mode only)</EnablePinningResourcesTip>
+  <!--EN: Hide finished research projects-->
+  <HideFinishedProjects>Hide finished research projects</HideFinishedProjects>
+  <!--EN: Hide locked research projects-->
+  <HideLockedProjects>Hide locked research projects</HideLockedProjects>
+  <!--EN: Infocard Width-->
+  <InfocardWidth>Infocard Width</InfocardWidth>
+  <!--EN: List Width-->
+  <ListWidth>List Width</ListWidth>
+  <!--EN: Max Height-->
+  <MaxHeight>Max Height</MaxHeight>
+  <!--EN: Can't equip while downed-->
+  <MessageCantEquipWhileDowned>Can't equip while downed</MessageCantEquipWhileDowned>
+  <!--EN: Add bar-->
+  <Mint.AddBar>Add bar</Mint.AddBar>
+  <!--EN: Add a ring of slots.-->
+  <Mint.AddRingTip>Add a ring of slots.</Mint.AddRingTip>
+  <!--EN: Mint Assign Menu-->
+  <Mint.AssignMenu>Mint Assign Menu</Mint.AssignMenu>
+  <!--EN: Replace the default assign menu with a mint version-->
+  <Mint.AssignMenuDesc>Replace the default assign menu with a mint version</Mint.AssignMenuDesc>
+  <!--EN: Click designators in the architect or Mint build menu to add them, or click one already on the wheel to take it off. Click a button first to put the next designators in front of it.\nDrag buttons to swap them, right-click to take one off.-->
+  <Mint.AutoWheelEditMode>Click designators in the architect or Mint build menu to add them, or click one already on the wheel to take it off. Click a button first to put the next designators in front of it.\nDrag buttons to swap them, right-click to take one off.</Mint.AutoWheelEditMode>
+  <!--EN: Add a column.-->
+  <Mint.BarAddColumnTip>Add a column.</Mint.BarAddColumnTip>
+  <!--EN: Add a row.-->
+  <Mint.BarAddRowTip>Add a row.</Mint.BarAddRowTip>
+  <!--EN: Bigger buttons.-->
+  <Mint.BarBiggerTip>Bigger buttons.</Mint.BarBiggerTip>
+  <!--EN: Bar {0}: {1}x{2}-->
+  <Mint.BarLabel>Bar {0}: {1}x{2}</Mint.BarLabel>
+  <!--EN: Drag to move the bar.-->
+  <Mint.BarMoveTip>Drag to move the bar.</Mint.BarMoveTip>
+  <!--EN: Remove the right column.-->
+  <Mint.BarRemoveColumnTip>Remove the right column.</Mint.BarRemoveColumnTip>
+  <!--EN: Remove the bottom row.-->
+  <Mint.BarRemoveRowTip>Remove the bottom row.</Mint.BarRemoveRowTip>
+  <!--EN: Click a slot, then click designators in the architect or Mint build menu to fill it.\nDrag slots to rearrange them, right-click to clear one. Drag a bar by its title.-->
+  <Mint.BarSetupHelp>Click a slot, then click designators in the architect or Mint build menu to fill it.\nDrag slots to rearrange them, right-click to clear one. Drag a bar by its title.</Mint.BarSetupHelp>
+  <!--EN: Set up designator bars-->
+  <Mint.BarSetupTip>Set up designator bars</Mint.BarSetupTip>
+  <!--EN: Smaller buttons.-->
+  <Mint.BarSmallerTip>Smaller buttons.</Mint.BarSmallerTip>
+  <!--EN: Bills-->
+  <Mint.Bills>Bills</Mint.Bills>
+  <!--EN: Clone Bills-->
+  <Mint.CloneBills>Clone Bills</Mint.CloneBills>
+  <!--EN: Clone the bill stack from this worktable-->
+  <Mint.CloneWorktable>Clone the bill stack from this worktable</Mint.CloneWorktable>
+  <!--EN: Clones-->
+  <Mint.Clones>Clones</Mint.Clones>
+  <!--EN: Differences only-->
+  <Mint.CompareDifferencesOnly>Differences only</Mint.CompareDifferencesOnly>
+  <!--EN: No differences-->
+  <Mint.CompareNoDifferences>No differences</Mint.CompareNoDifferences>
+  <!--EN: Dialog-->
+  <Mint.CompletionModeDialog>Dialog</Mint.CompletionModeDialog>
+  <!--EN: Letter-->
+  <Mint.CompletionModeLetter>Letter</Mint.CompletionModeLetter>
+  <!--EN: Confirm delete clone-->
+  <Mint.ConfirmDeleteTemplate>Confirm delete clone</Mint.ConfirmDeleteTemplate>
+  <!--EN: Disallow building {0}?-->
+  <Mint.ConfirmDisallowBuilding>Disallow building {0}?</Mint.ConfirmDisallowBuilding>
+  <!--EN: Delete this bar and its buttons?-->
+  <Mint.DeleteBarConfirm>Delete this bar and its buttons?</Mint.DeleteBarConfirm>
+  <!--EN: Delete this bar.-->
+  <Mint.DeleteBarTip>Delete this bar.</Mint.DeleteBarTip>
+  <!--EN: Delete Template-->
+  <Mint.DeleteTemplate>Delete Template</Mint.DeleteTemplate>
+  <!--EN: Designator bars-->
+  <Mint.DesignatorBars>Designator bars</Mint.DesignatorBars>
+  <!--EN: Rows of designator buttons that stay on screen. Set them up with the cog that shows when the mouse is over a bar.-->
+  <Mint.DesignatorBarsTip>Rows of designator buttons that stay on screen. Set them up with the cog that shows when the mouse is over a bar.</Mint.DesignatorBarsTip>
+  <!--EN: Click a slot, then click designators in the architect or Mint build menu to fill it. With no slot chosen, a click adds to the first empty slot, or takes a designator already on the wheel off.\nDrag slots to swap them, right-click to clear one.-->
+  <Mint.FixedWheelEditMode>Click a slot, then click designators in the architect or Mint build menu to fill it. With no slot chosen, a click adds to the first empty slot, or takes a designator already on the wheel off.\nDrag slots to swap them, right-click to clear one.</Mint.FixedWheelEditMode>
+  <!--EN: Mint Gear Menu-->
+  <Mint.GearMenu>Mint Gear Menu</Mint.GearMenu>
+  <!--EN: Activate a button to open a gear management menu which allows you to drag and drop available gear onto any pawn-->
+  <Mint.GearMenuDesc>Activate a button to open a gear management menu which allows you to drag and drop available gear onto any pawn</Mint.GearMenuDesc>
+  <!--EN: Main button visible-->
+  <Mint.GearMenuVisible>Main button visible</Mint.GearMenuVisible>
+  <!--EN: Paste bill stack to table-->
+  <Mint.PasteTemplateTip>Paste bill stack to table</Mint.PasteTemplateTip>
+  <!--EN: Pin this category to the top of the list-->
+  <Mint.PinCategoryTip>Pin this category to the top of the list</Mint.PinCategoryTip>
+  <!--EN: Pin this building and compare it with the building under the mouse. Shift+click any building to pin it.-->
+  <Mint.PinCompareBuildingTip>Pin this building and compare it with the building under the mouse. Shift+click any building to pin it.</Mint.PinCompareBuildingTip>
+  <!--EN: Pin the last hovered bill and compare it with the bill under the mouse-->
+  <Mint.PinCompareTip>Pin the last hovered bill and compare it with the bill under the mouse</Mint.PinCompareTip>
+  <!--EN: Projects - Shift click to queue-->
+  <Mint.ProjectsShiftClickToQueue>Projects - Shift click to queue</Mint.ProjectsShiftClickToQueue>
+  <!--EN: Current-->
+  <Mint.QueueCurrent>Current</Mint.QueueCurrent>
+  <!--EN: Step {0}/{1}-->
+  <Mint.QueueStep>Step {0}/{1}</Mint.QueueStep>
+  <!--EN: Remove the outer ring.-->
+  <Mint.RemoveRingTip>Remove the outer ring.</Mint.RemoveRingTip>
+  <!--EN: Rename-->
+  <Mint.RenameTemplateTip>Rename</Mint.RenameTemplateTip>
+  <!--EN: Tabs-->
+  <Mint.ResearchTabs>Tabs</Mint.ResearchTabs>
+  <!--EN: Search-->
+  <Mint.Search>Search</Mint.Search>
+  <!--EN: Select a bench to add a bill-->
+  <Mint.SelectABenchToAddBills>Select a bench to add a bill</Mint.SelectABenchToAddBills>
+  <!--EN: Set up bars-->
+  <Mint.SetUpBars>Set up bars</Mint.SetUpBars>
+  <!--EN: Setup-->
+  <Mint.Setup>Setup</Mint.Setup>
+  <!--EN: Show as a grid-->
+  <Mint.ShowAsGrid>Show as a grid</Mint.ShowAsGrid>
+  <!--EN: Show as a list-->
+  <Mint.ShowAsList>Show as a list</Mint.ShowAsList>
+  <!--EN: Show ingredient icons-->
+  <Mint.ShowBillIngredientIcons>Show ingredient icons</Mint.ShowBillIngredientIcons>
+  <!--EN: Show work to make icons-->
+  <Mint.ShowBillWorkIcons>Show work to make icons</Mint.ShowBillWorkIcons>
+  <!--EN: Show designator bars-->
+  <Mint.ShowDesignatorBars>Show designator bars</Mint.ShowDesignatorBars>
+  <!--EN: Show mint bills main button-->
+  <Mint.ShowMintBillsButton>Show mint bills main button</Mint.ShowMintBillsButton>
+  <!--EN: Show the mint bills button on the main tabs list along the bottom of the screen-->
+  <Mint.ShowMintBillsButtonTip>Show the mint bills button on the main tabs list along the bottom of the screen</Mint.ShowMintBillsButtonTip>
+  <!--EN: Oops, something went wrong!-->
+  <Mint.SomethingWentWrong>Oops, something went wrong!</Mint.SomethingWentWrong>
+  <!--EN: Sort by stat-->
+  <Mint.SortByStat>Sort by stat</Mint.SortByStat>
+  <!--EN: Colonist bar-->
+  <Mint.SortColonistBar>Colonist bar</Mint.SortColonistBar>
+  <!--EN: Default order-->
+  <Mint.SortDefault>Default order</Mint.SortDefault>
+  <!--EN: Sort the buildings on show by a stat and show each one's value. Pick the same stat again to reverse the order. With no category selected, every category is ranked together and buildings without the stat are left out.-->
+  <Mint.SortTip>Sort the buildings on show by a stat and show each one's value. Pick the same stat again to reverse the order. With no category selected, every category is ranked together and buildings without the stat are left out.</Mint.SortTip>
+  <!--EN: Weapon-->
+  <Mint.SortWeapon>Weapon</Mint.SortWeapon>
+  <!--EN: {0}, highest first-->
+  <Mint.SortedByHigh>{0}, highest first</Mint.SortedByHigh>
+  <!--EN: {0}, lowest first-->
+  <Mint.SortedByLow>{0}, lowest first</Mint.SortedByLow>
+  <!--EN: Button size: {0}-->
+  <Mint.WheelButtonSize>Button size: {0}</Mint.WheelButtonSize>
+  <!--EN: Columns: {0}-->
+  <Mint.WheelColumns>Columns: {0}</Mint.WheelColumns>
+  <!--EN: The Mint wheel is full. Add a ring in the wheel's setup.-->
+  <Mint.WheelFull>The Mint wheel is full. Add a ring in the wheel's setup.</Mint.WheelFull>
+  <!--EN: Rows: {0}-->
+  <Mint.WheelGridRows>Rows: {0}</Mint.WheelGridRows>
+  <!--EN: Layout-->
+  <Mint.WheelLayout>Layout</Mint.WheelLayout>
+  <!--EN: Grid-->
+  <Mint.WheelLayoutGrid>Grid</Mint.WheelLayoutGrid>
+  <!--EN: Wheel: rings around the mouse.\nGrid: rows and columns around the mouse.-->
+  <Mint.WheelLayoutTip>Wheel: rings around the mouse.\nGrid: rows and columns around the mouse.</Mint.WheelLayoutTip>
+  <!--EN: Wheel-->
+  <Mint.WheelLayoutWheel>Wheel</Mint.WheelLayoutWheel>
+  <!--EN: Rings: {0}-->
+  <Mint.WheelRings>Rings: {0}</Mint.WheelRings>
+  <!--EN: Size-->
+  <Mint.WheelSizing>Size</Mint.WheelSizing>
+  <!--EN: Auto-->
+  <Mint.WheelSizingAuto>Auto</Mint.WheelSizingAuto>
+  <!--EN: Fixed-->
+  <Mint.WheelSizingFixed>Fixed</Mint.WheelSizingFixed>
+  <!--EN: Fixed: a set number of slots that keep their place, empty ones shown.\nAuto: the wheel or grid grows as you add buttons.-->
+  <Mint.WheelSizingTip>Fixed: a set number of slots that keep their place, empty ones shown.\nAuto: the wheel or grid grows as you add buttons.</Mint.WheelSizingTip>
+  <!--EN: Bills-->
+  <MintBills>Bills</MintBills>
+  <!--EN: Build menu-->
+  <MintBuildMenu>Build menu</MintBuildMenu>
+  <!--EN: Dubs Mods Discord-->
+  <MintDiscord>Dubs Mods Discord</MintDiscord>
+  <!--EN: Support Links-->
+  <MintHelpLinks>Support Links</MintHelpLinks>
+  <!--EN: List width-->
+  <MintListWidth>List width</MintListWidth>
+  <!--EN: Plants-->
+  <MintPlants>Plants</MintPlants>
+  <!--EN: Reset All-->
+  <MintResetAll>Reset All</MintResetAll>
+  <!--EN: Mint Resource Readout-->
+  <MintResourceReadout>Mint Resource Readout</MintResourceReadout>
+  <!--EN: Mint wheel-->
+  <MintWheel>Mint wheel</MintWheel>
+  <!--EN: Mint Wheel {0}/{1} Ctrl+Click to assign-->
+  <MintWheelDesc>Mint Wheel {0}/{1} Ctrl+Click to assign</MintWheelDesc>
+  <!--EN: Click designators in the architect menu to add them to the wheel\nDrag and drop to arrange in the wheel-->
+  <MintWheelEditMode>Click designators in the architect menu to add them to the wheel\nDrag and drop to arrange in the wheel</MintWheelEditMode>
+  <!--EN: Mint Wheel Menu-->
+  <MintWheelMenu>Mint Wheel Menu</MintWheelMenu>
+  <!--EN: Open the Mint wheel on right click instead of opening the architect menu-->
+  <MintWheelRightClickDesc>Open the Mint wheel on right click instead of opening the architect menu</MintWheelRightClickDesc>
+  <!--EN: Mint Wheel on right click-->
+  <MintWheelonrightclick>Mint Wheel on right click</MintWheelonrightclick>
+  <!--EN: Mint Menus Wiki-->
+  <MintWiki>Mint Menus Wiki</MintWiki>
+  <!--EN: Override architect tab-->
+  <OverrideArchitectTab>Override architect tab</OverrideArchitectTab>
+  <!--EN: Make the mint build menu the default architect tab (hold ctrl for default)-->
+  <OverrideArchitectTabDesc>Make the mint build menu the default architect tab (hold ctrl for default)</OverrideArchitectTabDesc>
+  <!--EN: Override research tab-->
+  <OverrideResearchTab>Override research tab</OverrideResearchTab>
+  <!--EN: Make the mint research menu the default research tab (hold ctrl for default)-->
+  <OverrideResearchTabDesc>Make the mint research menu the default research tab (hold ctrl for default)</OverrideResearchTabDesc>
+  <!--EN: Pinned-->
+  <PinnedRes>Pinned</PinnedRes>
+  <!--EN: Project stopped-->
+  <ProjectStopped>Project stopped</ProjectStopped>
+  <!--EN: Queue-->
+  <QueueResearchProj>Queue</QueueResearchProj>
+  <!--EN: Mint Plant Menu-->
+  <ReplacePlantMenu>Mint Plant Menu</ReplacePlantMenu>
+  <!--EN: Open the mint plant menu instead of vanilla drop down, if disabled you can ctrl click to open the mint menu instead-->
+  <ReplacePlantMenuTip>Open the mint plant menu instead of vanilla drop down, if disabled you can ctrl click to open the mint menu instead</ReplacePlantMenuTip>
+  <!--EN: Research Completion Mode-->
+  <ResearchCompletionMode>Research Completion Mode</ResearchCompletionMode>
+  <!--EN: Research-->
+  <ResearchMenu>Research</ResearchMenu>
+  <!--EN: Research Queue - Drag to order-->
+  <ResearchQueueTip>Research Queue - Drag to order</ResearchQueueTip>
+  <!--EN: Row Height-->
+  <RowHeight>Row Height</RowHeight>
+  <!--EN: Hide resource readout-->
+  <ShowHideResourceList>Hide resource readout</ShowHideResourceList>
+  <!--EN: Hide the resource readout on the left of the screen-->
+  <ShowHideResourceListTip>Hide the resource readout on the left of the screen</ShowHideResourceListTip>
+  <!--EN: Target Project: {0}-->
+  <TargetProject>Target Project: {0}</TargetProject>
+  <!--EN: Top Offset-->
+  <TopOffset>Top Offset</TopOffset>
+  <!--EN: Unlocks Things-->
+  <UnlockedThings>Unlocks Things</UnlockedThings>
+</LanguageData>

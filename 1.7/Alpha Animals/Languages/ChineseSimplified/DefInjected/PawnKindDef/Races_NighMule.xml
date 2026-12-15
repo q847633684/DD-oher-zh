@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: nightmule-->
+  <AA_NightMule.label>nightmule</AA_NightMule.label>
+  <!--EN: nightmule calf-->
+  <AA_NightMule.lifeStages.0.label>nightmule calf</AA_NightMule.lifeStages.0.label>
+  <!--EN: nightmule calves-->
+  <AA_NightMule.lifeStages.0.labelPlural>nightmule calves</AA_NightMule.lifeStages.0.labelPlural>
+</LanguageData>

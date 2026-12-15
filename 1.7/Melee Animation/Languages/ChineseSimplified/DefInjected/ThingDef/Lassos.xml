@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A cloth lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.-->
+  <AM_LassoCloth.description>A cloth lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.</AM_LassoCloth.description>
+  <!--EN: Lasso-->
+  <AM_LassoCloth.label>Lasso</AM_LassoCloth.label>
+  <!--EN: A devilstrand lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a regular lasso.-->
+  <AM_LassoDevilstrand.description>A devilstrand lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a regular lasso.</AM_LassoDevilstrand.description>
+  <!--EN: Devilstrand Lasso-->
+  <AM_LassoDevilstrand.label>Devilstrand Lasso</AM_LassoDevilstrand.label>
+  <!--EN: A hyperweave lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a devilstrand lasso.-->
+  <AM_LassoHyperwave.description>A hyperweave lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a devilstrand lasso.</AM_LassoHyperwave.description>
+  <!--EN: Hyperweave Lasso-->
+  <AM_LassoHyperwave.label>Hyperweave Lasso</AM_LassoHyperwave.label>
+</LanguageData>

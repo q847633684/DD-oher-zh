@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A creature known for its mighty elongated horns, the Shadow Charger is actually rather passive, their horns only being used upon provocation or during mating. Their name is derived from their aggression against potential rivals during mating season, where the females are seen charging and locking horns with each other to secure a mate. While they were once used as battle mounts due to their speed and ability to ram, nowadays they are mostly raised across the Rim for their creamy milk and abundant meat.\n\nSpecial abilities: Shadow chargers provide very good amounts of milk, and they can defend themselves much better than cows.-->
+  <AA_ShadowCharger.description>A creature known for its mighty elongated horns, the Shadow Charger is actually rather passive, their horns only being used upon provocation or during mating. Their name is derived from their aggression against potential rivals during mating season, where the females are seen charging and locking horns with each other to secure a mate. While they were once used as battle mounts due to their speed and ability to ram, nowadays they are mostly raised across the Rim for their creamy milk and abundant meat.\n\nSpecial abilities: Shadow chargers provide very good amounts of milk, and they can defend themselves much better than cows.</AA_ShadowCharger.description>
+  <!--EN: shadow charger-->
+  <AA_ShadowCharger.label>shadow charger</AA_ShadowCharger.label>
+  <!--EN: horn-->
+  <AA_ShadowCharger.tools.0.label>horn</AA_ShadowCharger.tools.0.label>
+  <!--EN: left hoof-->
+  <AA_ShadowCharger.tools.1.label>left hoof</AA_ShadowCharger.tools.1.label>
+  <!--EN: right hoof-->
+  <AA_ShadowCharger.tools.2.label>right hoof</AA_ShadowCharger.tools.2.label>
+  <!--EN: head-->
+  <AA_ShadowCharger.tools.4.label>head</AA_ShadowCharger.tools.4.label>
+</LanguageData>

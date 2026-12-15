@@ -1,0 +1,15 @@
+key,text,tag,file,type
+PUAH.scanForClosestBestDestination,"When unloading, scan for the closest best destination instead of picking the first unloadable",PUAH.scanForClosestBestDestination,Translations.xml,keyed
+PUAH.scanForClosestBestDestinationTooltip,"For the trade-off of more processing time, unloading can be done more efficiently",PUAH.scanForClosestBestDestinationTooltip,Translations.xml,keyed
+PUAH.alwaysAllowPickup,Force allow pickup in home area for non-quest pawns,PUAH.alwaysAllowPickup,Translations.xml,keyed
+PUAH.alwaysAllowPickupTooltip,"The home map has additional restrictions on what things can be picked up, this simplifies so remote maps and home maps behave the same",PUAH.alwaysAllowPickupTooltip,Translations.xml,keyed
+PUAH.stashInsteadOfDropOnNewJob,Auto-stash on new job if carrying a thing,PUAH.stashInsteadOfDropOnNewJob,Translations.xml,keyed
+PUAH.stashInsteadOfDropOnNewJobTooltip,Attempts to stash into inventory instead of dropping on the floor when starting a new job,PUAH.stashInsteadOfDropOnNewJobTooltip,Translations.xml,keyed
+PUAH.stashOnHarvest,Auto-stash on harvesting plants,PUAH.stashOnHarvest,Translations.xml,keyed
+PUAH.stashOnHarvestTooltip,Attempts to stash into inventory instead of having the harvest results drop on the floor,PUAH.stashOnHarvestTooltip,Translations.xml,keyed
+PUAH.stashOnRecipeFinishRemoved,"Auto-stash on ""drop on floor"" was replaced, set a bill to ""Stash to inventory"" for the same feature",PUAH.stashOnRecipeFinishRemoved,Translations.xml,keyed
+PUAH.stashOnMiningFinish,Auto-stash mining output,PUAH.stashOnMiningFinish,Translations.xml,keyed
+PUAH.stashOnMiningFinishTooltip,Attempts to stash into inventory various results of mining,PUAH.stashOnMiningFinishTooltip,Translations.xml,keyed
+PUAH.DropThing,Drop (pending),PUAH.DropThing,Translations.xml,keyed
+PUAH.UnloadInventory,Unload inventory,PUAH.UnloadInventory,Translations.xml,keyed
+PUAH_StashToInventoryOption.label,stash to inventory,label,BillStoreModeDef/StashToInventory.xml,def

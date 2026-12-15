@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Change default Social drugs policy.-->
+  <Davai_ChangeSocialDrugsPolicy_Label>Change default Social drugs policy.</Davai_ChangeSocialDrugsPolicy_Label>
+  <!--EN: Changes work only for new saves.-->
+  <Davai_ChangeSocialDrugsPolicy_Warning>Changes work only for new saves.</Davai_ChangeSocialDrugsPolicy_Warning>
+  <!--EN: Check all-->
+  <Davai_CheckAll_Label>Check all</Davai_CheckAll_Label>
+  <!--EN: Check default-->
+  <Davai_CheckDefault_Label>Check default</Davai_CheckDefault_Label>
+  <!--EN: Check recommended-->
+  <Davai_CheckRecommended_Label>Check recommended</Davai_CheckRecommended_Label>
+  <!--EN: Check social drugs-->
+  <Davai_CheckSocial_Label>Check social drugs</Davai_CheckSocial_Label>
+  <!--EN: Add Animal feed category-->
+  <Davai_CreateAnimalFeedCategory_Label>Add Animal feed category</Davai_CreateAnimalFeedCategory_Label>
+  <!--EN: New category in Foods for Hay, Kibble, etc.-->
+  <Davai_CreateAnimalFeedCategory_Tooltip>New category in Foods for Hay, Kibble, etc.</Davai_CreateAnimalFeedCategory_Tooltip>
+  <!--EN: Add Caravan food category-->
+  <Davai_CreateCaravanFoodCategory_Label>Add Caravan food category</Davai_CreateCaravanFoodCategory_Label>
+  <!--EN: New category in Foods for Pemmican, Survival meal, etc.-->
+  <Davai_CreateCaravanFoodCategory_Tooltip>New category in Foods for Pemmican, Survival meal, etc.</Davai_CreateCaravanFoodCategory_Tooltip>
+  <!--EN: Add Components category-->
+  <Davai_CreateComponentsCategory_Label>Add Components category</Davai_CreateComponentsCategory_Label>
+  <!--EN: New category for components.-->
+  <Davai_CreateComponentsCategory_Tooltip>New category for components.</Davai_CreateComponentsCategory_Tooltip>
+  <!--EN: Split drugs into subcategories-->
+  <Davai_CreateDrugsSubcategories_Label>Split drugs into subcategories</Davai_CreateDrugsSubcategories_Label>
+  <!--EN: Add subcategories for drugs: social, medical, hard, etc.-->
+  <Davai_CreateDrugsSubcategories_Tooltip>Add subcategories for drugs: social, medical, hard, etc.</Davai_CreateDrugsSubcategories_Tooltip>
+  <!--EN: Add Hemogen category-->
+  <Davai_CreateHemogenCategory_Label>Add Hemogen category</Davai_CreateHemogenCategory_Label>
+  <!--EN: New category in Foods for Hemogen packs, including ones from Vanilla Races Expanded - Sanguophage mod.-->
+  <Davai_CreateHemogenCategory_Tooltip>New category in Foods for Hemogen packs, including ones from Vanilla Races Expanded - Sanguophage mod.</Davai_CreateHemogenCategory_Tooltip>
+  <!--EN: Split meals into subcategories-->
+  <Davai_CreateMealsSubcategories_Label>Split meals into subcategories</Davai_CreateMealsSubcategories_Label>
+  <!--EN: Add subcategories for meals, including ones from Vanilla Cooking Expanded.-->
+  <Davai_CreateMealsSubcategories_Tooltip>Add subcategories for meals, including ones from Vanilla Cooking Expanded.</Davai_CreateMealsSubcategories_Tooltip>
+  <!--EN: Add Milk category-->
+  <Davai_CreateMilkCategory_Label>Add Milk category</Davai_CreateMilkCategory_Label>
+  <!--EN: New category in Animal products for Milk, including ones from Vanilla Genetics Expanded mod.-->
+  <Davai_CreateMilkCategory_Tooltip>New category in Animal products for Milk, including ones from Vanilla Genetics Expanded mod.</Davai_CreateMilkCategory_Tooltip>
+  <!--EN: Add Nasty meat category-->
+  <Davai_CreateNastyMeatCategory_Label>Add Nasty meat category</Davai_CreateNastyMeatCategory_Label>
+  <!--EN: New category for nasty meat like Human meat, Insect meat, etc.-->
+  <Davai_CreateNastyMeatCategory_Tooltip>New category for nasty meat like Human meat, Insect meat, etc.</Davai_CreateNastyMeatCategory_Tooltip>
+  <!--EN: Add Raw tasty category-->
+  <Davai_CreateRawTastyCategory_Label>Add Raw tasty category</Davai_CreateRawTastyCategory_Label>
+  <!--EN: Add category for raw edible foods like berries, milk, etc.-->
+  <Davai_CreateRawTastyCategory_Tooltip>Add category for raw edible foods like berries, milk, etc.</Davai_CreateRawTastyCategory_Tooltip>
+  <!--EN: Add Semi-manufactures category-->
+  <Davai_CreateSemiManufacturesCategory_Label>Add Semi-manufactures category</Davai_CreateSemiManufacturesCategory_Label>
+  <!--EN: New category in Foods for semi-manufactures like Wort, Uncooked soups, etc.-->
+  <Davai_CreateSemiManufacturesCategory_Tooltip>New category in Foods for semi-manufactures like Wort, Uncooked soups, etc.</Davai_CreateSemiManufacturesCategory_Tooltip>
+  <!--EN: Add Sweets category-->
+  <Davai_CreateSweetsCategory_Label>Add Sweets category</Davai_CreateSweetsCategory_Label>
+  <!--EN: New category in Foods for sweets like Chocolate, Insect jelly, etc.-->
+  <Davai_CreateSweetsCategory_Tooltip>New category in Foods for sweets like Chocolate, Insect jelly, etc.</Davai_CreateSweetsCategory_Tooltip>
+  <!--EN: Debug mode-->
+  <Davai_DebugMode_Label>Debug mode</Davai_DebugMode_Label>
+  <!--EN: Social drugs policy-->
+  <Davai_DrugsTab>Social drugs policy</Davai_DrugsTab>
+  <!--EN: Foods and drinks-->
+  <Davai_FoodsAndDrinksTab>Foods and drinks</Davai_FoodsAndDrinksTab>
+  <!--EN: Move Ambrosia to Sweets category-->
+  <Davai_MoveAmbrosiaToSweetsCategory_Label>Move Ambrosia to Sweets category</Davai_MoveAmbrosiaToSweetsCategory_Label>
+  <!--EN: Move Chocolate to Sweets category-->
+  <Davai_MoveChocolateToSweetsCategory_Label>Move Chocolate to Sweets category</Davai_MoveChocolateToSweetsCategory_Label>
+  <!--EN: Move Dye to Manufactured category-->
+  <Davai_MoveDyeToManufacturedCategory_Label>Move Dye to Manufactured category</Davai_MoveDyeToManufacturedCategory_Label>
+  <!--EN: Move Insect jelly to Sweets category-->
+  <Davai_MoveInsectJellyToSweetsCategory_Label>Move Insect jelly to Sweets category</Davai_MoveInsectJellyToSweetsCategory_Label>
+  <!--EN: Move Plant matter category to Foods category-->
+  <Davai_MovePlantMatterToFoodsCategory_Label>Move Plant matter category to Foods category</Davai_MovePlantMatterToFoodsCategory_Label>
+  <!--EN: Move Yayo's Combat Ammo category to Weapons category-->
+  <Davai_MoveYayoCombatAmmoCategoryToWeaponsCategory_Label>Move Yayo's Combat Ammo category to Weapons category</Davai_MoveYayoCombatAmmoCategoryToWeaponsCategory_Label>
+  <!--EN: Nasty meat-->
+  <Davai_NastyMeatTab>Nasty meat</Davai_NastyMeatTab>
+  <!--EN: Other-->
+  <Davai_OtherTab>Other</Davai_OtherTab>
+  <!--EN: Changes require game reboot!-->
+  <Davai_Reboot_Warning>Changes require game reboot!</Davai_Reboot_Warning>
+  <!--EN: Search-->
+  <Davai_Search_Label>Search</Davai_Search_Label>
+  <!--EN: Show all-->
+  <Davai_ShowAll_Label>Show all</Davai_ShowAll_Label>
+  <!--EN: Show checked only-->
+  <Davai_ShowCheckedOnly_Label>Show checked only</Davai_ShowCheckedOnly_Label>
+  <!--EN: Davai's Sorted Categories-->
+  <Davai_SortedCategories>Davai's Sorted Categories</Davai_SortedCategories>
+  <!--EN: Uncheck all-->
+  <Davai_UncheckAll_Label>Uncheck all</Davai_UncheckAll_Label>
+</LanguageData>

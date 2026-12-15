@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Plumbing for connecting central heating.-->
+  <HeatingPipe.description>连接中央供暖系统的管道。</HeatingPipe.description>
+  <!--EN: Heating Pipe-->
+  <HeatingPipe.label>加热管</HeatingPipe.label>
+  <!--EN: Plumbing for connecting central heating (hidden).-->
+  <HeatingPipeHidden.description>连接中央供暖系统的管道（隐藏）。</HeatingPipeHidden.description>
+  <!--EN: Heating Pipe (hidden)-->
+  <HeatingPipeHidden.label>加热管（隐藏式）</HeatingPipeHidden.label>
+  <!--EN: Pipe for connecting air-conditioning units.-->
+  <airPipe.description>连接空调机组的管道。</airPipe.description>
+  <!--EN: air-con pipe-->
+  <airPipe.label>空调管</airPipe.label>
+  <!--EN: Pipe for connecting air-conditioning units. (hidden)-->
+  <airPipeHidden.description>连接空调机组的管道。 （隐）</airPipeHidden.description>
+  <!--EN: air-con pipe (hidden)-->
+  <airPipeHidden.label>空调管（隐藏式）</airPipeHidden.label>
+</LanguageData>

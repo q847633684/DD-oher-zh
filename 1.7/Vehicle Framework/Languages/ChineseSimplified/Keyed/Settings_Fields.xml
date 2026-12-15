@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Ambient Heat-->
+  <VF_AmbientHeat>Ambient Heat</VF_AmbientHeat>
+  <!--EN: Heat emitted when fuel is being consumed.-->
+  <VF_AmbientHeatTooltip>Heat emitted when fuel is being consumed.</VF_AmbientHeatTooltip>
+  <!--EN: Auto Refuel %-->
+  <VF_AutoRefuelPercent>Auto Refuel %</VF_AutoRefuelPercent>
+  <!--EN: Colonists will attempt to refuel the vehicle when fuel gets below this percent.-->
+  <VF_AutoRefuelPercentTooltip>Colonists will attempt to refuel the vehicle when fuel gets below this percent.</VF_AutoRefuelPercentTooltip>
+  <!--EN: Can Adapt-->
+  <VF_CanAdaptToEMP>Can Adapt</VF_CanAdaptToEMP>
+  <!--EN: Can adapt to emp damage and become temporarily immune from stuns.-->
+  <VF_CanAdaptToEMPTooltip>Can adapt to emp damage and become temporarily immune from stuns.</VF_CanAdaptToEMPTooltip>
+  <!--EN: Caravan-->
+  <VF_CanCaravan>Caravan</VF_CanCaravan>
+  <!--EN: Vehicle is able to be taken on caravans.-->
+  <VF_CanCaravanTooltip>Vehicle is able to be taken on caravans.</VF_CanCaravanTooltip>
+  <!--EN: Can Roof Punch-->
+  <VF_CanRoofPunch>Can Roof Punch</VF_CanRoofPunch>
+  <!--EN: Vehicle can punch through roofs when landing.-->
+  <VF_CanRoofPunchTooltip>Vehicle can punch through roofs when landing.</VF_CanRoofPunchTooltip>
+  <!--EN: Pawn Damage-->
+  <VF_CollisionMultiplier>Pawn Damage</VF_CollisionMultiplier>
+  <!--EN: Multiplier for damage applied to pawns being run over by vehicles.-->
+  <VF_CollisionMultiplierTooltip>Multiplier for damage applied to pawns being run over by vehicles.</VF_CollisionMultiplierTooltip>
+  <!--EN: Vehicle Damage-->
+  <VF_CollisionVehicleMultiplier>Vehicle Damage</VF_CollisionVehicleMultiplier>
+  <!--EN: Multiplier for damage applied to the vehicle when running over a pawn.-->
+  <VF_CollisionVehicleMultiplierTooltip>Multiplier for damage applied to the vehicle when running over a pawn.</VF_CollisionVehicleMultiplierTooltip>
+  <!--EN: Combat Power-->
+  <VF_CombatPower>Combat Power</VF_CombatPower>
+  <!--EN: Combat points vehicle costs in order to generate in an event.-->
+  <VF_CombatPowerTooltip>Combat points vehicle costs in order to generate in an event.</VF_CombatPowerTooltip>
+  <!--EN: Control in Flight-->
+  <VF_ControlInFlight>Control in Flight</VF_ControlInFlight>
+  <!--EN: Control the aerial vehicle while it is in flight. Allows for changing of flight paths midflight, choosing your landing after loading a map, and strafing maps that have not yet been loaded.-->
+  <VF_ControlInFlightTooltip>Control the aerial vehicle while it is in flight. Allows for changing of flight paths midflight, choosing your landing after loading a map, and strafing maps that have not yet been loaded.</VF_ControlInFlightTooltip>
+  <!--EN: Disabled for all Vehicles at this time.-->
+  <VF_DebugDisabledTooltip>Disabled for all Vehicles at this time.</VF_DebugDisabledTooltip>
+  <!--EN: Deploy Time-->
+  <VF_DeployTime>Deploy Time</VF_DeployTime>
+  <!--EN: Disabled. Compatible mods not in active mod list: {0}-->
+  <VF_DisabledMultipleModsDependencyTooltip>Disabled. Compatible mods not in active mod list: {0}</VF_DisabledMultipleModsDependencyTooltip>
+  <!--EN: Disabled. Compatible mod not in active mod list: {0}-->
+  <VF_DisabledSingleModDependencyTooltip>Disabled. Compatible mod not in active mod list: {0}</VF_DisabledSingleModDependencyTooltip>
+  <!--EN: Discharge Rate-->
+  <VF_DischargePerTick>Discharge Rate</VF_DischargePerTick>
+  <!--EN: Amount per tick in which battery loses its charge.-->
+  <VF_DischargePerTickTooltip>Amount per tick in which battery loses its charge.</VF_DischargePerTickTooltip>
+  <!--EN: EMP Stuns-->
+  <VF_EMPStuns>EMP Stuns</VF_EMPStuns>
+  <!--EN: EMP weapons will temporarily disable this vehicle.-->
+  <VF_EMPStunsTooltip>EMP weapons will temporarily disable this vehicle.</VF_EMPStunsTooltip>
+  <!--EN: If disabled this vehicle will not be available in-game. Applies to both the player and NPC factions.-->
+  <VF_EnableButtonTooltip>If disabled this vehicle will not be available in-game. Applies to both the player and NPC factions.</VF_EnableButtonTooltip>
+  <!--EN: Firing Modes-->
+  <VF_FireModes>Firing Modes</VF_FireModes>
+  <!--EN: Rates of fire this turret can be set to.-->
+  <VF_FireModesTooltip>Rates of fire this turret can be set to.</VF_FireModesTooltip>
+  <!--EN: Can Fish-->
+  <VF_FishingEnabled>Can Fish</VF_FishingEnabled>
+  <!--EN: Enables fishing when stationary over water.-->
+  <VF_FishingEnabledTooltip>Enables fishing when stationary over water.</VF_FishingEnabledTooltip>
+  <!--EN: Fuel-->
+  <VF_Fuel>Fuel</VF_Fuel>
+  <!--EN: Fuel Capacity-->
+  <VF_FuelCapacity>Fuel Capacity</VF_FuelCapacity>
+  <!--EN: Amount of fuel that can be stored-->
+  <VF_FuelCapacityTooltip>Amount of fuel that can be stored</VF_FuelCapacityTooltip>
+  <!--EN: Fuel Consumption Rate-->
+  <VF_FuelConsumptionRate>Fuel Consumption Rate</VF_FuelConsumptionRate>
+  <!--EN: Fuel consumed per day.  Idle vehicles consume 50% less fuel.-->
+  <VF_FuelConsumptionRateTooltip>Fuel consumed per day.  Idle vehicles consume 50% less fuel.</VF_FuelConsumptionRateTooltip>
+  <!--EN: Fuel World %-->
+  <VF_FuelConsumptionRateWorldMultiplier>Fuel World %</VF_FuelConsumptionRateWorldMultiplier>
+  <!--EN: Fuel consumption multiplier on the world map-->
+  <VF_FuelConsumptionRateWorldMultiplierTooltip>Fuel consumption multiplier on the world map</VF_FuelConsumptionRateWorldMultiplierTooltip>
+  <!--EN: Fuel Consumption %-->
+  <VF_FuelConsumptionWorld>Fuel Consumption %</VF_FuelConsumptionWorld>
+  <!--EN: Fuel consumption multiplier on the world map.-->
+  <VF_FuelConsumptionWorldTooltip>Fuel consumption multiplier on the world map.</VF_FuelConsumptionWorldTooltip>
+  <!--EN: Disabled in the mod settings.-->
+  <VF_GizmoDisabledTooltip>Disabled in the mod settings.</VF_GizmoDisabledTooltip>
+  <!--EN: Instant-->
+  <VF_Instant>Instant</VF_Instant>
+  <!--EN: Vehicle Jobs-->
+  <VF_JobLimitations>Vehicle Jobs</VF_JobLimitations>
+  <!--EN: Fixed Max Distance-->
+  <VF_LaunchFixedMaxDistance>Fixed Max Distance</VF_LaunchFixedMaxDistance>
+  <!--EN: None-->
+  <VF_LaunchFixedMaxDistanceDisabled>None</VF_LaunchFixedMaxDistanceDisabled>
+  <!--EN: Set a fixed max distance this vehicle can fly regardless of fuel level.-->
+  <VF_LaunchFixedMaxDistanceTooltip>Set a fixed max distance this vehicle can fly regardless of fuel level.</VF_LaunchFixedMaxDistanceTooltip>
+  <!--EN: Magazine Capacity-->
+  <VF_MagazineCapacity>Magazine Capacity</VF_MagazineCapacity>
+  <!--EN: How many shots this turret can shoot before having to reload.-->
+  <VF_MagazineCapacityTooltip>How many shots this turret can shoot before having to reload.</VF_MagazineCapacityTooltip>
+  <!--EN: Manhunter Targets-->
+  <VF_ManhunterTargetsVehicle>Manhunter Targets</VF_ManhunterTargetsVehicle>
+  <!--EN: Manhunter animals will target this vehicle if any colonist is inside. If the vehicle is empty, it will not be targeted.-->
+  <VF_ManhunterTargetsVehicleTooltip>Manhunter animals will target this vehicle if any colonist is inside. If the vehicle is empty, it will not be targeted.</VF_ManhunterTargetsVehicleTooltip>
+  <!--EN: Max Altitude-->
+  <VF_MaxAltitude>Max Altitude</VF_MaxAltitude>
+  <!--EN: Maximum altitude this vehicle can achieve when in flight.-->
+  <VF_MaxAltitudeTooltip>Maximum altitude this vehicle can achieve when in flight.</VF_MaxAltitudeTooltip>
+  <!--EN: Max Fall Rate-->
+  <VF_MaxFallRate>Max Fall Rate</VF_MaxFallRate>
+  <!--EN: Max amount this vehicle will descend when shot down or out of fuel.-->
+  <VF_MaxFallRateTooltip>Max amount this vehicle will descend when shot down or out of fuel.</VF_MaxFallRateTooltip>
+  <!--EN: Max Range-->
+  <VF_MaxRange>Max Range</VF_MaxRange>
+  <!--EN: The maximum range of this turret.-->
+  <VF_MaxRangeTooltip>The maximum range of this turret.</VF_MaxRangeTooltip>
+  <!--EN: Max Workers-->
+  <VF_MaxWorkers>Max Workers</VF_MaxWorkers>
+  <!--EN: Min Range-->
+  <VF_MinRange>Min Range</VF_MinRange>
+  <!--EN: The minimum range of this turret.-->
+  <VF_MinRangeTooltip>The minimum range of this turret.</VF_MinRangeTooltip>
+  <!--EN: Control Type-->
+  <VF_MovementPermissions>Control Type</VF_MovementPermissions>
+  <!--EN: Can Assign Name-->
+  <VF_Nameable>Can Assign Name</VF_Nameable>
+  <!--EN: Allow naming of this vehicle. Name will appear over the vehicle and will replace the displayed label.-->
+  <VF_NameableTooltip>Allow naming of this vehicle. Name will appear over the vehicle and will replace the displayed label.</VF_NameableTooltip>
+  <!--EN: Navigation-->
+  <VF_NavigationType>Navigation</VF_NavigationType>
+  <!--EN: Navigation category for the World Map. Dictates when the Vehicle may move on the World Map.-->
+  <VF_NavigationTypeTooltip>Navigation category for the World Map. Dictates when the Vehicle may move on the World Map.</VF_NavigationTypeTooltip>
+  <!--EN: Not electric powered.-->
+  <VF_NotElectricPowered>Not electric powered.</VF_NotElectricPowered>
+  <!--EN: Off Road Multiplier-->
+  <VF_OffRoadMultiplier>Off Road Multiplier</VF_OffRoadMultiplier>
+  <!--EN: PathCost multiplier for traveling on roads.-->
+  <VF_OffRoadMultiplierTooltip>PathCost multiplier for traveling on roads.</VF_OffRoadMultiplierTooltip>
+  <!--EN: / day-->
+  <VF_PerDay>/ day</VF_PerDay>
+  <!--EN: Rate of Climb-->
+  <VF_RateOfClimb>Rate of Climb</VF_RateOfClimb>
+  <!--EN: Amount the vehicle ascends per tick.-->
+  <VF_RateOfClimbTooltip>Amount the vehicle ascends per tick.</VF_RateOfClimbTooltip>
+  <!--EN: Rate of fire-->
+  <VF_RateOfFire>Rate of fire</VF_RateOfFire>
+  <!--EN: {0} rounds / minute-->
+  <VF_RateOfFireValue>{0} rounds / minute</VF_RateOfFireValue>
+  <!--EN: Recon Distance-->
+  <VF_ReconDistance>Recon Distance</VF_ReconDistance>
+  <!--EN: Distance in tiles the shuttle will be able to perform recon of a site or settlement.-->
+  <VF_ReconDistanceTooltip>Distance in tiles the shuttle will be able to perform recon of a site or settlement.</VF_ReconDistanceTooltip>
+  <!--EN: Reload Time-->
+  <VF_ReloadTime>Reload Time</VF_ReloadTime>
+  <!--EN: Amount of time it takes to reload this turret.-->
+  <VF_ReloadTimeTooltip>Amount of time it takes to reload this turret.</VF_ReloadTimeTooltip>
+  <!--EN: {0}s-->
+  <VF_ReloadTimeValue>{0}s</VF_ReloadTimeValue>
+  <!--EN: Rotatable-->
+  <VF_Rotatable>Rotatable</VF_Rotatable>
+  <!--EN: Whether turret can rotate to aim toward its target, or is static and can only shoot in the direction it's facing.-->
+  <VF_RotatableTooltip>Whether turret can rotate to aim toward its target, or is static and can only shoot in the direction it's facing.</VF_RotatableTooltip>
+  <!--EN: Rotation Speed-->
+  <VF_RotationSpeed>Rotation Speed</VF_RotationSpeed>
+  <!--EN: How quickly this turret rotates to face its target.-->
+  <VF_RotationSpeedTooltip>How quickly this turret rotates to face its target.</VF_RotationSpeedTooltip>
+  <!--EN: {0} deg/s-->
+  <VF_RotationSpeedValue>{0} deg/s</VF_RotationSpeedValue>
+  <!--EN: Disabled. {0}-->
+  <VF_SaveableFieldDisabledConditionTooltip>Disabled. {0}</VF_SaveableFieldDisabledConditionTooltip>
+  <!--EN: Disabled for this Vehicle Type.-->
+  <VF_SaveableFieldDisabledTooltip>Disabled for this Vehicle Type.</VF_SaveableFieldDisabledTooltip>
+  <!--EN: Setting is locked for this Vehicle.-->
+  <VF_SaveableFieldLockedTooltip>Setting is locked for this Vehicle.</VF_SaveableFieldLockedTooltip>
+  <!--EN: Shot Group-->
+  <VF_ShotGroup>Shot Group</VF_ShotGroup>
+  <!--EN: {0} cells-->
+  <VF_ShotGroupValue>{0} cells</VF_ShotGroupValue>
+  <!--EN: Shots per burst-->
+  <VF_ShotsPerBurst>Shots per burst</VF_ShotsPerBurst>
+  <!--EN: Signal Jammer-->
+  <VF_SignalJamming>Signal Jammer</VF_SignalJamming>
+  <!--EN: Vehicle is capable of jamming signals in order to visit certain orbital platforms.-->
+  <VF_SignalJammingTooltip>Vehicle is capable of jamming signals in order to visit certain orbital platforms.</VF_SignalJammingTooltip>
+  <!--EN: Space Faring-->
+  <VF_SpaceFlight>Space Faring</VF_SpaceFlight>
+  <!--EN: Vehicle is capable of launching to and taking off from space objects.-->
+  <VF_SpaceFlightTooltip>Vehicle is capable of launching to and taking off from space objects.</VF_SpaceFlightTooltip>
+  <!--EN: Fuel Level Configurable-->
+  <VF_TargetFuelConfigurable>Fuel Level Configurable</VF_TargetFuelConfigurable>
+  <!--EN: Max fuel level can be configured.-->
+  <VF_TargetFuelConfigurableTooltip>Max fuel level can be configured.</VF_TargetFuelConfigurableTooltip>
+  <!--EN: Charge Rate-->
+  <VF_TicksPerCharge>Charge Rate</VF_TicksPerCharge>
+  <!--EN: Charge amount per tick applied to battery.-->
+  <VF_TicksPerChargeTooltip>Charge amount per tick applied to battery.</VF_TicksPerChargeTooltip>
+  <!--EN: Vehicle has no stunnable components.-->
+  <VF_VehicleCannotStun>Vehicle has no stunnable components.</VF_VehicleCannotStun>
+  <!--EN: Disabled-->
+  <VF_VehicleDisabled>Disabled</VF_VehicleDisabled>
+  <!--EN: Enabled-->
+  <VF_VehicleEnabled>Enabled</VF_VehicleEnabled>
+  <!--EN: Player Only-->
+  <VF_VehiclePlayerOnly>Player Only</VF_VehiclePlayerOnly>
+  <!--EN: NPC Only-->
+  <VF_VehicleRaiderOnly>NPC Only</VF_VehicleRaiderOnly>
+  <!--EN: Warmup Time-->
+  <VF_WarmupTime>Warmup Time</VF_WarmupTime>
+  <!--EN: Amount of time it takes for this turret to shoot.-->
+  <VF_WarmupTimeTooltip>Amount of time it takes for this turret to shoot.</VF_WarmupTimeTooltip>
+  <!--EN: {0}s-->
+  <VF_WarmupTimeValue>{0}s</VF_WarmupTimeValue>
+  <!--EN: Winter Speed Multiplier-->
+  <VF_WinterSpeedMultiplier>Winter Speed Multiplier</VF_WinterSpeedMultiplier>
+  <!--EN: PathCost multiplier for traveling during winter.-->
+  <VF_WinterSpeedMultiplierTooltip>PathCost multiplier for traveling during winter.</VF_WinterSpeedMultiplierTooltip>
+  <!--EN: World Speed Multiplier-->
+  <VF_WorldSpeedMultiplier>World Speed Multiplier</VF_WorldSpeedMultiplier>
+  <!--EN: Multiplier to MoveSpeed when on the world map in a caravan.-->
+  <VF_WorldSpeedMultiplierTooltip>Multiplier to MoveSpeed when on the world map in a caravan.</VF_WorldSpeedMultiplierTooltip>
+</LanguageData>

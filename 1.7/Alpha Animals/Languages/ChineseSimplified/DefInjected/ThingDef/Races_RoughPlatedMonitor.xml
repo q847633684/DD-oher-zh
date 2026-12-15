@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The Rough-Plated Monitor, <i>Varanus Bracteatus</i>, is a large monitor lizard adapted to life in extreme conditions. Their whole body and metabolism are adapted to environments of higher than normal acidity, thriving around acidic volcanic lakes with a water pH of 2 to 3. This immunity to acid allows them to prey on other creatures that use acid to deter predators.\n\nThe Rough-plated Monitor lays eggs that have a tendency to suddenly explode in a dangerous splash of acid when hatching.\n\nArt by MahrimbArt (check his Instagram at https://www.instagram.com/mahrimb.art/)-->
+  <AA_RoughPlatedMonitor.description>The Rough-Plated Monitor, &lt;i&gt;Varanus Bracteatus&lt;/i&gt;, is a large monitor lizard adapted to life in extreme conditions. Their whole body and metabolism are adapted to environments of higher than normal acidity, thriving around acidic volcanic lakes with a water pH of 2 to 3. This immunity to acid allows them to prey on other creatures that use acid to deter predators.\n\nThe Rough-plated Monitor lays eggs that have a tendency to suddenly explode in a dangerous splash of acid when hatching.\n\nArt by MahrimbArt (check his Instagram at https://www.instagram.com/mahrimb.art/)</AA_RoughPlatedMonitor.description>
+  <!--EN: rough-plated monitor-->
+  <AA_RoughPlatedMonitor.label>rough-plated monitor</AA_RoughPlatedMonitor.label>
+  <!--EN: left claw-->
+  <AA_RoughPlatedMonitor.tools.0.label>left claw</AA_RoughPlatedMonitor.tools.0.label>
+  <!--EN: right claw-->
+  <AA_RoughPlatedMonitor.tools.1.label>right claw</AA_RoughPlatedMonitor.tools.1.label>
+  <!--EN: fangs-->
+  <AA_RoughPlatedMonitor.tools.2.label>fangs</AA_RoughPlatedMonitor.tools.2.label>
+  <!--EN: head-->
+  <AA_RoughPlatedMonitor.tools.3.label>head</AA_RoughPlatedMonitor.tools.3.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: beetle eggs yield-->
+  <VRE_BeetleEggsYield.label>beetle eggs yield</VRE_BeetleEggsYield.label>
+  <!--EN: bulk carry-->
+  <VRE_BulkCarry.label>bulk carry</VRE_BulkCarry.label>
+  <!--EN: carrying capacity-->
+  <VRE_CarryingCapacity.label>carrying capacity</VRE_CarryingCapacity.label>
+  <!--EN: rest rate-->
+  <VRE_RestRate.label>rest rate</VRE_RestRate.label>
+</LanguageData>

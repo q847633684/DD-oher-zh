@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: meadow ave-->
+  <AA_MeadowAve.label>meadow ave</AA_MeadowAve.label>
+  <!--EN: meadow aves-->
+  <AA_MeadowAve.labelPlural>meadow aves</AA_MeadowAve.labelPlural>
+  <!--EN: meadow ave chick-->
+  <AA_MeadowAve.lifeStages.0.label>meadow ave chick</AA_MeadowAve.lifeStages.0.label>
+</LanguageData>

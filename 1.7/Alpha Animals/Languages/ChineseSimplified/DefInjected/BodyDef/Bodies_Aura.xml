@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: left sight sensor-->
+  <AA_AuraBody.corePart.parts.0.parts.0.parts.1.customLabel>left sight sensor</AA_AuraBody.corePart.parts.0.parts.0.parts.1.customLabel>
+  <!--EN: right sight sensor-->
+  <AA_AuraBody.corePart.parts.0.parts.0.parts.2.customLabel>right sight sensor</AA_AuraBody.corePart.parts.0.parts.0.parts.2.customLabel>
+  <!--EN: left hearing sensor-->
+  <AA_AuraBody.corePart.parts.0.parts.0.parts.3.customLabel>left hearing sensor</AA_AuraBody.corePart.parts.0.parts.0.parts.3.customLabel>
+  <!--EN: right hearing sensor-->
+  <AA_AuraBody.corePart.parts.0.parts.0.parts.4.customLabel>right hearing sensor</AA_AuraBody.corePart.parts.0.parts.0.parts.4.customLabel>
+  <!--EN: left shoulder-->
+  <AA_AuraBody.corePart.parts.1.customLabel>left shoulder</AA_AuraBody.corePart.parts.1.customLabel>
+  <!--EN: left arm-->
+  <AA_AuraBody.corePart.parts.1.parts.0.customLabel>left arm</AA_AuraBody.corePart.parts.1.parts.0.customLabel>
+  <!--EN: left hand-->
+  <AA_AuraBody.corePart.parts.1.parts.0.parts.0.customLabel>left hand</AA_AuraBody.corePart.parts.1.parts.0.parts.0.customLabel>
+  <!--EN: left pinky-->
+  <AA_AuraBody.corePart.parts.1.parts.0.parts.0.parts.0.customLabel>left pinky</AA_AuraBody.corePart.parts.1.parts.0.parts.0.parts.0.customLabel>
+  <!--EN: left middle finger-->
+  <AA_AuraBody.corePart.parts.1.parts.0.parts.0.parts.1.customLabel>left middle finger</AA_AuraBody.corePart.parts.1.parts.0.parts.0.parts.1.customLabel>
+  <!--EN: left index finger-->
+  <AA_AuraBody.corePart.parts.1.parts.0.parts.0.parts.2.customLabel>left index finger</AA_AuraBody.corePart.parts.1.parts.0.parts.0.parts.2.customLabel>
+  <!--EN: left thumb-->
+  <AA_AuraBody.corePart.parts.1.parts.0.parts.0.parts.3.customLabel>left thumb</AA_AuraBody.corePart.parts.1.parts.0.parts.0.parts.3.customLabel>
+  <!--EN: third wing blade-->
+  <AA_AuraBody.corePart.parts.10.customLabel>third wing blade</AA_AuraBody.corePart.parts.10.customLabel>
+  <!--EN: fourth wing blade-->
+  <AA_AuraBody.corePart.parts.11.customLabel>fourth wing blade</AA_AuraBody.corePart.parts.11.customLabel>
+  <!--EN: fifth wing blade-->
+  <AA_AuraBody.corePart.parts.12.customLabel>fifth wing blade</AA_AuraBody.corePart.parts.12.customLabel>
+  <!--EN: sixth wing blade-->
+  <AA_AuraBody.corePart.parts.13.customLabel>sixth wing blade</AA_AuraBody.corePart.parts.13.customLabel>
+  <!--EN: right mechanical shoulder-->
+  <AA_AuraBody.corePart.parts.2.customLabel>right mechanical shoulder</AA_AuraBody.corePart.parts.2.customLabel>
+  <!--EN: right arm-->
+  <AA_AuraBody.corePart.parts.2.parts.0.customLabel>right arm</AA_AuraBody.corePart.parts.2.parts.0.customLabel>
+  <!--EN: right hand-->
+  <AA_AuraBody.corePart.parts.2.parts.0.parts.0.customLabel>right hand</AA_AuraBody.corePart.parts.2.parts.0.parts.0.customLabel>
+  <!--EN: right pinky-->
+  <AA_AuraBody.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>right pinky</AA_AuraBody.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>
+  <!--EN: right middle finger-->
+  <AA_AuraBody.corePart.parts.2.parts.0.parts.0.parts.1.customLabel>right middle finger</AA_AuraBody.corePart.parts.2.parts.0.parts.0.parts.1.customLabel>
+  <!--EN: right index finger-->
+  <AA_AuraBody.corePart.parts.2.parts.0.parts.0.parts.2.customLabel>right index finger</AA_AuraBody.corePart.parts.2.parts.0.parts.0.parts.2.customLabel>
+  <!--EN: right thumb-->
+  <AA_AuraBody.corePart.parts.2.parts.0.parts.0.parts.3.customLabel>right thumb</AA_AuraBody.corePart.parts.2.parts.0.parts.0.parts.3.customLabel>
+  <!--EN: left leg-->
+  <AA_AuraBody.corePart.parts.3.customLabel>left leg</AA_AuraBody.corePart.parts.3.customLabel>
+  <!--EN: left foot-->
+  <AA_AuraBody.corePart.parts.3.parts.0.customLabel>left foot</AA_AuraBody.corePart.parts.3.parts.0.customLabel>
+  <!--EN: right leg-->
+  <AA_AuraBody.corePart.parts.4.customLabel>right leg</AA_AuraBody.corePart.parts.4.customLabel>
+  <!--EN: right foot-->
+  <AA_AuraBody.corePart.parts.4.parts.0.customLabel>right foot</AA_AuraBody.corePart.parts.4.parts.0.customLabel>
+  <!--EN: first wing blade-->
+  <AA_AuraBody.corePart.parts.8.customLabel>first wing blade</AA_AuraBody.corePart.parts.8.customLabel>
+  <!--EN: second wing blade-->
+  <AA_AuraBody.corePart.parts.9.customLabel>second wing blade</AA_AuraBody.corePart.parts.9.customLabel>
+  <!--EN: aura-->
+  <AA_AuraBody.label>aura</AA_AuraBody.label>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: sand squid-->
+  <AA_SandSquid.label>sand squid</AA_SandSquid.label>
+  <!--EN: sand tadpole-->
+  <AA_SandSquid.lifeStages.0.label>sand tadpole</AA_SandSquid.lifeStages.0.label>
+  <!--EN: sand squid-->
+  <AA_SandSquid.lifeStages.1.label>sand squid</AA_SandSquid.lifeStages.1.label>
+</LanguageData>

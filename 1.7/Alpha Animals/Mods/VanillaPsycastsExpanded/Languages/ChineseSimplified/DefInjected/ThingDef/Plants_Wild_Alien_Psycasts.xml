@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: This tree is completely alien, probably not even 100% carbon based, and it seems to be struggling to grow from exposure to a terrestrial environment. Strange fruits resembling eyeballs hang from the tree, but they are probably not edible. Its wood releases a powerful, sweet scent. This particular tree seems to be bigger than others, and emanates an aura of confusion and despair. The very fabric of reality seems to be unraveling around it.\n\n<color=#b51509>Warning:</color> This is a cool but laggy thing, as much as defoliator ship parts in the base game.-->
+  <AA_ElderAlienTree.description>This tree is completely alien, probably not even 100% carbon based, and it seems to be struggling to grow from exposure to a terrestrial environment. Strange fruits resembling eyeballs hang from the tree, but they are probably not edible. Its wood releases a powerful, sweet scent. This particular tree seems to be bigger than others, and emanates an aura of confusion and despair. The very fabric of reality seems to be unraveling around it.\n\n&lt;color=#b51509&gt;Warning:&lt;/color&gt; This is a cool but laggy thing, as much as defoliator ship parts in the base game.</AA_ElderAlienTree.description>
+  <!--EN: elder ocular tree-->
+  <AA_ElderAlienTree.label>elder ocular tree</AA_ElderAlienTree.label>
+</LanguageData>

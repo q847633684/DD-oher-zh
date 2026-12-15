@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: blade-->
+  <AA_BladeAttackTool.label>blade</AA_BladeAttackTool.label>
+  <!--EN: body-->
+  <AA_Body.label>body</AA_Body.label>
+  <!--EN: eyestalk-->
+  <AA_EyestalkAttackTool.label>eyestalk</AA_EyestalkAttackTool.label>
+  <!--EN: locusts-->
+  <AA_LocustsA.label>locusts</AA_LocustsA.label>
+  <!--EN: locusts-->
+  <AA_LocustsB.label>locusts</AA_LocustsB.label>
+  <!--EN: locusts-->
+  <AA_LocustsC.label>locusts</AA_LocustsC.label>
+  <!--EN: locusts-->
+  <AA_LocustsD.label>locusts</AA_LocustsD.label>
+  <!--EN: mouth-->
+  <AA_Mouth.label>mouth</AA_Mouth.label>
+  <!--EN: pincer-->
+  <AA_PincerAttackTool.label>pincer</AA_PincerAttackTool.label>
+  <!--EN: butterfly-->
+  <AA_SmallButterflyA.label>butterfly</AA_SmallButterflyA.label>
+  <!--EN: butterfly-->
+  <AA_SmallButterflyB.label>butterfly</AA_SmallButterflyB.label>
+  <!--EN: butterfly-->
+  <AA_SmallButterflyC.label>butterfly</AA_SmallButterflyC.label>
+  <!--EN: butterfly-->
+  <AA_SmallButterflyD.label>butterfly</AA_SmallButterflyD.label>
+  <!--EN: stinger-->
+  <AA_Sting.label>stinger</AA_Sting.label>
+  <!--EN: tail-->
+  <AA_Tail.label>tail</AA_Tail.label>
+  <!--EN: tentacle-->
+  <AA_TentacleAttackTool.label>tentacle</AA_TentacleAttackTool.label>
+  <!--EN: leg-->
+  <LegAttackTool.label>leg</LegAttackTool.label>
+  <!--EN: tusk-->
+  <TuskAttackTool.label>tusk</TuskAttackTool.label>
+</LanguageData>

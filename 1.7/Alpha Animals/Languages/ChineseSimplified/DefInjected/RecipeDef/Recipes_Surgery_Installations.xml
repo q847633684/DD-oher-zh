@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Install a heuristic eye.-->
+  <AA_InstallHeuristicEye.description>Install a heuristic eye.</AA_InstallHeuristicEye.description>
+  <!--EN: Installing heuristic eye.-->
+  <AA_InstallHeuristicEye.jobString>Installing heuristic eye.</AA_InstallHeuristicEye.jobString>
+  <!--EN: install heuristic eye-->
+  <AA_InstallHeuristicEye.label>install heuristic eye</AA_InstallHeuristicEye.label>
+  <!--EN: Install a meretricious eye.-->
+  <AA_InstallMeretriciousEye.description>Install a meretricious eye.</AA_InstallMeretriciousEye.description>
+  <!--EN: Installing meretricious eye.-->
+  <AA_InstallMeretriciousEye.jobString>Installing meretricious eye.</AA_InstallMeretriciousEye.jobString>
+  <!--EN: install meretricious eye-->
+  <AA_InstallMeretriciousEye.label>install meretricious eye</AA_InstallMeretriciousEye.label>
+  <!--EN: Install a mutant arm.-->
+  <AA_InstallMutantArm.description>Install a mutant arm.</AA_InstallMutantArm.description>
+  <!--EN: Installing mutant arm.-->
+  <AA_InstallMutantArm.jobString>Installing mutant arm.</AA_InstallMutantArm.jobString>
+  <!--EN: install mutant arm-->
+  <AA_InstallMutantArm.label>install mutant arm</AA_InstallMutantArm.label>
+  <!--EN: Install a mutant eye.-->
+  <AA_InstallMutantEye.description>Install a mutant eye.</AA_InstallMutantEye.description>
+  <!--EN: Installing mutant eye.-->
+  <AA_InstallMutantEye.jobString>Installing mutant eye.</AA_InstallMutantEye.jobString>
+  <!--EN: install mutant eye-->
+  <AA_InstallMutantEye.label>install mutant eye</AA_InstallMutantEye.label>
+  <!--EN: Install a mutant leg.-->
+  <AA_InstallMutantLeg.description>Install a mutant leg.</AA_InstallMutantLeg.description>
+  <!--EN: Installing mutant leg.-->
+  <AA_InstallMutantLeg.jobString>Installing mutant leg.</AA_InstallMutantLeg.jobString>
+  <!--EN: install mutant leg-->
+  <AA_InstallMutantLeg.label>install mutant leg</AA_InstallMutantLeg.label>
+  <!--EN: Install a numbing eye.-->
+  <AA_InstallNumbingEye.description>Install a numbing eye.</AA_InstallNumbingEye.description>
+  <!--EN: Installing numbing eye.-->
+  <AA_InstallNumbingEye.jobString>Installing numbing eye.</AA_InstallNumbingEye.jobString>
+  <!--EN: install numbing eye-->
+  <AA_InstallNumbingEye.label>install numbing eye</AA_InstallNumbingEye.label>
+  <!--EN: Install an omniscient eye.-->
+  <AA_InstallOmniscientEye.description>Install an omniscient eye.</AA_InstallOmniscientEye.description>
+  <!--EN: Installing omniscient eye.-->
+  <AA_InstallOmniscientEye.jobString>Installing omniscient eye.</AA_InstallOmniscientEye.jobString>
+  <!--EN: install omniscient eye-->
+  <AA_InstallOmniscientEye.label>install omniscient eye</AA_InstallOmniscientEye.label>
+  <!--EN: Install a quiescent eye.-->
+  <AA_InstallQuiescentEye.description>Install a quiescent eye.</AA_InstallQuiescentEye.description>
+  <!--EN: Installing quiescent eye.-->
+  <AA_InstallQuiescentEye.jobString>Installing quiescent eye.</AA_InstallQuiescentEye.jobString>
+  <!--EN: install quiescent eye-->
+  <AA_InstallQuiescentEye.label>install quiescent eye</AA_InstallQuiescentEye.label>
+  <!--EN: Install a recalcitrant eye.-->
+  <AA_InstallRecalcitrantEye.description>Install a recalcitrant eye.</AA_InstallRecalcitrantEye.description>
+  <!--EN: Installing recalcitrant eye.-->
+  <AA_InstallRecalcitrantEye.jobString>Installing recalcitrant eye.</AA_InstallRecalcitrantEye.jobString>
+  <!--EN: install recalcitrant eye-->
+  <AA_InstallRecalcitrantEye.label>install recalcitrant eye</AA_InstallRecalcitrantEye.label>
+  <!--EN: Install an spasmodic eye.-->
+  <AA_InstallSpasmodicEye.description>Install an spasmodic eye.</AA_InstallSpasmodicEye.description>
+  <!--EN: Installing spasmodic eye.-->
+  <AA_InstallSpasmodicEye.jobString>Installing spasmodic eye.</AA_InstallSpasmodicEye.jobString>
+  <!--EN: install spasmodic eye-->
+  <AA_InstallSpasmodicEye.label>install spasmodic eye</AA_InstallSpasmodicEye.label>
+  <!--EN: Shuts down a mechanoid.-->
+  <AA_ShutDownMechanoid.description>Shuts down a mechanoid.</AA_ShutDownMechanoid.description>
+  <!--EN: Shutting down mechanoid.-->
+  <AA_ShutDownMechanoid.jobString>Shutting down mechanoid.</AA_ShutDownMechanoid.jobString>
+  <!--EN: shut down-->
+  <AA_ShutDownMechanoid.label>shut down</AA_ShutDownMechanoid.label>
+</LanguageData>

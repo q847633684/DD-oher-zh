@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A hive of giant insects. This mound was used by the Black Hive to tunnel to this territory, and is now inert. It will erode in a few days.-->
+  <AA_BlackHiveMound.description>A hive of giant insects. This mound was used by the Black Hive to tunnel to this territory, and is now inert. It will erode in a few days.</AA_BlackHiveMound.description>
+  <!--EN: huge black hive mound-->
+  <AA_BlackHiveMound.label>huge black hive mound</AA_BlackHiveMound.label>
+  <!--EN: A darklight pod produced by giant insects. Glows under its own light for a long time, then dies.-->
+  <AA_DarkGlowPod.description>A darklight pod produced by giant insects. Glows under its own light for a long time, then dies.</AA_DarkGlowPod.description>
+  <!--EN: dark glow pod-->
+  <AA_DarkGlowPod.label>dark glow pod</AA_DarkGlowPod.label>
+  <!--EN: This standard issue drop pod seems to have been modified to host a small self-contained ecosystem. As soon as it impacted, strange creeping vines and weird creatures emerged from it. It seems to be some kind of terraforming machine.\n\nYou can destroy it to avoid release of hostile lifeforms into this region, or wait until its work is done to see what happens.-->
+  <AA_Overgrown_DropPod.description>This standard issue drop pod seems to have been modified to host a small self-contained ecosystem. As soon as it impacted, strange creeping vines and weird creatures emerged from it. It seems to be some kind of terraforming machine.\n\nYou can destroy it to avoid release of hostile lifeforms into this region, or wait until its work is done to see what happens.</AA_Overgrown_DropPod.description>
+  <!--EN: overgrown drop pod-->
+  <AA_Overgrown_DropPod.label>overgrown drop pod</AA_Overgrown_DropPod.label>
+  <!--EN: This strange mineral is very hard and resilient. Perhaps you could find a way to extract useable materials from it.-->
+  <AA_SkySteelClumps.description>This strange mineral is very hard and resilient. Perhaps you could find a way to extract useable materials from it.</AA_SkySteelClumps.description>
+  <!--EN: strange shiny mineral-->
+  <AA_SkySteelClumps.label>strange shiny mineral</AA_SkySteelClumps.label>
+</LanguageData>

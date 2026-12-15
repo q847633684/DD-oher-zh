@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Add Trash category-->
+  <Davai_CreateTrashCategory_Label>Add Trash category</Davai_CreateTrashCategory_Label>
+  <!--EN: New category for trash like Toxic wastepack, etc.-->
+  <Davai_CreateTrashCategory_Tooltip>New category for trash like Toxic wastepack, etc.</Davai_CreateTrashCategory_Tooltip>
+  <!--EN: Move Baby food to Meals category-->
+  <Davai_MoveBabyFoodToMealsCategory_Label>Move Baby food to Meals category</Davai_MoveBabyFoodToMealsCategory_Label>
+</LanguageData>

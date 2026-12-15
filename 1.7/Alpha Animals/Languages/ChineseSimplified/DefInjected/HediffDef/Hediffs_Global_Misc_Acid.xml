@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A splash of acid that continues to cause burn wounds for quite some time after the initial attack. This will affect even mechanoids which are usually immune to acid!-->
+  <AA_AcidBuildup_AgainstMechs.description>A splash of acid that continues to cause burn wounds for quite some time after the initial attack. This will affect even mechanoids which are usually immune to acid!</AA_AcidBuildup_AgainstMechs.description>
+  <!--EN: acid burn-->
+  <AA_AcidBuildup_AgainstMechs.label>acid burn</AA_AcidBuildup_AgainstMechs.label>
+  <!--EN: minor, receiving burns-->
+  <AA_AcidBuildup_AgainstMechs.stages.0.label>minor, receiving burns</AA_AcidBuildup_AgainstMechs.stages.0.label>
+  <!--EN: moderate, receiving burns-->
+  <AA_AcidBuildup_AgainstMechs.stages.1.label>moderate, receiving burns</AA_AcidBuildup_AgainstMechs.stages.1.label>
+  <!--EN: serious, receiving burns-->
+  <AA_AcidBuildup_AgainstMechs.stages.2.label>serious, receiving burns</AA_AcidBuildup_AgainstMechs.stages.2.label>
+</LanguageData>

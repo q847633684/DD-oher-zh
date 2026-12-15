@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: claw-->
+  <AA_MechanicalClaw.label>claw</AA_MechanicalClaw.label>
+  <!--EN: wing blade-->
+  <AA_MechanoidWing.label>wing blade</AA_MechanoidWing.label>
+  <!--EN: rear metallic plating-->
+  <AA_TankPlateFifth.label>rear metallic plating</AA_TankPlateFifth.label>
+  <!--EN: frontal metallic plating-->
+  <AA_TankPlateFirst.label>frontal metallic plating</AA_TankPlateFirst.label>
+  <!--EN: auxiliary central metallic plating-->
+  <AA_TankPlateFourth.label>auxiliary central metallic plating</AA_TankPlateFourth.label>
+  <!--EN: auxiliary frontal metallic plating-->
+  <AA_TankPlateSecond.label>auxiliary frontal metallic plating</AA_TankPlateSecond.label>
+  <!--EN: auxiliary rear metallic plating-->
+  <AA_TankPlateSixth.label>auxiliary rear metallic plating</AA_TankPlateSixth.label>
+  <!--EN: central metallic plating-->
+  <AA_TankPlateThird.label>central metallic plating</AA_TankPlateThird.label>
+  <!--EN: turret-->
+  <AA_TankTurret.label>turret</AA_TankTurret.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Move Bakes to Bakes category-->
+  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBakes.description>Move Bakes to Bakes category</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBakes.description>
+  <!--EN: Move Gourmet Meals to Basic Meals category-->
+  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBasicMeals.description>Move Gourmet Meals to Basic Meals category</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBasicMeals.description>
+  <!--EN: Move Soups to Soups category-->
+  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiSoups.description>Move Soups to Soups category</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiSoups.description>
+  <!--EN: Move Stews to Stews category-->
+  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiStews.description>Move Stews to Stews category</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiStews.description>
+</LanguageData>

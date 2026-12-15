@@ -1,0 +1,695 @@
+key,text,tag,file,type
+VF_Caravan_MoveSpeed,Amount of tiles traveled in 1 day.,VF_Caravan_MoveSpeed,Caravans.xml,keyed
+VF_Caravan_Dismounted,Dismounted,VF_Caravan_Dismounted,Caravans.xml,keyed
+VF_Caravan_Cargo,Cargo,VF_Caravan_Cargo,Caravans.xml,keyed
+VF_Sailing,Sailing,VF_Sailing,Caravans.xml,keyed
+VF_ShowVehicleProperties,Show Properties,VF_ShowVehicleProperties,Caravans.xml,keyed
+VF_MultiplierFromRoad,Multiplier from road: {0},VF_MultiplierFromRoad,Caravans.xml,keyed
+VF_MultiplierFromOffRoad,Multiplier from off road: {0},VF_MultiplierFromOffRoad,Caravans.xml,keyed
+VF_DockToCaravan,Items to Take,VF_DockToCaravan,Caravans.xml,keyed
+VF_ImpassableBiome,Biome impassable for this vehicle.,VF_ImpassableBiome,Caravans.xml,keyed
+VF_CaravanDisabled,Caravaning disabled.,VF_CaravanDisabled,Caravans.xml,keyed
+VF_CaravanCantMove,Unable to move.,VF_CaravanCantMove,Caravans.xml,keyed
+VF_CaravanCantReachExit,Unable to reach map edge.,VF_CaravanCantReachExit,Caravans.xml,keyed
+VF_CantMergeAerialVehicle,Cannot merge aerial vehicles.,VF_CantMergeAerialVehicle,Caravans.xml,keyed
+VF_RecoverVehicles,Recover vehicles,VF_RecoverVehicles,Caravans.xml,keyed
+VF_CommandDisembark,Stash vehicles,VF_CommandDisembark,Caravans.xml,keyed
+VF_CommandDisembarkDesc,Leave all vehicles behind and go on foot.  Vehicles will remain on the world map for up to 20-30 days.,VF_CommandDisembarkDesc,Caravans.xml,keyed
+VF_ToggleRepairVehicle,Repair Vehicles,VF_ToggleRepairVehicle,Caravans.xml,keyed
+VF_ToggleRepairVehicleDesc,Rest and perform repairs on vehicles inside the caravan,VF_ToggleRepairVehicleDesc,Caravans.xml,keyed
+VF_CommandDisembarkImpassableBiome,"Cannot disembark, tile is impassable for colonists.",VF_CommandDisembarkImpassableBiome,Caravans.xml,keyed
+VF_CommandAttackDockDisable,Cannot attack {0} while docked.,VF_CommandAttackDockDisable,Caravans.xml,keyed
+VF_CommandTradeDockDisable,Cannot trade with {0}. Must dock boat first,VF_CommandTradeDockDisable,Caravans.xml,keyed
+VF_CaravanMustHaveEnoughSpaceOnShip,Not enough space on ships to house all pawns.,VF_CaravanMustHaveEnoughSpaceOnShip,Caravans.xml,keyed
+VF_CaravanMustHaveEnoughPawnsToOperate,Not enough Pawns selected to set sail. Need {0},VF_CaravanMustHaveEnoughPawnsToOperate,Caravans.xml,keyed
+VF_CaravanMustHaveAtLeastOneVehicle,Must have at least 1 vehicle selected in order to choose a route.,VF_CaravanMustHaveAtLeastOneVehicle,Caravans.xml,keyed
+VF_CommandFormVehicleCaravan,Form Vehicle Caravan,VF_CommandFormVehicleCaravan,Caravans.xml,keyed
+VF_CommandFormVehicleCaravanDesc,Form caravan with vehicles included.,VF_CommandFormVehicleCaravanDesc,Caravans.xml,keyed
+VF_CommandReformVehicleCaravan,Reform Vehicle Caravan,VF_CommandReformVehicleCaravan,Caravans.xml,keyed
+VF_CommandReformVehicleCaravanDesc,Reform vehicle caravan with vehicles selected.,VF_CommandReformVehicleCaravanDesc,Caravans.xml,keyed
+VF_RoutePlannerToggleVehicleDefs,VehicleDefs,VF_RoutePlannerToggleVehicleDefs,Caravans.xml,keyed
+VF_RoutePlannerToggleVehicles,Vehicles,VF_RoutePlannerToggleVehicles,Caravans.xml,keyed
+NotAllowed,Disabled,NotAllowed,Enums.xml,keyed
+DriverNeeded,Colonist Driven,DriverNeeded,Enums.xml,keyed
+NoDriverNeeded,AI Driven,NoDriverNeeded,Enums.xml,keyed
+Misc,Other,Misc,Enums.xml,keyed
+Transport,Transport,Transport,Enums.xml,keyed
+Trader,Trader,Trader,Enums.xml,keyed
+Combat,Combat,Combat,Enums.xml,keyed
+Hybrid,Hybrid,Hybrid,Enums.xml,keyed
+Manual,Manual,Manual,Enums.xml,keyed
+Opportunistic,Opportunistic,Opportunistic,Enums.xml,keyed
+Automatic,Automatic,Automatic,Enums.xml,keyed
+VF_VehicleTracksNone,None,VF_VehicleTracksNone,Enums.xml,keyed
+VF_VehicleTracksVanilla,Vanilla,VF_VehicleTracksVanilla,Enums.xml,keyed
+VF_VehicleTracksFull,Full,VF_VehicleTracksFull,Enums.xml,keyed
+VF_RoadType_Prioritize,Prioritize,VF_RoadType_Prioritize,Enums.xml,keyed
+VF_RoadType_Avoid,Avoid,VF_RoadType_Avoid,Enums.xml,keyed
+VF_BoardVehicle,Board as {0}  [{1}],VF_BoardVehicle,FloatMenu.xml,keyed
+VF_BoardVehicleGroup,Board {0},VF_BoardVehicleGroup,FloatMenu.xml,keyed
+VF_BoardVehicleGroupFail,Cannot board {0}. {1},VF_BoardVehicleGroupFail,FloatMenu.xml,keyed
+VF_BoardFailureTooMany,Too many selected,VF_BoardFailureTooMany,FloatMenu.xml,keyed
+VF_BoardFailureNonCombatant,{0} is incapable of violence,VF_BoardFailureNonCombatant,FloatMenu.xml,keyed
+VF_ActivityIconOnBoardShip,Onboard {0},VF_ActivityIconOnBoardShip,FloatMenu.xml,keyed
+VF_IsIncapableOfRamming,Ram {0},VF_IsIncapableOfRamming,FloatMenu.xml,keyed
+VF_CannotMoveToCell,{0} cannot reach this area.,VF_CannotMoveToCell,FloatMenu.xml,keyed
+VF_LandVehicleHere,Land Vehicle Here,VF_LandVehicleHere,FloatMenu.xml,keyed
+VF_LandVehicleEdge,Land in {0} at edge of map.,VF_LandVehicleEdge,FloatMenu.xml,keyed
+VF_LandVehicleCenter,Land in {0} in center.,VF_LandVehicleCenter,FloatMenu.xml,keyed
+VF_LandVehicleTargetedLanding,Land in {0} and choose landing spot.,VF_LandVehicleTargetedLanding,FloatMenu.xml,keyed
+VF_AttackAndTargetLanding,Attack {0}: Choose Landing,VF_AttackAndTargetLanding,FloatMenu.xml,keyed
+VF_StrafeRun,Strafe,VF_StrafeRun,FloatMenu.xml,keyed
+VF_AerialReconSite,Recon,VF_AerialReconSite,FloatMenu.xml,keyed
+VF_CantEnterVehicle_IdeoligionForbids,Can't enter vehicle. Forbidden by ideoligion.,VF_CantEnterVehicle_IdeoligionForbids,FloatMenu.xml,keyed
+VehicleFramework,Vehicle Framework,VehicleFramework,Labels.xml,keyed
+VF_Vehicles,Vehicles,VF_Vehicles,Labels.xml,keyed
+VF_LoadCargo,Load cargo,VF_LoadCargo,Labels.xml,keyed
+VF_HaulPawnToVehicle,Load into {0_labelShort},VF_HaulPawnToVehicle,Labels.xml,keyed
+VF_CarryToVehicle,Carry {0_labelShort} to {1_labelShort},VF_CarryToVehicle,Labels.xml,keyed
+VF_RescueToVehicle,Rescue {0_labelShort} to {1_labelShort},VF_RescueToVehicle,Labels.xml,keyed
+VF_CantLoadInVehicle,Cannot load {0_labelShort} in {1_labelShort},VF_CantLoadInVehicle,Labels.xml,keyed
+VF_NoRoleAvailable,No seat available.,VF_NoRoleAvailable,Labels.xml,keyed
+VF_DisembarkAllPawns,Unload everyone,VF_DisembarkAllPawns,Labels.xml,keyed
+VF_DisembarkSinglePawn,Unload {0},VF_DisembarkSinglePawn,Labels.xml,keyed
+VF_GearForward,Forward,VF_GearForward,Labels.xml,keyed
+VF_GearReverse,Reverse,VF_GearReverse,Labels.xml,keyed
+VF_DisembarkNoExit,Unable to exit vehicle. No valid cells to exit onto.,VF_DisembarkNoExit,Labels.xml,keyed
+VF_DisabledByVehicleUpgrading,{0} is being upgraded.,VF_DisabledByVehicleUpgrading,Labels.xml,keyed
+VF_StopVehicle,Stop,VF_StopVehicle,Labels.xml,keyed
+VF_UndraftVehicle,Turn off,VF_UndraftVehicle,Labels.xml,keyed
+VF_DraftVehicleDesc,Drafts vehicle allowing it to move. This will consume fuel if applicable even if the vehicle is idle.,VF_DraftVehicleDesc,Labels.xml,keyed
+VF_StopVehicleDesc,Stop the vehicle immediately.,VF_StopVehicleDesc,Labels.xml,keyed
+VF_UndraftVehicleDesc,"Undrafts vehicle, disabling the consumption of fuel and disallowing movement.",VF_UndraftVehicleDesc,Labels.xml,keyed
+VF_RefuelFromInventoryCount,Refuel {0}x {1},VF_RefuelFromInventoryCount,Labels.xml,keyed
+VF_RefuelFromInventoryDesc,Refuel {0} using fuel stored in cargo.,VF_RefuelFromInventoryDesc,Labels.xml,keyed
+VF_VehicleFullyFueled,{0} is already fully fueled.,VF_VehicleFullyFueled,Labels.xml,keyed
+VF_NoFuelInVehicle,No fuel in {0}.,VF_NoFuelInVehicle,Labels.xml,keyed
+VF_CantRefuelWhileFlying,Cannot refuel {0} while inflight.,VF_CantRefuelWhileFlying,Labels.xml,keyed
+VF_VehicleFuelCost,Fuel: {0},VF_VehicleFuelCost,Labels.xml,keyed
+VF_TransferToVehicle_Order,Transfer to vehicle,VF_TransferToVehicle_Order,Labels.xml,keyed
+VF_TransferToVehicle_Order_Desc,Transfer selected thing(s) to the target vehicle's cargo.,VF_TransferToVehicle_Order_Desc,Labels.xml,keyed
+VF_TransferToVehicle_Cancel,Cancel transfer,VF_TransferToVehicle_Cancel,Labels.xml,keyed
+VF_TransferToVehicle_Cancel_Desc,Cancel transfer of selected thing(s) to any vehicle's cargo.,VF_TransferToVehicle_Cancel_Desc,Labels.xml,keyed
+VF_RandomVehicle,Random Vehicle,VF_RandomVehicle,Labels.xml,keyed
+VF_ShowAllItemsOnMap,Show All Items On Map,VF_ShowAllItemsOnMap,Labels.xml,keyed
+VF_ResetColorPalettes,Reset All Palettes,VF_ResetColorPalettes,Labels.xml,keyed
+VF_ResetColorPalettesConfirmation,Are you sure you want to reset all saved palettes back to default settings? This action cannot be undone.,VF_ResetColorPalettesConfirmation,Labels.xml,keyed
+VF_RotateVehicleRendering,Rotate vehicle,VF_RotateVehicleRendering,Labels.xml,keyed
+VF_SaveColorPalette,Save Palette,VF_SaveColorPalette,Labels.xml,keyed
+VF_ColorOne,Color 1,VF_ColorOne,Labels.xml,keyed
+VF_ColorTwo,Color 2,VF_ColorTwo,Labels.xml,keyed
+VF_ColorThree,Color 3,VF_ColorThree,Labels.xml,keyed
+VF_ColorPickerHex,Hex,VF_ColorPickerHex,Labels.xml,keyed
+VF_JobSettings,Job Settings,VF_JobSettings,Labels.xml,keyed
+VF_VehicleAgeReadout,Produced: {0},VF_VehicleAgeReadout,Labels.xml,keyed
+VF_StatsReport_CargoWeight,Cargo: {0},VF_StatsReport_CargoWeight,Labels.xml,keyed
+VF_StatsReport_Deployed,Deployed,VF_StatsReport_Deployed,Labels.xml,keyed
+VF_CrewCount,Crew,VF_CrewCount,Labels.xml,keyed
+VF_CrewCountDesc,Number of crew and passengers that can fit inside of this vehicle.,VF_CrewCountDesc,Labels.xml,keyed
+VF_PaintableDesc,Vehicle can be painted through color menu.,VF_PaintableDesc,Labels.xml,keyed
+VF_Upgradeable,Upgradeable,VF_Upgradeable,Labels.xml,keyed
+VF_UpgradeableDesc,Vehicle can be modifed through an upgrade tree,VF_UpgradeableDesc,Labels.xml,keyed
+VF_FuelType,Fuel Type,VF_FuelType,Labels.xml,keyed
+VF_FuelTypeDesc,What resource this vehicle consumes in order to operate.,VF_FuelTypeDesc,Labels.xml,keyed
+VF_CancelUpgrade,Cancel the upgrade that is in progress for {0}.,VF_CancelUpgrade,Labels.xml,keyed
+VF_RoadZoneExpand,Road area,VF_RoadZoneExpand,Labels.xml,keyed
+VF_RoadZoneExpandDesc,"Create an area where vehicles will prioritize or avoid moving through.
+
+'Prioritize' areas applied on the edge of the map will designate where vehicle caravans should enter from.",VF_RoadZoneExpandDesc,Labels.xml,keyed
+VF_RoadZoneClear,Clear road area,VF_RoadZoneClear,Labels.xml,keyed
+VF_RoadZoneClearDesc,Removes road zone. Vehicles will no longer have modified movement over the area.,VF_RoadZoneClearDesc,Labels.xml,keyed
+VF_RenameVehicleTooltip,Assign or clear name.,VF_RenameVehicleTooltip,Labels.xml,keyed
+VF_RecolorTooltip,Paint vehicle,VF_RecolorTooltip,Labels.xml,keyed
+VF_DoubleClickShuttleTarget,Click to Confirm Destination,VF_DoubleClickShuttleTarget,Labels.xml,keyed
+VF_SwapColors,Cycle colors between each other.\n\nColorOne > ColorTwo > ColorThree,VF_SwapColors,Labels.xml,keyed
+VF_StartFishing,Fish,VF_StartFishing,Labels.xml,keyed
+VF_StartFishingDesc,Gather fish from the water.,VF_StartFishingDesc,Labels.xml,keyed
+VF_NoFishermenTooltip,No colonists onboard that are capable of fishing.,VF_NoFishermenTooltip,Labels.xml,keyed
+VF_NoFishAtSpot,No fish at this location.,VF_NoFishAtSpot,Labels.xml,keyed
+VF_ExplosiveComponent,Explosive,VF_ExplosiveComponent,Labels.xml,keyed
+VF_EditPawnOverlayRendererTooltip,Edit Pawn Overlay,VF_EditPawnOverlayRendererTooltip,Labels.xml,keyed
+VF_ComponentClickMoreInfoTooltip,Click for detailed information.,VF_ComponentClickMoreInfoTooltip,Labels.xml,keyed
+VF_Deploy,Deploy,VF_Deploy,Labels.xml,keyed
+VF_Undeploy,Undeploy,VF_Undeploy,Labels.xml,keyed
+VF_DeployDescription,Deploy vehicle to enable use of turrets.,VF_DeployDescription,Labels.xml,keyed
+VF_MustBeDeployed,Must be deployed.,VF_MustBeDeployed,Labels.xml,keyed
+VF_MustBeUndeployed,Must be undeployed.,VF_MustBeUndeployed,Labels.xml,keyed
+VF_VehicleRestriction_Stationary,Cannot fire while moving.,VF_VehicleRestriction_Stationary,Labels.xml,keyed
+VF_TurretComponentDisabled,{0} needs repairs.,VF_TurretComponentDisabled,Labels.xml,keyed
+VF_Patterns,Patterns,VF_Patterns,Labels.xml,keyed
+VF_Skins,Skins,VF_Skins,Labels.xml,keyed
+VF_PatternZoom,Zoom,VF_PatternZoom,Labels.xml,keyed
+VF_PatternZoomTooltip,Scale the pattern up or down.,VF_PatternZoomTooltip,Labels.xml,keyed
+VF_PatternDisplacementX,Displacement X,VF_PatternDisplacementX,Labels.xml,keyed
+VF_PatternDisplacementY,Displacement Y,VF_PatternDisplacementY,Labels.xml,keyed
+VF_PatternDisplacementXTooltip,Moves texture along the horizontal axis.,VF_PatternDisplacementXTooltip,Labels.xml,keyed
+VF_PatternDisplacementYTooltip,Moves texture along the vertical axis.,VF_PatternDisplacementYTooltip,Labels.xml,keyed
+VF_Electricity,Electricity,VF_Electricity,Labels.xml,keyed
+VF_ElectricFlick,Toggle connecting to the power grid.,VF_ElectricFlick,Labels.xml,keyed
+VF_ElectricFlickDesc,"When on top of a power conduit, this connects to the power grid and transfers energy to recharge its battery.
+
+Currently connected: {0}",VF_ElectricFlickDesc,Labels.xml,keyed
+VF_OutOfFuel,Cannot move. {0} needs more fuel.,VF_OutOfFuel,Labels.xml,keyed
+VF_AutoAssign,Autofill,VF_AutoAssign,Labels.xml,keyed
+VF_Assigned,Assigned,VF_Assigned,Labels.xml,keyed
+VF_ApplyButton,Apply,VF_ApplyButton,Labels.xml,keyed
+VF_Colonists,Colonists,VF_Colonists,Labels.xml,keyed
+VF_ClearSeats,Clear,VF_ClearSeats,Labels.xml,keyed
+VF_RemoveFromRole,Remove,VF_RemoveFromRole,Labels.xml,keyed
+VF_AddToRole,Add,VF_AddToRole,Labels.xml,keyed
+VF_RoutePlannerButtonTip,"Click to enter the planning mode for Vehicles where you can select specific vehicles you own, and plan your journey. Pathing is adjusted based on the vehicles selected.",VF_RoutePlannerButtonTip,Labels.xml,keyed
+VF_SelectVehiclesForPlanner,Select vehicles,VF_SelectVehiclesForPlanner,Labels.xml,keyed
+VF_StartVehicleRoutePlanner,Start route,VF_StartVehicleRoutePlanner,Labels.xml,keyed
+VF_OkName,Confirm name,VF_OkName,Labels.xml,keyed
+VF_RemoveName,Remove name,VF_RemoveName,Labels.xml,keyed
+VF_NoFlightSpeed,Unable to launch with Flight Speed = 0,VF_NoFlightSpeed,Labels.xml,keyed
+VF_CannotLaunchWhileMoving,Cannot launch while {0} is moving.,VF_CannotLaunchWhileMoving,Labels.xml,keyed
+VF_CannotLaunchImmobile,{0} cannot launch without being able to move.,VF_CannotLaunchImmobile,Labels.xml,keyed
+VF_CannotLaunchRotated,{0} cannot launch at an angle.,VF_CannotLaunchRotated,Labels.xml,keyed
+VF_CannotLaunchOverEncumbered,{0} cannot launch while over-encumbered.,VF_CannotLaunchOverEncumbered,Labels.xml,keyed
+VF_TabCargo,Cargo,VF_TabCargo,Labels.xml,keyed
+VF_TabPassengers,Pawns,VF_TabPassengers,Labels.xml,keyed
+VF_TabComponents,Health,VF_TabComponents,Labels.xml,keyed
+VF_TabUpgrades,Customize,VF_TabUpgrades,Labels.xml,keyed
+VF_ComponentHealth,Health,VF_ComponentHealth,Labels.xml,keyed
+VF_ComponentEfficiency,Efficiency,VF_ComponentEfficiency,Labels.xml,keyed
+VF_ComponentArmor,Armor,VF_ComponentArmor,Labels.xml,keyed
+VF_Depth,Depth,VF_Depth,Labels.xml,keyed
+VF_Depth_Internal,Internal,VF_Depth_Internal,Labels.xml,keyed
+VF_Depth_External,External,VF_Depth_External,Labels.xml,keyed
+VF_Depth_Undefined,Undefined,VF_Depth_Undefined,Labels.xml,keyed
+VF_EfficiencyEffector,Stats Effected,VF_EfficiencyEffector,Labels.xml,keyed
+VF_BaseArmorRating,Base armor rating: {0},VF_BaseArmorRating,Labels.xml,keyed
+VF_NoFuelReturnTrip,No return trip,VF_NoFuelReturnTrip,Labels.xml,keyed
+VF_NotEnoughFuel,Out of range,VF_NotEnoughFuel,Labels.xml,keyed
+VF_NoSpaceFlight,{0} is incapable of space flight.,VF_NoSpaceFlight,Labels.xml,keyed
+VF_ConfirmationCancelLanding,Cancel landing in this map? Aerial vehicle will be kicked out to the world map.,VF_ConfirmationCancelLanding,Labels.xml,keyed
+VF_PawnsLeftBehindConfirm,Not enough seats,VF_PawnsLeftBehindConfirm,Labels.xml,keyed
+VF_PawnsLeftBehindConfirmDesc,Leave,VF_PawnsLeftBehindConfirmDesc,Labels.xml,keyed
+VF_Cargo,Cargo,VF_Cargo,Labels.xml,keyed
+VF_Properties,Properties,VF_Properties,Labels.xml,keyed
+VF_LauncherProperties,Launch Properties,VF_LauncherProperties,Labels.xml,keyed
+VF_FueledTravelPropertes,Fuel,VF_FueledTravelPropertes,Labels.xml,keyed
+VF_JobLimitations,Max Workers per Job,VF_JobLimitations,Labels.xml,keyed
+VF_IncidentCrashedSiteLabel_Crashing,{0} Crash Landed,VF_IncidentCrashedSiteLabel_Crashing,Letters.xml,keyed
+VF_IncidentCrashedSiteLabel_ShotDown,{1} Shot Down {0},VF_IncidentCrashedSiteLabel_ShotDown,Letters.xml,keyed
+VF_IncidentReasonLister,\n\nReason:\n {0},VF_IncidentReasonLister,Letters.xml,keyed
+VF_IncidentCrashedSite_Crashing,{0} has crashed.,VF_IncidentCrashedSite_Crashing,Letters.xml,keyed
+VF_IncidentCrashedSite_ShotDown,{0} has been shot down by {1}.,VF_IncidentCrashedSite_ShotDown,Letters.xml,keyed
+VF_IncidentCrashedSiteReason_OutOfFuel,Ran out of fuel,VF_IncidentCrashedSiteReason_OutOfFuel,Letters.xml,keyed
+VF_IncidentCrashedSiteReason_FlightControl,Lost all flight control,VF_IncidentCrashedSiteReason_FlightControl,Letters.xml,keyed
+VF_ReinforcementsArrivedLabel,Reinforcements,VF_ReinforcementsArrivedLabel,Letters.xml,keyed
+VF_ReinforcementsArrived,{0} has arrived with reinforcements to investigate the crash site.,VF_ReinforcementsArrived,Letters.xml,keyed
+VF_BoatSunk,Boat Sunk,VF_BoatSunk,Letters.xml,keyed
+VF_BoatSunkDesc,{0} has sunk to the depths of the ocean.,VF_BoatSunkDesc,Letters.xml,keyed
+VF_BoatSunkWithPawnsDesc,"{0} has sunk to the depths of the ocean. 
+
+It has taken the following pawns down with it:
+{1}",VF_BoatSunkWithPawnsDesc,Letters.xml,keyed
+VF_IdleInVehicle,These colonists are sitting idly in a vehicle:\n{0}\n\nYou should probably find them something productive to do.,VF_IdleInVehicle,Letters.xml,keyed
+VF_MustSelectColorPalette,Must have a palette selected to save over.,VF_MustSelectColorPalette,Messages.xml,keyed
+VF_VehicleUnableToMove,{0_labelShort} is unable to move.,VF_VehicleUnableToMove,Messages.xml,keyed
+VF_VehicleImmobileDeployed,{0_labelShort} is deployed and unable to move.,VF_VehicleImmobileDeployed,Messages.xml,keyed
+VF_HandlerNotEnoughRoom,Failed to add {0} to {1}. No more space available.,VF_HandlerNotEnoughRoom,Messages.xml,keyed
+VF_NotEnoughToOperate,Cannot move. Needs more crew in order to operate.,VF_NotEnoughToOperate,Messages.xml,keyed
+VF_UpgradeInProgress,Cannot draft while {0} is upgrading.,VF_UpgradeInProgress,Messages.xml,keyed
+VF_NotEnoughCrew,Not enough colonists to operate {0_labelShort}.,VF_NotEnoughCrew,Messages.xml,keyed
+VF_NotEnoughCrewFor,Not enough colonists in {0_labelShort} to operate {1}.,VF_NotEnoughCrewFor,Messages.xml,keyed
+VF_CannotFit,{0_labelShort} cannot reach destination. Not enough space.,VF_CannotFit,Messages.xml,keyed
+VF_NoPathForVehicle,{0_labelShort} cannot reach destination.,VF_NoPathForVehicle,Messages.xml,keyed
+VF_IncapableStatusForRole,{0} is incapable of fulfilling this role.,VF_IncapableStatusForRole,Messages.xml,keyed
+VF_CannotAddToCargo,{0} cannot be added to cargo.,VF_CannotAddToCargo,Messages.xml,keyed
+VF_InvalidName,Name invalid for Vehicle.,VF_InvalidName,Messages.xml,keyed
+VF_OutOfFood,No food in {0} with Pawns onboard.,VF_OutOfFood,Messages.xml,keyed
+VF_NoAmmoLoadedTurret,No ammo loaded.,VF_NoAmmoLoadedTurret,Messages.xml,keyed
+VF_NoAmmoAvailable,No ammo available in inventory.,VF_NoAmmoAvailable,Messages.xml,keyed
+VF_VehicleCaravanMentalBreakMovementRole,{0} is no longer able to operate their role for the vehicle caravan.,VF_VehicleCaravanMentalBreakMovementRole,Messages.xml,keyed
+VF_PawnBoardedFormingCaravan,{0} has boarded the {1} and is ready for departure.,VF_PawnBoardedFormingCaravan,Messages.xml,keyed
+VF_CantAssignVehicle,Not enough pawns for {0}.,VF_CantAssignVehicle,Messages.xml,keyed
+VF_AssignFailure,Failed to assign seats. {0},VF_AssignFailure,Messages.xml,keyed
+VF_PackingSpotNotFound,Packing Spot was not found for Vehicle caravan. It is recommended you place a Packing Spot from Misc.,VF_PackingSpotNotFound,Messages.xml,keyed
+VF_ForceLeaveCaravan,Force to Leave,VF_ForceLeaveCaravan,Messages.xml,keyed
+VF_ForceLeaveCaravanDesc,Force Vehicle Caravan to leave the map. Will skip loading whatever items are not currently onboard,VF_ForceLeaveCaravanDesc,Messages.xml,keyed
+VF_ForceLeaveConfirmation,Crew is preparing to leave.,VF_ForceLeaveConfirmation,Messages.xml,keyed
+VF_CaravanTerminatedNoVehicles,Caravan process has been terminated. No vehicles remain.,VF_CaravanTerminatedNoVehicles,Messages.xml,keyed
+VF_LandAndSeaRoutePlannerRestriction,Cannot plan route for both Sea and Land vehicles. Paths will not register.,VF_LandAndSeaRoutePlannerRestriction,Messages.xml,keyed
+VF_LeaveVehicleBehindCaravan,Are you sure you want to leave Vehicles behind? Vehicles left behind: {0},VF_LeaveVehicleBehindCaravan,Messages.xml,keyed
+VF_MustAssignEnoughToVehicle,Must assign enough colonists to man vehicle.,VF_MustAssignEnoughToVehicle,Messages.xml,keyed
+VF_AerialVehicleArrived,{0} has arrived at their destination.,VF_AerialVehicleArrived,Messages.xml,keyed
+VF_AerialVehicleLeft,{0} has left the map.,VF_AerialVehicleLeft,Messages.xml,keyed
+VF_AerialVehicleLaunchNotValid,"Unable to launch, conditions are not suitable.",VF_AerialVehicleLaunchNotValid,Messages.xml,keyed
+VF_LaunchOutOfFuel,Cannot launch. Out of Fuel.,VF_LaunchOutOfFuel,Messages.xml,keyed
+VF_FlightPathMaxNodes,Maximum nodes for {0}'s flight path has been reached.,VF_FlightPathMaxNodes,Messages.xml,keyed
+VF_MustTargetLanding,A landing destination must be chosen.,VF_MustTargetLanding,Messages.xml,keyed
+VF_MainSettings,Main,VF_MainSettings,Settings.xml,keyed
+VF_ListSearchText,Search...,VF_ListSearchText,Settings.xml,keyed
+VF_SettingsDisabledTooltip,Settings have been locked for this vehicle and cannot be modified.,VF_SettingsDisabledTooltip,Settings.xml,keyed
+VF_NonUpgradeableSettingsTooltip,This vehicle cannot be upgraded.,VF_NonUpgradeableSettingsTooltip,Settings.xml,keyed
+VF_RecolorDefaultMaskTooltip,Change default pattern,VF_RecolorDefaultMaskTooltip,Settings.xml,keyed
+VF_WorldMapGen,World/Map Generation,VF_WorldMapGen,Settings.xml,keyed
+VF_BeachGenMultiplier,Beach Size Multiplier,VF_BeachGenMultiplier,Settings.xml,keyed
+VF_BeachGenMultiplierTooltip,Increase the amount of water on the coastline.,VF_BeachGenMultiplierTooltip,Settings.xml,keyed
+VF_RiverGenMultiplier,River Size Multiplier,VF_RiverGenMultiplier,Settings.xml,keyed
+VF_RiverGenMultiplierTooltip,Increase the width of rivers on maps.,VF_RiverGenMultiplierTooltip,Settings.xml,keyed
+VF_AdjustSettlementRadius,Settlement Relocation,VF_AdjustSettlementRadius,Settings.xml,keyed
+VF_AdjustSettlementRadiusTooltip,Adjust settlements to nearby features for vehicle travel.,VF_AdjustSettlementRadiusTooltip,Settings.xml,keyed
+VF_AdjustCoastWeight,Coastal weight,VF_AdjustCoastWeight,Settings.xml,keyed
+VF_AdjustRiverWeight,River weight,VF_AdjustRiverWeight,Settings.xml,keyed
+VF_WorldTiles,tiles,VF_WorldTiles,Settings.xml,keyed
+VF_SettingsGeneral,General,VF_SettingsGeneral,Settings.xml,keyed
+VF_WillRequireRestart,This action requires a restart to take effect.,VF_WillRequireRestart,Settings.xml,keyed
+VF_ModifiableSettings,Modifiable Settings,VF_ModifiableSettings,Settings.xml,keyed
+VF_ModifiableSettingsTooltip,"Toggle Modifiable Settings. Restarting with this disabled will bypass generation of modifiable settings.
+	
+Determines whether Vehicles should use values from the mod settings or Defs",VF_ModifiableSettingsTooltip,Settings.xml,keyed
+VF_CustomShaders,Use RGB Shaders,VF_CustomShaders,Settings.xml,keyed
+VF_CustomShadersTooltip,Enable use of custom shaders provided by the framework.,VF_CustomShadersTooltip,Settings.xml,keyed
+VF_DiagonalVehicleRendering,Allow Diagonal Rendering,VF_DiagonalVehicleRendering,Settings.xml,keyed
+VF_DiagonalVehicleRenderingTooltip,"Vehicles that support diagonal rendering will do so when set to diagonal rotations (NorthEast, SouthEast, SouthWest, NorthWest)",VF_DiagonalVehicleRenderingTooltip,Settings.xml,keyed
+VF_SmoothVehiclePathing,Smooth Vehicle Paths,VF_SmoothVehiclePathing,Settings.xml,keyed
+VF_SmoothVehiclePathingTooltip,"Vehicle pathing will have an additional ""turn"" cost, preventing unnecessary zig zag patterns from shortest path.",VF_SmoothVehiclePathingTooltip,Settings.xml,keyed
+VF_UseHandBrakes,Use Hand Brakes,VF_UseHandBrakes,Settings.xml,keyed
+VF_UseHandBrakesTooltip,"Vehicles will apply hand brakes when signaled to stop, decelerating faster at the cost of some health.",VF_UseHandBrakesTooltip,Settings.xml,keyed
+VF_RoadBiomeCostPathing,Ignore Biomes on Roads,VF_RoadBiomeCostPathing,Settings.xml,keyed
+VF_RoadBiomeCostPathingTooltip,Vehicle Caravans moving over roads on the world map ignore biome path costs.,VF_RoadBiomeCostPathingTooltip,Settings.xml,keyed
+VF_MultiplePawnsPerJob,Multi-Pawn Jobs,VF_MultiplePawnsPerJob,Settings.xml,keyed
+VF_MultiplePawnsPerJobTooltip,Allows vehicle related jobs to allow more than 1 pawn to reserve and work on it. Max allowed pawns determined by modders.,VF_MultiplePawnsPerJobTooltip,Settings.xml,keyed
+VF_UseBurstLib,Use Burst,VF_UseBurstLib,Settings.xml,keyed
+VF_UseBurstLibTooltip,Load external burst library for better performance.,VF_UseBurstLibTooltip,Settings.xml,keyed
+VF_BurstDisabledFromCrash,"RimWorld crashed while attempting to load Vehicle Framework's external burst library.  It has been disabled to prevent further crashes, but can re-enabled from the mod settings.  This won't affect gameplay, the external burst library is only for performance.",VF_BurstDisabledFromCrash,Settings.xml,keyed
+VF_GraphicsSettings,Graphics,VF_GraphicsSettings,Settings.xml,keyed
+VF_PerformanceSettings,Performance,VF_PerformanceSettings,Settings.xml,keyed
+VF_PassiveWaterWaves,Passive Water Waves,VF_PassiveWaterWaves,Settings.xml,keyed
+VF_PassiveWaterWavesTooltip,Generate passive waves when boat is idle.,VF_PassiveWaterWavesTooltip,Settings.xml,keyed
+VF_AerialVehicleEffects,Aerial Vehicle Effects,VF_AerialVehicleEffects,Settings.xml,keyed
+VF_AerialVehicleEffectsTooltip,"When aerial vehicles takeoff and land, spawn flecks and render overlay textures.",VF_AerialVehicleEffectsTooltip,Settings.xml,keyed
+VF_MeleeDamageMultiplier,Melee Damage Multiplier,VF_MeleeDamageMultiplier,Settings.xml,keyed
+VF_RangedDamageMultiplier,Ranged Damage Multiplier,VF_RangedDamageMultiplier,Settings.xml,keyed
+VF_ExplosiveDamageMultiplier,Explosive Damage Multiplier,VF_ExplosiveDamageMultiplier,Settings.xml,keyed
+VF_VehicleTurrets,Vehicle Turrets,VF_VehicleTurrets,Settings.xml,keyed
+VF_TurretOverheatMechanics,Turret Overheating,VF_TurretOverheatMechanics,Settings.xml,keyed
+VF_TurretOverheatMechanicsTooltip,Some turrets have overheat mechanics to prevent nonstop firing without consequences. Keep this enabled?,VF_TurretOverheatMechanicsTooltip,Settings.xml,keyed
+VF_Fishing,Fishing,VF_Fishing,Settings.xml,keyed
+VF_FishingInactive,Fishing (Inactive),VF_FishingInactive,Settings.xml,keyed
+VF_FishingMultiplier,Fishing Multiplier,VF_FishingMultiplier,Settings.xml,keyed
+VF_FishingMultiplierTooltip,Adjust the amount of fish gathered from fishing boat.,VF_FishingMultiplierTooltip,Settings.xml,keyed
+VF_FishingSkill,Fishing Skill,VF_FishingSkill,Settings.xml,keyed
+VF_FishingSkillTooltip,How much exp is given by fishing on a boat,VF_FishingSkillTooltip,Settings.xml,keyed
+VF_AerialVehicles,Aerial,VF_AerialVehicles,Settings.xml,keyed
+VF_DrawLandingGhost,Draw Landing Spot,VF_DrawLandingGhost,Settings.xml,keyed
+VF_DrawLandingGhostTooltip,Draws a transparent 'blueprint' where an aerial vehicle is landing.,VF_DrawLandingGhostTooltip,Settings.xml,keyed
+VF_RocketsBurnRadius,Rockets Burn,VF_RocketsBurnRadius,Settings.xml,keyed
+VF_RocketsBurnRadiusTooltip,Allow aerial vehicles which support this feature to burn all things within a small radius upon takeoff and landing.,VF_RocketsBurnRadiusTooltip,Settings.xml,keyed
+VF_DynamicDrawing,Dynamic Drawing,VF_DynamicDrawing,Settings.xml,keyed
+VF_DynamicDrawingTooltip,Render aerial vehicles on the world map when zoomed in.,VF_DynamicDrawingTooltip,Settings.xml,keyed
+VF_DeployOnLanding,Deploy on Landing,VF_DeployOnLanding,Settings.xml,keyed
+VF_DeployOnLandingTooltip,When an aerial vehicle lands all pawns onboard will be unloaded.,VF_DeployOnLandingTooltip,Settings.xml,keyed
+VF_DelayOnLanding,Delay on Landing,VF_DelayOnLanding,Settings.xml,keyed
+VF_DelayOnLandingTooltip,When an aerial vehicle lands the deployment of all pawns will be delayed.,VF_DelayOnLandingTooltip,Settings.xml,keyed
+VF_DelaySeconds,seconds,VF_DelaySeconds,Settings.xml,keyed
+VF_AirDefensesActive,Air Defenses,VF_AirDefensesActive,Settings.xml,keyed
+VF_AirDefensesActiveTooltip,Certain world objects are able to utilize air defenses to shoot down nearby aircraft.,VF_AirDefensesActiveTooltip,Settings.xml,keyed
+VF_CombatSettings,Combat,VF_CombatSettings,Settings.xml,keyed
+VF_ShellExplosionsOnWater,Reduce Explosions on Water,VF_ShellExplosionsOnWater,Settings.xml,keyed
+VF_ShellExplosionsOnWaterTooltip,Explosive shells over water have their explosion radius reduced and sound effect changed to a splash.,VF_ShellExplosionsOnWaterTooltip,Settings.xml,keyed
+VF_RunOverPawns,Run Over Pawns,VF_RunOverPawns,Settings.xml,keyed
+VF_RunOverPawnsTooltip,Vehicles can run over pawns and apply blunt damage based on mass and speed.,VF_RunOverPawnsTooltip,Settings.xml,keyed
+VF_ChanceToRunOverFriendlies,Friendly Fire Chance,VF_ChanceToRunOverFriendlies,Settings.xml,keyed
+VF_ChanceToRunOverFriendliesTooltip,Chance to run over friendly pawns.,VF_ChanceToRunOverFriendliesTooltip,Settings.xml,keyed
+VF_VehicleStats,Stats,VF_VehicleStats,Settings.xml,keyed
+VF_Upgrades,Upgrades,VF_Upgrades,Settings.xml,keyed
+VF_OverrideDrawColor,Override Draw Color,VF_OverrideDrawColor,Settings.xml,keyed
+VF_OverrideDrawColorTooltip,"When any upgrade is applied that comes with a pattern or draw color, the previous paint job will be overridden.",VF_OverrideDrawColorTooltip,Settings.xml,keyed
+VF_DevMode,DevMode,VF_DevMode,Settings_Debug.xml,keyed
+VF_DevMode_Logging,Logging,VF_DevMode_Logging,Settings_Debug.xml,keyed
+VF_DevMode_Troubleshooting,Troubleshooting,VF_DevMode_Troubleshooting,Settings_Debug.xml,keyed
+VF_DevMode_Drawers,Visual Help,VF_DevMode_Drawers,Settings_Debug.xml,keyed
+VF_DevMode_Pathing,Pathing,VF_DevMode_Pathing,Settings_Debug.xml,keyed
+VF_DevMode_ShowRecentNews,Show Most Recent News,VF_DevMode_ShowRecentNews,Settings_Debug.xml,keyed
+VF_DevMode_OpenQuickTestSettings,Quick Test Menu,VF_DevMode_OpenQuickTestSettings,Settings_Debug.xml,keyed
+VF_DevMode_GraphEditor,Graph Editor,VF_DevMode_GraphEditor,Settings_Debug.xml,keyed
+VF_DevMode_ResetAll,Reset All Settings,VF_DevMode_ResetAll,Settings_Debug.xml,keyed
+VF_DevMode_ResetVehicle,Reset {0},VF_DevMode_ResetVehicle,Settings_Debug.xml,keyed
+VF_DevMode_ResetAllVehicles,Reset All Vehicles,VF_DevMode_ResetAllVehicles,Settings_Debug.xml,keyed
+VF_DevMode_ResetPage,Reset Page,VF_DevMode_ResetPage,Settings_Debug.xml,keyed
+VF_DevMode_ResetAllConfirmation,"Are you sure you want to reset all settings to original values? If you were locked out of the Mod Settings from an exception, you will need to restart after the reset.",VF_DevMode_ResetAllConfirmation,Settings_Debug.xml,keyed
+VF_DevMode_DebugLogging,Log debug information.,VF_DevMode_DebugLogging,Settings_Debug.xml,keyed
+VF_DevMode_DebugLoggingTooltip,Enable message logging to output specific values and pieces of information useful for debugging Vehicles. Use only if you're making a Vehicle add-on.,VF_DevMode_DebugLoggingTooltip,Settings_Debug.xml,keyed
+VF_DevMode_LogThreadActivity,Log Thread Activity,VF_DevMode_LogThreadActivity,Settings_Debug.xml,keyed
+VF_DevMode_LogThreadActivityTooltip,Log ongoing async actions on the dedicated thread of the current map in view.,VF_DevMode_LogThreadActivityTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDraftAnyVehicle,Draft Any Vehicle,VF_DevMode_DebugDraftAnyVehicle,Settings_Debug.xml,keyed
+VF_DevMode_DebugDraftAnyVehicleTooltip,Be able to draft and move any vehicle regardless of passengers. Useful for empty boats in deep water or if you want to expedite testing.,VF_DevMode_DebugDraftAnyVehicleTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugInstantSendOff,Instant Aerial Launch,VF_DevMode_DebugInstantSendOff,Settings_Debug.xml,keyed
+VF_DevMode_DebugInstantSendOffTooltip,"Instantly send aerial vehicles to the map, skipping animations and any other misc. wait time.",VF_DevMode_DebugInstantSendOffTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugShootAnyTurret,Shoot Any Turret,VF_DevMode_DebugShootAnyTurret,Settings_Debug.xml,keyed
+VF_DevMode_DebugShootAnyTurretTooltip,Be able to shoot any turret regardless if the turret is being operated.,VF_DevMode_DebugShootAnyTurretTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugSpawnVehiclesGodMode,Spawn Vehicle Buildings (god mode),VF_DevMode_DebugSpawnVehiclesGodMode,Settings_Debug.xml,keyed
+VF_DevMode_DebugSpawnVehiclesGodModeTooltip,Vehicle blueprints being placed in godmode will spawn the Building variant as opposed to generating a VehiclePawn for spawning.,VF_DevMode_DebugSpawnVehiclesGodModeTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawUpgradeNodeGrid,Draw UpgradeTree Grid,VF_DevMode_DebugDrawUpgradeNodeGrid,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawUpgradeNodeGridTooltip,"Draw UpgradeTree grid for placement on (x,y) axis.",VF_DevMode_DebugDrawUpgradeNodeGridTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawHitbox,Draw Hitbox,VF_DevMode_DebugDrawHitbox,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawHitboxTooltip,Draw vehicle's hitbox by highlighting the map cells the vehicle occupies.,VF_DevMode_DebugDrawHitboxTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawVehicleTracks,Draw VehicleTracks,VF_DevMode_DebugDrawVehicleTracks,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawVehicleTracksTooltip,"Draw cells occupied by vehicle's ""VehicleTracks"" which mark what cells will end up being damaged per move action.",VF_DevMode_DebugDrawVehicleTracksTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawBumpers,Draw Vehicle Bumpers,VF_DevMode_DebugDrawBumpers,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawBumpersTooltip,"Draw cells immediately in front of vehicle that will indicate when the vehicle ""bumps"" into something and halts pathing.",VF_DevMode_DebugDrawBumpersTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawLordMeetingPoint,Draw Lord Meeting Point,VF_DevMode_DebugDrawLordMeetingPoint,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawLordMeetingPointTooltip,Highlights the cell where the Form Vehicle Caravan meeting point has been set.,VF_DevMode_DebugDrawLordMeetingPointTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawFleePoints,Draw Flee Points,VF_DevMode_DebugDrawFleePoints,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawFleePointsTooltip,Draw pawns' attempts to flee from incoming vehicle collisions.,VF_DevMode_DebugDrawFleePointsTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawGrid,Draw Debug Grid,VF_DevMode_DebugDrawGrid,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawGridTooltip,Draws debug grid values for the selected type.,VF_DevMode_DebugDrawGridTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugPathfinderDebugging,Local Pathing,VF_DevMode_DebugPathfinderDebugging,Settings_Debug.xml,keyed
+VF_DevMode_DebugPathfinderDebuggingTooltip,Open menu for debugging various outputs of pathfinding (both cell based and region based),VF_DevMode_DebugPathfinderDebuggingTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugWorldPathfinderDebugging,World Pathing,VF_DevMode_DebugWorldPathfinderDebugging,Settings_Debug.xml,keyed
+VF_DevMode_DebugWorldPathfinderDebuggingTooltip,Open menu for debugging WorldPathGrid for any VehicleDef.,VF_DevMode_DebugWorldPathfinderDebuggingTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawVehiclePathingCosts,Draw Path Costs,VF_DevMode_DebugDrawVehiclePathingCosts,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawVehiclePathingCostsTooltip,Draw costs per cell/tile calculated from pathfinder. Shows accumulated path cost.,VF_DevMode_DebugDrawVehiclePathingCostsTooltip,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawPathfinderSearch,Draw Pathfinder Search,VF_DevMode_DebugDrawPathfinderSearch,Settings_Debug.xml,keyed
+VF_DevMode_DebugDrawPathfinderSearchTooltip,"Draws Pathfinder search as it opens and closes nodes searching for a path.  Will also show chunk search if Hierarchal Pathfinding is enabled. Pathfinder is intentionally slowed down in order to clearly show the process, as the async search is too fast in most cases to view.",VF_DevMode_DebugDrawPathfinderSearchTooltip,Settings_Debug.xml,keyed
+VF_VehicleEnabled,Enabled,VF_VehicleEnabled,Settings_Fields.xml,keyed
+VF_VehicleDisabled,Disabled,VF_VehicleDisabled,Settings_Fields.xml,keyed
+VF_VehiclePlayerOnly,Player Only,VF_VehiclePlayerOnly,Settings_Fields.xml,keyed
+VF_VehicleRaiderOnly,NPC Only,VF_VehicleRaiderOnly,Settings_Fields.xml,keyed
+VF_EnableButtonTooltip,If disabled this vehicle will not be available in-game. Applies to both the player and NPC factions.,VF_EnableButtonTooltip,Settings_Fields.xml,keyed
+VF_MovementPermissions,Control Type,VF_MovementPermissions,Settings_Fields.xml,keyed
+VF_NavigationType,Navigation,VF_NavigationType,Settings_Fields.xml,keyed
+VF_NavigationTypeTooltip,Navigation category for the World Map. Dictates when the Vehicle may move on the World Map.,VF_NavigationTypeTooltip,Settings_Fields.xml,keyed
+VF_Nameable,Can Assign Name,VF_Nameable,Settings_Fields.xml,keyed
+VF_NameableTooltip,Allow naming of this vehicle. Name will appear over the vehicle and will replace the displayed label.,VF_NameableTooltip,Settings_Fields.xml,keyed
+VF_CombatPower,Combat Power,VF_CombatPower,Settings_Fields.xml,keyed
+VF_CombatPowerTooltip,Combat points vehicle costs in order to generate in an event.,VF_CombatPowerTooltip,Settings_Fields.xml,keyed
+VF_CanCaravan,Caravan,VF_CanCaravan,Settings_Fields.xml,keyed
+VF_CanCaravanTooltip,Vehicle is able to be taken on caravans.,VF_CanCaravanTooltip,Settings_Fields.xml,keyed
+VF_SaveableFieldDisabledConditionTooltip,Disabled. {0},VF_SaveableFieldDisabledConditionTooltip,Settings_Fields.xml,keyed
+VF_DisabledSingleModDependencyTooltip,Disabled. Compatible mod not in active mod list: {0},VF_DisabledSingleModDependencyTooltip,Settings_Fields.xml,keyed
+VF_DisabledMultipleModsDependencyTooltip,Disabled. Compatible mods not in active mod list: {0},VF_DisabledMultipleModsDependencyTooltip,Settings_Fields.xml,keyed
+VF_SaveableFieldDisabledTooltip,Disabled for this Vehicle Type.,VF_SaveableFieldDisabledTooltip,Settings_Fields.xml,keyed
+VF_SaveableFieldLockedTooltip,Setting is locked for this Vehicle.,VF_SaveableFieldLockedTooltip,Settings_Fields.xml,keyed
+VF_DebugDisabledTooltip,Disabled for all Vehicles at this time.,VF_DebugDisabledTooltip,Settings_Fields.xml,keyed
+VF_GizmoDisabledTooltip,Disabled in the mod settings.,VF_GizmoDisabledTooltip,Settings_Fields.xml,keyed
+VF_CollisionMultiplier,Pawn Damage,VF_CollisionMultiplier,Settings_Fields.xml,keyed
+VF_CollisionMultiplierTooltip,Multiplier for damage applied to pawns being run over by vehicles.,VF_CollisionMultiplierTooltip,Settings_Fields.xml,keyed
+VF_CollisionVehicleMultiplier,Vehicle Damage,VF_CollisionVehicleMultiplier,Settings_Fields.xml,keyed
+VF_CollisionVehicleMultiplierTooltip,Multiplier for damage applied to the vehicle when running over a pawn.,VF_CollisionVehicleMultiplierTooltip,Settings_Fields.xml,keyed
+VF_ManhunterTargetsVehicle,Manhunter Targets,VF_ManhunterTargetsVehicle,Settings_Fields.xml,keyed
+VF_ManhunterTargetsVehicleTooltip,"Manhunter animals will target this vehicle if any colonist is inside. If the vehicle is empty, it will not be targeted.",VF_ManhunterTargetsVehicleTooltip,Settings_Fields.xml,keyed
+VF_EMPStuns,EMP Stuns,VF_EMPStuns,Settings_Fields.xml,keyed
+VF_EMPStunsTooltip,EMP weapons will temporarily disable this vehicle.,VF_EMPStunsTooltip,Settings_Fields.xml,keyed
+VF_CanAdaptToEMP,Can Adapt,VF_CanAdaptToEMP,Settings_Fields.xml,keyed
+VF_CanAdaptToEMPTooltip,Can adapt to emp damage and become temporarily immune from stuns.,VF_CanAdaptToEMPTooltip,Settings_Fields.xml,keyed
+VF_VehicleCannotStun,Vehicle has no stunnable components.,VF_VehicleCannotStun,Settings_Fields.xml,keyed
+VF_FishingEnabled,Can Fish,VF_FishingEnabled,Settings_Fields.xml,keyed
+VF_FishingEnabledTooltip,Enables fishing when stationary over water.,VF_FishingEnabledTooltip,Settings_Fields.xml,keyed
+VF_JobLimitations,Vehicle Jobs,VF_JobLimitations,Settings_Fields.xml,keyed
+VF_MaxWorkers,Max Workers,VF_MaxWorkers,Settings_Fields.xml,keyed
+VF_OffRoadMultiplier,Off Road Multiplier,VF_OffRoadMultiplier,Settings_Fields.xml,keyed
+VF_OffRoadMultiplierTooltip,PathCost multiplier for traveling on roads.,VF_OffRoadMultiplierTooltip,Settings_Fields.xml,keyed
+VF_WinterSpeedMultiplier,Winter Speed Multiplier,VF_WinterSpeedMultiplier,Settings_Fields.xml,keyed
+VF_WinterSpeedMultiplierTooltip,PathCost multiplier for traveling during winter.,VF_WinterSpeedMultiplierTooltip,Settings_Fields.xml,keyed
+VF_WorldSpeedMultiplier,World Speed Multiplier,VF_WorldSpeedMultiplier,Settings_Fields.xml,keyed
+VF_WorldSpeedMultiplierTooltip,Multiplier to MoveSpeed when on the world map in a caravan.,VF_WorldSpeedMultiplierTooltip,Settings_Fields.xml,keyed
+VF_DeployTime,Deploy Time,VF_DeployTime,Settings_Fields.xml,keyed
+VF_DischargePerTick,Discharge Rate,VF_DischargePerTick,Settings_Fields.xml,keyed
+VF_DischargePerTickTooltip,Amount per tick in which battery loses its charge.,VF_DischargePerTickTooltip,Settings_Fields.xml,keyed
+VF_TicksPerCharge,Charge Rate,VF_TicksPerCharge,Settings_Fields.xml,keyed
+VF_TicksPerChargeTooltip,Charge amount per tick applied to battery.,VF_TicksPerChargeTooltip,Settings_Fields.xml,keyed
+VF_NotElectricPowered,Not electric powered.,VF_NotElectricPowered,Settings_Fields.xml,keyed
+VF_PerDay,/ day,VF_PerDay,Settings_Fields.xml,keyed
+VF_Fuel,Fuel,VF_Fuel,Settings_Fields.xml,keyed
+VF_FuelConsumptionRate,Fuel Consumption Rate,VF_FuelConsumptionRate,Settings_Fields.xml,keyed
+VF_FuelConsumptionRateTooltip,Fuel consumed per day.  Idle vehicles consume 50% less fuel.,VF_FuelConsumptionRateTooltip,Settings_Fields.xml,keyed
+VF_FuelCapacity,Fuel Capacity,VF_FuelCapacity,Settings_Fields.xml,keyed
+VF_FuelCapacityTooltip,Amount of fuel that can be stored,VF_FuelCapacityTooltip,Settings_Fields.xml,keyed
+VF_FuelConsumptionRateWorldMultiplier,Fuel World %,VF_FuelConsumptionRateWorldMultiplier,Settings_Fields.xml,keyed
+VF_FuelConsumptionRateWorldMultiplierTooltip,Fuel consumption multiplier on the world map,VF_FuelConsumptionRateWorldMultiplierTooltip,Settings_Fields.xml,keyed
+VF_AutoRefuelPercent,Auto Refuel %,VF_AutoRefuelPercent,Settings_Fields.xml,keyed
+VF_AutoRefuelPercentTooltip,Colonists will attempt to refuel the vehicle when fuel gets below this percent.,VF_AutoRefuelPercentTooltip,Settings_Fields.xml,keyed
+VF_TargetFuelConfigurable,Fuel Level Configurable,VF_TargetFuelConfigurable,Settings_Fields.xml,keyed
+VF_TargetFuelConfigurableTooltip,Max fuel level can be configured.,VF_TargetFuelConfigurableTooltip,Settings_Fields.xml,keyed
+VF_AmbientHeat,Ambient Heat,VF_AmbientHeat,Settings_Fields.xml,keyed
+VF_AmbientHeatTooltip,Heat emitted when fuel is being consumed.,VF_AmbientHeatTooltip,Settings_Fields.xml,keyed
+VF_ReconDistance,Recon Distance,VF_ReconDistance,Settings_Fields.xml,keyed
+VF_ReconDistanceTooltip,Distance in tiles the shuttle will be able to perform recon of a site or settlement.,VF_ReconDistanceTooltip,Settings_Fields.xml,keyed
+VF_FuelConsumptionWorld,Fuel Consumption %,VF_FuelConsumptionWorld,Settings_Fields.xml,keyed
+VF_FuelConsumptionWorldTooltip,Fuel consumption multiplier on the world map.,VF_FuelConsumptionWorldTooltip,Settings_Fields.xml,keyed
+VF_LaunchFixedMaxDistance,Fixed Max Distance,VF_LaunchFixedMaxDistance,Settings_Fields.xml,keyed
+VF_LaunchFixedMaxDistanceTooltip,Set a fixed max distance this vehicle can fly regardless of fuel level.,VF_LaunchFixedMaxDistanceTooltip,Settings_Fields.xml,keyed
+VF_LaunchFixedMaxDistanceDisabled,None,VF_LaunchFixedMaxDistanceDisabled,Settings_Fields.xml,keyed
+VF_ControlInFlight,Control in Flight,VF_ControlInFlight,Settings_Fields.xml,keyed
+VF_ControlInFlightTooltip,"Control the aerial vehicle while it is in flight. Allows for changing of flight paths midflight, choosing your landing after loading a map, and strafing maps that have not yet been loaded.",VF_ControlInFlightTooltip,Settings_Fields.xml,keyed
+VF_CanRoofPunch,Can Roof Punch,VF_CanRoofPunch,Settings_Fields.xml,keyed
+VF_CanRoofPunchTooltip,Vehicle can punch through roofs when landing.,VF_CanRoofPunchTooltip,Settings_Fields.xml,keyed
+VF_SpaceFlight,Space Faring,VF_SpaceFlight,Settings_Fields.xml,keyed
+VF_SpaceFlightTooltip,Vehicle is capable of launching to and taking off from space objects.,VF_SpaceFlightTooltip,Settings_Fields.xml,keyed
+VF_SignalJamming,Signal Jammer,VF_SignalJamming,Settings_Fields.xml,keyed
+VF_SignalJammingTooltip,Vehicle is capable of jamming signals in order to visit certain orbital platforms.,VF_SignalJammingTooltip,Settings_Fields.xml,keyed
+VF_RateOfClimb,Rate of Climb,VF_RateOfClimb,Settings_Fields.xml,keyed
+VF_RateOfClimbTooltip,Amount the vehicle ascends per tick.,VF_RateOfClimbTooltip,Settings_Fields.xml,keyed
+VF_MaxAltitude,Max Altitude,VF_MaxAltitude,Settings_Fields.xml,keyed
+VF_MaxAltitudeTooltip,Maximum altitude this vehicle can achieve when in flight.,VF_MaxAltitudeTooltip,Settings_Fields.xml,keyed
+VF_MaxFallRate,Max Fall Rate,VF_MaxFallRate,Settings_Fields.xml,keyed
+VF_MaxFallRateTooltip,Max amount this vehicle will descend when shot down or out of fuel.,VF_MaxFallRateTooltip,Settings_Fields.xml,keyed
+VF_Instant,Instant,VF_Instant,Settings_Fields.xml,keyed
+VF_Rotatable,Rotatable,VF_Rotatable,Settings_Fields.xml,keyed
+VF_RotatableTooltip,"Whether turret can rotate to aim toward its target, or is static and can only shoot in the direction it's facing.",VF_RotatableTooltip,Settings_Fields.xml,keyed
+VF_MagazineCapacity,Magazine Capacity,VF_MagazineCapacity,Settings_Fields.xml,keyed
+VF_MagazineCapacityTooltip,How many shots this turret can shoot before having to reload.,VF_MagazineCapacityTooltip,Settings_Fields.xml,keyed
+VF_MinRange,Min Range,VF_MinRange,Settings_Fields.xml,keyed
+VF_MinRangeTooltip,The minimum range of this turret.,VF_MinRangeTooltip,Settings_Fields.xml,keyed
+VF_MaxRange,Max Range,VF_MaxRange,Settings_Fields.xml,keyed
+VF_MaxRangeTooltip,The maximum range of this turret.,VF_MaxRangeTooltip,Settings_Fields.xml,keyed
+VF_WarmupTime,Warmup Time,VF_WarmupTime,Settings_Fields.xml,keyed
+VF_WarmupTimeValue,{0}s,VF_WarmupTimeValue,Settings_Fields.xml,keyed
+VF_WarmupTimeTooltip,Amount of time it takes for this turret to shoot.,VF_WarmupTimeTooltip,Settings_Fields.xml,keyed
+VF_ReloadTime,Reload Time,VF_ReloadTime,Settings_Fields.xml,keyed
+VF_ReloadTimeValue,{0}s,VF_ReloadTimeValue,Settings_Fields.xml,keyed
+VF_ReloadTimeTooltip,Amount of time it takes to reload this turret.,VF_ReloadTimeTooltip,Settings_Fields.xml,keyed
+VF_RotationSpeed,Rotation Speed,VF_RotationSpeed,Settings_Fields.xml,keyed
+VF_RotationSpeedValue,{0} deg/s,VF_RotationSpeedValue,Settings_Fields.xml,keyed
+VF_RotationSpeedTooltip,How quickly this turret rotates to face its target.,VF_RotationSpeedTooltip,Settings_Fields.xml,keyed
+VF_FireModes,Firing Modes,VF_FireModes,Settings_Fields.xml,keyed
+VF_FireModesTooltip,Rates of fire this turret can be set to.,VF_FireModesTooltip,Settings_Fields.xml,keyed
+VF_RateOfFire,Rate of fire,VF_RateOfFire,Settings_Fields.xml,keyed
+VF_RateOfFireValue,{0} rounds / minute,VF_RateOfFireValue,Settings_Fields.xml,keyed
+VF_ShotsPerBurst,Shots per burst,VF_ShotsPerBurst,Settings_Fields.xml,keyed
+VF_ShotGroup,Shot Group,VF_ShotGroup,Settings_Fields.xml,keyed
+VF_ShotGroupValue,{0} cells,VF_ShotGroupValue,Settings_Fields.xml,keyed
+ST_Copy,Copy,ST_Copy,SmashTools.xml,keyed
+ST_Paste,Paste,ST_Paste,SmashTools.xml,keyed
+ST_Delete,Delete,ST_Delete,SmashTools.xml,keyed
+ST_AnimationWindow,Animator,ST_AnimationWindow,SmashTools.xml,keyed
+ST_ControllerWindow,Controller,ST_ControllerWindow,SmashTools.xml,keyed
+ST_CreateNewClip,Create New Clip...,ST_CreateNewClip,SmashTools.xml,keyed
+ST_RemoveProperties,Remove Properties,ST_RemoveProperties,SmashTools.xml,keyed
+ST_AddKey,Add Key,ST_AddKey,SmashTools.xml,keyed
+ST_RemoveKey,Delete Key,ST_RemoveKey,SmashTools.xml,keyed
+ST_PreviewAnimation,Preview,ST_PreviewAnimation,SmashTools.xml,keyed
+ST_PreviewAnimationTooltip,Enable/disable preview mode of entity's animation in-game,ST_PreviewAnimationTooltip,SmashTools.xml,keyed
+ST_PlayAnimationTooltip,Play the animation,ST_PlayAnimationTooltip,SmashTools.xml,keyed
+ST_PauseAnimationTooltip,Pause the animation,ST_PauseAnimationTooltip,SmashTools.xml,keyed
+ST_SkipFrameBeginningTooltip,Go to the beginning of the animation,ST_SkipFrameBeginningTooltip,SmashTools.xml,keyed
+ST_SkipFramePreviousTooltip,Go to previous keyframe,ST_SkipFramePreviousTooltip,SmashTools.xml,keyed
+ST_SkipFrameNextTooltip,Go to next keyframe,ST_SkipFrameNextTooltip,SmashTools.xml,keyed
+ST_SkipFrameEndTooltip,Go to the end of the animation,ST_SkipFrameEndTooltip,SmashTools.xml,keyed
+ST_AddKeyFrame,Add keyframe,ST_AddKeyFrame,SmashTools.xml,keyed
+ST_AddAnimationEvent,Add event,ST_AddAnimationEvent,SmashTools.xml,keyed
+ST_AddProperty,Add Property,ST_AddProperty,SmashTools.xml,keyed
+ST_Injected,Injected,ST_Injected,SmashTools.xml,keyed
+ST_UnsupportedType,UnsupportedType,ST_UnsupportedType,SmashTools.xml,keyed
+ST_NoFunctionSelected,No Function Selected,ST_NoFunctionSelected,SmashTools.xml,keyed
+ST_NoControllerParameters,No Controller Parameters,ST_NoControllerParameters,SmashTools.xml,keyed
+ST_DopesheetTab,Dopesheet,ST_DopesheetTab,SmashTools.xml,keyed
+ST_CurvesTab,Curves,ST_CurvesTab,SmashTools.xml,keyed
+ST_Layers,Layers,ST_Layers,SmashTools.xml,keyed
+ST_Parameters,Parameters,ST_Parameters,SmashTools.xml,keyed
+ST_Conditions,Conditions,ST_Conditions,SmashTools.xml,keyed
+ST_CreateState,Create State,ST_CreateState,SmashTools.xml,keyed
+ST_CreateSubState,Create Sub-State Machine,ST_CreateSubState,SmashTools.xml,keyed
+ST_MakeTransition,Make Transition,ST_MakeTransition,SmashTools.xml,keyed
+ST_SetStateDefault,Set as Layer Default State,ST_SetStateDefault,SmashTools.xml,keyed
+ST_CreateBlendTree,Create new BlendTree in State,ST_CreateBlendTree,SmashTools.xml,keyed
+ST_Loop,Loop,ST_Loop,SmashTools.xml,keyed
+ST_MotionFile,Motion,ST_MotionFile,SmashTools.xml,keyed
+ST_MotionSpeed,Speed,ST_MotionSpeed,SmashTools.xml,keyed
+ST_MotionSpeedMultiplier,Multiplier,ST_MotionSpeedMultiplier,SmashTools.xml,keyed
+ST_MotionTime,Motion Time,ST_MotionTime,SmashTools.xml,keyed
+ST_Mirror,Mirror,ST_Mirror,SmashTools.xml,keyed
+ST_CycleOffset,Cycle Offset,ST_CycleOffset,SmashTools.xml,keyed
+ST_WriteDefaults,Write Defaults,ST_WriteDefaults,SmashTools.xml,keyed
+ST_TransitionList,Transitions,ST_TransitionList,SmashTools.xml,keyed
+ST_TransitionSolo,Solo,ST_TransitionSolo,SmashTools.xml,keyed
+ST_TransitionMute,Mute,ST_TransitionMute,SmashTools.xml,keyed
+VF_FormingCaravanStatus_RopingAnimals,Roping animals to vehicles.,VF_FormingCaravanStatus_RopingAnimals,Status.xml,keyed
+VF_FormingCaravanStatus_RopingAnimals_Pause,Roping animals to vehicles. (waiting),VF_FormingCaravanStatus_RopingAnimals_Pause,Status.xml,keyed
+VF_FormingCaravanStatus_BoardVehicles,Boarding.,VF_FormingCaravanStatus_BoardVehicles,Status.xml,keyed
+VF_FormingCaravanStatus_BoardVehicles_Pause,Boarding. (waiting),VF_FormingCaravanStatus_BoardVehicles_Pause,Status.xml,keyed
+VF_FormingCaravanStatus_Leaving_Vehicles,Leaving.,VF_FormingCaravanStatus_Leaving_Vehicles,Status.xml,keyed
+VF_FormingCaravanStatus_Leaving_Vehicles_Pause,Leaving. (waiting),VF_FormingCaravanStatus_Leaving_Vehicles_Pause,Status.xml,keyed
+VF_FishingInVehicle,Fishing from {0}.,VF_FishingInVehicle,Status.xml,keyed
+VF_draftLabel,Start Engine,VF_draftLabel,Status.xml,keyed
+VF_healthLabel_Healthy,Operational,VF_healthLabel_Healthy,Status.xml,keyed
+VF_healthLabel_Injured,Needs Repairs,VF_healthLabel_Injured,Status.xml,keyed
+VF_healthLabel_Immobile,Inoperable,VF_healthLabel_Immobile,Status.xml,keyed
+VF_healthLabel_Dead,Ruined,VF_healthLabel_Dead,Status.xml,keyed
+VF_healthLabel_Beached,Beached,VF_healthLabel_Beached,Status.xml,keyed
+VF_GeneratingPathData,Generating Vehicle PathData,VF_GeneratingPathData,Status.xml,keyed
+VF_GeneratingPathGrids,Generating PathGrids,VF_GeneratingPathGrids,Status.xml,keyed
+VF_GeneratingRegions,Generating Vehicle Regions,VF_GeneratingRegions,Status.xml,keyed
+VF_ReloadVehicleTurret,Reload,VF_ReloadVehicleTurret,Turrets.xml,keyed
+VF_ToggleAutoTargeting,Toggle automatic targeting,VF_ToggleAutoTargeting,Turrets.xml,keyed
+VF_ToggleAutoTargetingDesc,"This determines whether the turret will automatically target enemies.  If enabled, any enemies within range will be engaged.
+
+Automatic targeting is currently {0}.",VF_ToggleAutoTargetingDesc,Turrets.xml,keyed
+VF_AutoTargetingDisabled,AutoTargeting is not allowed for this turret.,VF_AutoTargetingDisabled,Turrets.xml,keyed
+VF_VehicleTurrets_NoAmmoToReload,No usable ammo.,VF_VehicleTurrets_NoAmmoToReload,Turrets.xml,keyed
+VF_SetReloadLevel,Set auto-reloading level for to {0}.,VF_SetReloadLevel,Turrets.xml,keyed
+VF_SetReloadLevelTooltip,Configure Ammo Level,VF_SetReloadLevelTooltip,Turrets.xml,keyed
+VF_Upgrade,Upgrade,VF_Upgrade,Upgrades.xml,keyed
+VF_DisabledFromOtherNode,"Inaccessible, disabled from other upgrade.",VF_DisabledFromOtherNode,Upgrades.xml,keyed
+VF_MissingPrerequisiteUpgrade,Missing prerequisites.,VF_MissingPrerequisiteUpgrade,Upgrades.xml,keyed
+VF_RemoveUpgrade,Remove,VF_RemoveUpgrade,Upgrades.xml,keyed
+VF_RestartGame.label,Quick Restart,label,KeyBindingDef/KeyBindings.xml,def
+VF_QuickStartMenu.label,Quick Start Menu,label,KeyBindingDef/KeyBindings.xml,def
+VF_DebugSettings.label,Debug Settings,label,KeyBindingDef/KeyBindings.xml,def
+VF_VehicleIsTakingOff.label,Is TakingOff,label,SmashTools.Animations.AnimationParameterDef/Parameters_Aerial.xml,def
+VF_VehicleIsLanding.label,Is Landing,label,SmashTools.Animations.AnimationParameterDef/Parameters_Aerial.xml,def
+VF_VehicleIsLoitering.label,Is Loitering,label,SmashTools.Animations.AnimationParameterDef/Parameters_Aerial.xml,def
+VF_ReadyForTakeoff.label,Ready to Takeoff,label,SmashTools.Animations.AnimationParameterDef/Parameters_Aerial.xml,def
+VF_ReadyForLanding.label,Ready to Landing,label,SmashTools.Animations.AnimationParameterDef/Parameters_Aerial.xml,def
+VF_VehicleIsMoving.label,Is Moving,label,SmashTools.Animations.AnimationParameterDef/Parameters_General.xml,def
+VF_VehicleIsDisabled.label,Is Disabled,label,SmashTools.Animations.AnimationParameterDef/Parameters_General.xml,def
+VF_VehicleIsIgnitionOn.label,Is Drafted,label,SmashTools.Animations.AnimationParameterDef/Parameters_General.xml,def
+VF_Vehicles.label,Vehicles,label,DesignationCategoryDef/DesignationCategories.xml,def
+DisassembleVehicle.label,Disassemble Vehicle,label,DesignationDef/DesignationDefs.xml,def
+Mote_Smoke_CannonSmall.label,smoke,label,ThingDef/Mote_Gas.xml,def
+ShuttleCrashed.label,Shuttle Downed,label,IncidentDef/BlackHawkDown.xml,def
+Board.reportString,Entering TargetA.,reportString,JobDef/JobDefs_General.xml,def
+LoadUpgradeMaterials.reportString,Loading upgrade materials into TargetB.,reportString,JobDef/JobDefs_General.xml,def
+IdleVehicle.reportString,Idle.,reportString,JobDef/JobDefs_General.xml,def
+IdleVehicleDeSpawned.reportString,Idle.,reportString,JobDef/JobDefs_General.xml,def
+DeployVehicle.reportString,Deploying.,reportString,JobDef/JobDefs_General.xml,def
+PrepareCaravan_GatheringVehicle.reportString,Loading cargo for TargetB.,reportString,JobDef/JobDefs_General.xml,def
+RopeAnimalToVehicle.reportString,Roping {0} to TargetA.,reportString,JobDef/JobDefs_General.xml,def
+CarryPawnToVehicle.reportString,Carrying TargetA to TargetB.,reportString,JobDef/JobDefs_General.xml,def
+VF_RescuePawnToVehicle.reportString,Carrying TargetA to TargetB.,reportString,JobDef/JobDefs_General.xml,def
+VF_CapturePawnToVehicle.reportString,Capturing TargetA in TargetB.,reportString,JobDef/JobDefs_General.xml,def
+LoadVehicle.reportString,Loading TargetA onto TargetB,reportString,JobDef/JobDefs_General.xml,def
+CarryItemToVehicle.reportString,Loading TargetA onto TargetB,reportString,JobDef/JobDefs_General.xml,def
+RepairVehicle.reportString,Repairing TargetA.,reportString,JobDef/JobDefs_General.xml,def
+DisassembleVehicle.reportString,Disassembling TargetA.,reportString,JobDef/JobDefs_General.xml,def
+PaintVehicle.reportString,Painting TargetA.,reportString,JobDef/JobDefs_General.xml,def
+UpgradeVehicle.reportString,Working on TargetA.,reportString,JobDef/JobDefs_General.xml,def
+RefuelVehicle.reportString,Refueling TargetA,reportString,JobDef/JobDefs_General.xml,def
+RefuelVehicleAtomic.reportString,Refueling TargetA,reportString,JobDef/JobDefs_General.xml,def
+RemoveFuelFromVehicle.reportString,Emptying TargetA,reportString,JobDef/JobDefs_General.xml,def
+FollowVehicle.reportString,Following TargetA.,reportString,JobDef/JobDefs_General.xml,def
+EscortVehicle.reportString,Escorting TargetA.,reportString,JobDef/JobDefs_General.xml,def
+SabotageVehicle.reportString,Sabotaging TargetA.,reportString,JobDef/JobDefs_Raiders.xml,def
+Type.label,type,label,Vehicles.TransferableVehicleSorterDef/TransferableSorters.xml,def
+MoveSpeed.label,move speed,label,Vehicles.TransferableVehicleSorterDef/TransferableSorters.xml,def
+CargoCapacity.label,cargo capacity,label,Vehicles.TransferableVehicleSorterDef/TransferableSorters.xml,def
+Mass.label,mass,label,Vehicles.TransferableVehicleSorterDef/TransferableSorters.xml,def
+Default.label,Default,label,Vehicles.PatternDef/PatternDefs.xml,def
+Tiger.label,Tiger,label,Vehicles.PatternDef/PatternDefs.xml,def
+TigerStripes.label,Tiger Stripes,label,Vehicles.PatternDef/PatternDefs.xml,def
+Woodland.label,Woodland,label,Vehicles.PatternDef/PatternDefs.xml,def
+Hearts.label,Hearts,label,Vehicles.PatternDef/PatternDefs.xml,def
+Panther.label,Panther,label,Vehicles.PatternDef/PatternDefs.xml,def
+Digital.label,Digital,label,Vehicles.PatternDef/PatternDefs.xml,def
+Polygon.label,Polygon,label,Vehicles.PatternDef/PatternDefs.xml,def
+Rusty.label,Rusty,label,Vehicles.PatternDef/PatternDefs.xml,def
+Waves.label,Waves,label,Vehicles.PatternDef/PatternDefs.xml,def
+ZigZag.label,Zig Zag,label,Vehicles.PatternDef/PatternDefs.xml,def
+Abstract_Medium.label,Abstract Medium,label,Vehicles.PatternDef/PatternDefs.xml,def
+Abstract_Large.label,Abstract Large,label,Vehicles.PatternDef/PatternDefs.xml,def
+Lizard.label,Lizard,label,Vehicles.PatternDef/PatternDefs.xml,def
+Hexagon.label,Hexagon,label,Vehicles.PatternDef/PatternDefs.xml,def
+Jungle.label,Jungle,label,Vehicles.SkinDef/SkinDefs.xml,def
+ProjectileSkyfaller.label,Projectile skyfaller,label,ThingDef/ProjectileSkyfaller.xml,def
+StartingVehicle.label,start with vehicle(s),label,ScenPartDef/ScenParts_Vehicles.xml,def
+Airdrop.label,Airdrop,label,ThingDef/Airdrop_Container.xml,def
+AirdropPackage.label,Airdrop,label,Vehicles.AirdropDef/Airdrop_Skyfaller.xml,def
+AirdropParatrooper.label,Paratrooper,label,Vehicles.AirdropDef/Airdrop_Skyfaller.xml,def
+emptyBody.label,body,label,BodyPartDef/VehiclePawnBodyBase.xml,def
+PackVehicle.label,pack vehicle,label,WorkGiverDef/WorkGivers_General.xml,def
+PackVehicle.verb,pack,verb,WorkGiverDef/WorkGivers_General.xml,def
+PackVehicle.gerund,packing,gerund,WorkGiverDef/WorkGivers_General.xml,def
+HelpPackVehicleCaravan.label,pack vehicle,label,WorkGiverDef/WorkGivers_General.xml,def
+HelpPackVehicleCaravan.verb,pack,verb,WorkGiverDef/WorkGivers_General.xml,def
+HelpPackVehicleCaravan.gerund,packing,gerund,WorkGiverDef/WorkGivers_General.xml,def
+PackVehicleTurret.label,pack vehicle,label,WorkGiverDef/WorkGivers_General.xml,def
+PackVehicleTurret.verb,pack,verb,WorkGiverDef/WorkGivers_General.xml,def
+PackVehicleTurret.gerund,packing,gerund,WorkGiverDef/WorkGivers_General.xml,def
+LoadUpgradeMaterials.label,load materials,label,WorkGiverDef/WorkGivers_General.xml,def
+LoadUpgradeMaterials.verb,load,verb,WorkGiverDef/WorkGivers_General.xml,def
+LoadUpgradeMaterials.gerund,loading,gerund,WorkGiverDef/WorkGivers_General.xml,def
+WorkOnUpgrade.label,work on upgrade,label,WorkGiverDef/WorkGivers_General.xml,def
+WorkOnUpgrade.verb,upgrade,verb,WorkGiverDef/WorkGivers_General.xml,def
+WorkOnUpgrade.gerund,upgrading,gerund,WorkGiverDef/WorkGivers_General.xml,def
+RefuelVehicle.label,refuel vehicle,label,WorkGiverDef/WorkGivers_General.xml,def
+RefuelVehicle.verb,refuel,verb,WorkGiverDef/WorkGivers_General.xml,def
+RefuelVehicle.gerund,refueling,gerund,WorkGiverDef/WorkGivers_General.xml,def
+RemoveFuelFromVehicle.label,remove fuel from vehicle,label,WorkGiverDef/WorkGivers_General.xml,def
+RemoveFuelFromVehicle.verb,refuel,verb,WorkGiverDef/WorkGivers_General.xml,def
+RemoveFuelFromVehicle.gerund,emptying,gerund,WorkGiverDef/WorkGivers_General.xml,def
+RepairVehicle.label,repair vehicle,label,WorkGiverDef/WorkGivers_General.xml,def
+RepairVehicle.verb,repair,verb,WorkGiverDef/WorkGivers_General.xml,def
+RepairVehicle.gerund,repairing,gerund,WorkGiverDef/WorkGivers_General.xml,def
+DisassembleVehicle.label,disassemble vehicle,label,WorkGiverDef/WorkGivers_General.xml,def
+DisassembleVehicle.verb,disassemble,verb,WorkGiverDef/WorkGivers_General.xml,def
+DisassembleVehicle.gerund,disassembling,gerund,WorkGiverDef/WorkGivers_General.xml,def
+PaintVehicle.label,paint vehicle,label,WorkGiverDef/WorkGivers_General.xml,def
+PaintVehicle.verb,paint,verb,WorkGiverDef/WorkGivers_General.xml,def
+PaintVehicle.gerund,painting,gerund,WorkGiverDef/WorkGivers_General.xml,def
+FishWithVehicle.label,fish,label,WorkGiverDef/WorkGivers_General.xml,def
+FishWithVehicle.verb,fish,verb,WorkGiverDef/WorkGivers_General.xml,def
+FishWithVehicle.gerund,fishing,gerund,WorkGiverDef/WorkGivers_General.xml,def
+DebugSettlement.label,Original Location,label,WorldObjectDef/WorldObjects.xml,def
+DebugSettlement.description,Debug,description,WorldObjectDef/WorldObjects.xml,def
+StashedVehicle.label,Stashed Vehicle,label,WorldObjectDef/WorldObjects.xml,def
+StashedVehicle.description,Stashed vehicles.,description,WorldObjectDef/WorldObjects.xml,def
+VehicleCaravan.label,Vehicle Caravan,label,WorldObjectDef/WorldObjects.xml,def
+VehicleCaravan.description,A group of traveling people with vehicles.,description,WorldObjectDef/WorldObjects.xml,def
+AerialVehicle.label,Aerial Vehicle,label,WorldObjectDef/WorldObjects.xml,def
+AerialVehicle.description,An aerial vehicle capable of flight on the world map.,description,WorldObjectDef/WorldObjects.xml,def
+CrashedShipSite.label,Crash Site,label,WorldObjectDef/WorldObjects.xml,def
+CrashedShipSite.description,A recently downed aerial vehicle with possible survivors.,description,WorldObjectDef/WorldObjects.xml,def
+FlakProjectile.label,Flak Projectile,label,Vehicles.AntiAircraftDef/WorldObjects.xml,def
+VF_Explosive.label,Explosive,label,Vehicles.IndicatorDef/IndicatorDefs.xml,def
+VF_Leaker.label,Leaks Fuel,label,Vehicles.IndicatorDef/IndicatorDefs.xml,def
+VehicleBasicsImportant.label,Basics,label,StatCategoryDef/StatCategoryDefs.xml,def
+VehicleBasics.label,Basics,label,StatCategoryDef/StatCategoryDefs.xml,def
+VehicleAerial.label,Aerial,label,StatCategoryDef/StatCategoryDefs.xml,def
+VehicleRefuelable.label,Refuelable,label,StatCategoryDef/StatCategoryDefs.xml,def
+VehicleCombat.label,Combat,label,StatCategoryDef/StatCategoryDefs.xml,def
+VehicleTurrets.label,Turrets,label,StatCategoryDef/StatCategoryDefs.xml,def
+FuelCapacity.label,Fuel Capacity,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+FuelConsumptionRate.label,Fuel Consumption,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+ChargeRate.label,Charge Rate,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+DischargeRate.label,Discharge Rate,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+WorldSpeedMultiplier.label,World Speed,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+OffRoadMultiplier.label,Off Road Cost,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+WinterCostMultiplier.label,Winter Cost,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+PawnCollisionMultiplier.label,Impact Damage,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+PawnCollisionRecoilMultiplier.label,Impact Damage Received,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+BuildingCollisionMultiplier.label,Impact Damage,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+BuildingCollisionRecoilMultiplier.label,Impact Damage Received,label,Vehicles.StatUpgradeCategoryDef/StatUpgradeCategoryDefs.xml,def
+FlightSpeed.label,Flight Speed,label,Vehicles.VehicleStatDef/VehicleStatDefs_Aerial.xml,def
+FlightSpeed.description,Speed of movement on the world map while flying.,description,Vehicles.VehicleStatDef/VehicleStatDefs_Aerial.xml,def
+FlightControl.label,Flight Control,label,Vehicles.VehicleStatDef/VehicleStatDefs_Aerial.xml,def
+FlightControl.description,"Capacity of vehicle for flight.  If value reaches 0, the vehicle will be forced to crash land.",description,Vehicles.VehicleStatDef/VehicleStatDefs_Aerial.xml,def
+MoveSpeed.label,Move speed,label,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+MoveSpeed.description,Speed of movement in cells per second.,description,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+AccelerationRate.label,Acceleration rate,label,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+AccelerationRate.description,The rate at which the car accelerates in cells per second.,description,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+CargoCapacity.label,Cargo,label,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+CargoCapacity.description,Amount of weight this vehicle can carry as cargo.,description,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+RepairRate.label,Repair rate,label,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+RepairRate.description,The amount of health that is repaired per second.,description,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+Mass.label,Mass,label,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+Mass.description,The physical mass of this vehicle.,description,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+BodyIntegrity.label,Body integrity,label,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+BodyIntegrity.description,"The average of all vehicle parts' health. If the integrity of the vehicle reaches 0, it will disintegrate into a fraction of its build cost.",description,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+WorkToSabotage.label,Work to sabotage,label,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def
+WorkToSabotage.description,The base amount of work it takes to sabotage a vehicle.,description,Vehicles.VehicleStatDef/VehicleStatDefs_General.xml,def

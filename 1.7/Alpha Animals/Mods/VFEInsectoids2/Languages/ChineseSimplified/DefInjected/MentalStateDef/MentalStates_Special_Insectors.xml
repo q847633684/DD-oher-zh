@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Mental state: Disoriented in sunlight-->
+  <AA_PhotosensitiveExoskeleton.baseInspectLine>Mental state: Disoriented in sunlight</AA_PhotosensitiveExoskeleton.baseInspectLine>
+  <!--EN: {0} is disoriented in sunlight.-->
+  <AA_PhotosensitiveExoskeleton.beginLetter>{0} is disoriented in sunlight.</AA_PhotosensitiveExoskeleton.beginLetter>
+  <!--EN: disoriented in sunlight-->
+  <AA_PhotosensitiveExoskeleton.beginLetterLabel>disoriented in sunlight</AA_PhotosensitiveExoskeleton.beginLetterLabel>
+  <!--EN: sunlight disorientation-->
+  <AA_PhotosensitiveExoskeleton.label>sunlight disorientation</AA_PhotosensitiveExoskeleton.label>
+  <!--EN: {0} is no longer disoriented in sunlight.-->
+  <AA_PhotosensitiveExoskeleton.recoveryMessage>{0} is no longer disoriented in sunlight.</AA_PhotosensitiveExoskeleton.recoveryMessage>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Make a crystallized cube of hexagel by compressing blue gel under high pressure.-->
+  <AA_BlueGel_To_Hexagel.description>Make a crystallized cube of hexagel by compressing blue gel under high pressure.</AA_BlueGel_To_Hexagel.description>
+  <!--EN: Compressing blue gel.-->
+  <AA_BlueGel_To_Hexagel.jobString>Compressing blue gel.</AA_BlueGel_To_Hexagel.jobString>
+  <!--EN: Compress blue gel to hexagel.-->
+  <AA_BlueGel_To_Hexagel.label>Compress blue gel to hexagel.</AA_BlueGel_To_Hexagel.label>
+  <!--EN: Extract uranium from .-->
+  <AA_ExtractUranium.description>Extract uranium from .</AA_ExtractUranium.description>
+  <!--EN: Extracting useful materials from unrefined uranium crystals.-->
+  <AA_ExtractUranium.jobString>Extracting useful materials from unrefined uranium crystals.</AA_ExtractUranium.jobString>
+  <!--EN: process uranium crystals-->
+  <AA_ExtractUranium.label>process uranium crystals</AA_ExtractUranium.label>
+  <!--EN: Craft hexagel cores using hexagel and uranium as a stabilizer.-->
+  <AA_Make_HexagelCore.description>Craft hexagel cores using hexagel and uranium as a stabilizer.</AA_Make_HexagelCore.description>
+  <!--EN: Crafting hexagel cores.-->
+  <AA_Make_HexagelCore.jobString>Crafting hexagel cores.</AA_Make_HexagelCore.jobString>
+  <!--EN: Make hexagel cores.-->
+  <AA_Make_HexagelCore.label>Make hexagel cores.</AA_Make_HexagelCore.label>
+</LanguageData>

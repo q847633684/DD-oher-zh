@@ -1,0 +1,155 @@
+key,text,tag,file,type
+AAVPE_VenomSpit.label,venom spit,label,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_VenomSpit.description,Generates a small blob of caustic liquid by linking a microscopic skipgate to an underground reservoir of acid. This blob is then psychically charged and accelerated in the desired direction.,description,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonBlackScarab.label,summon black scarab,label,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonBlackScarab.description,"Psychically skips a black scarab to help defend the colony. The black scarab will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.",description,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonBlackSpelopede.label,summon black spelopede,label,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonBlackSpelopede.description,"Psychically skips a black spelopede to help defend the colony. The black spelopede will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.",description,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_StrengthenInsect.label,strengthen insect,label,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_StrengthenInsect.description,"Creates an aura of psychic power around a Black Hive insect, making it more proficient in combat.",description,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonBlackSpider.label,summon black spider,label,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonBlackSpider.description,"Psychically skips a black spider to help defend the colony. The black spider will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.",description,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonMammothWorm.label,summon mammoth worm,label,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonMammothWorm.description,"Psychically skips a mammoth worm to help defend the colony. The mammoth worm will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.",description,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonBlackQueen.label,summon black queen,label,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonBlackQueen.description,"Psychically skips a black queen to help defend the colony. The black queen will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.",description,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonHive.label,summon entrance to the hive,label,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonHive.description,"Psychically forces a black hive insect to open a connection to the deep underground tunnels of the black hive. This hive entrance will produce black larva periodically, which will mature into random black hive insects. These are not temporary and the colonists can tame them as normal animals. Your colony can only have one hive entrance, and no more than four insects will be present at the same time.",description,VEF.Abilities.AbilityDef/Herald.xml,def
+AAVPE_SummonEyeling.label,summon eyeling,label,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_SummonEyeling.description,"Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping one of its inhabitants into our universe. This eyeling will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.",description,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_OcularSprout.label,ocular sprout,label,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_OcularSprout.description,Creates a wound in reality to skip several trees from a trans-dimensional realm of pure madness.,description,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_StrikeEyes.label,destroy eyes,label,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_StrikeEyes.description,"Psychically causes the vitreous humour inside the target's eyes to heat to a boiling point, destroying them and leaving the poor victim forever blind.",description,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_EyeEruption.label,ocular eruption,label,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_EyeEruption.description,"Channels a wave of psychic power to rip the flesh of the target and connect it to an extradimensional realm of pure madness. Bloated, malevolent looking eyes will tear through the skin in random places, causing an extreme amount of pain and suffering.\nThese eyes will however provide the afflicted with extra sight, making using this psycast on a friendly target a risky, but potentially very useful strategy, assuming they can be treated and removed afterwards.",description,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_SummonOcularOriginator.label,summon ocular originator,label,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_SummonOcularOriginator.description,"Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping a terrifying ocular originator into our universe. The originator is not hostile, and will need to be penned by the colonists. Only one ocular originator can be on a single map. It will produce helpful eye implants every 40 days.",description,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_SummonEyelingHorde.label,summon eyeling horde,label,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_SummonEyelingHorde.description,"Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping several of its inhabitants into our universe. These eyelings will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.",description,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_GreaterOcularSprout.label,greater ocular sprout,label,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_GreaterOcularSprout.description,"Creates a wound in reality to skip an elder ocular tree from a trans-dimensional realm of pure madness. This tree will convert the land into an ocular nightmare (if Alpha Biomes is installed, it will convert terrain, as well as flora, and 30% each day it will cause red fog weather).\n\n<color=#b51509>Warning:</color> This is a cool but laggy thing, as much as defoliator ship parts in the base game.",description,VEF.Abilities.AbilityDef/Oculist.xml,def
+AAVPE_Slice.label,savage psychic slice,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_Slice.description,Teleport a short distance to a target and slice a random body part.,description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_ClawFrenzy.label,claw frenzy,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_ClawFrenzy.description,"Envelopes the caster's melee weapon on terrifyingly sharp psychic claws, striking the target with three consecutive ferocious attacks. Only usable on melee range.",description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_DisablingStrike.label,disabling strike,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_DisablingStrike.description,"Psychically charges the hilt of the caster's weapon to strike with it, in an attempt to disable the target for capture. Ineffective against armour.",description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_Skewer.label,skewer,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_Skewer.description,"Psychically charges the caster's weapon with an obscene amount of energy, skewering the target straight through the torso and dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.",description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_Charge.label,leaping charge,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_Charge.description,"Channels the wild energy of felines to perform a psychic jump that charges into the target, furiously striking it twice.",description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_ChargeAndSkewer.label,charge and skewer,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_ChargeAndSkewer.description,"Charges the caster's weapon with an obscene amount of energy, and then performs a psychic jump that charges into the target, furiously striking it twice and skewering it straight through the torso, dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.",description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_EmpBlow.label,EMP blow,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_EmpBlow.description,Strike the target with such powerful psychic energy that it sends an electromagnetic pulse through their body. Mechanoids will adapt after one blow.,description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_SpinCut.label,spin cut,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_SpinCut.description,"The caster skips a short distance and spins their melee weapon around, cutting anyone adjacent to the original target.",description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_LegSkip.label,leg skip,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_LegSkip.description,"Charging their weapon with psychic energy, the caster teleports besides the target and mercilessly strikes at their legs, instantly destroying them. Likely -but not always- fatal.",description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_KO.label,KO,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_KO.description,"Imbues the caster's melee weapon with an overcharged pulse of psychic energy that will knock the target unconscious, with the goal of leaving no lasting damage.",description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_FatalBlow.label,fatal blow,label,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_FatalBlow.description,"Calling upon the latent psychic potentials of wild animals, the caster analyzes their target to find their weakest point, striking it mercilessly and killing them on the spot.",description,VEF.Abilities.AbilityDef/Ravager.xml,def
+AAVPE_ChemfuelNodules.label,chemfuel nodules,label,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_ChemfuelNodules.description,"Skips small amounts of chemfuel inside the target's skin, carefully covering with a psychic barrier to avoid the target suffering from pain and organ rejection. When the target dies, the chemfuel nodules will explode. This change in the target is permanent.",description,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_Hover.label,hover,label,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_Hover.description,"Confers the ability of limited psychic flight, allowing the target to hop and glide small distances over terrain. The target will ignore terrain movement costs for the duration of the ability.",description,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_FungalSkin.label,fungal skin,label,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_FungalSkin.description,"Causes several giant fungi to sprout from the target's skin. These fungi cause no pain to the target and provide a considerable amount of natural armor, at the cost of making the target VERY vulnerable to fire.",description,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_WebSlinging.label,web slinging,label,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_WebSlinging.description,Psychically generates strands of pure mental energy in the form of a glowing psy web. These webs will stun and burn the target.,description,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_LightSustenance.label,light sustenance,label,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_LightSustenance.description,"Psychically changes the target's skin to be part plant, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change in the target is permanent, and quite traumatic.",description,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_AcidSpit.label,acid spit,label,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_AcidSpit.description,"Creates a very powerful stream of acidic liquid that doesn't hurt the caster. This acid will cause burns on its target, as well as residual damage afterwards.",description,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_Laser.label,concentrated light,label,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_Laser.description,Psychically redirects sunlight and concentrates it in a brutal laser blast.,description,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_Electrify.label,electrify,label,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_Electrify.description,"Creates an intense psychic discharge that fills the target's blood with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change in the target is permanent, and quite traumatic.",description,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_Regeneration.label,regeneration,label,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_Regeneration.description,"Imbues the target with a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.",description,VEF.Abilities.AbilityDef/Xenoseer.xml,def
+AAVPE_InfectedMandibles.label,infected mandibles,label,DamageDef/Damages_LocalInjury_Psycasts.xml,def
+AAVPE_StrengthenBlackHive.label,insectoid strengthened,label,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_StrengthenBlackHive.description,This Black Hive insect has been strengthened and will be more proficient in combat.,description,HediffDef/Hediffs_Psycasts.xml,def
+AA_MalevolentEye.label,malevolent eye,label,HediffDef/Hediffs_Psycasts.xml,def
+AA_MalevolentEye.labelNoun,a malevolent eye,labelNoun,HediffDef/Hediffs_Psycasts.xml,def
+AA_MalevolentEye.description,"A malevolent looking, bloodshot eye is emerging from this wound, blinking and peering wildly around it. Without treatment, it will cause rotting of the local tissue, eventually causing blood poisoning and death. They will however allow the afflicted to see through them.",description,HediffDef/Hediffs_Psycasts.xml,def
+AA_MalevolentEye.stages.0.label,minor,label,HediffDef/Hediffs_Psycasts.xml,def
+AA_MalevolentEye.stages.1.label,major,label,HediffDef/Hediffs_Psycasts.xml,def
+AA_MalevolentEye.stages.2.label,extreme,label,HediffDef/Hediffs_Psycasts.xml,def
+AA_MalevolentEye.stages.3.label,extreme,label,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_KO.label,knocked out,label,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_KO.labelNoun,knocked out,labelNoun,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_KO.description,This person was struck by such psychic energy that they are unable to move.,description,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_Exploder.label,chemfuel nodules,label,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_Exploder.description,Psychically implanted nodules of chemfuel will cause this person or animal to blow up when killed.,description,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_Hover.label,hover,label,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_Hover.description,Limited psychic flight that allows this colonist or animal to hop and glide small distances over terrain. They will ignore terrain movement costs for the duration of the ability.,description,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_FungalSkin.label,fungal skin,label,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_FungalSkin.description,"Several giant fungi are sprouting from this person or animal's skin. These fungi cause them no pain and provide a considerable amount of natural armor, at the cost of making them VERY vulnerable to fire.",description,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_LightSustenance.label,reduced need to eat,label,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_LightSustenance.description,"This colonist or animal has had part of its skin replaced with plant material, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change is permanent, and quite traumatic.",description,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_Electrified.label,electrified,label,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_Electrified.description,"This colonist or animal had its blood charged with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change is permanent, and quite traumatic.",description,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_Regeneration.label,regeneration,label,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_Regeneration.description,"This colonist or animal has a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.",description,HediffDef/Hediffs_Psycasts.xml,def
+AAVPE_Manhunter.label,rage,label,MentalStateDef/MentalStates_Psycasts.xml,def
+AAVPE_Manhunter.baseInspectLine,Raging,baseInspectLine,MentalStateDef/MentalStates_Psycasts.xml,def
+AAVPE_HeraldOfTheBlackHive.label,herald of the black hive,label,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_HeraldOfTheBlackHive.description,"A cultist that attunes his psycasts to these dangerous, mechanoid-fighting insects.",description,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_HeraldOfTheBlackHive.tooltip,The Black Hive was created as the ultimate mechanoid killers. A hive of highly intelligent and specialized insectoids with an intense hatred for mechanical creations. A herald of the Black Hive venerates these insects and has honed his psychic skills to acquire some of their power for his own.,tooltip,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_Oculist.label,oculist,label,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_Oculist.description,A disciple of the All Seeing Eye that lies beyond the veil of madness.,description,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_Oculist.tooltip,"A blasphemous, hellish darkness made of equal parts madness and iniquity awaits us beyond the veil. By tapping into this obscene extradimensional power oculists acquire powers beyond imagining.",tooltip,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_Xenoseer.label,xeno-seer,label,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_Xenoseer.description,A psychic exo-biologist specialized in tapping into the strange abilities of genetically modified fauna.,description,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_Xenoseer.tooltip,"Equal parts psycaster and scientist, the xeno-seer dedicates their entire willpower to meditating and studying the intricate survival abilities developed and engineered on the strange creatures that populate the Rim.",tooltip,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_Ravager.label,ravager,label,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_Ravager.description,"An animalistic berserker that invokes the rage of the wild to strike his enemies in brutal, close quarters combat.",description,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AAVPE_Ravager.tooltip,"Warriors of great strength, ravager user their psychic abilities to attune themselves to animal spirits, acquiring their power to fight in a trance-like fury where they leave their humanity behind.",tooltip,VanillaPsycastsExpanded.PsycasterPathDef/Paths_AlphaAnimals.xml,def
+AA_HiveEntrance.label,black hive entrance,label,ThingDef/Buildings_Psycasts.xml,def
+AA_HiveEntrance.description,"A hive of giant insects. This mound was used by the Black Hive to tunnel to this territory. This hive entrance will produce black larva periodically, which will mature into random black hive insects. These are not temporary and the colonists can tame them as normal animals. Your colony can only have one hive entrance, and no more than four insects will be present at the same time.",description,ThingDef/Buildings_Psycasts.xml,def
+AA_BlackCocoon.label,black cocoon,label,ThingDef/Buildings_Psycasts.xml,def
+AA_BlackCocoon.description,A larvae cocoon of the Black Hive.,description,ThingDef/Buildings_Psycasts.xml,def
+AA_ElderAlienTree.label,elder ocular tree,label,ThingDef/Plants_Wild_Alien_Psycasts.xml,def
+AA_ElderAlienTree.description,"This tree is completely alien, probably not even 100% carbon based, and it seems to be struggling to grow from exposure to a terrestrial environment. Strange fruits resembling eyeballs hang from the tree, but they are probably not edible. Its wood releases a powerful, sweet scent. This particular tree seems to be bigger than others, and emanates an aura of confusion and despair. The very fabric of reality seems to be unraveling around it.\n\n<color=#b51509>Warning:</color> This is a cool but laggy thing, as much as defoliator ship parts in the base game.",description,ThingDef/Plants_Wild_Alien_Psycasts.xml,def
+AA_BlackScarab_Temporary.label,summoned black scarab,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackScarab_Temporary.description,"This large, genetically-engineered beetle is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Black scarabs are little more than cannon fodder, released ahead of the main insectoid horde to draw enemy fire. A eusocial creature, it cannot reproduce individually.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).",description,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackScarab_Temporary.tools.0.label,mandibles,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackScarab_Temporary.tools.1.label,head,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackScarab_Temporary.label,summoned black scarab,label,PawnKindDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpelopede_Temporary.label,summoned black spelopede,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpelopede_Temporary.description,"A medium-sized bioengineered insectoid the size of a sheep that is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. The spelopede is the middle caste of a hive, taking care of most work tasks as well as fighting with its digging claws. It's dangerous in combat, but slow on open ground.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).",description,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpelopede_Temporary.tools.0.label,head claw,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpelopede_Temporary.tools.1.label,head,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpelopede_Temporary.label,summoned black spelopede,label,PawnKindDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpider_Temporary.label,summoned blackspider,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpider_Temporary.description,"Not actually a spider, the  blackspider is a genetically-engineered giant insectoid the size of a bear. This creature is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Designed for heavy work and combat, its thick chitinous armor makes it hard to kill, while its long ripper-blades make it deadly at close quarters.\n\nArt by Gon (check more at https://twitter.com/GON_again).",description,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpider_Temporary.tools.0.label,head claw,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpider_Temporary.tools.1.label,head,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackSpider_Temporary.label,summoned blackspider,label,PawnKindDef/Races_BlackHive_Psycasts.xml,def
+AA_MammothWorm_Temporary.label,summoned mammoth worm,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_MammothWorm_Temporary.description,"An extremely large, genetically-engineered worm. Despite its incredibly intimidating size and arsenal, these huge creatures are rather quite peaceful. It was once part of the worker caste of an artificial ecosystem of insectoids designed to fight mechanoid invasions. It carried and moved things that its little cousins cannot.\n\nWhile generally peaceful, if provoked, it becomes a terrifying force that can rival those of mechanoid Centipedes.\n\nOriginally, the Mammoth Worm was specifically bred as a living siege engine to destroy mechanoid structures, and as such it can be extremely effective.\n\nMammoth Worms are also pretty good mounts, they will move slightly faster when mounted, and shrug off incoming projectiles (this interaction needs the Giddy-Up, combat mounts mod, and it will make the Mammoth Worm move 25% faster when used as mounts and increase their armor by 50%).\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).",description,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_MammothWorm_Temporary.tools.0.label,body,label,ThingDef/Races_BlackHive_Psycasts.xml,def
+AA_MammothWorm_Temporary.label,summoned mammoth worm,label,PawnKindDef/Races_BlackHive_Psycasts.xml,def
+AA_BlackLarvae.label,black larvae,label,ThingDef/Races_BlackLarva.xml,def
+AA_BlackLarvae.description,"The juvenile form of a black hive insectoid, larva are harmless, slow and easy to kill. After some time has passed, it undergoes a metamorphosis, turning into an adult black hive insectoid. There is no way to tell what kind of insect will crawl out of its cocoon.",description,ThingDef/Races_BlackLarva.xml,def
+AA_BlackLarvae.tools.0.label,head claw,label,ThingDef/Races_BlackLarva.xml,def
+AA_BlackLarvae.label,black larvae,label,PawnKindDef/Races_BlackLarva.xml,def
+AAVPE_BlackQueen.label,summoned black queen,label,ThingDef/Races_BlackQueen_Psycasts.xml,def
+AAVPE_BlackQueen.description,"A giant, genetically-engineered insectoid responsible for creating new spawn. A mother to the insects of the black hive, the black queen is incredibly aggressive and doesn't shy away from brutal combat. As massive as an adult thrumbo, the queen instils fear in most opponents. Her thick chitinous armour makes her hard to kill, whilst long, deadly blades can tear through plasteel shielding in seconds and cause grievous, infected wounds.\n\n<color=#E5E54C>Gameplay effect:</color> The Black Queen regenerates health and her physical attacks have a 95% chance to cause infections.",description,ThingDef/Races_BlackQueen_Psycasts.xml,def
+AAVPE_BlackQueen.tools.0.label,infected mandibles,label,ThingDef/Races_BlackQueen_Psycasts.xml,def
+AAVPE_BlackQueen.tools.1.label,head,label,ThingDef/Races_BlackQueen_Psycasts.xml,def
+AAVPE_BlackQueen.label,summoned black queen,label,PawnKindDef/Races_BlackQueen_Psycasts.xml,def
+AA_OcularOriginator.label,ocular originator,label,ThingDef/Races_OcularOriginator.xml,def
+AA_OcularOriginator.description,"This amorphous translucent creature seems to lack everything but the most basic instincts, moving around slowly and sometimes devouring any plant it comes in contact with, incorporating it into its cytoplasm. To make its appearance even more unsettling, bloodshot eyes of various sizes float inside it, blinking spasmodically at random intervals.\n\nOcular originators are warped versions of the teratogenic originator, twisted by the strange energies of a perverse extra-dimensional realm of pure madness. The strange mutant eyes can be periodically excised from the creature and used at will. Ocular originators can't reproduce and only one will be present on a map at a given time.",description,ThingDef/Races_OcularOriginator.xml,def
+AA_OcularOriginator.tools.0.label,tentacles,label,ThingDef/Races_OcularOriginator.xml,def
+AA_OcularOriginator.label,ocular originator,label,PawnKindDef/Races_OcularOriginator.xml,def
+AA_Summoned_Eyeling.label,summoned eyeling,label,ThingDef/Races_Summoned_Eyeling.xml,def
+AA_Summoned_Eyeling.description,"A grotesquely enlarged eye, crawling around with the help of a few fleshy tentacles. Not very useful at all. Created by infusing an animal with the strange energies from an extradimensional corruption.",description,ThingDef/Races_Summoned_Eyeling.xml,def
+AA_Summoned_Eyeling.tools.0.label,eye,label,ThingDef/Races_Summoned_Eyeling.xml,def
+AA_Summoned_Eyeling.label,summoned eyeling,label,PawnKindDef/Races_Summoned_Eyeling.xml,def
+AAVPE_SeenBlackQueen.stages.0.label,seen a black queen,label,ThoughtDef/Thoughts_Memory_Psycasts.xml,def
+AAVPE_SeenBlackQueen.stages.0.description,The black hive insectoid queen is terrifying. It's shivering my body and soul.,description,ThoughtDef/Thoughts_Memory_Psycasts.xml,def
+AAVPE_InfectedMandibles.label,infected mandibles,label,ToolCapacityDef/ToolCapacity_Psycasts.xml,def

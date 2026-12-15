@@ -1,0 +1,73 @@
+key,text,tag,file,type
+Davai_SortedCategories,Davai's Sorted Categories,Davai_SortedCategories,ModSettings.xml,keyed
+Davai_DebugMode_Label,Debug mode,Davai_DebugMode_Label,ModSettings.xml,keyed
+Davai_Reboot_Warning,Changes require game reboot!,Davai_Reboot_Warning,ModSettings.xml,keyed
+Davai_Search_Label,Search,Davai_Search_Label,ModSettings.xml,keyed
+Davai_UncheckAll_Label,Uncheck all,Davai_UncheckAll_Label,ModSettings.xml,keyed
+Davai_CheckAll_Label,Check all,Davai_CheckAll_Label,ModSettings.xml,keyed
+Davai_CheckRecommended_Label,Check recommended,Davai_CheckRecommended_Label,ModSettings.xml,keyed
+Davai_CheckDefault_Label,Check default,Davai_CheckDefault_Label,ModSettings.xml,keyed
+Davai_CheckSocial_Label,Check social drugs,Davai_CheckSocial_Label,ModSettings.xml,keyed
+Davai_ShowAll_Label,Show all,Davai_ShowAll_Label,ModSettings.xml,keyed
+Davai_ShowCheckedOnly_Label,Show checked only,Davai_ShowCheckedOnly_Label,ModSettings.xml,keyed
+Davai_FoodsAndDrinksTab,Foods and drinks,Davai_FoodsAndDrinksTab,ModSettings.xml,keyed
+Davai_OtherTab,Other,Davai_OtherTab,ModSettings.xml,keyed
+Davai_NastyMeatTab,Nasty meat,Davai_NastyMeatTab,ModSettings.xml,keyed
+Davai_DrugsTab,Social drugs policy,Davai_DrugsTab,ModSettings.xml,keyed
+Davai_CreateMealsSubcategories_Label,Split meals into subcategories,Davai_CreateMealsSubcategories_Label,ModSettings.xml,keyed
+Davai_CreateMealsSubcategories_Tooltip,"Add subcategories for meals, including ones from Vanilla Cooking Expanded.",Davai_CreateMealsSubcategories_Tooltip,ModSettings.xml,keyed
+Davai_CreateRawTastyCategory_Label,Add Raw tasty category,Davai_CreateRawTastyCategory_Label,ModSettings.xml,keyed
+Davai_CreateRawTastyCategory_Tooltip,"Add category for raw edible foods like berries, milk, etc.",Davai_CreateRawTastyCategory_Tooltip,ModSettings.xml,keyed
+Davai_CreateCaravanFoodCategory_Label,Add Caravan food category,Davai_CreateCaravanFoodCategory_Label,ModSettings.xml,keyed
+Davai_CreateCaravanFoodCategory_Tooltip,"New category in Foods for Pemmican, Survival meal, etc.",Davai_CreateCaravanFoodCategory_Tooltip,ModSettings.xml,keyed
+Davai_CreateAnimalFeedCategory_Label,Add Animal feed category,Davai_CreateAnimalFeedCategory_Label,ModSettings.xml,keyed
+Davai_CreateAnimalFeedCategory_Tooltip,"New category in Foods for Hay, Kibble, etc.",Davai_CreateAnimalFeedCategory_Tooltip,ModSettings.xml,keyed
+Davai_CreateSemiManufacturesCategory_Label,Add Semi-manufactures category,Davai_CreateSemiManufacturesCategory_Label,ModSettings.xml,keyed
+Davai_CreateSemiManufacturesCategory_Tooltip,"New category in Foods for semi-manufactures like Wort, Uncooked soups, etc.",Davai_CreateSemiManufacturesCategory_Tooltip,ModSettings.xml,keyed
+Davai_CreateSweetsCategory_Label,Add Sweets category,Davai_CreateSweetsCategory_Label,ModSettings.xml,keyed
+Davai_CreateSweetsCategory_Tooltip,"New category in Foods for sweets like Chocolate, Insect jelly, etc.",Davai_CreateSweetsCategory_Tooltip,ModSettings.xml,keyed
+Davai_MoveChocolateToSweetsCategory_Label,Move Chocolate to Sweets category,Davai_MoveChocolateToSweetsCategory_Label,ModSettings.xml,keyed
+Davai_MoveInsectJellyToSweetsCategory_Label,Move Insect jelly to Sweets category,Davai_MoveInsectJellyToSweetsCategory_Label,ModSettings.xml,keyed
+Davai_MoveAmbrosiaToSweetsCategory_Label,Move Ambrosia to Sweets category,Davai_MoveAmbrosiaToSweetsCategory_Label,ModSettings.xml,keyed
+Davai_CreateMilkCategory_Label,Add Milk category,Davai_CreateMilkCategory_Label,ModSettings.xml,keyed
+Davai_CreateMilkCategory_Tooltip,"New category in Animal products for Milk, including ones from Vanilla Genetics Expanded mod.",Davai_CreateMilkCategory_Tooltip,ModSettings.xml,keyed
+Davai_CreateHemogenCategory_Label,Add Hemogen category,Davai_CreateHemogenCategory_Label,ModSettings.xml,keyed
+Davai_CreateHemogenCategory_Tooltip,"New category in Foods for Hemogen packs, including ones from Vanilla Races Expanded - Sanguophage mod.",Davai_CreateHemogenCategory_Tooltip,ModSettings.xml,keyed
+Davai_MovePlantMatterToFoodsCategory_Label,Move Plant matter category to Foods category,Davai_MovePlantMatterToFoodsCategory_Label,ModSettings.xml,keyed
+Davai_CreateDrugsSubcategories_Label,Split drugs into subcategories,Davai_CreateDrugsSubcategories_Label,ModSettings.xml,keyed
+Davai_CreateDrugsSubcategories_Tooltip,"Add subcategories for drugs: social, medical, hard, etc.",Davai_CreateDrugsSubcategories_Tooltip,ModSettings.xml,keyed
+Davai_MoveDyeToManufacturedCategory_Label,Move Dye to Manufactured category,Davai_MoveDyeToManufacturedCategory_Label,ModSettings.xml,keyed
+Davai_MoveYayoCombatAmmoCategoryToWeaponsCategory_Label,Move Yayo's Combat Ammo category to Weapons category,Davai_MoveYayoCombatAmmoCategoryToWeaponsCategory_Label,ModSettings.xml,keyed
+Davai_CreateComponentsCategory_Label,Add Components category,Davai_CreateComponentsCategory_Label,ModSettings.xml,keyed
+Davai_CreateComponentsCategory_Tooltip,New category for components.,Davai_CreateComponentsCategory_Tooltip,ModSettings.xml,keyed
+Davai_CreateNastyMeatCategory_Label,Add Nasty meat category,Davai_CreateNastyMeatCategory_Label,ModSettings.xml,keyed
+Davai_CreateNastyMeatCategory_Tooltip,"New category for nasty meat like Human meat, Insect meat, etc.",Davai_CreateNastyMeatCategory_Tooltip,ModSettings.xml,keyed
+Davai_ChangeSocialDrugsPolicy_Label,Change default Social drugs policy.,Davai_ChangeSocialDrugsPolicy_Label,ModSettings.xml,keyed
+Davai_ChangeSocialDrugsPolicy_Warning,Changes work only for new saves.,Davai_ChangeSocialDrugsPolicy_Warning,ModSettings.xml,keyed
+DSC_Core_CreateMealsSubcategories_DavaiBasicMeals.description,Move Meals to Basic meals category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_CreateSemiManufacturesCategory_Wort.description,Move Wort to Semi-manufactures category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_CreateCaravanFoodCategory_Pemmican.description,Move Pemmican to Caravan food category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_CreateCaravanFoodCategory_MealSurvivalPack.description,Move Packaged survival meal to Caravan food category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_CreateAnimalFeedCategory_Hay.description,"Move Hay, Kibble to Animal feed category",description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_MoveChocolateToSweetsCategory.description,Move Chocolate to Sweets category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_MoveInsectJellyToSweetsCategory.description,Move Insect jelly to Sweets category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_MoveAmbrosiaToSweetsCategory.description,Add Ambrosia to Sweets category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_MovePlantMatterToFoodsCategory.description,Move Plant matter category to Foods category,description,DavaiSortedCategories.ThingCategoryPatchDef/CorePatches.xml,def
+DSC_Core_MoveDyeToManufacturedCategory.description,Move Dye to Manufactured category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_CreateComponentsCategory.description,Move Components to Components category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DSC_Core_RawTasty.description,Move RawTasty ingestibles to Raw tasty category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/CorePatches.xml,def
+DavaiNastyMeat.label,nasty meat,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiRawTasty.label,raw tasty,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiSemimanufactures.label,semi-manufactures,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiCaravanFood.label,caravan food,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiAnimalFeed.label,animal feed,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiSweets.label,sweets,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiComponents.label,components,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiMilk.label,milk,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiMedicalDrugs.label,medical,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiDraughts.label,Draughts,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiSocialDrugs.label,social,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiDrinks.label,drinks,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiCigarettes.label,cigarettes,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiHardDrugs.label,hard,label,ThingCategoryDef/ThingCategories.xml,def
+DavaiSera.label,sera,label,ThingCategoryDef/ThingCategories.xml,def

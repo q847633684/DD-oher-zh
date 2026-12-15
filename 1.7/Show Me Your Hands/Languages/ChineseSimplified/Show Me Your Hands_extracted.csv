@@ -1,0 +1,265 @@
+key,text,tag,file,type
+SMYH.settings,Settings,SMYH.settings,Mod_Settings.xml,keyed
+SMYH.summary,Summary,SMYH.summary,Mod_Settings.xml,keyed
+SMYH.summary.tooltip,Click on a mod-name to filter the list to only show weapons from that mod,SMYH.summary.tooltip,Mod_Settings.xml,keyed
+SMYH.unknown,Unknown,SMYH.unknown,Mod_Settings.xml,keyed
+SMYH.uiscale.label,INFO \nUI-scale is not set to 1.0x. The settings GUI will look strange for some weapons.,SMYH.uiscale.label,Mod_Settings.xml,keyed
+SMYH.uiscale.tooltip,Some weapons need to be rotated as their texture dose not have the default angle. The rotation-function has issues when the UI-scale is set to anything else than 1.0x. It does not need to be changed for the settings to have effect.,SMYH.uiscale.tooltip,Mod_Settings.xml,keyed
+SMYH.copy.label,Copy manual values,SMYH.copy.label,Mod_Settings.xml,keyed
+SMYH.copy.tooltip,Copies the changed values to a XML-format that can be used to create better default definitions,SMYH.copy.tooltip,Mod_Settings.xml,keyed
+SMYH.copy.button,Copy all,SMYH.copy.button,Mod_Settings.xml,keyed
+SMYH.copied,Modified data copied to clipboard.,SMYH.copied,Mod_Settings.xml,keyed
+SMYH.copyselected.button,Copy selected,SMYH.copyselected.button,Mod_Settings.xml,keyed
+SMYH.paste.button,Paste settings,SMYH.paste.button,Mod_Settings.xml,keyed
+SMYH.copyone.button,Copy settings,SMYH.copyone.button,Mod_Settings.xml,keyed
+SMYH.paste.info,Settings pasted,SMYH.paste.info,Mod_Settings.xml,keyed
+SMYH.copy.info,Settings copied,SMYH.copy.info,Mod_Settings.xml,keyed
+SMYH.resetall.label,Manual config reset,SMYH.resetall.label,Mod_Settings.xml,keyed
+SMYH.resetall.tooltip,Reset all defined hand-settings,SMYH.resetall.tooltip,Mod_Settings.xml,keyed
+SMYH.resetall.button,Reset all,SMYH.resetall.button,Mod_Settings.xml,keyed
+SMYH.resetselected.button,Reset selected,SMYH.resetselected.button,Mod_Settings.xml,keyed
+SMYH.logging.label,Enable verbose logging,SMYH.logging.label,Mod_Settings.xml,keyed
+SMYH.logging.tooltip,"Shows verbose logging, for finding errors",SMYH.logging.tooltip,Mod_Settings.xml,keyed
+SMYH.rotation.label,Enable rotation support,SMYH.rotation.label,Mod_Settings.xml,keyed
+SMYH.rotation.tooltip,"Allows defining custom rotation of hands, this will only have effect when using a non-standard hand-texture",SMYH.rotation.tooltip,Mod_Settings.xml,keyed
+SMYH.replacementrenderer.label,Assume replacement renderers draw weapons,SMYH.replacementrenderer.label,Mod_Settings.xml,keyed
+SMYH.replacementrenderer.tooltip,"Enable if a mod skips the normal weapon-drawing method and weapon hands disappear. This only helps replacements that still call that method. Hands may appear on deliberately hidden weapons, or be positioned incorrectly.",SMYH.replacementrenderer.tooltip,Mod_Settings.xml,keyed
+SMYH.matchartificiallimb.label,Try to match replaced hands,SMYH.matchartificiallimb.label,Mod_Settings.xml,keyed
+SMYH.matchartificiallimb.tooltip,"If the pawns hands are replaced with an artificial hand, it will try to show the color of the artificial limb instead",SMYH.matchartificiallimb.tooltip,Mod_Settings.xml,keyed
+SMYH.matchhandamounts.label,Dont show missing hands,SMYH.matchhandamounts.label,Mod_Settings.xml,keyed
+SMYH.matchhandamounts.tooltip,"If the pawn is missing a hand, it will only show the main-hand on two-handed weapons",SMYH.matchhandamounts.tooltip,Mod_Settings.xml,keyed
+SMYH.showwhencarry.label,Show hands when carrying things,SMYH.showwhencarry.label,Mod_Settings.xml,keyed
+SMYH.showwhencarry.tooltip,Will draw hands when pawns are carrying things,SMYH.showwhencarry.tooltip,Mod_Settings.xml,keyed
+SMYH.showcrawling.label,Show hands when crawling,SMYH.showcrawling.label,Mod_Settings.xml,keyed
+SMYH.showcrawling.tooltip,Will show hands when the pawn is knocked down and crawling,SMYH.showcrawling.tooltip,Mod_Settings.xml,keyed
+SMYH.showothertimes.label,Always show hands,SMYH.showothertimes.label,Mod_Settings.xml,keyed
+SMYH.showothertimes.tooltip,"Will draw static hands at the sides of the pawn when not doing something else with them, some issues have been reported and Im working on a better way of doing this",SMYH.showothertimes.tooltip,Mod_Settings.xml,keyed
+SMYH.matcharmor.label,Try to match armor color,SMYH.matcharmor.label,Mod_Settings.xml,keyed
+SMYH.matcharmor.tooltip,"If the pawn is wearing an armor that covers the hands, the color of the hands will try to match the armors color",SMYH.matcharmor.tooltip,Mod_Settings.xml,keyed
+SMYH.resizehands.label,Resize hands based on body-drawsize,SMYH.resizehands.label,Mod_Settings.xml,keyed
+SMYH.resizehands.tooltip,Tries to match the size of the pawn when drawing the hands. This can look strange if the race-definition uses unexpected values.,SMYH.resizehands.tooltip,Mod_Settings.xml,keyed
+SMYH.repositionhands.label,Reposition hands on oversized weapons,SMYH.repositionhands.label,Mod_Settings.xml,keyed
+SMYH.repositionhands.tooltip,"Will compensate for weapons that have a larger draw-size. This option can be turned off in some cases where another mod overrides the draw-size, for example the animations in Yayo Combat 3.",SMYH.repositionhands.tooltip,Mod_Settings.xml,keyed
+SMYH.version.label,Installed mod-version: {0},SMYH.version.label,Mod_Settings.xml,keyed
+SMYH.error.weapon,"Error, could not find weapon {0} in the database",SMYH.error.weapon,Mod_Settings.xml,keyed
+SMYH.error.hands,"Error, could not find handinfo of {0} in the database",SMYH.error.hands,Mod_Settings.xml,keyed
+SMYH.error.texture,"Error, could not find texture info of {0} in the database",SMYH.error.texture,Mod_Settings.xml,keyed
+SMYH.twohands.label,Uses two hands,SMYH.twohands.label,Mod_Settings.xml,keyed
+SMYH.nohands.label,Uses no hands,SMYH.nohands.label,Mod_Settings.xml,keyed
+SMYH.mainhandhorizontal.label,Main hand horizontal,SMYH.mainhandhorizontal.label,Mod_Settings.xml,keyed
+SMYH.mainhandvertical.label,Main hand vertical,SMYH.mainhandvertical.label,Mod_Settings.xml,keyed
+SMYH.mainhandrotation.label,Main hand rotation,SMYH.mainhandrotation.label,Mod_Settings.xml,keyed
+SMYH.renderbehind.label,Render behind weapon,SMYH.renderbehind.label,Mod_Settings.xml,keyed
+SMYH.offhandhorizontal.label,Off hand horizontal,SMYH.offhandhorizontal.label,Mod_Settings.xml,keyed
+SMYH.offhandvertical.label,Off hand vertical,SMYH.offhandvertical.label,Mod_Settings.xml,keyed
+SMYH.offhandrotation.label,Off hand rotation,SMYH.offhandrotation.label,Mod_Settings.xml,keyed
+SMYH.style.label,Style:,SMYH.style.label,Mod_Settings.xml,keyed
+SMYH.styledefault.label,Default,SMYH.styledefault.label,Mod_Settings.xml,keyed
+SMYH.degree,{0}°,SMYH.degree,Mod_Settings.xml,keyed
+SMYH.reset.button,Reset,SMYH.reset.button,Mod_Settings.xml,keyed
+SMYH.undo.button,Undo,SMYH.undo.button,Mod_Settings.xml,keyed
+SMYH.save.button,Save,SMYH.save.button,Mod_Settings.xml,keyed
+SMYH.resetsingle.confirm,This will remove any saved hand-setting for the weapon and reload the default settings,SMYH.resetsingle.confirm,Mod_Settings.xml,keyed
+SMYH.resetall.confirm,This will remove ALL saved hand-setting for ALL weapons and reload the default settings,SMYH.resetall.confirm,Mod_Settings.xml,keyed
+SMYH.resetselected.confirm,This will remove all saved hand-setting for the mod {0},SMYH.resetselected.confirm,Mod_Settings.xml,keyed
+SMYH.showhidden,Show {0} hidden weapons,SMYH.showhidden,Mod_Settings.xml,keyed
+SMYH.weaponrow.red,Uses the default settings,SMYH.weaponrow.red,Mod_Settings.xml,keyed
+SMYH.weaponrow.cyan,Has custom settings included in the mod,SMYH.weaponrow.cyan,Mod_Settings.xml,keyed
+SMYH.weaponrow.green,Has personal settings defined by the player,SMYH.weaponrow.green,Mod_Settings.xml,keyed
+SMYH.draginfo,"Left-click drag to set the main-hand position, right-click drag to set the off-hand position.",SMYH.draginfo,Mod_Settings.xml,keyed
+SMYH.rotate,"Use the scroll wheel to rotate the hands, hold SHIFT for faster rotation",SMYH.rotate,Mod_Settings.xml,keyed
+SMYH.basehandsize.label,Base handsize: {0},SMYH.basehandsize.label,Mod_Settings.xml,keyed
+SMYH.basehandsize.tooltip,The base handsize before any bodysize-recalculations,SMYH.basehandsize.tooltip,Mod_Settings.xml,keyed
+SMYH.showhandscolonistsonly.label,Only show on colonists,SMYH.showhandscolonistsonly.label,Mod_Settings.xml,keyed
+SMYH.showhandscolonistsonly.tooltip,"Hands will only be shown on colonists, slaves, colony mechs and other player controlled pawns.",SMYH.showhandscolonistsonly.tooltip,Mod_Settings.xml,keyed
+SMYH.showonraces.label,Enabled races,SMYH.showonraces.label,Mod_Settings.xml,keyed
+SMYH.showonraces.search,Search,SMYH.showonraces.search,Mod_Settings.xml,keyed
+SMYH.search.tooltip,"Search by weapon name, defname or modname",SMYH.search.tooltip,Mod_Settings.xml,keyed
+SMYH.showonraces.reset,Reset,SMYH.showonraces.reset,Mod_Settings.xml,keyed
+ClutterHandsSettings_Anomaly.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Anomaly.xml,def
+ClutterHandsSettings_Biotech.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Biotech.xml,def
+ClutterHandsSettings_Core.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Core.xml,def
+ClutterHandsSettings_Odyssey.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Odyssey.xml,def
+ClutterHandsSettings_YayosCombat3_.label,Weapon hand settings,label,WHands.ClutterHandsTDef/OneOff.xml,def
+ClutterHandsSettings_MiscellaneousCORE_.label,Weapon hand settings,label,WHands.ClutterHandsTDef/OneOff.xml,def
+ClutterHandsSettings_MiscTurretBaseObjects.label,Weapon hand settings,label,WHands.ClutterHandsTDef/OneOff.xml,def
+ClutterHandsSettings_FireWardenContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/OneOff.xml,def
+ClutterHandsSettings_FireExtinguisherContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/OneOff.xml,def
+ClutterHandsSettings_Royalty.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Royalty.xml,def
+ClutterHandsSettings_ArsenalofReaction.label,Weapon hand settings,label,WHands.ClutterHandsTDef/4ydra.arsenalofreaction.xml,def
+ClutterHandsSettings_ArasakaCorporation.label,Weapon hand settings,label,WHands.ClutterHandsTDef/alien.arasakacorporation.xml,def
+ClutterHandsSettings_BattlefieldSupply.label,Weapon hand settings,label,WHands.ClutterHandsTDef/andery233xj.mod.BattlefieldSupply.xml,def
+ClutterHandsSettings_TheBlackArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Aoba.Musket.xml,def
+ClutterHandsSettings_Androidtiers.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Atlas.AndroidTiers.xml,def
+ClutterHandsSettings_Crystalloid.label,Weapon hand settings,label,WHands.ClutterHandsTDef/atomicravioli.crystalloid.xml,def
+ClutterHandsSettings_Rimlaser.label,Weapon hand settings,label,WHands.ClutterHandsTDef/automatic.rimlaser.xml,def
+ClutterHandsSettings_HellsingARMSUltimate.label,Weapon hand settings,label,WHands.ClutterHandsTDef/baskerville.hellsingarmsultimate.xml,def
+ClutterHandsSettings_CombatExtendedGuns.label,Weapon hand settings,label,WHands.ClutterHandsTDef/CEGuns.xml,def
+ClutterHandsSettings_CombatExtended.label,Weapon hand settings,label,WHands.ClutterHandsTDef/CETeam.CombatExtended.xml,def
+ClutterHandsSettings_GunsGaloreAmericanCivilWar.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.americancivilwar.i.xml,def
+ClutterHandsSettings_GunsGaloreColdWarChinaVietnam.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.coldwar.chinavietnam.xml,def
+ClutterHandsSettings_GunsGaloreColdWarGermanyAustria.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.coldwar.germanyaustria.xml,def
+ClutterHandsSettings_GunsGaloreColdWarUK.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.coldwar.uk.xml,def
+ClutterHandsSettings_GunsGaloreColdWarUSA.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.coldwar.usa.xml,def
+ClutterHandsSettings_GunsGaloreCopsRobbersColdWar.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.copsandrobbers.coldwar.xml,def
+ClutterHandsSettings_GunsGaloreGreatWarCentralPowers.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.greatwar.centralpowers.xml,def
+ClutterHandsSettings_GunsGaloreIndustrialAgeI.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.industrialage.i.xml,def
+ClutterHandsSettings_GunsGaloreMagnum.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.magnum.i.xml,def
+ClutterHandsSettings_GunsGaloreModernNorthKorea.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.modern.northkorea.xml,def
+ClutterHandsSettings_GunsGaloreXHexagonTactical.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.x.hexagontactical.xml,def
+ClutterHandsSettings_GunsGaloreXRunNGunners.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.gunsgalore.x.runningunners.xml,def
+ClutterHandsSettings_ArmsGaloreTastyMedieval.label,Weapon hand settings,label,WHands.ClutterHandsTDef/cgf1.meleegalore.medieval.i.xml,def
+ClutterHandsSettings_CPMilitaryFurniture.label,Weapon hand settings,label,WHands.ClutterHandsTDef/CP.Military.Furniture.xml,def
+ClutterHandsSettings_CPRimmuNationWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/CP.RimmuNation.Weapons.xml,def
+ClutterHandsSettings_MedievalOverhaul.label,Weapon hand settings,label,WHands.ClutterHandsTDef/DankPyon.Medieval.Overhaul.xml,def
+ClutterHandsSettings_ChargeLoadingLeeEnfield.label,Weapon hand settings,label,WHands.ClutterHandsTDef/dkpepper.chargeloadingleeenfield.xml,def
+ClutterHandsSettings_AncientEasternArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Eastern.Armory.Geminingen.xml,def
+ClutterHandsSettings_EccentricFoxsArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/eccentriceech.foxysarmory2.xml,def
+ClutterHandsSettings_EccentricExtrasSignatureWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/eccentricextras.signatureweapons.xml,def
+ClutterHandsSettings_EccentricTechFlares.label,Weapon hand settings,label,WHands.ClutterHandsTDef/eccentrictech.flares2.xml,def
+ClutterHandsSettings_PersonaCryptech.label,Weapon hand settings,label,WHands.ClutterHandsTDef/hamster.personacryptech.xml,def
+ClutterHandsSettings_DuskArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Harkon.DF.Dusk.xml,def
+ClutterHandsSettings_GunNutChapterOne.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Harkon.GunNut.Chapter1.xml,def
+ClutterHandsSettings_GunNutChapterTwo.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Harkon.GunNut.Chapter2.xml,def
+ClutterHandsSettings_GunNutColtAnaconda.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Harkon.GunNut.ColtAnaconda.xml,def
+ClutterHandsSettings_GunNutCommunityPack.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Harkon.GunNut.Community.xml,def
+ClutterHandsSettings_GunNutKSGShotgun.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Harkon.GunNut.KSGShotgun.xml,def
+ClutterHandsSettings_GunNutWinchesterM97TrenchGun.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Harkon.GunNut.M97TrenchGun.xml,def
+ClutterHandsSettings_HRKRIMATWARWW2JapaneseWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/harkon.rimatwar.ww2japaneseweapons.xml,def
+ClutterHandsSettings_DishonoredArmorandWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/iluvsilicon.dishonoredarmorandweapons.xml,def
+ClutterHandsSettings_KillzoneConceptArmorSet.label,Weapon hand settings,label,WHands.ClutterHandsTDef/jangodsoul.bot.soldier.xml,def
+ClutterHandsSettings_JDSExiledDawn.label,Weapon hand settings,label,WHands.ClutterHandsTDef/jangodsoul.exileddawn.xml,def
+ClutterHandsSettings_HiggsMonaghanArmorSet.label,Weapon hand settings,label,WHands.ClutterHandsTDef/JangoDsoul.HiggsA.DS.xml,def
+ClutterHandsSettings_MechanizedArmorSet.label,Weapon hand settings,label,WHands.ClutterHandsTDef/JangoDsoul.Mechanized.xml,def
+ClutterHandsSettings_JDSTheForgeCaesarLegionArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/jangodsoul.theforge.caesarlegionarmory.xml,def
+ClutterHandsSettings_JDSTheForgeNCRArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/jangodsoul.theforge.ncrarmory.xml,def
+ClutterHandsSettings_CivilizationBeyondEarthArmorSets.label,Weapon hand settings,label,WHands.ClutterHandsTDef/JangoDsoul.TierArmor.Civil.xml,def
+ClutterHandsSettings_MechanoidBenchTwo.label,Weapon hand settings,label,WHands.ClutterHandsTDef/JGH.MechanoidBench2.xml,def
+ClutterHandsSettings_KenshiArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Kenshi.Armory.Geminingen.xml,def
+ClutterHandsSettings_KitsVFEWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/KIT.VFEWeapons.xml,def
+ClutterHandsSettings_WarhammerSkaven.label,Weapon hand settings,label,WHands.ClutterHandsTDef/kompadt.warhammer.skaven.xml,def
+ClutterHandsSettings_TheBrotherhoodCompendium.label,Weapon hand settings,label,WHands.ClutterHandsTDef/KurtusMob.BosCompendium.xml,def
+ClutterHandsSettings_LordoftheRimsDwarves.label,Weapon hand settings,label,WHands.ClutterHandsTDef/LordOfTheRims.Dwarves.xml,def
+ClutterHandsSettings_LordoftheRimsElves.label,Weapon hand settings,label,WHands.ClutterHandsTDef/LordOfTheRims.Elves.xml,def
+ClutterHandsSettings_LordoftheRimsHobbits.label,Weapon hand settings,label,WHands.ClutterHandsTDef/LordOfTheRims.Hobbits.xml,def
+21stCenturyArsenal_HandsSettings.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.21stCenturyArsenal.xml,def
+ClutterHandsSettings_AdaptationRefusalContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.AdaptationRefusal.xml,def
+ClutterHandsSettings_AncientAsianWeaponsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.AncientAsianWeapons.xml,def
+AncientRim_HandsSettings.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.AncientRim.xml,def
+ClutterHandsSettings_ApexRimworldLegendsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.ApexRimworldLegends.xml,def
+ArrowPlease_HandsSettings.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.ArrowPlease.xml,def
+ClutterHandsSettings_AvaliRaceModContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.AvaliRaceMod.xml,def
+ClutterHandsSettings_BlowgunsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Blowguns.xml,def
+ClutterHandsSettings_CactaceaeContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Cactaceae.xml,def
+ClutterHandsSettings_CallofCthulhuFactionsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.CallofCthulhuFactionsItemsOnly.xml,def
+ClutterHandsSettings_CaridionArsenalContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.CaridionArsenal.xml,def
+ClutterHandsSettings_CrusadersFactionContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.CrusadersFaction.xml,def
+CyberneticWarfare_HandsSettings.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.CyberneticWarfare.xml,def
+DoomFactions_HandsSettings.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.DoomFactions.xml,def
+ClutterHandsSettings_DuneContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Dune.xml,def
+ClutterHandsSettings_EMAncientTechnologyContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.EMAncientTechnology.xml,def
+ClutterHandsSettings_FerrexRace.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.FerrexRace.xml,def
+ClutterHandsSettings_FilthyOrcInvasion.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.FilthyOrcInvasion.xml,def
+ClutterHandsSettings_GMsSombreroContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.GerrymonsSombrero.xml,def
+ClutterHandsSettings_GhostGearContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.GhostGear.xml,def
+ClutterHandsSettings_GimmicksContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Gimmicks.xml,def
+ClutterHandsSettings_GonewiththeRimwave.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.GonewiththeRimwave.xml,def
+ClutterHandsSettings_HaloRimworldPsychicPulseArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.HaloRimworldPsychicPulseArmory.xml,def
+ClutterHandsSettings_HarrowedLight.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.HarrowedLight.xml,def
+ClutterHandsSettings_HumanoidProject.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.HumanoidProject.xml,def
+ClutterHandsSettings_InfinityRimAriadna.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.InfinityRimAriadna.xml,def
+ClutterHandsSettings_LogannRace.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.LogannRace.xml,def
+ClutterHandsSettings_LordoftheRimsMenAndBeasts.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.LordoftheRimsMenAndBeasts.xml,def
+ClutterHandsSettings_LysitheansContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Lysitheans.xml,def
+ClutterHandsSettings_MeleePleaseContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.MeleePlease.xml,def
+ClutterHandsSettings_NanotrasenArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.NanotrasenArmory.xml,def
+ClutterHandsSettings_NorbalVikingProgramContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Norbals.xml,def
+ClutterHandsSettings_O21Rimhammer40KContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.O21Rimhammer40K.xml,def
+ClutterHandsSettings_OuterRimTatooineContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.OuterRimTatooine.xml,def
+ClutterHandsSettings_PiratesContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Pirates.xml,def
+ClutterHandsSettings_PreTranscendedContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.PreTranscended.xml,def
+ClutterHandsSettings_RaccRaceContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.RaccRace.xml,def
+ClutterHandsSettings_RamboWeaponsPackContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.RamboWeaponsPack.xml,def
+ClutterHandsSettings_RedArmyContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.RedArmy.xml,def
+ClutterHandsSettings_RimGateJaffaKreeContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.RimGateJaffaKree.xml,def
+ClutterHandsSettings_RimworldWesternizationProjectContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.RimworldWesternizationProject.xml,def
+ClutterHandsSettings_SimpleSlingshotContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.SimpleSlingshot.xml,def
+ClutterHandsSettings_SkavenUpgradedContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.SkavenUpgraded.xml,def
+ClutterHandsSettings_SaveOurShip2SpaceGear.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.SOS2SpaceGear.xml,def
+ClutterHandsSettings_StarshipTroopersWeaponsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.StarshipTroopersWeapons.xml,def
+ClutterHandsSettings_StarTrekFederationContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.StarTrekFederation.xml,def
+ClutterHandsSettings_SwordsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Swords.xml,def
+ClutterHandsSettings_SyndicateClassicContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.SyndicateClassic.xml,def
+ClutterHandsSettings_TacticalChargedGearContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.TacticalChargedGear.xml,def
+ClutterHandsSettings_TakisRandomStuffContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.TakisRandomStuff.xml,def
+ClutterHandsSettings_TheWitcherTrialsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.TheWitcherTrials.xml,def
+ClutterHandsSettings_ThingamajigsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Thingamajigs.xml,def
+ClutterHandsSettings_ThoriummodContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.ThoriumMod.xml,def
+ClutterHandsSettings_TuskenGearModContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.TuskenGearMod.xml,def
+ClutterHandsSettings_WesteradoContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.Westerado.xml,def
+ClutterHandsSettings_XennRaceContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Mlie.XennRace.xml,def
+ClutterHandsSettings_LotRUrukHaiRaceMod.label,Weapon hand settings,label,WHands.ClutterHandsTDef/morgante.lotrurukhairacemod.xml,def
+ClutterHandsSettings_MorgantePostApocalypticWeaponsPack.label,Weapon hand settings,label,WHands.ClutterHandsTDef/morgante.morgantepostapocalypticweaponspack.xml,def
+ClutterHandsSettings_IronHarvestPkp17EisenhansPowerarmor.label,Weapon hand settings,label,WHands.ClutterHandsTDef/nazgul.eisenhanspowerarmor.xml,def
+ClutterHandsSettings_AlienVsPredator.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Ogliss.AlienVsPredator.xml,def
+ClutterHandsSettings_GearsofWarLancer.label,Weapon hand settings,label,WHands.ClutterHandsTDef/ogliss.gearsofwar.lancer.xml,def
+ClutterHandsSettings_VanillaFactionsExpandedMedieval.label,Weapon hand settings,label,WHands.ClutterHandsTDef/OskarPotocki.VanillaFactionsExpanded.MedievalModule.xml,def
+ClutterHandsSettings_VanillaFactionsExpandedInsectoids.label,Weapon hand settings,label,WHands.ClutterHandsTDef/OskarPotocki.VFE.Insectoid.xml,def
+ClutterHandsSettings_VanillaFactionsExpandedMechanoids.label,Weapon hand settings,label,WHands.ClutterHandsTDef/oskarpotocki.vfe.mechanoid.xml,def
+ClutterHandsSettings_VanillaFactionsExpandedVikings.label,Weapon hand settings,label,WHands.ClutterHandsTDef/OskarPotocki.VFE.Vikings.xml,def
+ClutterHandsSettings_HeavyMeleeWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/PitchStone.HeavyMeleeWeapons.xml,def
+ClutterHandsSettings_PrimitiveWorkbenches.label,Weapon hand settings,label,WHands.ClutterHandsTDef/PrimitiveProduction.velcroboy333.xml,def
+ClutterHandsSettings_PrimitiveTools.label,Weapon hand settings,label,WHands.ClutterHandsTDef/PrimitiveTools.velcroboy333.xml,def
+ClutterHandsSettings_StarWarsFactionsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/projectjedi.factions.xml,def
+ClutterHandsSettings_StarWarsFullyFunctionalLightsabersContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/projectjedi.lightsabers.xml,def
+ClutterHandsSettings_ReinforcedMechanoid.label,Weapon hand settings,label,WHands.ClutterHandsTDef/ReinforcedMechanoids2.xml,def
+ClutterHandsSettings_FCPFalloutCreationClubRiflePack.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpccrp.xml,def
+ClutterHandsSettings_FCPChildrenofAtomEquipmentTeaser.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpcoa.xml,def
+ClutterHandsSettings_FCPChineseRemnantEquipmentTeaser.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpcre.xml,def
+ClutterHandsSettings_FCPDesertRangerEquipmentTeaser.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpdr.xml,def
+ClutterHandsSettings_FCPFalloutNewVegasAssaultRiflesandLMGPack.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpfnvarlmg.xml,def
+ClutterHandsSettings_FCPFNVHeavyWeaponsPack.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpfnvheavyweapons.xml,def
+ClutterHandsSettings_FCPFalloutNewVegasPistols.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpfnvpsitols.xml,def
+ClutterHandsSettings_FCPFalloutNewVegasRevolvers.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpfnvrevolvers.xml,def
+ClutterHandsSettings_FCPFalloutNewVegasShotguns.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpfnvshotguns.xml,def
+ClutterHandsSettings_FCPFalloutNewVegasSubmachineGuns.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpfnvsmg.xml,def
+ClutterHandsSettings_FCPInstituteandRailroadTeaser.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpir.xml,def
+ClutterHandsSettings_FCPMinutemanEquipmentTeaser.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.fcpmmet.xml,def
+ClutterHandsSettings_FCPMakeshiftWeaponsPack.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rick.lunz.fcpmks.xml,def
+ClutterHandsSettings_RimEffectCore.label,Weapon hand settings,label,WHands.ClutterHandsTDef/RimEffect.Core.xml,def
+ClutterHandsSettings_RimEffectExtendedCut.label,Weapon hand settings,label,WHands.ClutterHandsTDef/RimEffect.ExtendedCut.xml,def
+ClutterHandsSettings_RimEffectNSeven.label,Weapon hand settings,label,WHands.ClutterHandsTDef/RimEffect.N7.xml,def
+ClutterHandsSettings_rimofmadnesscallofcthulhufactions.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rimofmadness.callofcthulhu.factions.xml,def
+ClutterHandsSettings_CallofCthulhuCultsContinued.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rimofmadness.CallofCthulhuCults.xml,def
+ClutterHandsSettings_RimsenalEnhancedVanillaPack.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rimsenal.EVP.xml,def
+ClutterHandsSettings_RimsenalFeralFactionPack.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rimsenal.feral.xml,def
+ClutterHandsSettings_RustHandmadeWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/rust.handmade.weapons.xml,def
+ClutterHandsSettings_CorinthianRoyalArmoury.label,Weapon hand settings,label,WHands.ClutterHandsTDef/s16.ddm.xml,def
+ClutterHandsSettings_GeneticRim.label,Weapon hand settings,label,WHands.ClutterHandsTDef/sarg.geneticrim.xml,def
+ClutterHandsSettings_RimsecSecurity.label,Weapon hand settings,label,WHands.ClutterHandsTDef/shakesthespeare.RimsecSecurity.xml,def
+ClutterHandsSettings_SCThrumboHornWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Si.ThrumboHornWeapons.xml,def
+ClutterHandsSettings_PowerTools.label,Weapon hand settings,label,WHands.ClutterHandsTDef/Simmin.PowerTools.xml,def
+ClutterHandsSettings_SparklingWorldsFullMod.label,Weapon hand settings,label,WHands.ClutterHandsTDef/SparklingWorldsFullMod.xml,def
+ClutterHandsSettings_Megafauna.label,Weapon hand settings,label,WHands.ClutterHandsTDef/spino.megafauna.xml,def
+ClutterHandsSettings_TRAHSBOTWAncientArmory.label,Weapon hand settings,label,WHands.ClutterHandsTDef/trahspanda.botw.ancientweapons.xml,def
+ClutterHandsSettings_TurretCollectionUnofficial.label,Weapon hand settings,label,WHands.ClutterHandsTDef/TurretCollection.xml,def
+ClutterHandsSettings_AlteredCarbonUltratechUnleashed.label,Weapon hand settings,label,WHands.ClutterHandsTDef/UltratechAlteredCarbon.xml,def
+ClutterHandsSettings_VanillaBrewingExpanded.label,Weapon hand settings,label,WHands.ClutterHandsTDef/vanillaexpanded.vbrewecandt.xml,def
+ClutterHandsSettings_VanillaWeaponsExpanded.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VanillaExpanded.VWE.xml,def
+ClutterHandsSettings_VanillaWeaponsExpandedCoilguns.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VanillaExpanded.VWEC.xml,def
+ClutterHandsSettings_VanillaWeaponsExpandedHeavyWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VanillaExpanded.VWEHW.xml,def
+ClutterHandsSettings_VanillaWeaponsExpandedLaser.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VanillaExpanded.VWEL.xml,def
+ClutterHandsSettings_VanillaWeaponsExpandedMakeshift.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VanillaExpanded.VWEMS.xml,def
+ClutterHandsSettings_VanillaWeaponsExpandedNonLethal.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VanillaExpanded.VWENL.xml,def
+ClutterHandsSettings_VanillaWeaponsExpandedQuickdraw.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VanillaExpanded.VWEQ.xml,def
+ClutterHandsSettings_VanillaWeaponsExpandedTribal.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VanillaExpanded.VWETB.xml,def
+ClutterHandsSettings_VanillaFactionsExpandedClassical.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VFEC.xml,def
+ClutterHandsSettings_VanillaFactionsExpandedEmpire.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VFEE.xml,def
+ClutterHandsSettings_VanillaFactionsExpandedPirates.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VFEP.xml,def
+ClutterHandsSettings_VanillaFactionsExpandedSettlers.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VFES.xml,def
+ClutterHandsSettings_VanillaPsycastsExpanded.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VPE.xml,def
+ClutterHandsSettings_Core_VanillaTexturesExpanded.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VTE.xml,def
+ClutterHandsSettings_VanillaWeaponsExpandedFrontier.label,Weapon hand settings,label,WHands.ClutterHandsTDef/VWEFT.xml,def
+ClutterHandsSettings_OgamsWarbannerMod.label,Weapon hand settings,label,WHands.ClutterHandsTDef/warbanner.warbanner.xml,def
+ClutterHandsSettings_XCOMWeapons.label,Weapon hand settings,label,WHands.ClutterHandsTDef/XCOMWeapons.velcroboy333.xml,def
+ClutterHandsSettings_AnimaGear.label,Weapon hand settings,label,WHands.ClutterHandsTDef/xrushha.animagear.xml,def

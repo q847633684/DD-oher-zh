@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Someone once thought that creating supersized spiders for hyperweave-webs production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Blizzarisk is a mutant variation of the Feralisk that has adapted to extremely cold climates.\n\nBlizzarisks attack by throwing spider webs at their prey. These huge webs both stun and freeze anyone they touch, allowing the Blizzarisk to close in and finish the kill with their fearsome venom laced fangs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
+  <AA_Blizzarisk.description>Someone once thought that creating supersized spiders for hyperweave-webs production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Blizzarisk is a mutant variation of the Feralisk that has adapted to extremely cold climates.\n\nBlizzarisks attack by throwing spider webs at their prey. These huge webs both stun and freeze anyone they touch, allowing the Blizzarisk to close in and finish the kill with their fearsome venom laced fangs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Blizzarisk.description>
+  <!--EN: blizzarisk-->
+  <AA_Blizzarisk.label>blizzarisk</AA_Blizzarisk.label>
+  <!--EN: left first leg-->
+  <AA_Blizzarisk.tools.0.label>left first leg</AA_Blizzarisk.tools.0.label>
+  <!--EN: right first leg-->
+  <AA_Blizzarisk.tools.1.label>right first leg</AA_Blizzarisk.tools.1.label>
+  <!--EN: head-->
+  <AA_Blizzarisk.tools.3.label>head</AA_Blizzarisk.tools.3.label>
+  <!--EN: AA_ClutchmotherNotTameable-->
+  <AA_BlizzariskClutchMother.comps.1.message>AA_ClutchmotherNotTameable</AA_BlizzariskClutchMother.comps.1.message>
+  <!--EN: Someone once thought that creating supersized spiders for hyperweave-webs production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Blizzarisk is a mutant variation of the Feralisk that has adapted to extremely cold climates\n\nBlizzarisks attack by throwing spider webs at their prey. These huge webs both stun and freeze anyone they touch, allowing the Blizzarisk to close in and finish the kill with their fearsome venom laced fangs.\n\nThis Blizzarisk seems to be of much larger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
+  <AA_BlizzariskClutchMother.description>Someone once thought that creating supersized spiders for hyperweave-webs production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Blizzarisk is a mutant variation of the Feralisk that has adapted to extremely cold climates\n\nBlizzarisks attack by throwing spider webs at their prey. These huge webs both stun and freeze anyone they touch, allowing the Blizzarisk to close in and finish the kill with their fearsome venom laced fangs.\n\nThis Blizzarisk seems to be of much larger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BlizzariskClutchMother.description>
+  <!--EN: blizzarisk clutch mother-->
+  <AA_BlizzariskClutchMother.label>blizzarisk clutch mother</AA_BlizzariskClutchMother.label>
+  <!--EN: left first leg-->
+  <AA_BlizzariskClutchMother.tools.0.label>left first leg</AA_BlizzariskClutchMother.tools.0.label>
+  <!--EN: right first leg-->
+  <AA_BlizzariskClutchMother.tools.1.label>right first leg</AA_BlizzariskClutchMother.tools.1.label>
+  <!--EN: head-->
+  <AA_BlizzariskClutchMother.tools.3.label>head</AA_BlizzariskClutchMother.tools.3.label>
+</LanguageData>

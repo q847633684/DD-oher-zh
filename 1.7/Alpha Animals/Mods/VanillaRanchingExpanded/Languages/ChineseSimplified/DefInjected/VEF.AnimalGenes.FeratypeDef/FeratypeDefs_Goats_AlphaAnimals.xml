@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A genetically modified variant of wild sheep that produces a thick grey wool that acts as a great insulator.-->
+  <AA_GreyCoatedMouflon.description>A genetically modified variant of wild sheep that produces a thick grey wool that acts as a great insulator.</AA_GreyCoatedMouflon.description>
+  <!--EN: grey-coated mouflon-->
+  <AA_GreyCoatedMouflon.label>grey-coated mouflon</AA_GreyCoatedMouflon.label>
+  <!--EN: A stubborn herbivore that shares much of its genome with the predatory Nightling, hinting at a common origin.-->
+  <AA_NightRam.description>A stubborn herbivore that shares much of its genome with the predatory Nightling, hinting at a common origin.</AA_NightRam.description>
+  <!--EN: nightram-->
+  <AA_NightRam.label>nightram</AA_NightRam.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Cargo pod summons 5 tamed Aerofleet-->
+  <AA_NormalFleetDrop.description>Cargo pod summons 5 tamed Aerofleet</AA_NormalFleetDrop.description>
+  <!--EN: Call fleet support-->
+  <AA_NormalFleetDrop.label>Call fleet support</AA_NormalFleetDrop.label>
+  <!--EN: Cargo pod summons 2 tamed 'lisks-->
+  <AA_NormalLiskSquad.description>Cargo pod summons 2 tamed 'lisks</AA_NormalLiskSquad.description>
+  <!--EN: Call lisk squad-->
+  <AA_NormalLiskSquad.label>Call lisk squad</AA_NormalLiskSquad.label>
+</LanguageData>

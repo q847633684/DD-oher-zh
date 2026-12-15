@@ -1,0 +1,143 @@
+key,text,tag,file,type
+Mint.GearMenu,Mint Gear Menu,Mint.GearMenu,MintMenus.xml,keyed
+Mint.GearMenuVisible,Main button visible,Mint.GearMenuVisible,MintMenus.xml,keyed
+Mint.GearMenuDesc,Activate a button to open a gear management menu which allows you to drag and drop available gear onto any pawn,Mint.GearMenuDesc,MintMenus.xml,keyed
+Mint.Setup,Setup,Mint.Setup,MintMenus.xml,keyed
+Mint.AssignMenu,Mint Assign Menu,Mint.AssignMenu,MintMenus.xml,keyed
+Mint.AssignMenuDesc,Replace the default assign menu with a mint version,Mint.AssignMenuDesc,MintMenus.xml,keyed
+MessageCantEquipWhileDowned,Can't equip while downed,MessageCantEquipWhileDowned,MintMenus.xml,keyed
+Mint.ShowMintBillsButton,Show mint bills main button,Mint.ShowMintBillsButton,MintMenus.xml,keyed
+Mint.ShowMintBillsButtonTip,Show the mint bills button on the main tabs list along the bottom of the screen,Mint.ShowMintBillsButtonTip,MintMenus.xml,keyed
+ReplacePlantMenuTip,"Open the mint plant menu instead of vanilla drop down, if disabled you can ctrl click to open the mint menu instead",ReplacePlantMenuTip,MintMenus.xml,keyed
+Mint.ShowBillWorkIcons,Show work to make icons,Mint.ShowBillWorkIcons,MintMenus.xml,keyed
+Mint.ShowBillIngredientIcons,Show ingredient icons,Mint.ShowBillIngredientIcons,MintMenus.xml,keyed
+Mint.PinCompareTip,Pin the last hovered bill and compare it with the bill under the mouse,Mint.PinCompareTip,MintMenus.xml,keyed
+Mint.CompareDifferencesOnly,Differences only,Mint.CompareDifferencesOnly,MintMenus.xml,keyed
+Mint.CompareNoDifferences,No differences,Mint.CompareNoDifferences,MintMenus.xml,keyed
+Mint.ConfirmDeleteTemplate,Confirm delete clone,Mint.ConfirmDeleteTemplate,MintMenus.xml,keyed
+Mint.RenameTemplateTip,Rename,Mint.RenameTemplateTip,MintMenus.xml,keyed
+Mint.Clones,Clones,Mint.Clones,MintMenus.xml,keyed
+Mint.Bills,Bills,Mint.Bills,MintMenus.xml,keyed
+Mint.PasteTemplateTip,Paste bill stack to table,Mint.PasteTemplateTip,MintMenus.xml,keyed
+Mint.CloneBills,Clone Bills,Mint.CloneBills,MintMenus.xml,keyed
+Mint.DeleteTemplate,Delete Template,Mint.DeleteTemplate,MintMenus.xml,keyed
+Mint.CloneWorktable,Clone the bill stack from this worktable,Mint.CloneWorktable,MintMenus.xml,keyed
+Mint.SelectABenchToAddBills,Select a bench to add a bill,Mint.SelectABenchToAddBills,MintMenus.xml,keyed
+AutoCloseArchitect,Close on select,AutoCloseArchitect,MintMenus.xml,keyed
+AutoCloseArchitectDesc,Closes the architect menu when a designator is selected,AutoCloseArchitectDesc,MintMenus.xml,keyed
+ResearchQueueTip,Research Queue - Drag to order,ResearchQueueTip,MintMenus.xml,keyed
+QueueResearchProj,Queue,QueueResearchProj,MintMenus.xml,keyed
+EnablePinningResources,Enable Resource pinning,EnablePinningResources,MintMenus.xml,keyed
+EnablePinningResourcesTip,Ctrl click on things in the resource readout to pin them to the top (category mode only),EnablePinningResourcesTip,MintMenus.xml,keyed
+ShowHideResourceList,Hide resource readout,ShowHideResourceList,MintMenus.xml,keyed
+ShowHideResourceListTip,Hide the resource readout on the left of the screen,ShowHideResourceListTip,MintMenus.xml,keyed
+ReplacePlantMenu,Mint Plant Menu,ReplacePlantMenu,MintMenus.xml,keyed
+ResearchCompletionMode,Research Completion Mode,ResearchCompletionMode,MintMenus.xml,keyed
+MintHelpLinks,Support Links,MintHelpLinks,MintMenus.xml,keyed
+MintDiscord,Dubs Mods Discord,MintDiscord,MintMenus.xml,keyed
+ProjectStopped,Project stopped,ProjectStopped,MintMenus.xml,keyed
+MintWiki,Mint Menus Wiki,MintWiki,MintMenus.xml,keyed
+BillSearchTip,Searchable words include:\n\nAny words in bill labels or product labels e.g. pants\n\nStuff categories e.g. leather\n\nBody part groups e.g. head\n\nTags e.g. industrial\n\nLayers e.g. overhead,BillSearchTip,MintMenus.xml,keyed
+TargetProject,Target Project: {0},TargetProject,MintMenus.xml,keyed
+MintWheelEditMode,Click designators in the architect menu to add them to the wheel\nDrag and drop to arrange in the wheel,MintWheelEditMode,MintMenus.xml,keyed
+MintWheelDesc,Mint Wheel {0}/{1} Ctrl+Click to assign,MintWheelDesc,MintMenus.xml,keyed
+MintWheelMenu,Mint Wheel Menu,MintWheelMenu,MintMenus.xml,keyed
+MintWheelonrightclick,Mint Wheel on right click,MintWheelonrightclick,MintMenus.xml,keyed
+MintWheelRightClickDesc,Open the Mint wheel on right click instead of opening the architect menu,MintWheelRightClickDesc,MintMenus.xml,keyed
+MintWheel,Mint wheel,MintWheel,MintMenus.xml,keyed
+MintBuildMenu,Build menu,MintBuildMenu,MintMenus.xml,keyed
+AutoFocusSearch,Auto focus search box,AutoFocusSearch,MintMenus.xml,keyed
+AutoFocusSearchDesc,Automatically focus the search box to start typing each time the build menu is opened,AutoFocusSearchDesc,MintMenus.xml,keyed
+OverrideArchitectTab,Override architect tab,OverrideArchitectTab,MintMenus.xml,keyed
+OverrideArchitectTabDesc,Make the mint build menu the default architect tab (hold ctrl for default),OverrideArchitectTabDesc,MintMenus.xml,keyed
+ResearchMenu,Research,ResearchMenu,MintMenus.xml,keyed
+MintListWidth,List width,MintListWidth,MintMenus.xml,keyed
+OverrideResearchTab,Override research tab,OverrideResearchTab,MintMenus.xml,keyed
+OverrideResearchTabDesc,Make the mint research menu the default research tab (hold ctrl for default),OverrideResearchTabDesc,MintMenus.xml,keyed
+UnlockedThings,Unlocks Things,UnlockedThings,MintMenus.xml,keyed
+HideFinishedProjects,Hide finished research projects,HideFinishedProjects,MintMenus.xml,keyed
+HideLockedProjects,Hide locked research projects,HideLockedProjects,MintMenus.xml,keyed
+PinnedRes,Pinned,PinnedRes,MintMenus.xml,keyed
+MintResourceReadout,Mint Resource Readout,MintResourceReadout,MintMenus.xml,keyed
+MintBills,Bills,MintBills,MintMenus.xml,keyed
+ListWidth,List Width,ListWidth,MintMenus.xml,keyed
+RowHeight,Row Height,RowHeight,MintMenus.xml,keyed
+InfocardWidth,Infocard Width,InfocardWidth,MintMenus.xml,keyed
+TopOffset,Top Offset,TopOffset,MintMenus.xml,keyed
+MaxHeight,Max Height,MaxHeight,MintMenus.xml,keyed
+MintPlants,Plants,MintPlants,MintMenus.xml,keyed
+BoxSizeX,Box Width,BoxSizeX,MintMenus.xml,keyed
+BoxSizeY,Box Height,BoxSizeY,MintMenus.xml,keyed
+MintResetAll,Reset All,MintResetAll,MintMenus.xml,keyed
+Mint.ConfirmDisallowBuilding,Disallow building {0}?,Mint.ConfirmDisallowBuilding,MintMenus.xml,keyed
+Mint.SomethingWentWrong,"Oops, something went wrong!",Mint.SomethingWentWrong,MintMenus.xml,keyed
+Mint.ResearchTabs,Tabs,Mint.ResearchTabs,MintMenus.xml,keyed
+Mint.ProjectsShiftClickToQueue,Projects - Shift click to queue,Mint.ProjectsShiftClickToQueue,MintMenus.xml,keyed
+Mint.QueueCurrent,Current,Mint.QueueCurrent,MintMenus.xml,keyed
+Mint.QueueStep,Step {0}/{1},Mint.QueueStep,MintMenus.xml,keyed
+Mint.CompletionModeDialog,Dialog,Mint.CompletionModeDialog,MintMenus.xml,keyed
+Mint.CompletionModeLetter,Letter,Mint.CompletionModeLetter,MintMenus.xml,keyed
+Mint.SortWeapon,Weapon,Mint.SortWeapon,MintMenus.xml,keyed
+Mint.SortColonistBar,Colonist bar,Mint.SortColonistBar,MintMenus.xml,keyed
+Mint.PinCompareBuildingTip,Pin this building and compare it with the building under the mouse. Shift+click any building to pin it.,Mint.PinCompareBuildingTip,MintMenus.xml,keyed
+Mint.SortByStat,Sort by stat,Mint.SortByStat,MintMenus.xml,keyed
+Mint.SortDefault,Default order,Mint.SortDefault,MintMenus.xml,keyed
+Mint.SortedByHigh,"{0}, highest first",Mint.SortedByHigh,MintMenus.xml,keyed
+Mint.SortedByLow,"{0}, lowest first",Mint.SortedByLow,MintMenus.xml,keyed
+Mint.SortTip,"Sort the buildings on show by a stat and show each one's value. Pick the same stat again to reverse the order. With no category selected, every category is ranked together and buildings without the stat are left out.",Mint.SortTip,MintMenus.xml,keyed
+Mint.Search,Search,Mint.Search,MintMenus.xml,keyed
+Mint.PinCategoryTip,Pin this category to the top of the list,Mint.PinCategoryTip,MintMenus.xml,keyed
+Mint.ShowAsList,Show as a list,Mint.ShowAsList,MintMenus.xml,keyed
+Mint.ShowAsGrid,Show as a grid,Mint.ShowAsGrid,MintMenus.xml,keyed
+Mint.WheelLayout,Layout,Mint.WheelLayout,MintMenus.xml,keyed
+Mint.WheelLayoutTip,Wheel: rings around the mouse.\nGrid: rows and columns around the mouse.,Mint.WheelLayoutTip,MintMenus.xml,keyed
+Mint.WheelLayoutWheel,Wheel,Mint.WheelLayoutWheel,MintMenus.xml,keyed
+Mint.WheelLayoutGrid,Grid,Mint.WheelLayoutGrid,MintMenus.xml,keyed
+Mint.WheelSizing,Size,Mint.WheelSizing,MintMenus.xml,keyed
+Mint.WheelSizingTip,"Fixed: a set number of slots that keep their place, empty ones shown.\nAuto: the wheel or grid grows as you add buttons.",Mint.WheelSizingTip,MintMenus.xml,keyed
+Mint.WheelSizingFixed,Fixed,Mint.WheelSizingFixed,MintMenus.xml,keyed
+Mint.WheelSizingAuto,Auto,Mint.WheelSizingAuto,MintMenus.xml,keyed
+Mint.AutoWheelEditMode,"Click designators in the architect or Mint build menu to add them, or click one already on the wheel to take it off. Click a button first to put the next designators in front of it.\nDrag buttons to swap them, right-click to take one off.",Mint.AutoWheelEditMode,MintMenus.xml,keyed
+Mint.WheelColumns,Columns: {0},Mint.WheelColumns,MintMenus.xml,keyed
+Mint.WheelGridRows,Rows: {0},Mint.WheelGridRows,MintMenus.xml,keyed
+Mint.DesignatorBars,Designator bars,Mint.DesignatorBars,MintMenus.xml,keyed
+Mint.ShowDesignatorBars,Show designator bars,Mint.ShowDesignatorBars,MintMenus.xml,keyed
+Mint.DesignatorBarsTip,Rows of designator buttons that stay on screen. Set them up with the cog that shows when the mouse is over a bar.,Mint.DesignatorBarsTip,MintMenus.xml,keyed
+Mint.SetUpBars,Set up bars,Mint.SetUpBars,MintMenus.xml,keyed
+Mint.BarSetupTip,Set up designator bars,Mint.BarSetupTip,MintMenus.xml,keyed
+Mint.BarSetupHelp,"Click a slot, then click designators in the architect or Mint build menu to fill it.\nDrag slots to rearrange them, right-click to clear one. Drag a bar by its title.",Mint.BarSetupHelp,MintMenus.xml,keyed
+Mint.AddBar,Add bar,Mint.AddBar,MintMenus.xml,keyed
+Mint.BarLabel,Bar {0}: {1}x{2},Mint.BarLabel,MintMenus.xml,keyed
+Mint.BarMoveTip,Drag to move the bar.,Mint.BarMoveTip,MintMenus.xml,keyed
+Mint.DeleteBarTip,Delete this bar.,Mint.DeleteBarTip,MintMenus.xml,keyed
+Mint.DeleteBarConfirm,Delete this bar and its buttons?,Mint.DeleteBarConfirm,MintMenus.xml,keyed
+Mint.BarBiggerTip,Bigger buttons.,Mint.BarBiggerTip,MintMenus.xml,keyed
+Mint.BarSmallerTip,Smaller buttons.,Mint.BarSmallerTip,MintMenus.xml,keyed
+Mint.BarAddRowTip,Add a row.,Mint.BarAddRowTip,MintMenus.xml,keyed
+Mint.BarRemoveRowTip,Remove the bottom row.,Mint.BarRemoveRowTip,MintMenus.xml,keyed
+Mint.BarAddColumnTip,Add a column.,Mint.BarAddColumnTip,MintMenus.xml,keyed
+Mint.BarRemoveColumnTip,Remove the right column.,Mint.BarRemoveColumnTip,MintMenus.xml,keyed
+Mint.FixedWheelEditMode,"Click a slot, then click designators in the architect or Mint build menu to fill it. With no slot chosen, a click adds to the first empty slot, or takes a designator already on the wheel off.\nDrag slots to swap them, right-click to clear one.",Mint.FixedWheelEditMode,MintMenus.xml,keyed
+Mint.WheelRings,Rings: {0},Mint.WheelRings,MintMenus.xml,keyed
+Mint.WheelButtonSize,Button size: {0},Mint.WheelButtonSize,MintMenus.xml,keyed
+Mint.AddRingTip,Add a ring of slots.,Mint.AddRingTip,MintMenus.xml,keyed
+Mint.RemoveRingTip,Remove the outer ring.,Mint.RemoveRingTip,MintMenus.xml,keyed
+Mint.WheelFull,The Mint wheel is full. Add a ring in the wheel's setup.,Mint.WheelFull,MintMenus.xml,keyed
+MintMenus.label,mint menus,label,MainButtonDef/MainButtons.xml,def
+MintMenus.description,Search all buildings of all mods.,description,MainButtonDef/MainButtons.xml,def
+MintResearch.label,mint research,label,MainButtonDef/MainButtons.xml,def
+MintResearch.description,Search research projects.,description,MainButtonDef/MainButtons.xml,def
+MintDesignators.label,mint designators,label,MainButtonDef/MainButtons.xml,def
+MintDesignators.description,Quick select designators.,description,MainButtonDef/MainButtons.xml,def
+MintBillMenu.label,mint bill menu,label,MainButtonDef/MainButtons.xml,def
+MintBillMenu.description,View all bills.,description,MainButtonDef/MainButtons.xml,def
+MintGearMenu.label,mint gear menu,label,MainButtonDef/MainButtons.xml,def
+MintGearMenu.description,View all pawns gear.,description,MainButtonDef/MainButtons.xml,def
+MintMenus.label,Mint Menus,label,KeyBindingCategoryDef/MainButtons.xml,def
+MintMenus.description,Keybinds for Dubs Mint Menus.,description,KeyBindingCategoryDef/MainButtons.xml,def
+MintMenus_BuildMenu.label,Mint Build Menu,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_MintResearch.label,Mint Research Menu,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_MintWheel.label,Mint Wheel,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_MintBillMenu.label,Mint Bill Menu,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_PinningHide.label,Hide resource readout (except pins),label,KeyBindingDef/MainButtons.xml,def
+MintMenus_MintGearMenu.label,Mint Gear Menu,label,KeyBindingDef/MainButtons.xml,def

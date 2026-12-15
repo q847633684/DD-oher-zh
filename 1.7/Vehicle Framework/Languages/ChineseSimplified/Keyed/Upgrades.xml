@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Inaccessible, disabled from other upgrade.-->
+  <VF_DisabledFromOtherNode>Inaccessible, disabled from other upgrade.</VF_DisabledFromOtherNode>
+  <!--EN: Missing prerequisites.-->
+  <VF_MissingPrerequisiteUpgrade>Missing prerequisites.</VF_MissingPrerequisiteUpgrade>
+  <!--EN: Remove-->
+  <VF_RemoveUpgrade>Remove</VF_RemoveUpgrade>
+  <!--EN: Upgrade-->
+  <VF_Upgrade>Upgrade</VF_Upgrade>
+</LanguageData>

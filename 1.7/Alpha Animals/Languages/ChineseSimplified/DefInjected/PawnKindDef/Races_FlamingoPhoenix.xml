@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: flamingo phoenix-->
+  <AA_FlamingoPhoenix.label>flamingo phoenix</AA_FlamingoPhoenix.label>
+  <!--EN: flamingo phoenixes-->
+  <AA_FlamingoPhoenix.labelPlural>flamingo phoenixes</AA_FlamingoPhoenix.labelPlural>
+  <!--EN: flamingo phoenix chick-->
+  <AA_FlamingoPhoenix.lifeStages.0.label>flamingo phoenix chick</AA_FlamingoPhoenix.lifeStages.0.label>
+</LanguageData>

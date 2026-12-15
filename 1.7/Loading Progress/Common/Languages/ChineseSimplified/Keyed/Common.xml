@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: This game launch may take longer as the game is caching new textures. Subsequent launches will be faster.-->
+  <LoadingProgress.CachingTextures>This game launch may take longer as the game is caching new textures. Subsequent launches will be faster.</LoadingProgress.CachingTextures>
+  <!--EN: Loading progress: Calling all static constructors-->
+  <LoadingProgress.CallAll>Loading progress: Calling all static constructors</LoadingProgress.CallAll>
+  <!--EN: estimate based on {0} previous game launches-->
+  <LoadingProgress.EstimateBasedOn>estimate based on {0} previous game launches</LoadingProgress.EstimateBasedOn>
+  <!--EN: estimate based on previous game launch-->
+  <LoadingProgress.EstimateBasedOnSingle>estimate based on previous game launch</LoadingProgress.EstimateBasedOnSingle>
+  <!--EN: Loading progress: Executing delayed initialization tasks-->
+  <LoadingProgress.ExecuteToExecuteWhenFinished>Loading progress: Executing delayed initialization tasks</LoadingProgress.ExecuteToExecuteWhenFinished>
+  <!--EN: Loading progress — Faster Game Loading Early Mod Content Loading-->
+  <LoadingProgress.FasterGameLoadingEarlyModContentLoading>Loading progress — Faster Game Loading Early Mod Content Loading</LoadingProgress.FasterGameLoadingEarlyModContentLoading>
+  <!--EN: Faster Game Loading is early loading content for <i>{0}</i>...-->
+  <LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod>Faster Game Loading is early loading content for &lt;i&gt;{0}&lt;/i&gt;...</LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod>
+  <!--EN: Finishing up-->
+  <LoadingProgress.FinishingUp>Finishing up</LoadingProgress.FinishingUp>
+  <!--EN: Loading progress: Regenerating renderer-->
+  <LoadingProgress.InGameExecuteToExecuteWhenFinished>Loading progress: Regenerating renderer</LoadingProgress.InGameExecuteToExecuteWhenFinished>
+  <!--EN: Game took {0} to load-->
+  <LoadingProgress.LoadingTime>Game took {0} to load</LoadingProgress.LoadingTime>
+  <!--EN: Click to see loading time broken down in detail.-->
+  <LoadingProgress.LoadingTime.Tip>Click to see loading time broken down in detail.</LoadingProgress.LoadingTime.Tip>
+  <!--EN: Loading time-->
+  <LoadingProgress.LoadingTimeLabel>Loading time</LoadingProgress.LoadingTimeLabel>
+  <!--EN: Loading time not recorded-->
+  <LoadingProgress.LoadingTimeNotRecorded>Loading time not recorded</LoadingProgress.LoadingTimeNotRecorded>
+  <!--EN: Heap: {0}  ·  Process: {1}-->
+  <LoadingProgress.MemoryUsage>Heap: {0}  ·  Process: {1}</LoadingProgress.MemoryUsage>
+  <!--EN: (Mod list has changed since last game start; estimate may be inaccurate.)-->
+  <LoadingProgress.ModHashChanged>(Mod list has changed since last game start; estimate may be inaccurate.)</LoadingProgress.ModHashChanged>
+  <!--EN: {0} over {1}-->
+  <LoadingProgress.TimeOverEstimate>{0} over {1}</LoadingProgress.TimeOverEstimate>
+  <!--EN: {0} left of {1}-->
+  <LoadingProgress.TimeRemaining>{0} left of {1}</LoadingProgress.TimeRemaining>
+  <!--EN: Loading progress-->
+  <LoadingProgress.Title>Loading progress</LoadingProgress.Title>
+</LanguageData>

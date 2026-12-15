@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Clear Paint Designator-->
+  <ClearDesTool>Clear Paint Designator</ClearDesTool>
+  <!--EN: Copy Palette-->
+  <CopyPalette>Copy Palette</CopyPalette>
+  <!--EN: Current-->
+  <DPS_Current>Current</DPS_Current>
+  <!--EN: Dubs Mods Discord-->
+  <DPS_Discord>Dubs Mods Discord</DPS_Discord>
+  <!--EN: Drag-->
+  <DPS_Drag>Drag</DPS_Drag>
+  <!--EN: Job based painting-->
+  <DPS_JobMode>Job based painting</DPS_JobMode>
+  <!--EN: Limit paint tool to orders-->
+  <DPS_LimitToOrders>Limit paint tool to orders</DPS_LimitToOrders>
+  <!--EN: Show paint tool icon on main buttons-->
+  <DPS_MainButton>Show paint tool icon on main buttons</DPS_MainButton>
+  <!--EN: Palettes-->
+  <DPS_Palettes>Palettes</DPS_Palettes>
+  <!--EN: Save changes-->
+  <DPS_SaveChanges>Save changes</DPS_SaveChanges>
+  <!--EN: Tint bed sheets (Hold Ctrl to paint)-->
+  <DPS_TintBeds>Tint bed sheets (Hold Ctrl to paint)</DPS_TintBeds>
+  <!--EN: Tools-->
+  <DPS_Tools>Tools</DPS_Tools>
+  <!--EN: Paint Shop Wiki-->
+  <DPS_Wiki>Paint Shop Wiki</DPS_Wiki>
+  <!--EN: Delete Palette-->
+  <DeletePalette>Delete Palette</DeletePalette>
+  <!--EN: Paint Tool-->
+  <DesignatorPaintTools>Paint Tool</DesignatorPaintTools>
+  <!--EN: Paint buildings, apparel and terrain-->
+  <DesignatorPaintToolsDesc>Paint buildings, apparel and terrain</DesignatorPaintToolsDesc>
+  <!--EN: Edit Palette-->
+  <EditPalette>Edit Palette</EditPalette>
+  <!--EN: Erase Terrain Tool-->
+  <EraseTerrain>Erase Terrain Tool</EraseTerrain>
+  <!--EN: Eraser Tool-->
+  <EraserTool>Eraser Tool</EraserTool>
+  <!--EN: Object Eyedropper Tool-->
+  <EyedropperObject>Object Eyedropper Tool</EyedropperObject>
+  <!--EN: Pixel Eyedropper Tool-->
+  <EyedropperPixel>Pixel Eyedropper Tool</EyedropperPixel>
+  <!--EN: Paint Tool-->
+  <PaintAll>Paint Tool</PaintAll>
+  <!--EN: Paint Apparel Tool-->
+  <PaintApparel>Paint Apparel Tool</PaintApparel>
+  <!--EN: Paint Buildings Tool-->
+  <PaintBuildings>Paint Buildings Tool</PaintBuildings>
+  <!--EN: Paint Doors Tool-->
+  <PaintDoors>Paint Doors Tool</PaintDoors>
+  <!--EN: Paint Terrain Tool-->
+  <PaintTerrain>Paint Terrain Tool</PaintTerrain>
+  <!--EN: Paint Walls Tool-->
+  <PaintWalls>Paint Walls Tool</PaintWalls>
+  <!--EN: Colour Zone Tool-->
+  <ZoneColourTool>Colour Zone Tool</ZoneColourTool>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: animus vox-->
+  <AA_AnimusVox.label>animus vox</AA_AnimusVox.label>
+  <!--EN: animus voxes-->
+  <AA_AnimusVox.labelPlural>animus voxes</AA_AnimusVox.labelPlural>
+  <!--EN: animus vox puppy-->
+  <AA_AnimusVox.lifeStages.0.label>animus vox puppy</AA_AnimusVox.lifeStages.0.label>
+  <!--EN: animus vox puppies-->
+  <AA_AnimusVox.lifeStages.0.labelPlural>animus vox puppies</AA_AnimusVox.lifeStages.0.labelPlural>
+</LanguageData>

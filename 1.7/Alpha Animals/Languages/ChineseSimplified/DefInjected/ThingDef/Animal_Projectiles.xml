@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: acid spit-->
+  <AA_AcidBolt.label>acid spit</AA_AcidBolt.label>
+  <!--EN: acidic web-->
+  <AA_AcidicWeb.label>acidic web</AA_AcidicWeb.label>
+  <!--EN: vile spit-->
+  <AA_BlackHiveBolt.label>vile spit</AA_BlackHiveBolt.label>
+  <!--EN: thrown quill-->
+  <AA_Bullet_Barb.label>thrown quill</AA_Bullet_Barb.label>
+  <!--EN: rock-->
+  <AA_Bullet_Rock.label>rock</AA_Bullet_Rock.label>
+  <!--EN: venomous barb-->
+  <AA_Bullet_VenomBarb.label>venomous barb</AA_Bullet_VenomBarb.label>
+  <!--EN: dark bolt-->
+  <AA_DarkBolt.label>dark bolt</AA_DarkBolt.label>
+  <!--EN: electric bolt-->
+  <AA_ElectricBolt.label>electric bolt</AA_ElectricBolt.label>
+  <!--EN: fire spit-->
+  <AA_FireSpit.label>fire spit</AA_FireSpit.label>
+  <!--EN: fire web-->
+  <AA_FireWeb.label>fire web</AA_FireWeb.label>
+  <!--EN: frost bolt-->
+  <AA_FrostBolt.label>frost bolt</AA_FrostBolt.label>
+  <!--EN: frost web-->
+  <AA_FrostWeb.label>frost web</AA_FrostWeb.label>
+  <!--EN: thermal detonating spit-->
+  <AA_IncendiaryMote.label>thermal detonating spit</AA_IncendiaryMote.label>
+  <!--EN: plasma burst-->
+  <AA_Plasma.label>plasma burst</AA_Plasma.label>
+  <!--EN: venomous spit-->
+  <AA_PoisonBolt.label>venomous spit</AA_PoisonBolt.label>
+  <!--EN: psyweb-->
+  <AA_PsyWeb.label>psyweb</AA_PsyWeb.label>
+  <!--EN: quill-->
+  <AA_Quill.label>quill</AA_Quill.label>
+  <!--EN: red poison spit-->
+  <AA_RedPoisonBolt.label>red poison spit</AA_RedPoisonBolt.label>
+  <!--EN: web-->
+  <AA_Web.label>web</AA_Web.label>
+  <!--EN: wind blast-->
+  <AA_WindBolt.label>wind blast</AA_WindBolt.label>
+</LanguageData>

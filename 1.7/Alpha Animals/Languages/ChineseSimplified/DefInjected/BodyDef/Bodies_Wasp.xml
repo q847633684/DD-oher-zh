@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: right second wing-->
+  <AA_Wasp.corePart.parts.10.customLabel>right second wing</AA_Wasp.corePart.parts.10.customLabel>
+  <!--EN: left first wing-->
+  <AA_Wasp.corePart.parts.11.customLabel>left first wing</AA_Wasp.corePart.parts.11.customLabel>
+  <!--EN: left second wing-->
+  <AA_Wasp.corePart.parts.12.customLabel>left second wing</AA_Wasp.corePart.parts.12.customLabel>
+  <!--EN: left first eye-->
+  <AA_Wasp.corePart.parts.3.parts.0.parts.1.customLabel>left first eye</AA_Wasp.corePart.parts.3.parts.0.parts.1.customLabel>
+  <!--EN: left second eye-->
+  <AA_Wasp.corePart.parts.3.parts.0.parts.2.customLabel>left second eye</AA_Wasp.corePart.parts.3.parts.0.parts.2.customLabel>
+  <!--EN: left first leg-->
+  <AA_Wasp.corePart.parts.5.customLabel>left first leg</AA_Wasp.corePart.parts.5.customLabel>
+  <!--EN: right first leg-->
+  <AA_Wasp.corePart.parts.6.customLabel>right first leg</AA_Wasp.corePart.parts.6.customLabel>
+  <!--EN: left second leg-->
+  <AA_Wasp.corePart.parts.7.customLabel>left second leg</AA_Wasp.corePart.parts.7.customLabel>
+  <!--EN: right second leg-->
+  <AA_Wasp.corePart.parts.8.customLabel>right second leg</AA_Wasp.corePart.parts.8.customLabel>
+  <!--EN: right first wing-->
+  <AA_Wasp.corePart.parts.9.customLabel>right first wing</AA_Wasp.corePart.parts.9.customLabel>
+  <!--EN: wasp body-->
+  <AA_Wasp.label>wasp body</AA_Wasp.label>
+</LanguageData>

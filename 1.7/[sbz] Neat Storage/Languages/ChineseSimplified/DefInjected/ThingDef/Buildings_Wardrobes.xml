@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A narrow wardrobe that can hold up to 4 pieces of apparel.-->
+  <sbz_HangerShelf.description>A narrow wardrobe that can hold up to 4 pieces of apparel.</sbz_HangerShelf.description>
+  <!--EN: narrow wardrobe-->
+  <sbz_HangerShelf.label>narrow wardrobe</sbz_HangerShelf.label>
+  <!--EN: A wardrobe that can hold up to 8 pieces of apparel.-->
+  <sbz_WideHangerShelf.description>A wardrobe that can hold up to 8 pieces of apparel.</sbz_WideHangerShelf.description>
+  <!--EN: wardrobe-->
+  <sbz_WideHangerShelf.label>wardrobe</sbz_WideHangerShelf.label>
+</LanguageData>

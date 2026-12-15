@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: sand lion-->
+  <AA_SandLion.label>sand lion</AA_SandLion.label>
+  <!--EN: sand lion cub-->
+  <AA_SandLion.lifeStages.0.label>sand lion cub</AA_SandLion.lifeStages.0.label>
+  <!--EN: sand lion juvenile-->
+  <AA_SandLion.lifeStages.1.label>sand lion juvenile</AA_SandLion.lifeStages.1.label>
+</LanguageData>

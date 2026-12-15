@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: claws-->
+  <AA_AnoleGrown.comps.0.tools.0.label>claws</AA_AnoleGrown.comps.0.tools.0.label>
+  <!--EN: An unstable cocktail of growth hormones and biomechanical mechanites is causing a runaway growth of this creature's cells. This will greatly increase its metabolism, fighting power and resistance for a few hours. Afterwards it will be exhausted and require some extra food to recover its energy.-->
+  <AA_AnoleGrown.description>An unstable cocktail of growth hormones and biomechanical mechanites is causing a runaway growth of this creature's cells. This will greatly increase its metabolism, fighting power and resistance for a few hours. Afterwards it will be exhausted and require some extra food to recover its energy.</AA_AnoleGrown.description>
+  <!--EN: explosive growth-->
+  <AA_AnoleGrown.label>explosive growth</AA_AnoleGrown.label>
+  <!--EN: This creature has recently been subject to anomalous growth, exhausting it and making it ravenously hungry. It won't be able to activate this explosive growth again until this condition has passed.-->
+  <AA_AnoleGrownExhausted.description>This creature has recently been subject to anomalous growth, exhausting it and making it ravenously hungry. It won't be able to activate this explosive growth again until this condition has passed.</AA_AnoleGrownExhausted.description>
+  <!--EN: explosive growth (exhausted)-->
+  <AA_AnoleGrownExhausted.label>explosive growth (exhausted)</AA_AnoleGrownExhausted.label>
+  <!--EN: Ate black truffles. A delicious and valuable variety of fungus.-->
+  <AA_AteBlackTruffleIngredient.description>Ate black truffles. A delicious and valuable variety of fungus.</AA_AteBlackTruffleIngredient.description>
+  <!--EN: consumed black truffle (from meal)-->
+  <AA_AteBlackTruffleIngredient.label>consumed black truffle (from meal)</AA_AteBlackTruffleIngredient.label>
+  <!--EN: This Angel Moth has recently consumed clothes of Legendary quality.-->
+  <AA_AteFinestClothes.description>This Angel Moth has recently consumed clothes of Legendary quality.</AA_AteFinestClothes.description>
+  <!--EN: feasted on legendary clothing-->
+  <AA_AteFinestClothes.label>feasted on legendary clothing</AA_AteFinestClothes.label>
+  <!--EN: This Sand Prowler is burrowing under the sand, making it very resistant to damage. I hate sand. Its course, and ruff, and irritating. And it gets everywhere.-->
+  <AA_BurrowingUnderSand.description>This Sand Prowler is burrowing under the sand, making it very resistant to damage. I hate sand. Its course, and ruff, and irritating. And it gets everywhere.</AA_BurrowingUnderSand.description>
+  <!--EN: burrowing under sand-->
+  <AA_BurrowingUnderSand.label>burrowing under sand</AA_BurrowingUnderSand.label>
+  <!--EN: This animal has recently fed on decaying human corpses. The tastiest meat.-->
+  <AA_CorpseFeast.description>This animal has recently fed on decaying human corpses. The tastiest meat.</AA_CorpseFeast.description>
+  <!--EN: feasted on human corpses-->
+  <AA_CorpseFeast.label>feasted on human corpses</AA_CorpseFeast.label>
+  <!--EN: If I were you, I wouldn't get in the path of a rampaging Summit Crab...-->
+  <AA_CrushingEverything.description>If I were you, I wouldn't get in the path of a rampaging Summit Crab...</AA_CrushingEverything.description>
+  <!--EN: crushing everything on its path-->
+  <AA_CrushingEverything.label>crushing everything on its path</AA_CrushingEverything.label>
+  <!--EN: This animal is sporting a nice desert pelt, giving it great resistance against the heat.-->
+  <AA_DesertPelt.description>This animal is sporting a nice desert pelt, giving it great resistance against the heat.</AA_DesertPelt.description>
+  <!--EN: desert pelt-->
+  <AA_DesertPelt.label>desert pelt</AA_DesertPelt.label>
+  <!--EN: Erins love a good, tasty corpse. Eating a fresh corpse will provide the Erin with a considerable boost to its health for almost half a day.-->
+  <AA_EatenACorpse.description>Erins love a good, tasty corpse. Eating a fresh corpse will provide the Erin with a considerable boost to its health for almost half a day.</AA_EatenACorpse.description>
+  <!--EN: eaten a corpse-->
+  <AA_EatenACorpse.label>eaten a corpse</AA_EatenACorpse.label>
+  <!--EN: A dangerous electric shock. It might damage the heart, and higher intensities increase the possibility of a heart attack.-->
+  <AA_Electric.description>A dangerous electric shock. It might damage the heart, and higher intensities increase the possibility of a heart attack.</AA_Electric.description>
+  <!--EN: electric shock-->
+  <AA_Electric.label>electric shock</AA_Electric.label>
+  <!--EN: initial-->
+  <AA_Electric.stages.0.label>initial</AA_Electric.stages.0.label>
+  <!--EN: shocked-->
+  <AA_Electric.stages.1.label>shocked</AA_Electric.stages.1.label>
+  <!--EN: very shocked-->
+  <AA_Electric.stages.2.label>very shocked</AA_Electric.stages.2.label>
+  <!--EN: paralysed-->
+  <AA_Electric.stages.3.label>paralysed</AA_Electric.stages.3.label>
+  <!--EN: This Sand Squid has recently fertilized some sandy terrain.-->
+  <AA_FertilizedTerrain.description>This Sand Squid has recently fertilized some sandy terrain.</AA_FertilizedTerrain.description>
+  <!--EN: fertilized terrain-->
+  <AA_FertilizedTerrain.label>fertilized terrain</AA_FertilizedTerrain.label>
+  <!--EN: This colonist has recently gathered an animal resource.-->
+  <AA_GatheredResource.description>This colonist has recently gathered an animal resource.</AA_GatheredResource.description>
+  <!--EN: gathered animal resource-->
+  <AA_GatheredResource.label>gathered animal resource</AA_GatheredResource.label>
+  <!--EN: This arctic lion is stalking its prey and... Hey, how are you reading this, you cheater??-->
+  <AA_InvisibleArcticLion.description>This arctic lion is stalking its prey and... Hey, how are you reading this, you cheater??</AA_InvisibleArcticLion.description>
+  <!--EN: stalking-->
+  <AA_InvisibleArcticLion.label>stalking</AA_InvisibleArcticLion.label>
+  <!--EN: This animal is sporting a nice jungle pelt, giving it slight resistance against the heat.-->
+  <AA_JunglePelt.description>This animal is sporting a nice jungle pelt, giving it slight resistance against the heat.</AA_JunglePelt.description>
+  <!--EN: jungle pelt-->
+  <AA_JunglePelt.label>jungle pelt</AA_JunglePelt.label>
+  <!--EN: Boom.-->
+  <AA_Kamikaze.description>Boom.</AA_Kamikaze.description>
+  <!--EN: sudden detonation-->
+  <AA_Kamikaze.label>sudden detonation</AA_Kamikaze.label>
+  <!--EN: initial-hidden-->
+  <AA_Kamikaze.stages.0.label>initial-hidden</AA_Kamikaze.stages.0.label>
+  <!--EN: critical-->
+  <AA_Kamikaze.stages.1.label>critical</AA_Kamikaze.stages.1.label>
+  <!--EN: A painful and uncomfortable disease that inflames the jaw, making it very hard to eat or talk. The disease will go away after it has been successfully treated a set number of times.-->
+  <AA_LockJawDisease.description>A painful and uncomfortable disease that inflames the jaw, making it very hard to eat or talk. The disease will go away after it has been successfully treated a set number of times.</AA_LockJawDisease.description>
+  <!--EN: lockjaw disease-->
+  <AA_LockJawDisease.label>lockjaw disease</AA_LockJawDisease.label>
+  <!--EN: This creature has little need for sleep, and can stay awake for a long time.-->
+  <AA_LowRest.description>This creature has little need for sleep, and can stay awake for a long time.</AA_LowRest.description>
+  <!--EN: needs little sleep-->
+  <AA_LowRest.label>needs little sleep</AA_LowRest.label>
+  <!--EN: This creature has very little need for sleep, and can stay awake for a long time.-->
+  <AA_LowRest_HighRank.description>This creature has very little need for sleep, and can stay awake for a long time.</AA_LowRest_HighRank.description>
+  <!--EN: needs very little sleep-->
+  <AA_LowRest_HighRank.label>needs very little sleep</AA_LowRest_HighRank.label>
+  <!--EN: This creature has almost no need for sleep, and can stay awake for an incredibly long time.-->
+  <AA_LowRest_HighestRank.description>This creature has almost no need for sleep, and can stay awake for an incredibly long time.</AA_LowRest_HighestRank.description>
+  <!--EN: needs almost no sleep-->
+  <AA_LowRest_HighestRank.label>needs almost no sleep</AA_LowRest_HighestRank.label>
+  <!--EN: This creature has less need for sleep than other animals, and can stay awake for a bit longer.-->
+  <AA_LowRest_LowRank.description>This creature has less need for sleep than other animals, and can stay awake for a bit longer.</AA_LowRest_LowRank.description>
+  <!--EN: needs less sleep-->
+  <AA_LowRest_LowRank.label>needs less sleep</AA_LowRest_LowRank.label>
+  <!--EN: Due to their poor genetics, this creature has the same need to sleep as any other animal.-->
+  <AA_LowRest_LowestRank.description>Due to their poor genetics, this creature has the same need to sleep as any other animal.</AA_LowRest_LowestRank.description>
+  <!--EN: normal sleep needs-->
+  <AA_LowRest_LowestRank.label>normal sleep needs</AA_LowRest_LowestRank.label>
+  <!--EN: This colonist may not be a real person after all...-->
+  <AA_MimeHediff.description>This colonist may not be a real person after all...</AA_MimeHediff.description>
+  <!--EN: hiding in plain sight-->
+  <AA_MimeHediff.label>hiding in plain sight</AA_MimeHediff.label>
+  <!--EN: This creature has a reduced pain sensitivity, and it takes longer to be downed due to pain.-->
+  <AA_NoPain.description>This creature has a reduced pain sensitivity, and it takes longer to be downed due to pain.</AA_NoPain.description>
+  <!--EN: no pain sensitivity-->
+  <AA_NoPain.label>no pain sensitivity</AA_NoPain.label>
+  <!--EN: Deprecated nocturnal animal Hediff. This shouldn't ever appear in-game.-->
+  <AA_Nocturnal.description>Deprecated nocturnal animal Hediff. This shouldn't ever appear in-game.</AA_Nocturnal.description>
+  <!--EN: nocturnal animal-->
+  <AA_Nocturnal.label>nocturnal animal</AA_Nocturnal.label>
+  <!--EN: A fast acting toxin is coursing through this creature's veins, paralyzing his muscles. It will wear off after a while.-->
+  <AA_Paralysis.description>A fast acting toxin is coursing through this creature's veins, paralyzing his muscles. It will wear off after a while.</AA_Paralysis.description>
+  <!--EN: paralysis-->
+  <AA_Paralysis.label>paralysis</AA_Paralysis.label>
+  <!--EN: initial-->
+  <AA_Paralysis.stages.0.label>initial</AA_Paralysis.stages.0.label>
+  <!--EN: stunned-->
+  <AA_Paralysis.stages.1.label>stunned</AA_Paralysis.stages.1.label>
+  <!--EN: very stunned-->
+  <AA_Paralysis.stages.2.label>very stunned</AA_Paralysis.stages.2.label>
+  <!--EN: paralysed-->
+  <AA_Paralysis.stages.3.label>paralysed</AA_Paralysis.stages.3.label>
+  <!--EN: permanent burn-->
+  <AA_PermanentBurn.comps.1.permanentLabel>permanent burn</AA_PermanentBurn.comps.1.permanentLabel>
+  <!--EN: A permanent burn scar that cannot be treated.-->
+  <AA_PermanentBurn.description>A permanent burn scar that cannot be treated.</AA_PermanentBurn.description>
+  <!--EN: Burned off-->
+  <AA_PermanentBurn.injuryProps.destroyedLabel>Burned off</AA_PermanentBurn.injuryProps.destroyedLabel>
+  <!--EN: Burned out-->
+  <AA_PermanentBurn.injuryProps.destroyedOutLabel>Burned out</AA_PermanentBurn.injuryProps.destroyedOutLabel>
+  <!--EN: permanent burn-->
+  <AA_PermanentBurn.label>permanent burn</AA_PermanentBurn.label>
+  <!--EN: a permanent burn-->
+  <AA_PermanentBurn.labelNoun>a permanent burn</AA_PermanentBurn.labelNoun>
+  <!--EN: Blessed by an Animus Vox.-->
+  <AA_PsionicallyNuzzled.description>Blessed by an Animus Vox.</AA_PsionicallyNuzzled.description>
+  <!--EN: psionically nuzzled-->
+  <AA_PsionicallyNuzzled.label>psionically nuzzled</AA_PsionicallyNuzzled.label>
+  <!--EN: This creature has recently recharged a nearby battery.-->
+  <AA_RechargingBatteries.description>This creature has recently recharged a nearby battery.</AA_RechargingBatteries.description>
+  <!--EN: recharging batteries-->
+  <AA_RechargingBatteries.label>recharging batteries</AA_RechargingBatteries.label>
+  <!--EN: This animal can survive up to 9 fatal wounds, coming back from the dead.-->
+  <AA_Resurrection.description>This animal can survive up to 9 fatal wounds, coming back from the dead.</AA_Resurrection.description>
+  <!--EN: rise from your grave!-->
+  <AA_Resurrection.label>rise from your grave!</AA_Resurrection.label>
+  <!--EN: Affected by Swarmling implantation. If the disease is not properly treated, or if the creature dies when it is sufficiently advanced, Swarmling larvae will devour it from inside and hatch from its corpse.-->
+  <AA_SwarmlingImplantation.description>Affected by Swarmling implantation. If the disease is not properly treated, or if the creature dies when it is sufficiently advanced, Swarmling larvae will devour it from inside and hatch from its corpse.</AA_SwarmlingImplantation.description>
+  <!--EN: swarmling implantation-->
+  <AA_SwarmlingImplantation.label>swarmling implantation</AA_SwarmlingImplantation.label>
+  <!--EN: minor-->
+  <AA_SwarmlingImplantation.stages.0.label>minor</AA_SwarmlingImplantation.stages.0.label>
+  <!--EN: major-->
+  <AA_SwarmlingImplantation.stages.1.label>major</AA_SwarmlingImplantation.stages.1.label>
+  <!--EN: extreme-->
+  <AA_SwarmlingImplantation.stages.2.label>extreme</AA_SwarmlingImplantation.stages.2.label>
+  <!--EN: extreme-->
+  <AA_SwarmlingImplantation.stages.3.label>extreme</AA_SwarmlingImplantation.stages.3.label>
+  <!--EN: Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.
+\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.
+\nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten.-->
+  <AA_ToxicBuildup.description>Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.
+\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.
+\nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten.</AA_ToxicBuildup.description>
+  <!--EN: toxic buildup-->
+  <AA_ToxicBuildup.label>toxic buildup</AA_ToxicBuildup.label>
+  <!--EN: initial-->
+  <AA_ToxicBuildup.stages.0.label>initial</AA_ToxicBuildup.stages.0.label>
+  <!--EN: initial-->
+  <AA_ToxicBuildup.stages.1.label>initial</AA_ToxicBuildup.stages.1.label>
+  <!--EN: minor-->
+  <AA_ToxicBuildup.stages.2.label>minor</AA_ToxicBuildup.stages.2.label>
+  <!--EN: moderate-->
+  <AA_ToxicBuildup.stages.3.label>moderate</AA_ToxicBuildup.stages.3.label>
+  <!--EN: serious-->
+  <AA_ToxicBuildup.stages.4.label>serious</AA_ToxicBuildup.stages.4.label>
+  <!--EN: extreme-->
+  <AA_ToxicBuildup.stages.5.label>extreme</AA_ToxicBuildup.stages.5.label>
+  <!--EN: Fungal infection in a wound. Without treatment, the infection will advance at an astonishing rate, killing the afflicted in a few hours. Luckily, it is very easy to treat, and it will be kept contained and disappear as long as a medic treats it fast and with a decent treatment quality.-->
+  <AA_VirulentFungalInfection.description>Fungal infection in a wound. Without treatment, the infection will advance at an astonishing rate, killing the afflicted in a few hours. Luckily, it is very easy to treat, and it will be kept contained and disappear as long as a medic treats it fast and with a decent treatment quality.</AA_VirulentFungalInfection.description>
+  <!--EN: virulent fungal infection-->
+  <AA_VirulentFungalInfection.label>virulent fungal infection</AA_VirulentFungalInfection.label>
+  <!--EN: a virulent fungal infection-->
+  <AA_VirulentFungalInfection.labelNoun>a virulent fungal infection</AA_VirulentFungalInfection.labelNoun>
+  <!--EN: minor-->
+  <AA_VirulentFungalInfection.stages.0.label>minor</AA_VirulentFungalInfection.stages.0.label>
+  <!--EN: major-->
+  <AA_VirulentFungalInfection.stages.1.label>major</AA_VirulentFungalInfection.stages.1.label>
+  <!--EN: extreme-->
+  <AA_VirulentFungalInfection.stages.2.label>extreme</AA_VirulentFungalInfection.stages.2.label>
+  <!--EN: extreme-->
+  <AA_VirulentFungalInfection.stages.3.label>extreme</AA_VirulentFungalInfection.stages.3.label>
+  <!--EN: This animal is sporting a nice winter pelt, giving it good resistance against the cold.-->
+  <AA_WinterPelt.description>This animal is sporting a nice winter pelt, giving it good resistance against the cold.</AA_WinterPelt.description>
+  <!--EN: winter pelt-->
+  <AA_WinterPelt.label>winter pelt</AA_WinterPelt.label>
+</LanguageData>

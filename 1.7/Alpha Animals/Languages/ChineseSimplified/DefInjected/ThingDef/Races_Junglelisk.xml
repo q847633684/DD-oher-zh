@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The Junglelisk is a mutant variation of the Feralisk, adapted to living in the deepest, darkest jungles of the Rim. Some even say that the Junglelisk is the original breed of Lisks from which all the others originate. They certainly reproduce fast enough for this to be the case, and female junglelisks can be fertilized once and store the genetic material to lay eggs for quite a long time.\n\nJunglelisks attack by throwing spider webs at their prey. These huge webs stun and cover with acid anyone they touch, allowing the Junglelisk to close in and finish the kill with their fearsome venom laced fangs.-->
+  <AA_Junglelisk.description>The Junglelisk is a mutant variation of the Feralisk, adapted to living in the deepest, darkest jungles of the Rim. Some even say that the Junglelisk is the original breed of Lisks from which all the others originate. They certainly reproduce fast enough for this to be the case, and female junglelisks can be fertilized once and store the genetic material to lay eggs for quite a long time.\n\nJunglelisks attack by throwing spider webs at their prey. These huge webs stun and cover with acid anyone they touch, allowing the Junglelisk to close in and finish the kill with their fearsome venom laced fangs.</AA_Junglelisk.description>
+  <!--EN: junglelisk-->
+  <AA_Junglelisk.label>junglelisk</AA_Junglelisk.label>
+  <!--EN: left first leg-->
+  <AA_Junglelisk.tools.0.label>left first leg</AA_Junglelisk.tools.0.label>
+  <!--EN: right first leg-->
+  <AA_Junglelisk.tools.1.label>right first leg</AA_Junglelisk.tools.1.label>
+  <!--EN: head-->
+  <AA_Junglelisk.tools.3.label>head</AA_Junglelisk.tools.3.label>
+</LanguageData>

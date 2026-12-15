@@ -1,0 +1,113 @@
+key,text,tag,file,type
+BillSearchTip,"可搜索的单词包括：
+
+账单标签或产品标签中的任何单词，例如裤子
+
+物品类别，例如皮革
+
+身体部位组，例如head
+
+标签工业
+
+层开销",BillSearchTip,MintMenus.xml,keyed
+Mint.GearMenu,薄荷装备菜单（实验性）,Mint.GearMenu,MintMenus.xml,keyed
+Mint.PinCompareTip,Pin the last hovered bill and compare it with the bill under the mouse,Mint.PinCompareTip,MintMenus.xml,keyed
+Mint.CompareDifferencesOnly,Differences only,Mint.CompareDifferencesOnly,MintMenus.xml,keyed
+Mint.CompareNoDifferences,No differences,Mint.CompareNoDifferences,MintMenus.xml,keyed
+Mint.ConfirmDisallowBuilding,Disallow building {0}?,Mint.ConfirmDisallowBuilding,MintMenus.xml,keyed
+Mint.SomethingWentWrong,"Oops, something went wrong!",Mint.SomethingWentWrong,MintMenus.xml,keyed
+Mint.ResearchTabs,Tabs,Mint.ResearchTabs,MintMenus.xml,keyed
+Mint.ProjectsShiftClickToQueue,Projects - Shift click to queue,Mint.ProjectsShiftClickToQueue,MintMenus.xml,keyed
+Mint.QueueCurrent,Current,Mint.QueueCurrent,MintMenus.xml,keyed
+Mint.QueueStep,Step {0}/{1},Mint.QueueStep,MintMenus.xml,keyed
+Mint.CompletionModeDialog,Dialog,Mint.CompletionModeDialog,MintMenus.xml,keyed
+Mint.CompletionModeLetter,Letter,Mint.CompletionModeLetter,MintMenus.xml,keyed
+Mint.SortWeapon,Weapon,Mint.SortWeapon,MintMenus.xml,keyed
+Mint.SortColonistBar,Colonist bar,Mint.SortColonistBar,MintMenus.xml,keyed
+Mint.PinCompareBuildingTip,Pin this building and compare it with the building under the mouse. Shift+click any building to pin it.,Mint.PinCompareBuildingTip,MintMenus.xml,keyed
+Mint.SortByStat,Sort by stat,Mint.SortByStat,MintMenus.xml,keyed
+Mint.SortDefault,Default order,Mint.SortDefault,MintMenus.xml,keyed
+Mint.SortedByHigh,"{0}, highest first",Mint.SortedByHigh,MintMenus.xml,keyed
+Mint.SortedByLow,"{0}, lowest first",Mint.SortedByLow,MintMenus.xml,keyed
+Mint.SortTip,"Sort the buildings on show by a stat and show each one's value. Pick the same stat again to reverse the order. With no category selected, every category is ranked together and buildings without the stat are left out.",Mint.SortTip,MintMenus.xml,keyed
+Mint.Search,Search,Mint.Search,MintMenus.xml,keyed
+Mint.PinCategoryTip,Pin this category to the top of the list,Mint.PinCategoryTip,MintMenus.xml,keyed
+Mint.ShowAsList,Show as a list,Mint.ShowAsList,MintMenus.xml,keyed
+Mint.ShowAsGrid,Show as a grid,Mint.ShowAsGrid,MintMenus.xml,keyed
+Mint.WheelLayout,Layout,Mint.WheelLayout,MintMenus.xml,keyed
+Mint.WheelLayoutTip,Wheel: rings around the mouse.\nGrid: rows and columns around the mouse.,Mint.WheelLayoutTip,MintMenus.xml,keyed
+Mint.WheelLayoutWheel,Wheel,Mint.WheelLayoutWheel,MintMenus.xml,keyed
+Mint.WheelLayoutGrid,Grid,Mint.WheelLayoutGrid,MintMenus.xml,keyed
+Mint.WheelSizing,Size,Mint.WheelSizing,MintMenus.xml,keyed
+Mint.WheelSizingTip,"Fixed: a set number of slots that keep their place, empty ones shown.\nAuto: the wheel or grid grows as you add buttons.",Mint.WheelSizingTip,MintMenus.xml,keyed
+Mint.WheelSizingFixed,Fixed,Mint.WheelSizingFixed,MintMenus.xml,keyed
+Mint.WheelSizingAuto,Auto,Mint.WheelSizingAuto,MintMenus.xml,keyed
+Mint.AutoWheelEditMode,"Click designators in the architect or Mint build menu to add them, or click one already on the wheel to take it off. Click a button first to put the next designators in front of it.\nDrag buttons to swap them, right-click to take one off.",Mint.AutoWheelEditMode,MintMenus.xml,keyed
+Mint.WheelColumns,Columns: {0},Mint.WheelColumns,MintMenus.xml,keyed
+Mint.WheelGridRows,Rows: {0},Mint.WheelGridRows,MintMenus.xml,keyed
+Mint.DesignatorBars,Designator bars,Mint.DesignatorBars,MintMenus.xml,keyed
+Mint.ShowDesignatorBars,Show designator bars,Mint.ShowDesignatorBars,MintMenus.xml,keyed
+Mint.DesignatorBarsTip,Rows of designator buttons that stay on screen. Set them up with the cog that shows when the mouse is over a bar.,Mint.DesignatorBarsTip,MintMenus.xml,keyed
+Mint.SetUpBars,Set up bars,Mint.SetUpBars,MintMenus.xml,keyed
+Mint.BarSetupTip,Set up designator bars,Mint.BarSetupTip,MintMenus.xml,keyed
+Mint.BarSetupHelp,"Click a slot, then click designators in the architect or Mint build menu to fill it.\nDrag slots to rearrange them, right-click to clear one. Drag a bar by its title.",Mint.BarSetupHelp,MintMenus.xml,keyed
+Mint.AddBar,Add bar,Mint.AddBar,MintMenus.xml,keyed
+Mint.BarLabel,Bar {0}: {1}x{2},Mint.BarLabel,MintMenus.xml,keyed
+Mint.BarMoveTip,Drag to move the bar.,Mint.BarMoveTip,MintMenus.xml,keyed
+Mint.DeleteBarTip,Delete this bar.,Mint.DeleteBarTip,MintMenus.xml,keyed
+Mint.DeleteBarConfirm,Delete this bar and its buttons?,Mint.DeleteBarConfirm,MintMenus.xml,keyed
+Mint.BarBiggerTip,Bigger buttons.,Mint.BarBiggerTip,MintMenus.xml,keyed
+Mint.BarSmallerTip,Smaller buttons.,Mint.BarSmallerTip,MintMenus.xml,keyed
+Mint.BarAddRowTip,Add a row.,Mint.BarAddRowTip,MintMenus.xml,keyed
+Mint.BarRemoveRowTip,Remove the bottom row.,Mint.BarRemoveRowTip,MintMenus.xml,keyed
+Mint.BarAddColumnTip,Add a column.,Mint.BarAddColumnTip,MintMenus.xml,keyed
+Mint.BarRemoveColumnTip,Remove the right column.,Mint.BarRemoveColumnTip,MintMenus.xml,keyed
+Mint.FixedWheelEditMode,"Click a slot, then click designators in the architect or Mint build menu to fill it. With no slot chosen, a click adds to the first empty slot, or takes a designator already on the wheel off.\nDrag slots to swap them, right-click to clear one.",Mint.FixedWheelEditMode,MintMenus.xml,keyed
+Mint.WheelRings,Rings: {0},Mint.WheelRings,MintMenus.xml,keyed
+Mint.WheelButtonSize,Button size: {0},Mint.WheelButtonSize,MintMenus.xml,keyed
+Mint.AddRingTip,Add a ring of slots.,Mint.AddRingTip,MintMenus.xml,keyed
+Mint.RemoveRingTip,Remove the outer ring.,Mint.RemoveRingTip,MintMenus.xml,keyed
+Mint.WheelFull,The Mint wheel is full. Add a ring in the wheel's setup.,Mint.WheelFull,MintMenus.xml,keyed
+Autoprojectstep,自动项目步骤,Autoprojectstep,MintMenus.xml,keyed
+AutoprojectstepDesc,自动启动下一个研究项目步骤以完成目标项目,AutoprojectstepDesc,MintMenus.xml,keyed
+MintExperimental,附加功能,MintExperimental,MintMenus.xml,keyed
+NoActiveProject,没有活跃的项目,NoActiveProject,MintMenus.xml,keyed
+ProjectStalled,研究项目要求未满足,ProjectStalled,MintMenus.xml,keyed
+SetButtonsFromBuildo,使用 Mint 构建菜单添加 纽扣（按住 Ctrl 键单击架构师菜单）,SetButtonsFromBuildo,MintMenus.xml,keyed
+dragdropdes,"拖动
+&
+放置",dragdropdes,MintMenus.xml,keyed
+MintMenus.label,Mint 菜单,label,MainButtonDef/MainButtons.xml,def
+MintMenus.description,搜索所有模组的建筑。,description,MainButtonDef/MainButtons.xml,def
+MintResearch.label,Mint 研究菜单,label,MainButtonDef/MainButtons.xml,def
+MintResearch.description,搜索研究项目。,description,MainButtonDef/MainButtons.xml,def
+MintDesignators.label,Mint 指令菜单,label,MainButtonDef/MainButtons.xml,def
+MintDesignators.description,快速选择指令。,description,MainButtonDef/MainButtons.xml,def
+MintBillMenu.label,Mint 工作清单菜单,label,MainButtonDef/MainButtons.xml,def
+MintBillMenu.description,查看所有工作清单。,description,MainButtonDef/MainButtons.xml,def
+MintGearMenu.label,Mint 装备菜单,label,MainButtonDef/MainButtons.xml,def
+MintGearMenu.description,查看所有角色的装备。,description,MainButtonDef/MainButtons.xml,def
+MintMenus.label,Mint Menus,label,KeyBindingCategoryDef/MainButtons.xml,def
+MintMenus.description,Keybinds for Dubs Mint Menus.,description,KeyBindingCategoryDef/MainButtons.xml,def
+MintMenus_BuildMenu.label,Mint 建造菜单,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_MintResearch.label,Mint 研究菜单,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_MintWheel.label,Mint 环形菜单,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_MintBillMenu.label,Mint 工作清单菜单,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_PinningHide.label,隐藏资源读数（固定项除外）,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_MintGearMenu.label,Mint 装备菜单,label,KeyBindingDef/MainButtons.xml,def
+MintMenus_BuildMenu.label,Mint 建造菜单,MintMenus_BuildMenu.label,KeyBindingDef/KeyBindingDef.xml,def
+MintMenus_MintBillMenu.label,Mint 工作清单菜单,MintMenus_MintBillMenu.label,KeyBindingDef/KeyBindingDef.xml,def
+MintMenus_MintGearMenu.label,Mint 装备菜单,MintMenus_MintGearMenu.label,KeyBindingDef/KeyBindingDef.xml,def
+MintMenus_MintResearch.label,Mint 研究菜单,MintMenus_MintResearch.label,KeyBindingDef/KeyBindingDef.xml,def
+MintMenus_MintWheel.label,Mint 环形菜单,MintMenus_MintWheel.label,KeyBindingDef/KeyBindingDef.xml,def
+MintMenus_PinningHide.label,隐藏资源读数（固定项除外）,MintMenus_PinningHide.label,KeyBindingDef/KeyBindingDef.xml,def
+MintBillMenu.description,查看所有工作清单。,MintBillMenu.description,MainButtonDef/MainButtonDef.xml,def
+MintBillMenu.label,Mint 工作清单菜单,MintBillMenu.label,MainButtonDef/MainButtonDef.xml,def
+MintDesignators.description,快速选择指令。,MintDesignators.description,MainButtonDef/MainButtonDef.xml,def
+MintDesignators.label,Mint 指令菜单,MintDesignators.label,MainButtonDef/MainButtonDef.xml,def
+MintGearMenu.description,查看所有角色的装备。,MintGearMenu.description,MainButtonDef/MainButtonDef.xml,def
+MintGearMenu.label,Mint 装备菜单,MintGearMenu.label,MainButtonDef/MainButtonDef.xml,def
+MintMenus.description,搜索所有模组的建筑。,MintMenus.description,MainButtonDef/MainButtonDef.xml,def
+MintMenus.label,Mint 菜单,MintMenus.label,MainButtonDef/MainButtonDef.xml,def
+MintResearch.description,搜索研究项目。,MintResearch.description,MainButtonDef/MainButtonDef.xml,def
+MintResearch.label,Mint 研究菜单,MintResearch.label,MainButtonDef/MainButtonDef.xml,def

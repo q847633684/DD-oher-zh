@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Gigantelopes were once designed as bigger, more powerful variants of the muffalo. An ideal pack beast that carries more weight than their body mass would usually allow. While they are mammals, Gigantelopes have pneumatized bones, meaning they have hollow spaces within them: pneumatized bones are strong, dense and sturdy without being heavy.\n\nThe gigantelope has a variable carrying capacity, set by their genome at birth, and colonies around the Rim have been breeding gigantelopes for decades to achieve the perfect specimen.-->
+  <AA_Gigantelope.description>Gigantelopes were once designed as bigger, more powerful variants of the muffalo. An ideal pack beast that carries more weight than their body mass would usually allow. While they are mammals, Gigantelopes have pneumatized bones, meaning they have hollow spaces within them: pneumatized bones are strong, dense and sturdy without being heavy.\n\nThe gigantelope has a variable carrying capacity, set by their genome at birth, and colonies around the Rim have been breeding gigantelopes for decades to achieve the perfect specimen.</AA_Gigantelope.description>
+  <!--EN: gigantelope-->
+  <AA_Gigantelope.label>gigantelope</AA_Gigantelope.label>
+  <!--EN: head-->
+  <AA_Gigantelope.tools.0.label>head</AA_Gigantelope.tools.0.label>
+  <!--EN: left hoof-->
+  <AA_Gigantelope.tools.1.label>left hoof</AA_Gigantelope.tools.1.label>
+  <!--EN: right hoof-->
+  <AA_Gigantelope.tools.2.label>right hoof</AA_Gigantelope.tools.2.label>
+</LanguageData>

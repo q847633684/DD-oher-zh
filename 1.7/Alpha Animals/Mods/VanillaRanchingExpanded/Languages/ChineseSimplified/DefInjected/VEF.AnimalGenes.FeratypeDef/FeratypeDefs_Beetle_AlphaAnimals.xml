@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Very large arthropods reminiscent of oversized Hercules beetles, they are peaceful herbivores that originate from a mysterious Rimworld orbiting a very faint star, perpetually covered in darkness.-->
+  <AA_CrepuscularBeetle.description>Very large arthropods reminiscent of oversized Hercules beetles, they are peaceful herbivores that originate from a mysterious Rimworld orbiting a very faint star, perpetually covered in darkness.</AA_CrepuscularBeetle.description>
+  <!--EN: crepuscular beetle-->
+  <AA_CrepuscularBeetle.label>crepuscular beetle</AA_CrepuscularBeetle.label>
+  <!--EN: Peaceful farm animals that occasionally shed metallic husks that can be used as steel, thus negating the need for heavy machinery in mining operations.-->
+  <AA_IronhuskBeetle.description>Peaceful farm animals that occasionally shed metallic husks that can be used as steel, thus negating the need for heavy machinery in mining operations.</AA_IronhuskBeetle.description>
+  <!--EN: ironhusk beetle-->
+  <AA_IronhuskBeetle.label>ironhusk beetle</AA_IronhuskBeetle.label>
+</LanguageData>

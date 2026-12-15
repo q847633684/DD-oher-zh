@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Fire wasps are predatory creatures that feed on burning flesh and vegetation. The wasps themselves are not particularly dangerous for humans, though they may prey on small animals and pets. The danger comes from their eggs, whether fertilized or not: they constantly produce an intense heat, that might even cause fires in the vicinity. A single fire wasp egg unthinkingly placed in a refrigerator will be enough to spoil all the food inside.-->
+  <AA_FireWasp.description>Fire wasps are predatory creatures that feed on burning flesh and vegetation. The wasps themselves are not particularly dangerous for humans, though they may prey on small animals and pets. The danger comes from their eggs, whether fertilized or not: they constantly produce an intense heat, that might even cause fires in the vicinity. A single fire wasp egg unthinkingly placed in a refrigerator will be enough to spoil all the food inside.</AA_FireWasp.description>
+  <!--EN: fire wasp-->
+  <AA_FireWasp.label>fire wasp</AA_FireWasp.label>
+  <!--EN: claws-->
+  <AA_FireWasp.tools.1.label>claws</AA_FireWasp.tools.1.label>
+</LanguageData>

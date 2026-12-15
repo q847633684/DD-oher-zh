@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Ray-hounds (<i>Salvator Electricus</i>), also called Reptile Hounds, are a genetically engineered species based on the Argentine black and white tegu, with several traits from the common electric eel. The pair of fleshy tentacles extending from a ray-hound's skull are electrogenic, and are used by the animal as a defense mechanism against predators. In practice, Ray-hounds were created as an easily trainable biological defense against mechanoids, since an electrical discharge from a ray-hound's tentacles can easily disable electronic circuits.\n\nRay-hounds make amenable pets, as they tend to become acclimated to their owners and are generally quite docile as adults.\n\nArt by MahrimbArt (check his Instagram at https://www.instagram.com/mahrimb.art/)-->
+  <AA_RayHound.description>Ray-hounds (&lt;i&gt;Salvator Electricus&lt;/i&gt;), also called Reptile Hounds, are a genetically engineered species based on the Argentine black and white tegu, with several traits from the common electric eel. The pair of fleshy tentacles extending from a ray-hound's skull are electrogenic, and are used by the animal as a defense mechanism against predators. In practice, Ray-hounds were created as an easily trainable biological defense against mechanoids, since an electrical discharge from a ray-hound's tentacles can easily disable electronic circuits.\n\nRay-hounds make amenable pets, as they tend to become acclimated to their owners and are generally quite docile as adults.\n\nArt by MahrimbArt (check his Instagram at https://www.instagram.com/mahrimb.art/)</AA_RayHound.description>
+  <!--EN: ray-hound-->
+  <AA_RayHound.label>ray-hound</AA_RayHound.label>
+  <!--EN: left tentacle-->
+  <AA_RayHound.tools.0.label>left tentacle</AA_RayHound.tools.0.label>
+  <!--EN: right tentacle-->
+  <AA_RayHound.tools.1.label>right tentacle</AA_RayHound.tools.1.label>
+  <!--EN: head-->
+  <AA_RayHound.tools.3.label>head</AA_RayHound.tools.3.label>
+</LanguageData>

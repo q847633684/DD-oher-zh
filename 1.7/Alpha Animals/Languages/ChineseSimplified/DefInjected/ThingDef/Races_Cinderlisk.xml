@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Probably the most dangerous of the Feralisk variants, the Cinderlisk is a huge spider adapted to living close to the calderas of dormant volcanoes. Originally created to be exploited for their durable and heat-resistant silk, but once they escaped into the wild they began multiplying uncontrollably.\n\nCinderlisks attack by throwing spider webs at their prey. These huge webs stun and burn anyone they touch, allowing the Cinderlisk to close in and finish the kill with their fearsome fangs. Their fangs are also burning-hot, so they tend to light things on fire.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
+  <AA_Cinderlisk.description>Probably the most dangerous of the Feralisk variants, the Cinderlisk is a huge spider adapted to living close to the calderas of dormant volcanoes. Originally created to be exploited for their durable and heat-resistant silk, but once they escaped into the wild they began multiplying uncontrollably.\n\nCinderlisks attack by throwing spider webs at their prey. These huge webs stun and burn anyone they touch, allowing the Cinderlisk to close in and finish the kill with their fearsome fangs. Their fangs are also burning-hot, so they tend to light things on fire.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Cinderlisk.description>
+  <!--EN: cinderlisk-->
+  <AA_Cinderlisk.label>cinderlisk</AA_Cinderlisk.label>
+  <!--EN: left first leg-->
+  <AA_Cinderlisk.tools.0.label>left first leg</AA_Cinderlisk.tools.0.label>
+  <!--EN: right first leg-->
+  <AA_Cinderlisk.tools.1.label>right first leg</AA_Cinderlisk.tools.1.label>
+  <!--EN: head-->
+  <AA_Cinderlisk.tools.3.label>head</AA_Cinderlisk.tools.3.label>
+</LanguageData>

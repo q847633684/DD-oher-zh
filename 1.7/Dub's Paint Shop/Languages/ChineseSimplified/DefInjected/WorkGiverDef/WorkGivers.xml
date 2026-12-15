@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: painting-->
+  <DPSPaintFloors.gerund>painting</DPSPaintFloors.gerund>
+  <!--EN: paint floors-->
+  <DPSPaintFloors.label>paint floors</DPSPaintFloors.label>
+  <!--EN: paint-->
+  <DPSPaintFloors.verb>paint</DPSPaintFloors.verb>
+  <!--EN: painting-->
+  <DPSPaintThings.gerund>painting</DPSPaintThings.gerund>
+  <!--EN: paint things-->
+  <DPSPaintThings.label>paint things</DPSPaintThings.label>
+  <!--EN: paint-->
+  <DPSPaintThings.verb>paint</DPSPaintThings.verb>
+  <!--EN: painting-->
+  <DPSStripPaint.gerund>painting</DPSStripPaint.gerund>
+  <!--EN: strip paint-->
+  <DPSStripPaint.label>strip paint</DPSStripPaint.label>
+  <!--EN: paint-->
+  <DPSStripPaint.verb>paint</DPSStripPaint.verb>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: desert ave-->
+  <AA_DesertAve.label>desert ave</AA_DesertAve.label>
+  <!--EN: desert aves-->
+  <AA_DesertAve.labelPlural>desert aves</AA_DesertAve.labelPlural>
+  <!--EN: desert ave chick-->
+  <AA_DesertAve.lifeStages.0.label>desert ave chick</AA_DesertAve.lifeStages.0.label>
+</LanguageData>

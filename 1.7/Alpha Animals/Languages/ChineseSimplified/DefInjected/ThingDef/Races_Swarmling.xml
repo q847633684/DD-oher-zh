@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Human space colonization slowly disseminated the Old Earth genelines across the stars, with all kinds of terran animals being used to populate and terraform the strange new worlds. Some of these animals, however, were pests, hitching a ride inside spaceships and multiplying at the expense of humanity. Swarmlings were one of such pests. Historians of the Ordo Historia theorize that Swarmlings were one of humanity's first successful genetic engineering creations, bred to enrich the biosphere of Mars, until they hitched a ride aboard an interstellar-bound colony ship.\n\nSwarmlings are not very dangerous on their own, but... they are never on their own. They are an asexual species with a weird reproduction cycle: once they attack another creature, they implant larvae on it, and they hatch once the creature has died.-->
+  <AA_Swarmling.description>Human space colonization slowly disseminated the Old Earth genelines across the stars, with all kinds of terran animals being used to populate and terraform the strange new worlds. Some of these animals, however, were pests, hitching a ride inside spaceships and multiplying at the expense of humanity. Swarmlings were one of such pests. Historians of the Ordo Historia theorize that Swarmlings were one of humanity's first successful genetic engineering creations, bred to enrich the biosphere of Mars, until they hitched a ride aboard an interstellar-bound colony ship.\n\nSwarmlings are not very dangerous on their own, but... they are never on their own. They are an asexual species with a weird reproduction cycle: once they attack another creature, they implant larvae on it, and they hatch once the creature has died.</AA_Swarmling.description>
+  <!--EN: swarmling-->
+  <AA_Swarmling.label>swarmling</AA_Swarmling.label>
+  <!--EN: left claw-->
+  <AA_Swarmling.tools.0.label>left claw</AA_Swarmling.tools.0.label>
+  <!--EN: right claw-->
+  <AA_Swarmling.tools.1.label>right claw</AA_Swarmling.tools.1.label>
+  <!--EN: head-->
+  <AA_Swarmling.tools.3.label>head</AA_Swarmling.tools.3.label>
+</LanguageData>

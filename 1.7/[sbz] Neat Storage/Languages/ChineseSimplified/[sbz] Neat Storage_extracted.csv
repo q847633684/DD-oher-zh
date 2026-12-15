@@ -1,0 +1,55 @@
+key,text,tag,file,type
+sbz_DisplayTable.label,display case,label,ThingDef/Buildings_Art.xml,def
+sbz_DisplayTable.description,A display case that can showcase a single item. Colonists can admire it like a work of art.,description,ThingDef/Buildings_Art.xml,def
+sbz_RoundPedestal.label,round pedestal,label,ThingDef/Buildings_Art.xml,def
+sbz_RoundPedestal.description,A round pedestal that can showcase a single item. Colonists can admire it like a work of art.,description,ThingDef/Buildings_Art.xml,def
+sbz_TallCrate.label,tall crate,label,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_TallCrate.description,A tall crate that can hold up to 24 stacks of various items.,description,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_Crate.label,large crate,label,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_Crate.description,A large crate that can hold up to 24 stacks of various items.,description,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_MidCrate.label,crate,label,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_MidCrate.description,A crate that can hold up to 12 stacks of various items.,description,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_SmallCrate.label,small crate,label,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_SmallCrate.description,A small crate that can hold up to 6 stacks of various items.,description,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_Pallet.label,pallet,label,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_Pallet.description,A pallet that can hold up to 24 stacks of various items.,description,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_HalfPallet.label,half pallet,label,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_HalfPallet.description,A half pallet that can hold up to 12 stacks of various items.,description,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_MiniPallet.label,mini pallet,label,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_MiniPallet.description,A mini pallet that can hold up to 6 stacks of various items.,description,ThingDef/Buildings_CratesAndPallets.xml,def
+sbz_DisplayCabinet.label,display cabinet,label,ThingDef/Buildings_DisplayCabinets.xml,def
+sbz_DisplayCabinet.description,A display cabinet that can hold up to 8 stacks of various items.,description,ThingDef/Buildings_DisplayCabinets.xml,def
+sbz_NarrowDisplayCabinet.label,narrow display cabinet,label,ThingDef/Buildings_DisplayCabinets.xml,def
+sbz_NarrowDisplayCabinet.description,A narrow display cabinet that can hold up to 4 stacks of various items.,description,ThingDef/Buildings_DisplayCabinets.xml,def
+sbz_TwoTierDisplayShelf.label,2-tier display shelf,label,ThingDef/Buildings_DisplayShelves.xml,def
+sbz_TwoTierDisplayShelf.description,A 2-tier display shelf that can hold up to 12 stacks of various items.,description,ThingDef/Buildings_DisplayShelves.xml,def
+sbz_DisplayShelf.label,display shelf,label,ThingDef/Buildings_DisplayShelves.xml,def
+sbz_DisplayShelf.description,A display shelf that can hold up to 6 stacks of various items.,description,ThingDef/Buildings_DisplayShelves.xml,def
+sbz_SmallDisplayShelf.label,small display shelf,label,ThingDef/Buildings_DisplayShelves.xml,def
+sbz_SmallDisplayShelf.description,A small display shelf that can hold up to 3 stacks of various items.,description,ThingDef/Buildings_DisplayShelves.xml,def
+sbz_CorpseSpot.label,corpse dump spot,label,ThingDef/Buildings_Misc.xml,def
+sbz_CorpseSpot.description,A spot for piling up to 12 corpses.,description,ThingDef/Buildings_Misc.xml,def
+sbz_MeatHook.label,meat hook,label,ThingDef/Buildings_Misc.xml,def
+sbz_MeatHook.description,A meat hook that can hang up to 12 stacks of corpses or meat.,description,ThingDef/Buildings_Misc.xml,def
+sbz_TextileRack.label,textile rack,label,ThingDef/Buildings_Misc.xml,def
+sbz_TextileRack.description,A textile rack that can hold up to 6 stacks of various textiles.,description,ThingDef/Buildings_Misc.xml,def
+sbz_Safe.label,safe,label,ThingDef/Buildings_Misc.xml,def
+sbz_Safe.description,A safe that can store up to 6 stacks of various items.,description,ThingDef/Buildings_Misc.xml,def
+sbz_Drum.label,drum,label,ThingDef/Buildings_Misc.xml,def
+sbz_Drum.description,A drum that can hold up to 6 stacks of various items.,description,ThingDef/Buildings_Misc.xml,def
+sbz_OpenShelf.label,open shelf,label,ThingDef/Buildings_OpenShelf.xml,def
+sbz_OpenShelf.description,An open shelf that can hold up to 12 stacks of various items.,description,ThingDef/Buildings_OpenShelf.xml,def
+sbz_TallDisplayShelf.label,tall shelf,label,ThingDef/Buildings_TallShelves.xml,def
+sbz_TallDisplayShelf.description,A tall shelf that can hold up to 12 stacks of various items.,description,ThingDef/Buildings_TallShelves.xml,def
+sbz_NarrowTallDisplayShelf.label,narrow tall shelf,label,ThingDef/Buildings_TallShelves.xml,def
+sbz_NarrowTallDisplayShelf.description,A tall and narrow shelf that can hold up to 6 stacks of various items.,description,ThingDef/Buildings_TallShelves.xml,def
+sbz_WideHangerShelf.label,wardrobe,label,ThingDef/Buildings_Wardrobes.xml,def
+sbz_WideHangerShelf.description,A wardrobe that can hold up to 8 pieces of apparel.,description,ThingDef/Buildings_Wardrobes.xml,def
+sbz_HangerShelf.label,narrow wardrobe,label,ThingDef/Buildings_Wardrobes.xml,def
+sbz_HangerShelf.description,A narrow wardrobe that can hold up to 4 pieces of apparel.,description,ThingDef/Buildings_Wardrobes.xml,def
+sbz_HorizontalWeaponRack.label,horizontal weapon rack,label,ThingDef/Buildings_WeaponRacks.xml,def
+sbz_HorizontalWeaponRack.description,A horizontal weapon rack that can display up to 12 weapons.,description,ThingDef/Buildings_WeaponRacks.xml,def
+sbz_VerticalWeaponRack.label,vertical weapon rack,label,ThingDef/Buildings_WeaponRacks.xml,def
+sbz_VerticalWeaponRack.description,A vertical weapon rack that can display up to 12 weapons.,description,ThingDef/Buildings_WeaponRacks.xml,def
+sbz_WeaponRack.label,weapon rack,label,ThingDef/Buildings_WeaponRacks.xml,def
+sbz_WeaponRack.description,A weapon rack that can display up to 6 weapons.,description,ThingDef/Buildings_WeaponRacks.xml,def

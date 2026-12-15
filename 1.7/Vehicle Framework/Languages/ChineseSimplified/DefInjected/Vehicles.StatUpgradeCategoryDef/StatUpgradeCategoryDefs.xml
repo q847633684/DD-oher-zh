@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Impact Damage-->
+  <BuildingCollisionMultiplier.label>Impact Damage</BuildingCollisionMultiplier.label>
+  <!--EN: Impact Damage Received-->
+  <BuildingCollisionRecoilMultiplier.label>Impact Damage Received</BuildingCollisionRecoilMultiplier.label>
+  <!--EN: Charge Rate-->
+  <ChargeRate.label>Charge Rate</ChargeRate.label>
+  <!--EN: Discharge Rate-->
+  <DischargeRate.label>Discharge Rate</DischargeRate.label>
+  <!--EN: Fuel Capacity-->
+  <FuelCapacity.label>Fuel Capacity</FuelCapacity.label>
+  <!--EN: Fuel Consumption-->
+  <FuelConsumptionRate.label>Fuel Consumption</FuelConsumptionRate.label>
+  <!--EN: Off Road Cost-->
+  <OffRoadMultiplier.label>Off Road Cost</OffRoadMultiplier.label>
+  <!--EN: Impact Damage-->
+  <PawnCollisionMultiplier.label>Impact Damage</PawnCollisionMultiplier.label>
+  <!--EN: Impact Damage Received-->
+  <PawnCollisionRecoilMultiplier.label>Impact Damage Received</PawnCollisionRecoilMultiplier.label>
+  <!--EN: Winter Cost-->
+  <WinterCostMultiplier.label>Winter Cost</WinterCostMultiplier.label>
+  <!--EN: World Speed-->
+  <WorldSpeedMultiplier.label>World Speed</WorldSpeedMultiplier.label>
+</LanguageData>

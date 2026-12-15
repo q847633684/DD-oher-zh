@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Produce artificial flooring from synthylene-->
+  <ArtificialFloors.description>Produce artificial flooring from synthylene</ArtificialFloors.description>
+  <!--EN: artificial flooring-->
+  <ArtificialFloors.label>artificial flooring</ArtificialFloors.label>
+  <!--EN: Refine crude oil into chemfuel to be stored in chemfuel tanks.-->
+  <ChemfuelRefining.description>Refine crude oil into chemfuel to be stored in chemfuel tanks.</ChemfuelRefining.description>
+  <!--EN: chemfuel refining-->
+  <ChemfuelRefining.label>chemfuel refining</ChemfuelRefining.label>
+  <!--EN: Drill deeper wells to access new larger oil reservoirs.-->
+  <DeepOilWells.description>Drill deeper wells to access new larger oil reservoirs.</DeepOilWells.description>
+  <!--EN: deep wells-->
+  <DeepOilWells.label>deep wells</DeepOilWells.label>
+  <!--EN: Discover the secrets of making Hyperweave-->
+  <HyperweaveProduction.description>Discover the secrets of making Hyperweave</HyperweaveProduction.description>
+  <!--EN: hyperweave-->
+  <HyperweaveProduction.label>hyperweave</HyperweaveProduction.label>
+  <!--EN: Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene-->
+  <Napalm.description>Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene</Napalm.description>
+  <!--EN: napalm-->
+  <Napalm.label>napalm</Napalm.label>
+  <!--EN: Produce neutroamine from stored chemfuel, used for making medicine-->
+  <NeutroamineProduction.description>Produce neutroamine from stored chemfuel, used for making medicine</NeutroamineProduction.description>
+  <!--EN: neutroamine-->
+  <NeutroamineProduction.label>neutroamine</NeutroamineProduction.label>
+  <!--EN: Oil Drilling.-->
+  <OilDrilling.description>Oil Drilling.</OilDrilling.description>
+  <!--EN: drill for oil-->
+  <OilDrilling.label>drill for oil</OilDrilling.label>
+  <!--EN: Discover the secrets of making Plasteel-->
+  <PlasteelProduction.description>Discover the secrets of making Plasteel</PlasteelProduction.description>
+  <!--EN: plasteel-->
+  <PlasteelProduction.label>plasteel</PlasteelProduction.label>
+  <!--EN: Produce synthamide composite, a high strength light weight fire resistant spacer tech composite material, made of a synthylene matrix reinforced with synthamide fibres-->
+  <SynthamideCompositeProduction.description>Produce synthamide composite, a high strength light weight fire resistant spacer tech composite material, made of a synthylene matrix reinforced with synthamide fibres</SynthamideCompositeProduction.description>
+  <!--EN: synthamide composite-->
+  <SynthamideCompositeProduction.label>synthamide composite</SynthamideCompositeProduction.label>
+  <!--EN: Produce synthamide. Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing.-->
+  <SynthamideProduction.description>Produce synthamide. Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing.</SynthamideProduction.description>
+  <!--EN: synthamide-->
+  <SynthamideProduction.label>synthamide</SynthamideProduction.label>
+  <!--EN: Produce synthread from stored chemfuel-->
+  <SynthreadProduction.description>Produce synthread from stored chemfuel</SynthreadProduction.description>
+  <!--EN: synthread-->
+  <SynthreadProduction.label>synthread</SynthreadProduction.label>
+  <!--EN: Stretch out your steel reserves by making advanced components using synthylene-->
+  <SynthyleneAdvComponents.description>Stretch out your steel reserves by making advanced components using synthylene</SynthyleneAdvComponents.description>
+  <!--EN: advanced synthylene components-->
+  <SynthyleneAdvComponents.label>advanced synthylene components</SynthyleneAdvComponents.label>
+  <!--EN: Stretch out your steel reserves by making components using synthylene and steel-->
+  <SynthyleneComponents.description>Stretch out your steel reserves by making components using synthylene and steel</SynthyleneComponents.description>
+  <!--EN: synthylene components-->
+  <SynthyleneComponents.label>synthylene components</SynthyleneComponents.label>
+  <!--EN: Produce the generic building material synthylene from stored chemfuel-->
+  <SynthyleneProduction.description>Produce the generic building material synthylene from stored chemfuel</SynthyleneProduction.description>
+  <!--EN: synthylene-->
+  <SynthyleneProduction.label>synthylene</SynthyleneProduction.label>
+</LanguageData>

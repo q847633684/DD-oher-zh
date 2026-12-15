@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Contains Rimatomics research projects. Requires power.-->
+  <NuclearResearchBench.description>用于「边缘核能」的研究项目。需要消耗电力。</NuclearResearchBench.description>
+  <!--EN: Rimatomics research bench-->
+  <NuclearResearchBench.label>「边缘核能」研究台</NuclearResearchBench.label>
+  <!--EN: A work station for assembling Rimatomics technologies-->
+  <TableRimatomicsMachining.description>「边缘核能」产品装配工作台。</TableRimatomicsMachining.description>
+  <!--EN: Rimatomics machining table-->
+  <TableRimatomicsMachining.label>「边缘核能」加工台</TableRimatomicsMachining.label>
+</LanguageData>

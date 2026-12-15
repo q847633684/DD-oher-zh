@@ -1,0 +1,400 @@
+key,text,tag,file,type
+LoadingProgress.Title,Loading progress,LoadingProgress.Title,Common.xml,keyed
+LoadingProgress.FinishingUp,Finishing up,LoadingProgress.FinishingUp,Common.xml,keyed
+LoadingProgress.ExecuteToExecuteWhenFinished,Loading progress: Executing delayed initialization tasks,LoadingProgress.ExecuteToExecuteWhenFinished,Common.xml,keyed
+LoadingProgress.InGameExecuteToExecuteWhenFinished,Loading progress: Regenerating renderer,LoadingProgress.InGameExecuteToExecuteWhenFinished,Common.xml,keyed
+LoadingProgress.CallAll,Loading progress: Calling all static constructors,LoadingProgress.CallAll,Common.xml,keyed
+LoadingProgress.ModHashChanged,(Mod list has changed since last game start; estimate may be inaccurate.),LoadingProgress.ModHashChanged,Common.xml,keyed
+LoadingProgress.CachingTextures,This game launch may take longer as the game is caching new textures. Subsequent launches will be faster.,LoadingProgress.CachingTextures,Common.xml,keyed
+LoadingProgress.MemoryUsage,Heap: {0}  ·  Process: {1},LoadingProgress.MemoryUsage,Common.xml,keyed
+LoadingProgress.EstimateBasedOnSingle,estimate based on previous game launch,LoadingProgress.EstimateBasedOnSingle,Common.xml,keyed
+LoadingProgress.EstimateBasedOn,estimate based on {0} previous game launches,LoadingProgress.EstimateBasedOn,Common.xml,keyed
+LoadingProgress.LoadingTimeLabel,Loading time,LoadingProgress.LoadingTimeLabel,Common.xml,keyed
+LoadingProgress.LoadingTime,Game took {0} to load,LoadingProgress.LoadingTime,Common.xml,keyed
+LoadingProgress.LoadingTime.Tip,Click to see loading time broken down in detail.,LoadingProgress.LoadingTime.Tip,Common.xml,keyed
+LoadingProgress.LoadingTimeNotRecorded,Loading time not recorded,LoadingProgress.LoadingTimeNotRecorded,Common.xml,keyed
+LoadingProgress.TimeRemaining,{0} left of {1},LoadingProgress.TimeRemaining,Common.xml,keyed
+LoadingProgress.TimeOverEstimate,{0} over {1},LoadingProgress.TimeOverEstimate,Common.xml,keyed
+LoadingProgress.FasterGameLoadingEarlyModContentLoading,Loading progress — Faster Game Loading Early Mod Content Loading,LoadingProgress.FasterGameLoadingEarlyModContentLoading,Common.xml,keyed
+LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod,Faster Game Loading is early loading content for <i>{0}</i>...,LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod,Common.xml,keyed
+LoadingProgress.InGame.WorldGeneration,Generating world,LoadingProgress.InGame.WorldGeneration,InGame.xml,keyed
+LoadingProgress.InGame.PlanetRegeneration,Regenerating planet,LoadingProgress.InGame.PlanetRegeneration,InGame.xml,keyed
+LoadingProgress.InGame.NewGameMapGeneration,Generating map,LoadingProgress.InGame.NewGameMapGeneration,InGame.xml,keyed
+LoadingProgress.InGame.SaveLoading,Loading game,LoadingProgress.InGame.SaveLoading,InGame.xml,keyed
+LoadingProgress.InGame.EncounterMapGeneration,Generating map,LoadingProgress.InGame.EncounterMapGeneration,InGame.xml,keyed
+LoadingProgress.InGame.EncounterMapGenerationStatic,Generating map,LoadingProgress.InGame.EncounterMapGenerationStatic,InGame.xml,keyed
+LoadingProgress.InGame.Phase.WorldGeneration_SetupSteps,Setting up,LoadingProgress.InGame.Phase.WorldGeneration_SetupSteps,InGame.xml,keyed
+LoadingProgress.InGame.Phase.WorldGeneration_LayerSteps,Generating layers,LoadingProgress.InGame.Phase.WorldGeneration_LayerSteps,InGame.xml,keyed
+LoadingProgress.InGame.Phase.WorldGeneration_Deferred,Regenerating renderer,LoadingProgress.InGame.Phase.WorldGeneration_Deferred,InGame.xml,keyed
+LoadingProgress.InGame.Phase.PlanetRegeneration_RegeneratingLayers,Regenerating layers,LoadingProgress.InGame.Phase.PlanetRegeneration_RegeneratingLayers,InGame.xml,keyed
+LoadingProgress.InGame.Phase.NewGameMapGeneration_LoadingScene,Loading assets,LoadingProgress.InGame.Phase.NewGameMapGeneration_LoadingScene,InGame.xml,keyed
+LoadingProgress.InGame.Phase.NewGameMapGeneration_SetUp,Setting up map,LoadingProgress.InGame.Phase.NewGameMapGeneration_SetUp,InGame.xml,keyed
+LoadingProgress.InGame.Phase.NewGameMapGeneration_GenSteps,Generating map,LoadingProgress.InGame.Phase.NewGameMapGeneration_GenSteps,InGame.xml,keyed
+LoadingProgress.InGame.Phase.NewGameMapGeneration_Finalize,Finalizing map,LoadingProgress.InGame.Phase.NewGameMapGeneration_Finalize,InGame.xml,keyed
+LoadingProgress.InGame.Phase.NewGameMapGeneration_PostInit,Finishing up,LoadingProgress.InGame.Phase.NewGameMapGeneration_PostInit,InGame.xml,keyed
+LoadingProgress.InGame.Phase.NewGameMapGeneration_Deferred,Regenerating renderer,LoadingProgress.InGame.Phase.NewGameMapGeneration_Deferred,InGame.xml,keyed
+LoadingProgress.InGame.Phase.SaveLoading_LoadingScene,Loading assets,LoadingProgress.InGame.Phase.SaveLoading_LoadingScene,InGame.xml,keyed
+LoadingProgress.InGame.Phase.SaveLoading_ReadingFile,Reading file,LoadingProgress.InGame.Phase.SaveLoading_ReadingFile,InGame.xml,keyed
+LoadingProgress.InGame.Phase.SaveLoading_World,Loading world,LoadingProgress.InGame.Phase.SaveLoading_World,InGame.xml,keyed
+LoadingProgress.InGame.Phase.SaveLoading_Maps,Loading maps,LoadingProgress.InGame.Phase.SaveLoading_Maps,InGame.xml,keyed
+LoadingProgress.InGame.Phase.SaveLoading_ResolvingCrossReferences,Resolving references,LoadingProgress.InGame.Phase.SaveLoading_ResolvingCrossReferences,InGame.xml,keyed
+LoadingProgress.InGame.Phase.SaveLoading_PostLoadInits,Initializing game,LoadingProgress.InGame.Phase.SaveLoading_PostLoadInits,InGame.xml,keyed
+LoadingProgress.InGame.Phase.SaveLoading_Spawning,Spawning things,LoadingProgress.InGame.Phase.SaveLoading_Spawning,InGame.xml,keyed
+LoadingProgress.InGame.Phase.SaveLoading_Finishing,Finishing up,LoadingProgress.InGame.Phase.SaveLoading_Finishing,InGame.xml,keyed
+LoadingProgress.InGame.Phase.SaveLoading_Deferred,Regenerating renderer,LoadingProgress.InGame.Phase.SaveLoading_Deferred,InGame.xml,keyed
+LoadingProgress.InGame.Phase.EncounterMapGeneration_SetUp,Setting up map,LoadingProgress.InGame.Phase.EncounterMapGeneration_SetUp,InGame.xml,keyed
+LoadingProgress.InGame.Phase.EncounterMapGeneration_GenSteps,Generating map,LoadingProgress.InGame.Phase.EncounterMapGeneration_GenSteps,InGame.xml,keyed
+LoadingProgress.InGame.Phase.EncounterMapGeneration_Finalize,Finalizing map,LoadingProgress.InGame.Phase.EncounterMapGeneration_Finalize,InGame.xml,keyed
+LoadingProgress.InGame.Phase.EncounterMapGeneration_PostInit,Finishing up,LoadingProgress.InGame.Phase.EncounterMapGeneration_PostInit,InGame.xml,keyed
+LoadingProgress.InGame.Phase.EncounterMapGeneration_SpawningColonists,Spawning colonists,LoadingProgress.InGame.Phase.EncounterMapGeneration_SpawningColonists,InGame.xml,keyed
+LoadingProgress.InGame.Phase.EncounterMapGeneration_Deferred,Regenerating renderer,LoadingProgress.InGame.Phase.EncounterMapGeneration_Deferred,InGame.xml,keyed
+LoadingProgress.InGame.Phase.EncounterMapGenerationStatic_Generating,Generating map,LoadingProgress.InGame.Phase.EncounterMapGenerationStatic_Generating,InGame.xml,keyed
+LoadingProgress.InGame.Label.ReadingSaveFile,Reading save file,LoadingProgress.InGame.Label.ReadingSaveFile,InGame.xml,keyed
+LoadingProgress.InGame.Label.SettingUpWorld,Setting up world,LoadingProgress.InGame.Label.SettingUpWorld,InGame.xml,keyed
+LoadingProgress.InGame.Label.LoadingItems,Loading items,LoadingProgress.InGame.Label.LoadingItems,InGame.xml,keyed
+LoadingProgress.InGame.Label.FinishingSaveData,Finishing up save data,LoadingProgress.InGame.Label.FinishingSaveData,InGame.xml,keyed
+LoadingProgress.InGame.Label.ResolvingReferences,Resolving references,LoadingProgress.InGame.Label.ResolvingReferences,InGame.xml,keyed
+LoadingProgress.InGame.Label.InitializingObjects,Initializing loaded objects,LoadingProgress.InGame.Label.InitializingObjects,InGame.xml,keyed
+LoadingProgress.InGame.Label.FinalizingMaps,Finalizing maps,LoadingProgress.InGame.Label.FinalizingMaps,InGame.xml,keyed
+LoadingProgress.InGame.Label.CombiningItems,Combining loaded items,LoadingProgress.InGame.Label.CombiningItems,InGame.xml,keyed
+LoadingProgress.InGame.Label.FinalizingMapLayout,Finalizing map layout,LoadingProgress.InGame.Label.FinalizingMapLayout,InGame.xml,keyed
+LoadingProgress.InGame.Label.InitializingMapObjects,Initializing map objects,LoadingProgress.InGame.Label.InitializingMapObjects,InGame.xml,keyed
+LoadingProgress.InGame.Label.CheckingHomeAreaMess,Checking for mess in home area,LoadingProgress.InGame.Label.CheckingHomeAreaMess,InGame.xml,keyed
+LoadingProgress.InGame.Label.CountingResources,Counting resources,LoadingProgress.InGame.Label.CountingResources,InGame.xml,keyed
+LoadingProgress.InGame.Label.CalculatingWealth,Calculating colony wealth,LoadingProgress.InGame.Label.CalculatingWealth,InGame.xml,keyed
+LoadingProgress.InGame.Label.FinishingUp,Finishing up,LoadingProgress.InGame.Label.FinishingUp,InGame.xml,keyed
+LoadingProgress.InGame.Label.RedrawingMapChunk,Redrawing map (chunk {0} of {1}),LoadingProgress.InGame.Label.RedrawingMapChunk,InGame.xml,keyed
+LoadingProgress.InGame.Label.GeneratingWorld,Generating world,LoadingProgress.InGame.Label.GeneratingWorld,InGame.xml,keyed
+LoadingProgress.InGame.Label.SettingUpMapGeneration,Setting up map generation,LoadingProgress.InGame.Label.SettingUpMapGeneration,InGame.xml,keyed
+LoadingProgress.InGame.Label.RunningMapComponents,Running final map setup,LoadingProgress.InGame.Label.RunningMapComponents,InGame.xml,keyed
+LoadingProgress.InGame.Label.MappingOutRooms,Mapping out rooms,LoadingProgress.InGame.Label.MappingOutRooms,InGame.xml,keyed
+LoadingProgress.InGame.Label.SettingUpFogOfWar,Setting up fog of war,LoadingProgress.InGame.Label.SettingUpFogOfWar,InGame.xml,keyed
+LoadingProgress.InGame.Label.ShapingTerrain,Shaping the terrain,LoadingProgress.InGame.Label.ShapingTerrain,InGame.xml,keyed
+LoadingProgress.InGame.Label.ApplyingMapFeatures,Applying special map features,LoadingProgress.InGame.Label.ApplyingMapFeatures,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingRockFormations,Placing rock formations,LoadingProgress.InGame.Label.PlacingRockFormations,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingShrines,Placing shrines,LoadingProgress.InGame.Label.PlacingShrines,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingRuins,Placing ruins,LoadingProgress.InGame.Label.PlacingRuins,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingAncientBuildings,Placing ancient buildings,LoadingProgress.InGame.Label.PlacingAncientBuildings,InGame.xml,keyed
+LoadingProgress.InGame.Label.ChoosingStartingSpot,Choosing your starting spot,LoadingProgress.InGame.Label.ChoosingStartingSpot,InGame.xml,keyed
+LoadingProgress.InGame.Label.ApplyingScenarioSettings,Applying scenario settings,LoadingProgress.InGame.Label.ApplyingScenarioSettings,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingSteamGeysers,Placing steam geysers,LoadingProgress.InGame.Label.PlacingSteamGeysers,InGame.xml,keyed
+LoadingProgress.InGame.Label.ScatteringRoadDebris,Scattering road debris,LoadingProgress.InGame.Label.ScatteringRoadDebris,InGame.xml,keyed
+LoadingProgress.InGame.Label.ScatteringCaveDebris,Scattering cave debris,LoadingProgress.InGame.Label.ScatteringCaveDebris,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingMechanoidRemains,Placing mechanoid remains,LoadingProgress.InGame.Label.PlacingMechanoidRemains,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingAncientTurrets,Placing ancient turrets,LoadingProgress.InGame.Label.PlacingAncientTurrets,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingAncientMechanoids,Placing ancient mechanoids,LoadingProgress.InGame.Label.PlacingAncientMechanoids,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingAncientLandingPad,Placing an ancient landing pad,LoadingProgress.InGame.Label.PlacingAncientLandingPad,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingAncientFences,Placing ancient fences,LoadingProgress.InGame.Label.PlacingAncientFences,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingAncientPipelines,Placing ancient pipelines,LoadingProgress.InGame.Label.PlacingAncientPipelines,InGame.xml,keyed
+LoadingProgress.InGame.Label.ScatteringAncientJunk,Scattering ancient junk,LoadingProgress.InGame.Label.ScatteringAncientJunk,InGame.xml,keyed
+LoadingProgress.InGame.Label.ScatteringPollutedJunk,Scattering polluted junk,LoadingProgress.InGame.Label.ScatteringPollutedJunk,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingRockChunks,Placing rock chunks,LoadingProgress.InGame.Label.PlacingRockChunks,InGame.xml,keyed
+LoadingProgress.InGame.Label.GrowingPoluxTrees,Growing polux trees,LoadingProgress.InGame.Label.GrowingPoluxTrees,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingInsectHives,Placing insect hives,LoadingProgress.InGame.Label.PlacingInsectHives,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingAnimaTrees,Placing anima trees,LoadingProgress.InGame.Label.PlacingAnimaTrees,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingExostriderRemains,Placing ancient exostrider remains,LoadingProgress.InGame.Label.PlacingExostriderRemains,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingVoidMonolith,Placing the void monolith,LoadingProgress.InGame.Label.PlacingVoidMonolith,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingAncientSites,Placing ancient sites,LoadingProgress.InGame.Label.PlacingAncientSites,InGame.xml,keyed
+LoadingProgress.InGame.Label.PlacingAncientRoads,Placing ancient roads,LoadingProgress.InGame.Label.PlacingAncientRoads,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingStars,Drawing stars,LoadingProgress.InGame.Label.DrawingStars,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingSunlight,Drawing sunlight,LoadingProgress.InGame.Label.DrawingSunlight,InGame.xml,keyed
+LoadingProgress.InGame.Label.MarkingCurrentTile,Marking your current tile,LoadingProgress.InGame.Label.MarkingCurrentTile,InGame.xml,keyed
+LoadingProgress.InGame.Label.MarkingSelectedTile,Marking the selected tile,LoadingProgress.InGame.Label.MarkingSelectedTile,InGame.xml,keyed
+LoadingProgress.InGame.Label.MarkingSettlementTile,Marking the settlement tile,LoadingProgress.InGame.Label.MarkingSettlementTile,InGame.xml,keyed
+LoadingProgress.InGame.Label.MarkingTileUnderCursor,Marking the tile under your cursor,LoadingProgress.InGame.Label.MarkingTileUnderCursor,InGame.xml,keyed
+LoadingProgress.InGame.Label.MarkingNearestTile,Marking the nearest tile,LoadingProgress.InGame.Label.MarkingNearestTile,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingUnexploredAreas,Drawing unexplored areas,LoadingProgress.InGame.Label.DrawingUnexploredAreas,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingWorldObjects,Drawing world objects,LoadingProgress.InGame.Label.DrawingWorldObjects,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingLandmarks,Drawing landmarks,LoadingProgress.InGame.Label.DrawingLandmarks,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingPlanetGlow,Drawing planet glow,LoadingProgress.InGame.Label.DrawingPlanetGlow,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingHills,Drawing hills,LoadingProgress.InGame.Label.DrawingHills,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingPollution,Drawing pollution,LoadingProgress.InGame.Label.DrawingPollution,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingRivers,Drawing rivers,LoadingProgress.InGame.Label.DrawingRivers,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingRoads,Drawing roads,LoadingProgress.InGame.Label.DrawingRoads,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingTerrain,Drawing terrain,LoadingProgress.InGame.Label.DrawingTerrain,InGame.xml,keyed
+LoadingProgress.InGame.Label.DrawingClouds,Drawing clouds,LoadingProgress.InGame.Label.DrawingClouds,InGame.xml,keyed
+LoadingProgress.PatchInitialization,Patch late-loading initialization code to show loading progress,LoadingProgress.PatchInitialization,Settings.xml,keyed
+LoadingProgress.PatchInitialization.Tip,"When enabled, the mod will patch the part during RimWorld's startup process where the game typically hangs to make it more responsive. This allows the mod to track and display loading progress for each static constructor. This should not cause any problems unless you are running mods that very specifically have targeted this code and is very timing sensitive.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue.",LoadingProgress.PatchInitialization.Tip,Settings.xml,keyed
+LoadingProgress.PatchReloadContent,Patch content loading code to show loading progress,LoadingProgress.PatchReloadContent,Settings.xml,keyed
+LoadingProgress.PatchReloadContent.Tip,"When enabled, the mod will replace the method that loads mod content to track and display loading progress for each content pack being reloaded. This should not cause any problems unless you are running mods that very specifically have targeted this code. The mod will log a warning if it detects any other mods patching this code.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue. Feel free to report any problems you encounter with mods that triggered the warning message.",LoadingProgress.PatchReloadContent.Tip,Settings.xml,keyed
+LoadingProgress.ForceImmediateRepaints,Repaint the loading window immediately on stage changes and content reload steps,LoadingProgress.ForceImmediateRepaints,Settings.xml,keyed
+LoadingProgress.ForceImmediateRepaints.Tip,"When enabled, the loading window is repainted as soon as the loading stage changes and before each step of reloading a mod's content, so the label shown always matches the step that is actually running, even when that step is slow.\n\nThis can slow down loading, since it makes the screen repaint a lot more often while assets are being loaded.\n\nRequires a restart to take effect.",LoadingProgress.ForceImmediateRepaints.Tip,Settings.xml,keyed
+LoadingProgress.ShowInGameLoadingProgress,Show loading progress during in-game generation/loading,LoadingProgress.ShowInGameLoadingProgress,Settings.xml,keyed
+LoadingProgress.ShowInGameLoadingProgress.Tip,"When enabled, the mod shows a loading window during in-game long operations too, such as generating a new world, generating the map for a new game, and loading a save.",LoadingProgress.ShowInGameLoadingProgress.Tip,Settings.xml,keyed
+LoadingProgress.PatchInGameDeferredRepaint,Patch in-game renderer regeneration to keep the loading window responsive,LoadingProgress.PatchInGameDeferredRepaint,Settings.xml,keyed
+LoadingProgress.PatchInGameDeferredRepaint.Tip,"When enabled, the mod also makes the map/world renderer regeneration that happens after generating or loading finishes (part of the process that otherwise freezes the loading window for its whole duration) run in smaller pieces with repaints in between, so the window keeps updating instead of appearing to hang. This applies to new games, loaded saves, settling or generating maps in-play, and world generation.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue.",LoadingProgress.PatchInGameDeferredRepaint.Tip,Settings.xml,keyed
+LoadingProgress.LastLoadingTime,Show loading time,LoadingProgress.LastLoadingTime,Settings.xml,keyed
+LoadingProgress.LastLoadingTime.Tip,"When enabled, the mod will display the time elapsed so far. Once the game has loaded at least once, it will store it for next time, and use it as the estimated loading time for the next loading session.",LoadingProgress.LastLoadingTime.Tip,Settings.xml,keyed
+LoadingProgress.LoadingTimesCapacity,Estimates to store: {0},LoadingProgress.LoadingTimesCapacity,Settings.xml,keyed
+LoadingProgress.LoadingTimesCapacity.Tip,"How many previous load times to remember when calculating the estimated loading time.\n\nThe estimate is a weighted average that gives the 10 most recent launches progressively more influence (from 1× for the 10th-most-recent up to 10× for the most recent). Any launches beyond those 10 all receive equal weight (1×), so they are never completely ignored no matter how many you store.\n\nA higher value produces a more stable estimate by smoothing out one-off slow or fast loads.",LoadingProgress.LoadingTimesCapacity.Tip,Settings.xml,keyed
+LoadingProgress.ClearEstimatesOnModListChange,Clear estimates when mod list changes,LoadingProgress.ClearEstimatesOnModListChange,Settings.xml,keyed
+LoadingProgress.ClearEstimatesOnModListChange.Tip,"When enabled, the stored load time history is cleared whenever the mod list changes. This ensures that the estimate always reflects your current mod setup.\n\nDisable this if you want the estimate to persist across mod list changes, for example if you frequently add or remove mods and still want a rough baseline.",LoadingProgress.ClearEstimatesOnModListChange.Tip,Settings.xml,keyed
+LoadingProgress.LoadingTimeAsCountDown,Show loading time as countdown,LoadingProgress.LoadingTimeAsCountDown,Settings.xml,keyed
+LoadingProgress.LoadingTimeAsCountDown.Tip,"When enabled, the mod will display the loading time as a countdown, starting from the estimated loading time. This is useful to see how much time is left until the game is fully loaded.",LoadingProgress.LoadingTimeAsCountDown.Tip,Settings.xml,keyed
+LoadingProgress.LastLoadingTimeProgressBar,- Show loading time progress bar,LoadingProgress.LastLoadingTimeProgressBar,Settings.xml,keyed
+LoadingProgress.LastLoadingTimeProgressBar.Tip,"When enabled, the mod will show a progress bar during loading that indicates how much time has passed since the game started loading compared to the expected time.",LoadingProgress.LastLoadingTimeProgressBar.Tip,Settings.xml,keyed
+LoadingProgress.LastLoadingTimeInCorner,Show loading time in bottom-right corner of the main menu,LoadingProgress.LastLoadingTimeInCorner,Settings.xml,keyed
+LoadingProgress.LastLoadingTimeInCorner.Tip,"When enabled, the mod will show the time it took to load the game in the bottom-right corner of the main menu.",LoadingProgress.LastLoadingTimeInCorner.Tip,Settings.xml,keyed
+LoadingProgress.ShowMemoryUsage,Show memory usage,LoadingProgress.ShowMemoryUsage,Settings.xml,keyed
+LoadingProgress.ShowMemoryUsage.Tip,"When enabled, the loading window shows the current managed (Mono) heap size and the game process's total memory usage (working set).\n\nThe process figure is the more useful one for judging overall RAM pressure; the heap figure is a narrower measure of only the .NET-managed portion of memory.",LoadingProgress.ShowMemoryUsage.Tip,Settings.xml,keyed
+LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading,Show Faster Game Loading's early mod content loading progress,LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading,Settings.xml,keyed
+LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip,"When enabled, and Faster Game Loading is active, the mod will show an additional loading indicator for mod content that is loaded early during the game startup process.",LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip,Settings.xml,keyed
+LoadingProgress.TrackStartupLoadingImpact,Track startup loading impact,LoadingProgress.TrackStartupLoadingImpact,Settings.xml,keyed
+LoadingProgress.TrackStartupLoadingImpact.Tip,"When enabled, the mod will track the impact of startup loading impact from mods and the base game allowing you to see a detailed breakdown of what is causing the biggest delays during the loading process.",LoadingProgress.TrackStartupLoadingImpact.Tip,Settings.xml,keyed
+LoadingProgress.TimeHarmonyHooks,- Time other mods' Harmony patches separately,LoadingProgress.TimeHarmonyHooks,Settings.xml,keyed
+LoadingProgress.TimeHarmonyHooks.Tip,"When enabled, the time each Harmony patch takes while the game loads is credited to the mod the patch belongs to, under 'Harmony hooks on' and the patched method's name. When disabled, a patch's time goes to whatever step was running when it ran.\n\nOn some setups, having this on has kept saved games from loading, so it is off by default. If your saves don't load with it on, turn it off and leave it off. It takes effect at the next startup.",LoadingProgress.TimeHarmonyHooks.Tip,Settings.xml,keyed
+LoadingProgress.AutoSaveStartupImpactReport,- Automatically save startup impact report,LoadingProgress.AutoSaveStartupImpactReport,Settings.xml,keyed
+LoadingProgress.AutoSaveStartupImpactReport.Tip,"When enabled, the startup impact report is automatically saved to StartupImpactData.xml in your RimWorld save data folder after every game startup, without having to open the startup impact window and press Save.\n\nThis lets external tools, such as the RimSort mod manager, show each mod's startup load time.",LoadingProgress.AutoSaveStartupImpactReport.Tip,Settings.xml,keyed
+LoadingProgress.ShowBaseGameOffThreadImpact,- Show base game's background-thread startup impact,LoadingProgress.ShowBaseGameOffThreadImpact,Settings.xml,keyed
+LoadingProgress.ShowBaseGameOffThreadImpact.Tip,"When enabled, the startup impact window shows a second bar under the base game's impact bar, breaking down the time the base game spent doing work on background threads during startup, separately from its main thread work.\n\nThis is off by default because most people won't find it particularly informative, but it's here if you want the extra detail.",LoadingProgress.ShowBaseGameOffThreadImpact.Tip,Settings.xml,keyed
+LoadingProgress.ShowStartupImpactTimesInSecondsOnly,- Show startup impact times in seconds and milliseconds only,LoadingProgress.ShowStartupImpactTimesInSecondsOnly,Settings.xml,keyed
+LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip,"When enabled, the startup impact window and exported reports show every time in seconds or milliseconds, such as 324.3 s.\n\nWhen disabled, times of a minute or longer also include minutes, and hours from an hour up, such as 5:24.3 or 1:02:05.4.",LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip,Settings.xml,keyed
+LoadingProgress.ProgressBarColor,Progress bar color,LoadingProgress.ProgressBarColor,Settings.xml,keyed
+LoadingProgress.ProgressBarColor.Tip,The color of the main progress bar in the loading progress window.,LoadingProgress.ProgressBarColor.Tip,Settings.xml,keyed
+LoadingProgress.SmallBarColor,Progress bar sub-stage color,LoadingProgress.SmallBarColor,Settings.xml,keyed
+LoadingProgress.SmallBarColor.Tip,The color of the sub-stage indicator on the main progress bar in the loading progress window.,LoadingProgress.SmallBarColor.Tip,Settings.xml,keyed
+LoadingProgress.Reset,Reset,LoadingProgress.Reset,Settings.xml,keyed
+LoadingProgress.LoadingWindowPlacement,Loading window placement,LoadingProgress.LoadingWindowPlacement,Settings.xml,keyed
+LoadingProgress.Top,Top,LoadingProgress.Top,Settings.xml,keyed
+LoadingProgress.Middle,Middle,LoadingProgress.Middle,Settings.xml,keyed
+LoadingProgress.MiddleInverted,Middle (inverted),LoadingProgress.MiddleInverted,Settings.xml,keyed
+LoadingProgress.Bottom,Bottom,LoadingProgress.Bottom,Settings.xml,keyed
+LoadingProgress.Custom,Custom,LoadingProgress.Custom,Settings.xml,keyed
+LoadingProgress.EditCustomPlacement,Set custom position...,LoadingProgress.EditCustomPlacement,Settings.xml,keyed
+LoadingProgress.CustomPlacementPreview.Tip,"Drag this window to where you want the loading window to appear, then close it. It can't be dragged off-screen, and its position is kept relative to your screen size, so it stays in the same relative spot if you change resolution.",LoadingProgress.CustomPlacementPreview.Tip,Settings.xml,keyed
+LoadingProgress.SessionsToKeep,- Sessions to keep: {0},LoadingProgress.SessionsToKeep,Settings.xml,keyed
+LoadingProgress.SessionsToKeep.Tip,"How many past startup impact sessions to keep on disk.\n\nA session costs roughly 950 bytes per mod, so on a 230-mod list each one is around 220 KB. The oldest session drops off once the limit is reached.\n\nThis is separate from 'Estimates to store' above, which counts loading time samples feeding the estimate rather than sessions on disk.",LoadingProgress.SessionsToKeep.Tip,Settings.xml,keyed
+LoadingProgress.KeepPinnedSessions,- Keep pinned sessions past that limit,LoadingProgress.KeepPinnedSessions,Settings.xml,keyed
+LoadingProgress.KeepPinnedSessions.Tip,"When enabled, a pinned session is never the one dropped when the limit is reached, and does not occupy one of the slots.\n\nTurn this off to have pinned sessions age out like any other, with the pin affecting only where they appear in the list.",LoadingProgress.KeepPinnedSessions.Tip,Settings.xml,keyed
+LoadingProgress.KeepUnfinishedBoots,- Keep sessions from startups that never finished,LoadingProgress.KeepUnfinishedBoots,Settings.xml,keyed
+LoadingProgress.KeepUnfinishedBoots.Tip,"A startup that hangs or crashes partway through writes no report at all today, which loses the runs with the most diagnostic value.\n\nWhen enabled, a small marker is kept while the game loads and removed once it finishes. One still present at the next startup becomes a history entry recording when that startup began and which loading stage it reached. There is no per-mod breakdown for such a run, because the game stopped before there was one.",LoadingProgress.KeepUnfinishedBoots.Tip,Settings.xml,keyed
+LoadingProgress.ManageSessions,Manage saved sessions...,LoadingProgress.ManageSessions,Settings.xml,keyed
+LoadingProgress.Stage.Initializing,Initializing...,LoadingProgress.Stage.Initializing,Stages.xml,keyed
+LoadingProgress.Stage.LoadingModClasses,Loading mod classes... (<i>{0}</i>),LoadingProgress.Stage.LoadingModClasses,Stages.xml,keyed
+LoadingProgress.Stage.LoadModXml,Loading mod XML... (<i>{0}</i>),LoadingProgress.Stage.LoadModXml,Stages.xml,keyed
+LoadingProgress.Stage.CombineIntoUnifiedXml,Combining XML...,LoadingProgress.Stage.CombineIntoUnifiedXml,Stages.xml,keyed
+LoadingProgress.Stage.TKeySystemParse,Parsing Translation Key system...,LoadingProgress.Stage.TKeySystemParse,Stages.xml,keyed
+LoadingProgress.Stage.ErrorCheckPatches,Checking XML patches for errors...,LoadingProgress.Stage.ErrorCheckPatches,Stages.xml,keyed
+LoadingProgress.Stage.ErrorCheckPatches.ForMod,Checking XML patches for errors.. (<i>{0}</i>),LoadingProgress.Stage.ErrorCheckPatches.ForMod,Stages.xml,keyed
+LoadingProgress.Stage.ApplyPatches,Applying XML patches... (<i>{0}</i>),LoadingProgress.Stage.ApplyPatches,Stages.xml,keyed
+LoadingProgress.Stage.ParseAndProcessXml,Parsing and processing XML...,LoadingProgress.Stage.ParseAndProcessXml,Stages.xml,keyed
+LoadingProgress.Stage.ParseAndProcessXml.ForMod,Parsing and processing XML... (<i>{0}</i>),LoadingProgress.Stage.ParseAndProcessXml.ForMod,Stages.xml,keyed
+LoadingProgress.Stage.XmlInheritanceResolve,Resolving XML inheritance...,LoadingProgress.Stage.XmlInheritanceResolve,Stages.xml,keyed
+LoadingProgress.Stage.LoadingDefs,Loading defs... (<i>{0}</i>),LoadingProgress.Stage.LoadingDefs,Stages.xml,keyed
+LoadingProgress.Stage.LoadingDefs.WithDef,Loading defs... (<i>{0} — {1} ({2})</i>),LoadingProgress.Stage.LoadingDefs.WithDef,Stages.xml,keyed
+LoadingProgress.Stage.ClearCachedPatches,Clearing cached patches...,LoadingProgress.Stage.ClearCachedPatches,Stages.xml,keyed
+LoadingProgress.Stage.XmlInheritanceClear,Clearing XML inheritance...,LoadingProgress.Stage.XmlInheritanceClear,Stages.xml,keyed
+LoadingProgress.Stage.LoadLanguageMetadata,Loading language metadata...,LoadingProgress.Stage.LoadLanguageMetadata,Stages.xml,keyed
+LoadingProgress.Stage.LoadLanguage,Loading language data... (<i>{0}</i>),LoadingProgress.Stage.LoadLanguage,Stages.xml,keyed
+LoadingProgress.Stage.CopyAllDefsToGlobalDatabases,Copying all Defs from mods to global databases...,LoadingProgress.Stage.CopyAllDefsToGlobalDatabases,Stages.xml,keyed
+LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage1,Resolving cross-references between non-implied Defs (stage 1)...,LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage1,Stages.xml,keyed
+LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage2,Resolving cross-references between non-implied Defs (stage 2)...,LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage2,Stages.xml,keyed
+LoadingProgress.Stage.RebindDefOfsEarly,Rebinding DefOfs (early)...,LoadingProgress.Stage.RebindDefOfsEarly,Stages.xml,keyed
+LoadingProgress.Stage.TKeySystemBuildMappings,Building Translation Key system mappings...,LoadingProgress.Stage.TKeySystemBuildMappings,Stages.xml,keyed
+LoadingProgress.Stage.LegacyBackstoryTranslations,Loading legacy backstory translations...,LoadingProgress.Stage.LegacyBackstoryTranslations,Stages.xml,keyed
+LoadingProgress.Stage.InjectSelectedLanguageDataEarly,Injecting selected language data into game data (early pass)...,LoadingProgress.Stage.InjectSelectedLanguageDataEarly,Stages.xml,keyed
+LoadingProgress.Stage.GlobalOperationsEarly,Running global operations (early pass)...,LoadingProgress.Stage.GlobalOperationsEarly,Stages.xml,keyed
+LoadingProgress.Stage.GenerateImpliedDefs,Generating implied Defs (pre-resolve)...,LoadingProgress.Stage.GenerateImpliedDefs,Stages.xml,keyed
+LoadingProgress.Stage.ResolveCrossReferencesBetweenImpliedDefs,Resolving cross-references between Defs made by the implied defs...,LoadingProgress.Stage.ResolveCrossReferencesBetweenImpliedDefs,Stages.xml,keyed
+LoadingProgress.Stage.RebindDefOfsFinal,Rebinding DefOfs (final)...,LoadingProgress.Stage.RebindDefOfsFinal,Stages.xml,keyed
+LoadingProgress.Stage.OtherOperationsPreResolve,Running other global operations (pre-resolve)...,LoadingProgress.Stage.OtherOperationsPreResolve,Stages.xml,keyed
+LoadingProgress.Stage.ResolveReferences,Resolving references... (<i>{0}</i>),LoadingProgress.Stage.ResolveReferences,Stages.xml,keyed
+LoadingProgress.Stage.OtherOperationsPostResolve,Running other global operations (post-resolve)...,LoadingProgress.Stage.OtherOperationsPostResolve,Stages.xml,keyed
+LoadingProgress.Stage.ErrorCheckAllDefs,Checking all defs for errors...,LoadingProgress.Stage.ErrorCheckAllDefs,Stages.xml,keyed
+LoadingProgress.Stage.ShortHashGiving,Giving short hashes to defs...,LoadingProgress.Stage.ShortHashGiving,Stages.xml,keyed
+LoadingProgress.Stage.ExecuteToExecuteWhenFinished,Running delayed initialization tasks... (<i>{0}</i>),LoadingProgress.Stage.ExecuteToExecuteWhenFinished,Stages.xml,keyed
+LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.audio_clips,Loading audio clips for <i>{0}</i>,LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.audio_clips,Stages.xml,keyed
+LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.textures,Loading textures for <i>{0}</i>,LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.textures,Stages.xml,keyed
+LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.strings,Loading strings for <i>{0}</i>,LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.strings,Stages.xml,keyed
+LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.asset_bundles,Loading asset bundles for <i>{0}</i>,LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.asset_bundles,Stages.xml,keyed
+LoadingProgress.Stage.StaticConstructorOnStartupCallAll,Calling all static constructors... (<i>{0}</i>),LoadingProgress.Stage.StaticConstructorOnStartupCallAll,Stages.xml,keyed
+LoadingProgress.Stage.LoadingAllBios,Loading all bios...,LoadingProgress.Stage.LoadingAllBios,Stages.xml,keyed
+LoadingProgress.Stage.InjectSelectedLanguageDataIntoGameData,Injecting selected language data into game data...,LoadingProgress.Stage.InjectSelectedLanguageDataIntoGameData,Stages.xml,keyed
+LoadingProgress.Stage.AtlasBaking,Baking static atlases...,LoadingProgress.Stage.AtlasBaking,Stages.xml,keyed
+LoadingProgress.Stage.GarbageCollection,Running garbage collection...,LoadingProgress.Stage.GarbageCollection,Stages.xml,keyed
+LoadingProgress.Stage.Finished,Finished!,LoadingProgress.Stage.Finished,Stages.xml,keyed
+LoadingProgress.StartupImpact.ModConstructor,Running mod constructor,LoadingProgress.StartupImpact.ModConstructor,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.LoadDefs,Loading defs,LoadingProgress.StartupImpact.LoadDefs,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.CombineXml,Combining XML into a single XML document,LoadingProgress.StartupImpact.CombineXml,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.TKeySystemParse,Translation key system parsing,LoadingProgress.StartupImpact.TKeySystemParse,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML,Parsing and processing XML,LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ErrorCheckPatches,Error checking patches,LoadingProgress.StartupImpact.ErrorCheckPatches,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.LoadPatches,Loading patches,LoadingProgress.StartupImpact.LoadPatches,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ApplyPatches,Applying patches,LoadingProgress.StartupImpact.ApplyPatches,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.RegisterXmlInheritance,Registering XML inheritance,LoadingProgress.StartupImpact.RegisterXmlInheritance,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ResolveXmlInheritance,Resolving XML inheritance,LoadingProgress.StartupImpact.ResolveXmlInheritance,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ClearCachedPatches,Clearing cached patches,LoadingProgress.StartupImpact.ClearCachedPatches,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ClearCachedXmlInheritance,Clearing cached XML inheritance,LoadingProgress.StartupImpact.ClearCachedXmlInheritance,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata,Loading language metadata,LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.DefDatabaseAddAllInMods,Copying all Defs from mods to global databases,LoadingProgress.StartupImpact.DefDatabaseAddAllInMods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied,Resolving cross-references between non-implied Defs,LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early,Rebinding DefOfs (early),LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.TKeySystemBuildMappings,Translation key system mapping,LoadingProgress.StartupImpact.TKeySystemBuildMappings,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData,Loading and injecting legacy backstory translations,LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips,Loading audio clips,LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures,Loading textures,LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings,Loading strings,LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles,Loading asset bundles,LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs,Injecting selected language data into game data (early pass),LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ColoredTextResetStaticData,Running global operations (early pass),LoadingProgress.StartupImpact.ColoredTextResetStaticData,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve,Generating implied Defs (pre-resolve),LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied,Resolving cross-references between Defs made by the implied defs,LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final,Rebinding DefOfs (final),LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre,"Other def binding, resetting and global operations (pre-resolve)",LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ResolveReferences,Resolving references,LoadingProgress.StartupImpact.ResolveReferences,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve,Generating implied Defs (post-resolve),LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost,"Other def binding, resetting and global operations (post-resolve)",LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ErrorCheckAllDefs,Error checking all defs,LoadingProgress.StartupImpact.ErrorCheckAllDefs,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.KeyPrefsInit,Loading keyboard preferences,LoadingProgress.StartupImpact.KeyPrefsInit,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes,Short hash giving,LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished,Running delayed initialization task {0},LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped,Running delayed initialization tasks,LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios,Loading all bios,LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs,Injecting selected language data into game data,LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll,Running static constructors,LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass,Static constructor pass for other mods' hooks,LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks,"Static constructor pass for other mods' hooks, with hooks not timed on their own: {0}",LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook,Hook on the static constructor pass: {0},LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped,Hooks on the static constructor pass,LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.HarmonyHook,Harmony hooks on {0},LoadingProgress.StartupImpact.HarmonyHook,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.HarmonyHook.Grouped,Harmony hooks,LoadingProgress.StartupImpact.HarmonyHook.Grouped,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ReplacedBy,{0} (replaced by {1}),LoadingProgress.StartupImpact.ReplacedBy,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ReportProbablyMissingAttributes,Checking for missing StaticConstructorOnStartup attributes (development mode),LoadingProgress.StartupImpact.ReportProbablyMissingAttributes,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.FloatMenuMakerMapInit,Initializing float menu maker map,LoadingProgress.StartupImpact.FloatMenuMakerMapInit,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases,Texture atlas baking,LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache,Clearing filesystem cache,LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.GarbageCollection,Garbage collection and asset unload,LoadingProgress.StartupImpact.GarbageCollection,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Total.EarlyLaunch,Early game launch,LoadingProgress.StartupImpact.Total.EarlyLaunch,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip,"From the moment the game was started until Loading Progress began timing: starting the engine, reading the mod list, loading the mods' code, and running the constructors of mods loaded before Loading Progress.",LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Total.Mods,Mods,LoadingProgress.StartupImpact.Total.Mods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Total.ModsHidden,Hidden mods,LoadingProgress.StartupImpact.Total.ModsHidden,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Total.BaseGame,Not directly related to mods,LoadingProgress.StartupImpact.Total.BaseGame,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Total.Others,Remaining,LoadingProgress.StartupImpact.Total.Others,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Remaining.ByStage,"Remaining time by loading stage, largest first:",LoadingProgress.StartupImpact.Remaining.ByStage,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Remaining.AfterLoading,"After loading, until the main menu was usable",LoadingProgress.StartupImpact.Remaining.AfterLoading,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Remaining.CallAllHookTiming,Setting up and removing the timing of hooks on the static constructor pass,LoadingProgress.StartupImpact.Remaining.CallAllHookTiming,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Remaining.SecondPass,{0} (second pass),LoadingProgress.StartupImpact.Remaining.SecondPass,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.StartupRemaining,Remaining time: {0},LoadingProgress.StartupImpact.StartupRemaining,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.PostLoadLongEvent,After loading: {0},LoadingProgress.StartupImpact.PostLoadLongEvent,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped,After loading,LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Seconds,{0} s,LoadingProgress.StartupImpact.Seconds,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Milliseconds,{0} ms,LoadingProgress.StartupImpact.Milliseconds,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.StartupTime,Startup time: {0},LoadingProgress.StartupImpact.StartupTime,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ShowingSaved,Saved run from {0},LoadingProgress.StartupImpact.ShowingSaved,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.SessionStats,"{0} defs parsed, {1} patch operations applied, {2} mods loaded",LoadingProgress.StartupImpact.SessionStats,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.StartupMods,Mods startup impact: {0},LoadingProgress.StartupImpact.StartupMods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.StartupNonmods,Not directly related to mods: {0},LoadingProgress.StartupImpact.StartupNonmods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Nonmods.BySteps,"Not directly related to mods, largest steps first:",LoadingProgress.StartupImpact.Nonmods.BySteps,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Section.OnOtherThreads,{0} on other threads,LoadingProgress.StartupImpact.Section.OnOtherThreads,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Section.Tip,Click to open or close this section.,LoadingProgress.StartupImpact.Section.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.OnOtherThreads.Tip,"On other threads, summed across them",LoadingProgress.StartupImpact.OnOtherThreads.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Breakdown.More,And {0} more,LoadingProgress.StartupImpact.Breakdown.More,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.LogarithmicScale,Use logarithmic scale,LoadingProgress.StartupImpact.LogarithmicScale,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.LogarithmicScale.Tip,"When this is enabled, the startup impact values will be displayed on a logarithmic scale, compressing large differences in impact so they are easier to compare. Use the Detail slider that appears next to this option to fine-tune how strong the compression is.",LoadingProgress.StartupImpact.LogarithmicScale.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ScaleDetail,Detail: {0},LoadingProgress.StartupImpact.ScaleDetail,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ScaleDetail.Tip,Impact values below this amount of time are shown close to their true proportions; values above it get compressed more heavily so a single very slow mod does not drown out the rest of the bar. Lower this to make small differences between fast mods easier to see; raise it to keep large impacts looking proportionally larger.,LoadingProgress.StartupImpact.ScaleDetail.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ToggleModVisibility.Tip,"Toggle the visibility of this mod's impact on startup performance. If this is currently the mod with the highest impact, its impact will no longer be used as a reference point for other mods, but instead the next highest impact mod will be used.",LoadingProgress.StartupImpact.ToggleModVisibility.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.FilterMods,Filter:,LoadingProgress.StartupImpact.FilterMods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.FilterMods.Placeholder,Filter by mod name or package ID,LoadingProgress.StartupImpact.FilterMods.Placeholder,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ColumnName,Mod,LoadingProgress.StartupImpact.ColumnName,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ColumnImpact,Impact,LoadingProgress.StartupImpact.ColumnImpact,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ColumnPhase,Loading phase,LoadingProgress.StartupImpact.ColumnPhase,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.GroupByMod,Grouping: by mod,LoadingProgress.StartupImpact.GroupByMod,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.GroupByPhase,Grouping: by loading phase,LoadingProgress.StartupImpact.GroupByPhase,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Grouping.Tip,"Switch between showing each mod's impact, and showing the total time all mods together spent in each loading phase.",LoadingProgress.StartupImpact.Grouping.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ExportHtml,Export HTML,LoadingProgress.StartupImpact.ExportHtml,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ExportHtml.Tip,"Export this session's startup impact data as a self-contained HTML report you can open in a browser or share with others, without needing this game running.",LoadingProgress.StartupImpact.ExportHtml.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Exported,Exported successfully,LoadingProgress.StartupImpact.Exported,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Exported.Tip,Saved to {0},LoadingProgress.StartupImpact.Exported.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.ExportFailed,Export failed: {0},LoadingProgress.StartupImpact.ExportFailed,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Saved,Saved successfully,LoadingProgress.StartupImpact.Saved,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.SaveFailed,Saving failed: {0},LoadingProgress.StartupImpact.SaveFailed,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.DisabledAtStartup,"Startup loading impact tracking was off when the game started, so there's no data to show for this session.",LoadingProgress.StartupImpact.DisabledAtStartup,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.EnableTracking,Enable startup loading impact tracking,LoadingProgress.StartupImpact.EnableTracking,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.EnableTrackingHint,Enable it below to track it the next time the game starts.,LoadingProgress.StartupImpact.EnableTrackingHint,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.WillTrackNextStartup,"It's now enabled, so it'll be tracked the next time the game starts.",LoadingProgress.StartupImpact.WillTrackNextStartup,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.HtmlReport.Title,Startup Impact Report,LoadingProgress.StartupImpact.HtmlReport.Title,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.HtmlReport.Footer,Generated by Loading Progress on {0}.,LoadingProgress.StartupImpact.HtmlReport.Footer,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Title,Startup impact history,LoadingProgress.StartupImpact.History.Title,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Column.When,When,LoadingProgress.StartupImpact.History.Column.When,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Column.Load,Time,LoadingProgress.StartupImpact.History.Column.Load,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Column.Mods,Mods,LoadingProgress.StartupImpact.History.Column.Mods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Column.List,List,LoadingProgress.StartupImpact.History.Column.List,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Column.Notes,Notes,LoadingProgress.StartupImpact.History.Column.Notes,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Group.Pinned,Pinned,LoadingProgress.StartupImpact.History.Group.Pinned,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Group.Recent,Recent,LoadingProgress.StartupImpact.History.Group.Recent,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Group.Baseline,Baseline,LoadingProgress.StartupImpact.History.Group.Baseline,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Empty.Pinned,Nothing pinned. A pinned session is kept even once it falls outside the limit.,LoadingProgress.StartupImpact.History.Empty.Pinned,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Empty.Recent,No sessions saved yet.,LoadingProgress.StartupImpact.History.Empty.Recent,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Empty.Baseline,No baseline chosen. A baseline is kept whatever the limit is set to.,LoadingProgress.StartupImpact.History.Empty.Baseline,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.ChooseBaseline,Choose a baseline,LoadingProgress.StartupImpact.History.ChooseBaseline,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Pin,Pin,LoadingProgress.StartupImpact.History.Pin,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Unpin,Unpin,LoadingProgress.StartupImpact.History.Unpin,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.ClearBaseline,Clear,LoadingProgress.StartupImpact.History.ClearBaseline,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.SetBaseline,Set as baseline,LoadingProgress.StartupImpact.History.SetBaseline,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Load,Load,LoadingProgress.StartupImpact.History.Load,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Delete,Delete,LoadingProgress.StartupImpact.History.Delete,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.NoLoadTime,none,LoadingProgress.StartupImpact.History.NoLoadTime,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.NoBreakdown,"This startup never finished, so there is no per-mod breakdown to show.",LoadingProgress.StartupImpact.History.NoBreakdown,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Note.Unfinished,Never finished,LoadingProgress.StartupImpact.History.Note.Unfinished,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Note.UnfinishedAt,Stopped at {0},LoadingProgress.StartupImpact.History.Note.UnfinishedAt,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading,"Stopped after loading, before the main menu was usable",LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Note.DifferentList,"Different mod list, not comparable",LoadingProgress.StartupImpact.History.Note.DifferentList,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Note.ToEndOfLoading,Not timed to the main menu,LoadingProgress.StartupImpact.History.Note.ToEndOfLoading,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Status.Pinned,Pinned.,LoadingProgress.StartupImpact.History.Status.Pinned,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Status.Unpinned,Unpinned.,LoadingProgress.StartupImpact.History.Status.Unpinned,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Status.BaselineSet,Baseline set.,LoadingProgress.StartupImpact.History.Status.BaselineSet,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Status.BaselineCleared,Baseline cleared. No session holds the role until you choose another.,LoadingProgress.StartupImpact.History.Status.BaselineCleared,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Status.Deleted,Session deleted.,LoadingProgress.StartupImpact.History.Status.Deleted,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Status.Loaded,Showing the run from {0}.,LoadingProgress.StartupImpact.History.Status.Loaded,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Status.LoadFailed,That session's data could not be read.,LoadingProgress.StartupImpact.History.Status.LoadFailed,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Summary,"{0} saved, keeping up to {1}",LoadingProgress.StartupImpact.History.Summary,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Confirm.Delete,Delete the saved session from {0}?,LoadingProgress.StartupImpact.History.Confirm.Delete,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History,History,LoadingProgress.StartupImpact.History,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.History.Confirm.Baseline,This is the baseline. Deleting it leaves no baseline until you choose another.,LoadingProgress.StartupImpact.History.Confirm.Baseline,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Button,Compare,LoadingProgress.StartupImpact.Compare.Button,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.With,Compare with...,LoadingProgress.StartupImpact.Compare.With,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.NothingToCompare,There is no other saved session with a breakdown to compare this one with.,LoadingProgress.StartupImpact.Compare.NothingToCompare,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Title,Compare startups,LoadingProgress.StartupImpact.Compare.Title,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Reference,Reference,LoadingProgress.StartupImpact.Compare.Reference,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Compared,Compared,LoadingProgress.StartupImpact.Compare.Compared,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Change,Change,LoadingProgress.StartupImpact.Compare.Change,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Swap,Swap,LoadingProgress.StartupImpact.Compare.Swap,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Swap.Tip,Swap the reference and the compared session.,LoadingProgress.StartupImpact.Compare.Swap.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.BaselineSession,{0} (baseline),LoadingProgress.StartupImpact.Compare.BaselineSession,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Headline,Loading time: {0} → {1} ({2}),LoadingProgress.StartupImpact.Compare.Headline,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Tab.Overview,Overview,LoadingProgress.StartupImpact.Compare.Tab.Overview,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Tab.Stages,Stages,LoadingProgress.StartupImpact.Compare.Tab.Stages,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Tab.Mods,Mods,LoadingProgress.StartupImpact.Compare.Tab.Mods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Tab.Steps,Steps,LoadingProgress.StartupImpact.Compare.Tab.Steps,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.LoadingTime,Loading time,LoadingProgress.StartupImpact.Compare.LoadingTime,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.StartupTime,Startup time,LoadingProgress.StartupImpact.Compare.StartupTime,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.TimeToMenu,Time to the main menu,LoadingProgress.StartupImpact.Compare.TimeToMenu,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.ModsLoaded,Mods loaded,LoadingProgress.StartupImpact.Compare.ModsLoaded,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.DefsParsed,Defs parsed,LoadingProgress.StartupImpact.Compare.DefsParsed,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.PatchOperations,Patch operations applied,LoadingProgress.StartupImpact.Compare.PatchOperations,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.ModList,Mod list,LoadingProgress.StartupImpact.Compare.ModList,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.AddedMods,Mods only in the compared session,LoadingProgress.StartupImpact.Compare.AddedMods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.RemovedMods,Mods only in the reference session,LoadingProgress.StartupImpact.Compare.RemovedMods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.ModOrder,Mod load order,LoadingProgress.StartupImpact.Compare.ModOrder,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.HarmonyHooks,Harmony patches timed separately,LoadingProgress.StartupImpact.Compare.HarmonyHooks,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Same,same,LoadingProgress.StartupImpact.Compare.Same,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Different,different,LoadingProgress.StartupImpact.Compare.Different,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Changed,changed,LoadingProgress.StartupImpact.Compare.Changed,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.On,on,LoadingProgress.StartupImpact.Compare.On,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Off,off,LoadingProgress.StartupImpact.Compare.Off,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Unknown,unknown,LoadingProgress.StartupImpact.Compare.Unknown,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.NotLoaded,not loaded,LoadingProgress.StartupImpact.Compare.NotLoaded,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Noisy,varies,LoadingProgress.StartupImpact.Compare.Noisy,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Noisy.Tip,"This is known to vary a lot between runs even when nothing has changed, so a change here may be noise.",LoadingProgress.StartupImpact.Compare.Noisy.Tip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Noisy.ModTip,"Most of this mod's change is in steps known to vary a lot between runs even when nothing has changed, so it may be noise.",LoadingProgress.StartupImpact.Compare.Noisy.ModTip,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.ModDetails,Largest changes:,LoadingProgress.StartupImpact.Compare.ModDetails,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Summary.Stages,"The stages make up the loading time, and are not affected by how time is split between mods. Their changes add up to {0}.",LoadingProgress.StartupImpact.Compare.Summary.Stages,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Summary.Mods,"Each mod's time. A setting that changes what time is credited to whom can move time from one mod to another, so use these to explain a stage's change rather than as a result on their own.",LoadingProgress.StartupImpact.Compare.Summary.Mods,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Summary.Steps,"Time per step, the base game's and all mods' together. A setting that changes what time is credited to whom can move time from one step to another, so use these to explain a stage's change rather than as a result on their own.",LoadingProgress.StartupImpact.Compare.Summary.Steps,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.NoiseHint,"Times vary from run to run, sometimes by seconds. A change is only likely to be real when it shows up every time you compare runs with and without it.",LoadingProgress.StartupImpact.Compare.NoiseHint,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Issue.DifferentModList,"These sessions ran with different mod lists, so their times are not directly comparable.",LoadingProgress.StartupImpact.Compare.Issue.DifferentModList,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged,The mods were loaded in a different order.,LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers,"'Time other mods' Harmony patches separately' differs between these sessions. It moves time out of the steps the patches ran in and onto the mods they belong to, so per-mod and per-step changes can be moves rather than costs.",LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown,At least one of these sessions was saved before Loading Progress recorded whether Harmony patches were timed separately.,LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown,StartupImpact.xml,keyed
+LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu,"Only one of these sessions was timed to the main menu, so their startup times cover different spans. Compare their loading times instead.",LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu,StartupImpact.xml,keyed

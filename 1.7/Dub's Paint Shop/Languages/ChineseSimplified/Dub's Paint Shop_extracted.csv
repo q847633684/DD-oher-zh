@@ -1,0 +1,47 @@
+key,text,tag,file,type
+DesignatorPaintTools,Paint Tool,DesignatorPaintTools,PaintShop.xml,keyed
+DesignatorPaintToolsDesc,"Paint buildings, apparel and terrain",DesignatorPaintToolsDesc,PaintShop.xml,keyed
+PaintApparel,Paint Apparel Tool,PaintApparel,PaintShop.xml,keyed
+PaintWalls,Paint Walls Tool,PaintWalls,PaintShop.xml,keyed
+PaintBuildings,Paint Buildings Tool,PaintBuildings,PaintShop.xml,keyed
+PaintDoors,Paint Doors Tool,PaintDoors,PaintShop.xml,keyed
+EraserTool,Eraser Tool,EraserTool,PaintShop.xml,keyed
+EyedropperObject,Object Eyedropper Tool,EyedropperObject,PaintShop.xml,keyed
+EyedropperPixel,Pixel Eyedropper Tool,EyedropperPixel,PaintShop.xml,keyed
+PaintTerrain,Paint Terrain Tool,PaintTerrain,PaintShop.xml,keyed
+EraseTerrain,Erase Terrain Tool,EraseTerrain,PaintShop.xml,keyed
+PaintAll,Paint Tool,PaintAll,PaintShop.xml,keyed
+ZoneColourTool,Colour Zone Tool,ZoneColourTool,PaintShop.xml,keyed
+CopyPalette,Copy Palette,CopyPalette,PaintShop.xml,keyed
+EditPalette,Edit Palette,EditPalette,PaintShop.xml,keyed
+DeletePalette,Delete Palette,DeletePalette,PaintShop.xml,keyed
+ClearDesTool,Clear Paint Designator,ClearDesTool,PaintShop.xml,keyed
+DPS_Drag,Drag,DPS_Drag,PaintShop.xml,keyed
+DPS_Wiki,Paint Shop Wiki,DPS_Wiki,PaintShop.xml,keyed
+DPS_Discord,Dubs Mods Discord,DPS_Discord,PaintShop.xml,keyed
+DPS_TintBeds,Tint bed sheets (Hold Ctrl to paint),DPS_TintBeds,PaintShop.xml,keyed
+DPS_JobMode,Job based painting,DPS_JobMode,PaintShop.xml,keyed
+DPS_LimitToOrders,Limit paint tool to orders,DPS_LimitToOrders,PaintShop.xml,keyed
+DPS_MainButton,Show paint tool icon on main buttons,DPS_MainButton,PaintShop.xml,keyed
+DPS_Current,Current,DPS_Current,PaintShop.xml,keyed
+DPS_Palettes,Palettes,DPS_Palettes,PaintShop.xml,keyed
+DPS_SaveChanges,Save changes,DPS_SaveChanges,PaintShop.xml,keyed
+DPS_Tools,Tools,DPS_Tools,PaintShop.xml,keyed
+DubsPaintShop.label,Dubs Paint Shop,label,KeyBindingCategoryDef/DesignationCategories.xml,def
+DubsPaintShop.description,Keybinds for Dubs Paint Shop.,description,KeyBindingCategoryDef/DesignationCategories.xml,def
+PaintingTool.label,Painting tool,label,KeyBindingDef/DesignationCategories.xml,def
+PaintShop.label,Dubs Paint Shop,label,MainButtonDef/Designations.xml,def
+PaintShop.description,Open painting tools.,description,MainButtonDef/Designations.xml,def
+DPSPaintThings.reportString,Painting TargetA.,reportString,JobDef/Jobs_Work.xml,def
+DPSPaintCells.reportString,Painting TargetA.,reportString,JobDef/Jobs_Work.xml,def
+DPSStripCells.reportString,Stripping paint from TargetA.,reportString,JobDef/Jobs_Work.xml,def
+DPSStripThings.reportString,Stripping paint from TargetA.,reportString,JobDef/Jobs_Work.xml,def
+DPSPaintThings.label,paint things,label,WorkGiverDef/WorkGivers.xml,def
+DPSPaintThings.verb,paint,verb,WorkGiverDef/WorkGivers.xml,def
+DPSPaintThings.gerund,painting,gerund,WorkGiverDef/WorkGivers.xml,def
+DPSPaintFloors.label,paint floors,label,WorkGiverDef/WorkGivers.xml,def
+DPSPaintFloors.verb,paint,verb,WorkGiverDef/WorkGivers.xml,def
+DPSPaintFloors.gerund,painting,gerund,WorkGiverDef/WorkGivers.xml,def
+DPSStripPaint.label,strip paint,label,WorkGiverDef/WorkGivers.xml,def
+DPSStripPaint.verb,paint,verb,WorkGiverDef/WorkGivers.xml,def
+DPSStripPaint.gerund,painting,gerund,WorkGiverDef/WorkGivers.xml,def

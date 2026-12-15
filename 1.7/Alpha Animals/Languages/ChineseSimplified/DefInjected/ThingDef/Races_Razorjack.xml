@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The Razorjack is a very aggressive and adaptable creature with a strange body plan: a dual-jawed mouth that leads to two separate but intertwined digestive systems, each of them adapted to consume different types of food. This arrangement makes them extremely energy-efficient, and require very little food. Although it might seem canine at first, its genome has more in common with rodents, with some unusual genetic splicing thrown into the mix. Wounds caused by Razorjacks tend to get infected very easily.\n\nRazorjacks can live in the most desolate conditions, since their need for food is very low. The most ferocious Razorjacks are specially trained, bred and further mutated into fearsome warbeasts, known as Razortooth, used by Feral warlords as terrifying warhounds. (Original concept for the Razortooth by Rooki12k, in the Rimsenal: Feral mod)-->
+  <AA_Razorjack.description>The Razorjack is a very aggressive and adaptable creature with a strange body plan: a dual-jawed mouth that leads to two separate but intertwined digestive systems, each of them adapted to consume different types of food. This arrangement makes them extremely energy-efficient, and require very little food. Although it might seem canine at first, its genome has more in common with rodents, with some unusual genetic splicing thrown into the mix. Wounds caused by Razorjacks tend to get infected very easily.\n\nRazorjacks can live in the most desolate conditions, since their need for food is very low. The most ferocious Razorjacks are specially trained, bred and further mutated into fearsome warbeasts, known as Razortooth, used by Feral warlords as terrifying warhounds. (Original concept for the Razortooth by Rooki12k, in the Rimsenal: Feral mod)</AA_Razorjack.description>
+  <!--EN: razorjack-->
+  <AA_Razorjack.label>razorjack</AA_Razorjack.label>
+  <!--EN: left claw-->
+  <AA_Razorjack.tools.0.label>left claw</AA_Razorjack.tools.0.label>
+  <!--EN: right claw-->
+  <AA_Razorjack.tools.1.label>right claw</AA_Razorjack.tools.1.label>
+  <!--EN: razorfangs-->
+  <AA_Razorjack.tools.2.label>razorfangs</AA_Razorjack.tools.2.label>
+  <!--EN: head-->
+  <AA_Razorjack.tools.3.label>head</AA_Razorjack.tools.3.label>
+</LanguageData>

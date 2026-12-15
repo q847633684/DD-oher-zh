@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: left antenna-->
+  <AA_Butterfly.corePart.parts.3.parts.0.parts.2.customLabel>left antenna</AA_Butterfly.corePart.parts.3.parts.0.parts.2.customLabel>
+  <!--EN: right antenna-->
+  <AA_Butterfly.corePart.parts.3.parts.0.parts.3.customLabel>right antenna</AA_Butterfly.corePart.parts.3.parts.0.parts.3.customLabel>
+  <!--EN: right wing-->
+  <AA_Butterfly.corePart.parts.4.customLabel>right wing</AA_Butterfly.corePart.parts.4.customLabel>
+  <!--EN: left wing-->
+  <AA_Butterfly.corePart.parts.5.customLabel>left wing</AA_Butterfly.corePart.parts.5.customLabel>
+  <!--EN: butterfly body-->
+  <AA_Butterfly.label>butterfly body</AA_Butterfly.label>
+</LanguageData>

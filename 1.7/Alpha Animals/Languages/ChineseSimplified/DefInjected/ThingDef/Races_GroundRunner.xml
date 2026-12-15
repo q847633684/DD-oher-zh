@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A strange chimera between a bear and mole, Groundrunners originally came from Cave Worlds. They were used as walking heavy tools by the locals when they hit parts that plasteel can’t break, and for hauling large boulders that their owners can’t lift.\n\nDue to their domesticated origins, they are surprisingly docile and easy to tame. Their incredible strength and sharp claws allows them to break rocks with relative ease. But out here in the Rim, those claws are usually reserved for ripping power armors apart along with their wearers.\n\nGroundrunners will happily help your colonists mine rocks and minerals. They are however quite lazy and get distracted easily (this interaction requires the Groundrunner to be trained in Haul). This interaction should also work with the Quarry mod.\n\nArt by Gon (check more at https://twitter.com/GON_again).-->
+  <AA_Groundrunner.description>A strange chimera between a bear and mole, Groundrunners originally came from Cave Worlds. They were used as walking heavy tools by the locals when they hit parts that plasteel can’t break, and for hauling large boulders that their owners can’t lift.\n\nDue to their domesticated origins, they are surprisingly docile and easy to tame. Their incredible strength and sharp claws allows them to break rocks with relative ease. But out here in the Rim, those claws are usually reserved for ripping power armors apart along with their wearers.\n\nGroundrunners will happily help your colonists mine rocks and minerals. They are however quite lazy and get distracted easily (this interaction requires the Groundrunner to be trained in Haul). This interaction should also work with the Quarry mod.\n\nArt by Gon (check more at https://twitter.com/GON_again).</AA_Groundrunner.description>
+  <!--EN: groundrunner-->
+  <AA_Groundrunner.label>groundrunner</AA_Groundrunner.label>
+  <!--EN: left claw-->
+  <AA_Groundrunner.tools.0.label>left claw</AA_Groundrunner.tools.0.label>
+  <!--EN: right claw-->
+  <AA_Groundrunner.tools.1.label>right claw</AA_Groundrunner.tools.1.label>
+  <!--EN: head-->
+  <AA_Groundrunner.tools.3.label>head</AA_Groundrunner.tools.3.label>
+</LanguageData>

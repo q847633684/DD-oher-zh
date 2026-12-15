@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: radioactive slag chunk-->
+  <ChunkRadioactiveSlag.label>放射性废渣块</ChunkRadioactiveSlag.label>
+  <!--EN: Pellets of depleted uranium used in the construction of nuclear fuel rods.-->
+  <DepletedUraniumPellets.description>贫铀颗粒可用于制作核燃料棒。</DepletedUraniumPellets.description>
+  <!--EN: Depleted Uranium-->
+  <DepletedUraniumPellets.label>贫铀</DepletedUraniumPellets.label>
+  <!--EN: A drum of nuclear waste.-->
+  <NuclearWaste.description>一桶核废料。</NuclearWaste.description>
+  <!--EN: Nuclear Waste-->
+  <NuclearWaste.label>Nuclear Waste</NuclearWaste.label>
+  <!--EN: A case of plutonium used to create nuclear weapons or nuclear fuel rods.-->
+  <Plutonium.description>一种用于制造核武器和核燃料棒材料。</Plutonium.description>
+  <!--EN: plutonium-->
+  <Plutonium.label>钚</Plutonium.label>
+  <!--EN: ThrownSlag-->
+  <ThrownSlag.label>废渣</ThrownSlag.label>
+  <!--EN: Pellets of uranium used in the construction of nuclear fuel rods.-->
+  <UraniumPellets.description>用于制造核燃料棒。</UraniumPellets.description>
+  <!--EN: Uranium Pellets-->
+  <UraniumPellets.label>铀芯块</UraniumPellets.label>
+  <!--EN: Used to construct generators.-->
+  <turbineBlade.description>用于制造涡轮机。</turbineBlade.description>
+  <!--EN: Turbine Blades-->
+  <turbineBlade.label>涡轮叶片</turbineBlade.label>
+</LanguageData>

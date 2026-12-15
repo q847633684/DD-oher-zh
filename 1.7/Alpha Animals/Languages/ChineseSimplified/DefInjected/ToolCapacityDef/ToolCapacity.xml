@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: acid spit-->
+  <AA_Acid.label>acid spit</AA_Acid.label>
+  <!--EN: burning bite-->
+  <AA_BurningAndFeedingBite.label>burning bite</AA_BurningAndFeedingBite.label>
+  <!--EN: burning bite-->
+  <AA_BurningBite.label>burning bite</AA_BurningBite.label>
+  <!--EN: EMP blunt-->
+  <AA_EMPBlunt.label>EMP blunt</AA_EMPBlunt.label>
+  <!--EN: EMP slash-->
+  <AA_EMPSlash.label>EMP slash</AA_EMPSlash.label>
+  <!--EN: electric shock-->
+  <AA_Electric.label>electric shock</AA_Electric.label>
+  <!--EN: rending claws-->
+  <AA_ExtraDamageInsectoidsClaws.label>rending claws</AA_ExtraDamageInsectoidsClaws.label>
+  <!--EN: bite-->
+  <AA_ExtraDamageMechanoidsBite.label>bite</AA_ExtraDamageMechanoidsBite.label>
+  <!--EN: rending claws-->
+  <AA_ExtraDamageMechanoidsClaws.label>rending claws</AA_ExtraDamageMechanoidsClaws.label>
+  <!--EN: tusk-->
+  <AA_ExtraDamageMechanoidsTusk.label>tusk</AA_ExtraDamageMechanoidsTusk.label>
+  <!--EN: frost bite-->
+  <AA_FrostBite.label>frost bite</AA_FrostBite.label>
+  <!--EN: frost claws-->
+  <AA_FrostClaws.label>frost claws</AA_FrostClaws.label>
+  <!--EN: fungal claws-->
+  <AA_FungalClaws.label>fungal claws</AA_FungalClaws.label>
+  <!--EN: infected claws-->
+  <AA_InfectedClaws.label>infected claws</AA_InfectedClaws.label>
+  <!--EN: lockjaw bite-->
+  <AA_LockJawDamage.label>lockjaw bite</AA_LockJawDamage.label>
+  <!--EN: paralysing bite-->
+  <AA_ParalysingBite.label>paralysing bite</AA_ParalysingBite.label>
+  <!--EN: piercing-->
+  <AA_Pierce.label>piercing</AA_Pierce.label>
+  <!--EN: regenerative pierce-->
+  <AA_RegenerativePierce.label>regenerative pierce</AA_RegenerativePierce.label>
+  <!--EN: siege crush-->
+  <AA_SiegeBlunt.label>siege crush</AA_SiegeBlunt.label>
+  <!--EN: swallow whole-->
+  <AA_SwallowWhole.label>swallow whole</AA_SwallowWhole.label>
+  <!--EN: swarmling claws-->
+  <AA_SwarmlingClaws.label>swarmling claws</AA_SwarmlingClaws.label>
+  <!--EN: toxic bite-->
+  <AA_ToxicBite.label>toxic bite</AA_ToxicBite.label>
+  <!--EN: toxic stinging-->
+  <AA_ToxicSting.label>toxic stinging</AA_ToxicSting.label>
+  <!--EN: very toxic stinging-->
+  <AA_VeryToxicSting.label>very toxic stinging</AA_VeryToxicSting.label>
+  <!--EN: crushing-->
+  <BodyCrush.label>crushing</BodyCrush.label>
+  <!--EN: plagued bite-->
+  <FO_PlaguedBite.label>plagued bite</FO_PlaguedBite.label>
+</LanguageData>

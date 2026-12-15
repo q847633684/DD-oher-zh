@@ -1,0 +1,15 @@
+key,text,tag,file,type
+AA_ExcellentFleetDrop.label,Call fleet support,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+AA_ExcellentFleetDrop.description,Cargo pod summons 10 tamed Aerofleet and 5 colossal Aerofleet,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+AA_ExcellentLiskSquad.label,Call lisk squad,label,VSEWW.RewardDef/ExcellentRewards.xml,def
+AA_ExcellentLiskSquad.description,Cargo pod summons 8 tamed 'lisks,description,VSEWW.RewardDef/ExcellentRewards.xml,def
+AA_GoodFleetDrop.label,Call fleet support,label,VSEWW.RewardDef/GoodRewards.xml,def
+AA_GoodFleetDrop.description,Cargo pod summons 10 tamed Aerofleet,description,VSEWW.RewardDef/GoodRewards.xml,def
+AA_GoodLiskSquad.label,Call lisk squad,label,VSEWW.RewardDef/GoodRewards.xml,def
+AA_GoodLiskSquad.description,Cargo pod summons 5 tamed 'lisks,description,VSEWW.RewardDef/GoodRewards.xml,def
+AA_GallatrossDrop.label,Gallatross drop,label,VSEWW.RewardDef/LegendaryRewards.xml,def
+AA_GallatrossDrop.description,Cargo pod drops 1 tamed gallatross,description,VSEWW.RewardDef/LegendaryRewards.xml,def
+AA_NormalFleetDrop.label,Call fleet support,label,VSEWW.RewardDef/NormalRewards.xml,def
+AA_NormalFleetDrop.description,Cargo pod summons 5 tamed Aerofleet,description,VSEWW.RewardDef/NormalRewards.xml,def
+AA_NormalLiskSquad.label,Call lisk squad,label,VSEWW.RewardDef/NormalRewards.xml,def
+AA_NormalLiskSquad.description,Cargo pod summons 2 tamed 'lisks,description,VSEWW.RewardDef/NormalRewards.xml,def

@@ -1,0 +1,4 @@
+key,text,tag,file,type
+Davai_MoveWalrusTuskToMiscCategory_Label,Move Walrus tusk to Misc category,Davai_MoveWalrusTuskToMiscCategory_Label,VAnimalsESettings.xml,keyed
+Davai_MoveWalrusTuskToMiscCategory_Tooltip,Walrus tusk is a trade item added by Vanilla Animals Expanded mod. It is in Items category.,Davai_MoveWalrusTuskToMiscCategory_Tooltip,VAnimalsESettings.xml,keyed
+DSC_VAnimalsE_MoveWalrusTuskToMiscCategory.description,Move Walrus tusk to Misc category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/VAnimalsEPatches.xml,def

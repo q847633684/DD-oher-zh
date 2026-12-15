@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: AutoTargeting is not allowed for this turret.-->
+  <VF_AutoTargetingDisabled>AutoTargeting is not allowed for this turret.</VF_AutoTargetingDisabled>
+  <!--EN: Reload-->
+  <VF_ReloadVehicleTurret>Reload</VF_ReloadVehicleTurret>
+  <!--EN: Set auto-reloading level for to {0}.-->
+  <VF_SetReloadLevel>Set auto-reloading level for to {0}.</VF_SetReloadLevel>
+  <!--EN: Configure Ammo Level-->
+  <VF_SetReloadLevelTooltip>Configure Ammo Level</VF_SetReloadLevelTooltip>
+  <!--EN: Toggle automatic targeting-->
+  <VF_ToggleAutoTargeting>Toggle automatic targeting</VF_ToggleAutoTargeting>
+  <!--EN: This determines whether the turret will automatically target enemies.  If enabled, any enemies within range will be engaged.
+
+Automatic targeting is currently {0}.-->
+  <VF_ToggleAutoTargetingDesc>This determines whether the turret will automatically target enemies.  If enabled, any enemies within range will be engaged.
+
+Automatic targeting is currently {0}.</VF_ToggleAutoTargetingDesc>
+  <!--EN: No usable ammo.-->
+  <VF_VehicleTurrets_NoAmmoToReload>No usable ammo.</VF_VehicleTurrets_NoAmmoToReload>
+</LanguageData>

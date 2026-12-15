@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: royal ave-->
+  <AA_RoyalAve.label>royal ave</AA_RoyalAve.label>
+  <!--EN: royal aves-->
+  <AA_RoyalAve.labelPlural>royal aves</AA_RoyalAve.labelPlural>
+  <!--EN: royal ave chick-->
+  <AA_RoyalAve.lifeStages.0.label>royal ave chick</AA_RoyalAve.lifeStages.0.label>
+</LanguageData>

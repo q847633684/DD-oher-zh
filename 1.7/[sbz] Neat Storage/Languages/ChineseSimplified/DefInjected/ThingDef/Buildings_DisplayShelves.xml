@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A display shelf that can hold up to 6 stacks of various items.-->
+  <sbz_DisplayShelf.description>A display shelf that can hold up to 6 stacks of various items.</sbz_DisplayShelf.description>
+  <!--EN: display shelf-->
+  <sbz_DisplayShelf.label>display shelf</sbz_DisplayShelf.label>
+  <!--EN: A small display shelf that can hold up to 3 stacks of various items.-->
+  <sbz_SmallDisplayShelf.description>A small display shelf that can hold up to 3 stacks of various items.</sbz_SmallDisplayShelf.description>
+  <!--EN: small display shelf-->
+  <sbz_SmallDisplayShelf.label>small display shelf</sbz_SmallDisplayShelf.label>
+  <!--EN: A 2-tier display shelf that can hold up to 12 stacks of various items.-->
+  <sbz_TwoTierDisplayShelf.description>A 2-tier display shelf that can hold up to 12 stacks of various items.</sbz_TwoTierDisplayShelf.description>
+  <!--EN: 2-tier display shelf-->
+  <sbz_TwoTierDisplayShelf.label>2-tier display shelf</sbz_TwoTierDisplayShelf.label>
+</LanguageData>

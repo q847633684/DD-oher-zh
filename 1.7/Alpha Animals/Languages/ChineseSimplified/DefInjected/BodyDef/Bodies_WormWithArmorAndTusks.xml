@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: left lung-->
+  <AA_WormWithArmorAndTusks.corePart.parts.1.parts.0.customLabel>left lung</AA_WormWithArmorAndTusks.corePart.parts.1.parts.0.customLabel>
+  <!--EN: right lung-->
+  <AA_WormWithArmorAndTusks.corePart.parts.1.parts.1.customLabel>right lung</AA_WormWithArmorAndTusks.corePart.parts.1.parts.1.customLabel>
+  <!--EN: left kidney-->
+  <AA_WormWithArmorAndTusks.corePart.parts.3.parts.0.customLabel>left kidney</AA_WormWithArmorAndTusks.corePart.parts.3.parts.0.customLabel>
+  <!--EN: right kidney-->
+  <AA_WormWithArmorAndTusks.corePart.parts.3.parts.1.customLabel>right kidney</AA_WormWithArmorAndTusks.corePart.parts.3.parts.1.customLabel>
+  <!--EN: left eye-->
+  <AA_WormWithArmorAndTusks.corePart.parts.4.parts.1.customLabel>left eye</AA_WormWithArmorAndTusks.corePart.parts.4.parts.1.customLabel>
+  <!--EN: right eye-->
+  <AA_WormWithArmorAndTusks.corePart.parts.4.parts.2.customLabel>right eye</AA_WormWithArmorAndTusks.corePart.parts.4.parts.2.customLabel>
+  <!--EN: left tusk-->
+  <AA_WormWithArmorAndTusks.corePart.parts.4.parts.4.parts.0.customLabel>left tusk</AA_WormWithArmorAndTusks.corePart.parts.4.parts.4.parts.0.customLabel>
+  <!--EN: right tusk-->
+  <AA_WormWithArmorAndTusks.corePart.parts.4.parts.4.parts.1.customLabel>right tusk</AA_WormWithArmorAndTusks.corePart.parts.4.parts.4.parts.1.customLabel>
+  <!--EN: worm with armor and tusks-->
+  <AA_WormWithArmorAndTusks.label>worm with armor and tusks</AA_WormWithArmorAndTusks.label>
+</LanguageData>

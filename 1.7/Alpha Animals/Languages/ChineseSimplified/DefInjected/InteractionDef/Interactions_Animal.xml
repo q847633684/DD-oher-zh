@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: psionic nuzzle-->
+  <AA_PsionicNuzzleInteraction.label>psionic nuzzle</AA_PsionicNuzzleInteraction.label>
+  <AA_PsionicNuzzleInteraction.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(p=2)->[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].-->
+    <li>r_logentry(p=2)-&gt;[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].</li>
+    <!--EN: r_logentry->[INITIATOR_nameDef] [nuzzleadverb] rubbed [INITIATOR_possessive] nose against [RECIPIENT_nameDef]'s [rubbedpart].-->
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [nuzzleadverb] rubbed [INITIATOR_possessive] nose against [RECIPIENT_nameDef]'s [rubbedpart].</li>
+    <!--EN: nuzzled(p=2)->psionically nuzzled-->
+    <li>nuzzled(p=2)-&gt;psionically nuzzled</li>
+    <!--EN: nuzzled->psionically snuggled up to-->
+    <li>nuzzled-&gt;psionically snuggled up to</li>
+    <!--EN: nuzzleadverb(p=4)->-->
+    <li>nuzzleadverb(p=4)-&gt;</li>
+    <!--EN: nuzzleadverb->gently-->
+    <li>nuzzleadverb-&gt;gently</li>
+    <!--EN: nuzzleadverb->encouragingly-->
+    <li>nuzzleadverb-&gt;encouragingly</li>
+    <!--EN: nuzzleadverb->happily-->
+    <li>nuzzleadverb-&gt;happily</li>
+    <!--EN: nuzzleadverb->softly-->
+    <li>nuzzleadverb-&gt;softly</li>
+    <!--EN: nuzzleadverb->supportively-->
+    <li>nuzzleadverb-&gt;supportively</li>
+    <!--EN: nuzzleadverb->lightly-->
+    <li>nuzzleadverb-&gt;lightly</li>
+    <!--EN: nuzzleadverb->warmly-->
+    <li>nuzzleadverb-&gt;warmly</li>
+    <!--EN: nuzzleadverb->plaintively-->
+    <li>nuzzleadverb-&gt;plaintively</li>
+    <!--EN: nuzzleadverb->lovingly-->
+    <li>nuzzleadverb-&gt;lovingly</li>
+    <!--EN: nuzzleadverb->affectionately-->
+    <li>nuzzleadverb-&gt;affectionately</li>
+    <!--EN: rubbedpart->leg-->
+    <li>rubbedpart-&gt;leg</li>
+    <!--EN: rubbedpart->knee-->
+    <li>rubbedpart-&gt;knee</li>
+    <!--EN: rubbedpart->foot-->
+    <li>rubbedpart-&gt;foot</li>
+    <!--EN: rubbedpart->elbow-->
+    <li>rubbedpart-&gt;elbow</li>
+    <!--EN: rubbedpart->hip-->
+    <li>rubbedpart-&gt;hip</li>
+    <!--EN: rubbedpart->shoulder-->
+    <li>rubbedpart-&gt;shoulder</li>
+    <!--EN: rubbedpart->hand-->
+    <li>rubbedpart-&gt;hand</li>
+    <!--EN: rubbedpart->side-->
+    <li>rubbedpart-&gt;side</li>
+    <!--EN: rubbedpart->arm-->
+    <li>rubbedpart-&gt;arm</li>
+  </AA_PsionicNuzzleInteraction.logRulesInitiator.rulesStrings>
+</LanguageData>

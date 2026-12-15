@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AA_MimeWandererJoins.questDescriptionRules.rulesStrings>
+    <!--EN: questDescription->-->
+    <li>questDescription-&gt;</li>
+  </AA_MimeWandererJoins.questDescriptionRules.rulesStrings>
+  <AA_MimeWandererJoins.questNameRules.rulesStrings>
+    <!--EN: questName->Wanderer joins-->
+    <li>questName-&gt;Wanderer joins</li>
+  </AA_MimeWandererJoins.questNameRules.rulesStrings>
+</LanguageData>

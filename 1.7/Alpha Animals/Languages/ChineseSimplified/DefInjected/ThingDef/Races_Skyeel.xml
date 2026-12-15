@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The Arcturan Sky Eel is a weird space-borne creature that inhabits the asteroids of a system's asteroid belt. They are usually not found on a planet's surface, unless they are somehow brought to it. The body of a sky eel is surprisingly light, and they have no problems flying through a terrestrial atmosphere. They also have electricity based defense mechanisms, and a faint regenerative ability.\n\nSky eels require very little sustenance, and they can be trained as simple, if somewhat affectionate, pets. As a floating creature, Sky Eels ignore terrain movement costs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
+  <AA_Skyeel.description>The Arcturan Sky Eel is a weird space-borne creature that inhabits the asteroids of a system's asteroid belt. They are usually not found on a planet's surface, unless they are somehow brought to it. The body of a sky eel is surprisingly light, and they have no problems flying through a terrestrial atmosphere. They also have electricity based defense mechanisms, and a faint regenerative ability.\n\nSky eels require very little sustenance, and they can be trained as simple, if somewhat affectionate, pets. As a floating creature, Sky Eels ignore terrain movement costs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Skyeel.description>
+  <!--EN: arcturan sky eel-->
+  <AA_Skyeel.label>arcturan sky eel</AA_Skyeel.label>
+  <!--EN: head-->
+  <AA_Skyeel.tools.1.label>head</AA_Skyeel.tools.1.label>
+</LanguageData>

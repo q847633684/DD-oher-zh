@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A smaller relative of the Raptor Shrimp, the Blood Shrimp lacks the impressive regenerative abilities of its larger counterpart. Blood Shrimp compensate this disadvantage by being faster and more agile.\n\nBlood Shrimps are vampiric, feeding on blood and being able to regenerate their wounds when drinking the blood of live animals.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
+  <AA_BloodShrimp.description>A smaller relative of the Raptor Shrimp, the Blood Shrimp lacks the impressive regenerative abilities of its larger counterpart. Blood Shrimp compensate this disadvantage by being faster and more agile.\n\nBlood Shrimps are vampiric, feeding on blood and being able to regenerate their wounds when drinking the blood of live animals.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BloodShrimp.description>
+  <!--EN: blood shrimp-->
+  <AA_BloodShrimp.label>blood shrimp</AA_BloodShrimp.label>
+  <!--EN: head-->
+  <AA_BloodShrimp.tools.0.label>head</AA_BloodShrimp.tools.0.label>
+  <!--EN: left blade-->
+  <AA_BloodShrimp.tools.2.label>left blade</AA_BloodShrimp.tools.2.label>
+  <!--EN: right blade-->
+  <AA_BloodShrimp.tools.3.label>right blade</AA_BloodShrimp.tools.3.label>
+</LanguageData>

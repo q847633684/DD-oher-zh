@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Ironhusk beetles were genetically engineered by one of the myriad mining companies operating on the Rim. It's a peaceful farm animal that occasionally sheds metallic husks that can be used as steel, thus negating the need for heavy machinery in mining operations. As a downside, the beetle consumes a huge amount of wood from live trees.\n\nSadly, the mining company that created the Ironhusk beetles didn't account for this, and several planets on the Rim are now a barren ecological disaster.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
+  <AA_IronhuskBeetle.description>Ironhusk beetles were genetically engineered by one of the myriad mining companies operating on the Rim. It's a peaceful farm animal that occasionally sheds metallic husks that can be used as steel, thus negating the need for heavy machinery in mining operations. As a downside, the beetle consumes a huge amount of wood from live trees.\n\nSadly, the mining company that created the Ironhusk beetles didn't account for this, and several planets on the Rim are now a barren ecological disaster.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_IronhuskBeetle.description>
+  <!--EN: ironhusk beetle-->
+  <AA_IronhuskBeetle.label>ironhusk beetle</AA_IronhuskBeetle.label>
+  <!--EN: head-->
+  <AA_IronhuskBeetle.tools.1.label>head</AA_IronhuskBeetle.tools.1.label>
+</LanguageData>

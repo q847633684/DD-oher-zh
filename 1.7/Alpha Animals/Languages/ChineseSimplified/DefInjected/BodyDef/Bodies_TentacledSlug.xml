@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: left lung-->
+  <AA_TentacledSlug.corePart.parts.1.customLabel>left lung</AA_TentacledSlug.corePart.parts.1.customLabel>
+  <!--EN: second tentacle-->
+  <AA_TentacledSlug.corePart.parts.10.customLabel>second tentacle</AA_TentacledSlug.corePart.parts.10.customLabel>
+  <!--EN: third tentacle-->
+  <AA_TentacledSlug.corePart.parts.11.customLabel>third tentacle</AA_TentacledSlug.corePart.parts.11.customLabel>
+  <!--EN: fourth tentacle-->
+  <AA_TentacledSlug.corePart.parts.12.customLabel>fourth tentacle</AA_TentacledSlug.corePart.parts.12.customLabel>
+  <!--EN: right lung-->
+  <AA_TentacledSlug.corePart.parts.2.customLabel>right lung</AA_TentacledSlug.corePart.parts.2.customLabel>
+  <!--EN: left kidney-->
+  <AA_TentacledSlug.corePart.parts.5.customLabel>left kidney</AA_TentacledSlug.corePart.parts.5.customLabel>
+  <!--EN: right kidney-->
+  <AA_TentacledSlug.corePart.parts.6.customLabel>right kidney</AA_TentacledSlug.corePart.parts.6.customLabel>
+  <!--EN: carapace-->
+  <AA_TentacledSlug.corePart.parts.7.customLabel>carapace</AA_TentacledSlug.corePart.parts.7.customLabel>
+  <!--EN: left eye-->
+  <AA_TentacledSlug.corePart.parts.8.parts.1.customLabel>left eye</AA_TentacledSlug.corePart.parts.8.parts.1.customLabel>
+  <!--EN: right eye-->
+  <AA_TentacledSlug.corePart.parts.8.parts.2.customLabel>right eye</AA_TentacledSlug.corePart.parts.8.parts.2.customLabel>
+  <!--EN: first tentacle-->
+  <AA_TentacledSlug.corePart.parts.9.customLabel>first tentacle</AA_TentacledSlug.corePart.parts.9.customLabel>
+  <!--EN: tentacled slug-->
+  <AA_TentacledSlug.label>tentacled slug</AA_TentacledSlug.label>
+</LanguageData>

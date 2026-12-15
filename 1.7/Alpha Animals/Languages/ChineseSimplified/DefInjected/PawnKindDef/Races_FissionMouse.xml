@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: fission mouse-->
+  <AA_FissionMouse.label>fission mouse</AA_FissionMouse.label>
+  <!--EN: fission mice-->
+  <AA_FissionMouse.labelPlural>fission mice</AA_FissionMouse.labelPlural>
+  <!--EN: fission mouse, second generation-->
+  <AA_FissionMouseSecond.label>fission mouse, second generation</AA_FissionMouseSecond.label>
+  <!--EN: fission mice, second generation-->
+  <AA_FissionMouseSecond.labelPlural>fission mice, second generation</AA_FissionMouseSecond.labelPlural>
+  <!--EN: fission mouse, third generation-->
+  <AA_FissionMouseThird.label>fission mouse, third generation</AA_FissionMouseThird.label>
+  <!--EN: fission mice, third generation-->
+  <AA_FissionMouseThird.labelPlural>fission mice, third generation</AA_FissionMouseThird.labelPlural>
+</LanguageData>

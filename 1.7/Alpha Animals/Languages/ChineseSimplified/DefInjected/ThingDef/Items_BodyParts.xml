@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: This arm twitches and bends in strange unnatural ways, as if it had a mind of its own. Something seems... off about it, as if it wasn't a completely natural creation.-->
+  <AA_MutantArm.description>This arm twitches and bends in strange unnatural ways, as if it had a mind of its own. Something seems... off about it, as if it wasn't a completely natural creation.</AA_MutantArm.description>
+  <!--EN: mutant arm-->
+  <AA_MutantArm.label>mutant arm</AA_MutantArm.label>
+  <!--EN: This eye constantly blinks on its own, like a nervous tic, and a second set of vertical eyelids seems to be present behind the normal, human ones. Something seems... off about it, as if it wasn't a completely natural creation.-->
+  <AA_MutantEye.description>This eye constantly blinks on its own, like a nervous tic, and a second set of vertical eyelids seems to be present behind the normal, human ones. Something seems... off about it, as if it wasn't a completely natural creation.</AA_MutantEye.description>
+  <!--EN: mutant eye-->
+  <AA_MutantEye.label>mutant eye</AA_MutantEye.label>
+  <!--EN: This leg seems to be covered in a slick secretion that constantly drips from every pore. Something seems... off about it, as if it wasn't a completely natural creation.-->
+  <AA_MutantLeg.description>This leg seems to be covered in a slick secretion that constantly drips from every pore. Something seems... off about it, as if it wasn't a completely natural creation.</AA_MutantLeg.description>
+  <!--EN: mutant leg-->
+  <AA_MutantLeg.label>mutant leg</AA_MutantLeg.label>
+  <!--EN: This eye analyzes its surroundings with carefully planned discipline, missing no details.-->
+  <AA_TheHeuristicEye.description>This eye analyzes its surroundings with carefully planned discipline, missing no details.</AA_TheHeuristicEye.description>
+  <!--EN: the heuristic eye-->
+  <AA_TheHeuristicEye.label>the heuristic eye</AA_TheHeuristicEye.label>
+  <!--EN: This gaudy looking eye seems to have a life of its own, trying to catch the attention of other people with carefully directed winks and furtive, sultry glances that beckon with a false allure. It allows its host to recover quicker from psychic exhaustion.-->
+  <AA_TheMeretriciousEye.description>This gaudy looking eye seems to have a life of its own, trying to catch the attention of other people with carefully directed winks and furtive, sultry glances that beckon with a false allure. It allows its host to recover quicker from psychic exhaustion.</AA_TheMeretriciousEye.description>
+  <!--EN: the meretricious eye-->
+  <AA_TheMeretriciousEye.label>the meretricious eye</AA_TheMeretriciousEye.label>
+  <!--EN: This strange mutant eye is covered by dense plates of bone instead of a normal fleshy eyelid, and seems to be almost impervious to pain.-->
+  <AA_TheNumbingEye.description>This strange mutant eye is covered by dense plates of bone instead of a normal fleshy eyelid, and seems to be almost impervious to pain.</AA_TheNumbingEye.description>
+  <!--EN: the numbing eye-->
+  <AA_TheNumbingEye.label>the numbing eye</AA_TheNumbingEye.label>
+  <!--EN: A bloodshot eye with a triangular pupil. This horrible mutant eye confers the gift of an improved psychic sight.-->
+  <AA_TheOmniscientEye.description>A bloodshot eye with a triangular pupil. This horrible mutant eye confers the gift of an improved psychic sight.</AA_TheOmniscientEye.description>
+  <!--EN: the omniscient eye-->
+  <AA_TheOmniscientEye.label>the omniscient eye</AA_TheOmniscientEye.label>
+  <!--EN: An eye that never blinks, keeping itself moist by unknown means. It pervades its host with a sense of preternatural calmness.-->
+  <AA_TheQuiescentEye.description>An eye that never blinks, keeping itself moist by unknown means. It pervades its host with a sense of preternatural calmness.</AA_TheQuiescentEye.description>
+  <!--EN: the quiescent eye-->
+  <AA_TheQuiescentEye.label>the quiescent eye</AA_TheQuiescentEye.label>
+  <!--EN: A weird mutant eye that is never fully open, being most of the time partially covered by a sickly looking eyelid. Strangely enough, it provides normal sight while at the same time protecting its host from psychic attacks.-->
+  <AA_TheRecalcitrantEye.description>A weird mutant eye that is never fully open, being most of the time partially covered by a sickly looking eyelid. Strangely enough, it provides normal sight while at the same time protecting its host from psychic attacks.</AA_TheRecalcitrantEye.description>
+  <!--EN: the recalcitrant eye-->
+  <AA_TheRecalcitrantEye.label>the recalcitrant eye</AA_TheRecalcitrantEye.label>
+  <!--EN: An eye that can't stop blinking uncontrollably. While extremely distracting and disconcerting, it allows its host to cast more psychic powers before exhaustion.-->
+  <AA_TheSpasmodicEye.description>An eye that can't stop blinking uncontrollably. While extremely distracting and disconcerting, it allows its host to cast more psychic powers before exhaustion.</AA_TheSpasmodicEye.description>
+  <!--EN: the spasmodic eye-->
+  <AA_TheSpasmodicEye.label>the spasmodic eye</AA_TheSpasmodicEye.label>
+</LanguageData>

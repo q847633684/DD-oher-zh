@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: having a bath-->
+  <takeBath.reportString>洗澡。</takeBath.reportString>
+  <!--EN: showering with TargetA-->
+  <takeShower.reportString>用TargetA洗澡。</takeShower.reportString>
+</LanguageData>

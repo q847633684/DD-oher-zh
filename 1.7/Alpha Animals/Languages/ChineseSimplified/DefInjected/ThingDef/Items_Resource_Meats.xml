@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Raw meat from an aerofleet.\n\nChewy, gelatinous and insipid. Similar in texture to a jellyfish.-->
+  <AA_AerofleetMeat.description>Raw meat from an aerofleet.\n\nChewy, gelatinous and insipid. Similar in texture to a jellyfish.</AA_AerofleetMeat.description>
+  <!--EN: aerofleet meat-->
+  <AA_AerofleetMeat.label>aerofleet meat</AA_AerofleetMeat.label>
+  <!--EN: Jelly stored and used as food by oversized insects. It is smooth, rich, and fulfills the recreation need of those who consume it. Because of its unique biological properties, it can nourish almost any creature and never rots. This particular insect jelly is pitch black in colour and seems to be more nutritive than usual.-->
+  <AA_BlackInsectJelly.description>Jelly stored and used as food by oversized insects. It is smooth, rich, and fulfills the recreation need of those who consume it. Because of its unique biological properties, it can nourish almost any creature and never rots. This particular insect jelly is pitch black in colour and seems to be more nutritive than usual.</AA_BlackInsectJelly.description>
+  <!--EN: black hive insect jelly-->
+  <AA_BlackInsectJelly.label>black hive insect jelly</AA_BlackInsectJelly.label>
+  <!--EN: This strange meat is part vegetable, part animal. Confusing, to say the least.-->
+  <AA_CactusMeat.description>This strange meat is part vegetable, part animal. Confusing, to say the least.</AA_CactusMeat.description>
+  <!--EN: plant meat-->
+  <AA_CactusMeat.label>plant meat</AA_CactusMeat.label>
+  <!--EN: Raw meat from an ocular jelly.\n\nChewy, gelatinous and insipid. Similar in texture to a jellyfish.-->
+  <AA_OcularJellyMeat.description>Raw meat from an ocular jelly.\n\nChewy, gelatinous and insipid. Similar in texture to a jellyfish.</AA_OcularJellyMeat.description>
+  <!--EN: ocular jelly meat-->
+  <AA_OcularJellyMeat.label>ocular jelly meat</AA_OcularJellyMeat.label>
+  <!--EN: Raw red slime. This thing is edible. Barely.-->
+  <AB_RawRedSlime.description>Raw red slime. This thing is edible. Barely.</AB_RawRedSlime.description>
+  <!--EN: raw red slime-->
+  <AB_RawRedSlime.label>raw red slime</AB_RawRedSlime.label>
+</LanguageData>

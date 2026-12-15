@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: restoring-->
+  <RestoreWall.gerund>restoring</RestoreWall.gerund>
+  <!--EN: restore walls-->
+  <RestoreWall.label>restore walls</RestoreWall.label>
+  <!--EN: restore-->
+  <RestoreWall.verb>restore</RestoreWall.verb>
+</LanguageData>

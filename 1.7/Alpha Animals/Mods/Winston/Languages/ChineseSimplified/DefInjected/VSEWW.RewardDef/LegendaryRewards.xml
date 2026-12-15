@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Cargo pod drops 1 tamed gallatross-->
+  <AA_GallatrossDrop.description>Cargo pod drops 1 tamed gallatross</AA_GallatrossDrop.description>
+  <!--EN: Gallatross drop-->
+  <AA_GallatrossDrop.label>Gallatross drop</AA_GallatrossDrop.label>
+</LanguageData>

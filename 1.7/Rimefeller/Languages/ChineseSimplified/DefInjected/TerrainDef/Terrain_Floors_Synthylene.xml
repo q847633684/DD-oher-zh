@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: blue tile lino-->
+  <LinoTile_Blue.label>blue tile lino</LinoTile_Blue.label>
+  <!--EN: dark tile lino-->
+  <LinoTile_Dark.label>dark tile lino</LinoTile_Dark.label>
+  <!--EN: gold tile lino-->
+  <LinoTile_Gold.label>gold tile lino</LinoTile_Gold.label>
+  <!--EN: green tile lino-->
+  <LinoTile_Green.label>green tile lino</LinoTile_Green.label>
+  <!--EN: red tile lino-->
+  <LinoTile_Red.label>red tile lino</LinoTile_Red.label>
+  <!--EN: white tile lino-->
+  <LinoTile_White.label>white tile lino</LinoTile_White.label>
+  <!--EN: blue lino-->
+  <Lino_Blue.label>blue lino</Lino_Blue.label>
+  <!--EN: dark lino-->
+  <Lino_Dark.label>dark lino</Lino_Dark.label>
+  <!--EN: granite flagstone-->
+  <Lino_FlagstoneGranite.label>granite flagstone</Lino_FlagstoneGranite.label>
+  <!--EN: limestone flagstone-->
+  <Lino_FlagstoneLimestone.label>limestone flagstone</Lino_FlagstoneLimestone.label>
+  <!--EN: marble flagstone-->
+  <Lino_FlagstoneMarble.label>marble flagstone</Lino_FlagstoneMarble.label>
+  <!--EN: sandstone flagstone-->
+  <Lino_FlagstoneSandstone.label>sandstone flagstone</Lino_FlagstoneSandstone.label>
+  <!--EN: slate flagstone-->
+  <Lino_FlagstoneSlate.label>slate flagstone</Lino_FlagstoneSlate.label>
+  <!--EN: gold lino-->
+  <Lino_Gold.label>gold lino</Lino_Gold.label>
+  <!--EN: green lino-->
+  <Lino_Green.label>green lino</Lino_Green.label>
+  <!--EN: granite herringbone-->
+  <Lino_HerringboneGranite.label>granite herringbone</Lino_HerringboneGranite.label>
+  <!--EN: limestone herringbone-->
+  <Lino_HerringboneLimestone.label>limestone herringbone</Lino_HerringboneLimestone.label>
+  <!--EN: marble herringbone-->
+  <Lino_HerringboneMarble.label>marble herringbone</Lino_HerringboneMarble.label>
+  <!--EN: sandstone herringbone-->
+  <Lino_HerringboneSandstone.label>sandstone herringbone</Lino_HerringboneSandstone.label>
+  <!--EN: slate herringbone-->
+  <Lino_HerringboneSlate.label>slate herringbone</Lino_HerringboneSlate.label>
+  <!--EN: blue mosaic-->
+  <Lino_MosaicBlue.label>blue mosaic</Lino_MosaicBlue.label>
+  <!--EN: white mosaic-->
+  <Lino_MosaicCream.label>white mosaic</Lino_MosaicCream.label>
+  <!--EN: dark mosaic-->
+  <Lino_MosaicDark.label>dark mosaic</Lino_MosaicDark.label>
+  <!--EN: gold mosaic-->
+  <Lino_MosaicGold.label>gold mosaic</Lino_MosaicGold.label>
+  <!--EN: green mosaic-->
+  <Lino_MosaicGreen.label>green mosaic</Lino_MosaicGreen.label>
+  <!--EN: red mosaic-->
+  <Lino_MosaicRed.label>red mosaic</Lino_MosaicRed.label>
+  <!--EN: gold pavement-->
+  <Lino_PavementGold.label>gold pavement</Lino_PavementGold.label>
+  <!--EN: granite pavement-->
+  <Lino_PavementGranite.label>granite pavement</Lino_PavementGranite.label>
+  <!--EN: limestone pavement-->
+  <Lino_PavementLimestone.label>limestone pavement</Lino_PavementLimestone.label>
+  <!--EN: marble pavement-->
+  <Lino_PavementMarble.label>marble pavement</Lino_PavementMarble.label>
+  <!--EN: sandstone pavement-->
+  <Lino_PavementSandstone.label>sandstone pavement</Lino_PavementSandstone.label>
+  <!--EN: slate pavement-->
+  <Lino_PavementSlate.label>slate pavement</Lino_PavementSlate.label>
+  <!--EN: red lino-->
+  <Lino_Red.label>red lino</Lino_Red.label>
+  <!--EN: sterile tile-->
+  <Lino_SterileTile.label>sterile tile</Lino_SterileTile.label>
+  <!--EN: tactile tile-->
+  <Lino_TactileTile.label>tactile tile</Lino_TactileTile.label>
+  <!--EN: granite tile-->
+  <Lino_TileGranite.label>granite tile</Lino_TileGranite.label>
+  <!--EN: limestone tile-->
+  <Lino_TileLimestone.label>limestone tile</Lino_TileLimestone.label>
+  <!--EN: marble tile-->
+  <Lino_TileMarble.label>marble tile</Lino_TileMarble.label>
+  <!--EN: sandstone tile-->
+  <Lino_TileSandstone.label>sandstone tile</Lino_TileSandstone.label>
+  <!--EN: slate tile-->
+  <Lino_TileSlate.label>slate tile</Lino_TileSlate.label>
+  <!--EN: tiles diagonal-->
+  <Lino_TilesDiagonal.label>tiles diagonal</Lino_TilesDiagonal.label>
+  <!--EN: tiles diamond-->
+  <Lino_TilesDiamond.label>tiles diamond</Lino_TilesDiamond.label>
+  <!--EN: white lino-->
+  <Lino_White.label>white lino</Lino_White.label>
+  <!--EN: wood floor-->
+  <Lino_WoodPlankFloor.label>wood floor</Lino_WoodPlankFloor.label>
+  <!--EN: herringbone-->
+  <Lino_Wood_ParquetHerring.label>herringbone</Lino_Wood_ParquetHerring.label>
+  <!--EN: versailles-->
+  <Lino_Wood_ParquetVersailles.label>versailles</Lino_Wood_ParquetVersailles.label>
+  <!--EN: parquet herringbone-->
+  <Wood_ParquetHerring.label>parquet herringbone</Wood_ParquetHerring.label>
+  <!--EN: parquet versailles-->
+  <Wood_ParquetVersailles.label>parquet versailles</Wood_ParquetVersailles.label>
+</LanguageData>

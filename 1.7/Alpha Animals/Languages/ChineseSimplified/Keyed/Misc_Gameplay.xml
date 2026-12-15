@@ -1,0 +1,439 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Alpha Animals spawn commonality multiplier-->
+  <AA_AlphaAnimalSpawnMultiplier>Alpha Animals spawn commonality multiplier</AA_AlphaAnimalSpawnMultiplier>
+  <!--EN: This multiplier will affect the spawn changes (commonalities) of ALL animals in this mod. For example, if set to 0.5 animals from the mod will spawn half as much as default (which is 1). If set to 2, you'll get twice as many as default, and so on. This only affects wild spawns.-->
+  <AA_AlphaAnimalSpawnMultiplierTooltip>This multiplier will affect the spawn changes (commonalities) of ALL animals in this mod. For example, if set to 0.5 animals from the mod will spawn half as much as default (which is 1). If set to 2, you'll get twice as many as default, and so on. This only affects wild spawns.</AA_AlphaAnimalSpawnMultiplierTooltip>
+  <!--EN: You have detected a cargo pod crashing nearby. Captive exotic animals seem to be inside.\n\nWho knows, but perhaps you'll find something useful in the wreckage.-->
+  <AA_AlphaCargoPodCrash>You have detected a cargo pod crashing nearby. Captive exotic animals seem to be inside.\n\nWho knows, but perhaps you'll find something useful in the wreckage.</AA_AlphaCargoPodCrash>
+  <!--EN: Animal is busy doing a job.-->
+  <AA_AnimalDoingWeirdJob>Animal is busy doing a job.</AA_AnimalDoingWeirdJob>
+  <!--EN: Anti-Insectoid Shock Troop-->
+  <AA_AntiInsectoidShockTroop>Anti-Insectoid Shock Troop</AA_AntiInsectoidShockTroop>
+  <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has rending attacks that produce extra damage against insectoids.-->
+  <AA_AntiInsectoidShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has rending attacks that produce extra damage against insectoids.</AA_AntiInsectoidShockTroopDesc>
+  <!--EN: "Tank" animals are specialized in melee combat. These animals have high attack damage, good resistance, high health, or other abilities that allow them to survive in the front lines.-->
+  <AA_ArmouredTankDesc>"Tank" animals are specialized in melee combat. These animals have high attack damage, good resistance, high health, or other abilities that allow them to survive in the front lines.</AA_ArmouredTankDesc>
+  <!--EN: Artillery-->
+  <AA_Artillery>Artillery</AA_Artillery>
+  <!--EN: This animal will attack with very dangerous explosive ranged attacks.-->
+  <AA_ArtilleryDesc>This animal will attack with very dangerous explosive ranged attacks.</AA_ArtilleryDesc>
+  <!--EN: {0} has cloned itself.-->
+  <AA_AsexualCloning>{0} has cloned itself.</AA_AsexualCloning>
+  <!--EN: {0} has reproduced asexually.-->
+  <AA_AsexualHatched>{0} has reproduced asexually.</AA_AsexualHatched>
+  <!--EN: {0} has sporulated.-->
+  <AA_AsexualHatchedEgg>{0} has sporulated.</AA_AsexualHatchedEgg>
+  <!--EN: Blue Gel production-->
+  <AA_BlueGel>Blue Gel production</AA_BlueGel>
+  <!--EN: Boomer-->
+  <AA_Boomer>Boomer</AA_Boomer>
+  <!--EN: This animal explodes on death.-->
+  <AA_BoomerDesc>This animal explodes on death.</AA_BoomerDesc>
+  <!--EN: Cancel a work order to smash this egg as soon as possible-->
+  <AA_CancelDestroyFlamingoEggsDesc>Cancel a work order to smash this egg as soon as possible</AA_CancelDestroyFlamingoEggsDesc>
+  <!--EN: Cancel Smashing Egg-->
+  <AA_CancelDestroyFlamingoEggsLabel>Cancel Smashing Egg</AA_CancelDestroyFlamingoEggsLabel>
+  <!--EN: Charge!-->
+  <AA_Charge>Charge!</AA_Charge>
+  <!--EN: Charge and skewer!-->
+  <AA_ChargeAndSkewer>Charge and skewer!</AA_ChargeAndSkewer>
+  <!--EN: Failed charge and skewer-->
+  <AA_ChargeAndSkewerFailed>Failed charge and skewer</AA_ChargeAndSkewerFailed>
+  <!--EN: Failed charge-->
+  <AA_ChargeFailed>Failed charge</AA_ChargeFailed>
+  <!--EN: Cindersilk production-->
+  <AA_CinderSilkDesc>Cindersilk production</AA_CinderSilkDesc>
+  <!--EN: Claw frenzy!-->
+  <AA_ClawFrenzy>Claw frenzy!</AA_ClawFrenzy>
+  <!--EN: Failed claw frenzy-->
+  <AA_ClawFrenzyFailed>Failed claw frenzy</AA_ClawFrenzyFailed>
+  <!--EN: The clutchmother is too wild to be kept tamed!-->
+  <AA_ClutchmotherNotTameable>The clutchmother is too wild to be kept tamed!</AA_ClutchmotherNotTameable>
+  <!--EN: Insect emerging in: {0}-->
+  <AA_CocoonInsectSpawnIn>Insect emerging in: {0}</AA_CocoonInsectSpawnIn>
+  <!--EN: DOT Shock Troop-->
+  <AA_DOTShockTroop>DOT Shock Troop</AA_DOTShockTroop>
+  <!--EN: Ranged Attacker-->
+  <AA_DamageRanged>Ranged Attacker</AA_DamageRanged>
+  <!--EN: DOT Ranged Attacker-->
+  <AA_DamageRangedDOT>DOT Ranged Attacker</AA_DamageRangedDOT>
+  <!--EN: This animal uses ranged attacks to damage attackers. These attacks cause damage over time. Having them in melee might not be the best use for them.-->
+  <AA_DamageRangedDOTDesc>This animal uses ranged attacks to damage attackers. These attacks cause damage over time. Having them in melee might not be the best use for them.</AA_DamageRangedDOTDesc>
+  <!--EN: This animal uses ranged attacks to damage attackers. Having them in melee might not be the best use for them.-->
+  <AA_DamageRangedDesc>This animal uses ranged attacks to damage attackers. Having them in melee might not be the best use for them.</AA_DamageRangedDesc>
+  <!--EN: Electric Ranged Attacker-->
+  <AA_DamageRangedElectric>Electric Ranged Attacker</AA_DamageRangedElectric>
+  <!--EN: This animal uses ranged attacks to damage attackers. These attacks cause electric damage, which can cause heart attacks. Having them in melee might not be the best use for them.-->
+  <AA_DamageRangedElectricDesc>This animal uses ranged attacks to damage attackers. These attacks cause electric damage, which can cause heart attacks. Having them in melee might not be the best use for them.</AA_DamageRangedElectricDesc>
+  <!--EN: Firey Ranged Attacker-->
+  <AA_DamageRangedFire>Firey Ranged Attacker</AA_DamageRangedFire>
+  <!--EN: This animal uses ranged attacks to damage attackers. These attacks set enemies on fire. Having them in melee might not be the best use for them.-->
+  <AA_DamageRangedFireDesc>This animal uses ranged attacks to damage attackers. These attacks set enemies on fire. Having them in melee might not be the best use for them.</AA_DamageRangedFireDesc>
+  <!--EN: Poison Ranged Attacker-->
+  <AA_DamageRangedPoison>Poison Ranged Attacker</AA_DamageRangedPoison>
+  <!--EN: This animal uses ranged attacks to damage attackers. These attacks cause toxic damage. Having them in melee might not be the best use for them.-->
+  <AA_DamageRangedPoisonDesc>This animal uses ranged attacks to damage attackers. These attacks cause toxic damage. Having them in melee might not be the best use for them.</AA_DamageRangedPoisonDesc>
+  <!--EN: Queue a work order to smash this egg as soon as possible-->
+  <AA_DestroyFlamingoEggsDesc>Queue a work order to smash this egg as soon as possible</AA_DestroyFlamingoEggsDesc>
+  <!--EN: Smash Egg-->
+  <AA_DestroyFlamingoEggsLabel>Smash Egg</AA_DestroyFlamingoEggsLabel>
+  <!--EN: Detonate-->
+  <AA_Detonate>Detonate</AA_Detonate>
+  <!--EN: Force this animal to detonate. This will kill the animal and cause an explosion.-->
+  <AA_DetonateDesc>Force this animal to detonate. This will kill the animal and cause an explosion.</AA_DetonateDesc>
+  <!--EN: Will be consumed in {0}-->
+  <AA_DigestionTime>Will be consumed in {0}</AA_DigestionTime>
+  <!--EN: Disable {0}-->
+  <AA_DisableAnimal>Disable {0}</AA_DisableAnimal>
+  <!--EN: Disabling strike!-->
+  <AA_DisablingStrike>Disabling strike!</AA_DisablingStrike>
+  <!--EN: Failed disabling strike-->
+  <AA_DisablingStrikeFailed>Failed disabling strike</AA_DisablingStrikeFailed>
+  <!--EN: EMP blow!-->
+  <AA_EMPBlow>EMP blow!</AA_EMPBlow>
+  <!--EN: EMP blow failed-->
+  <AA_EMPBlowFailed>EMP blow failed</AA_EMPBlowFailed>
+  <!--EN: EMP Shock Troop-->
+  <AA_EMPShockTroop>EMP Shock Troop</AA_EMPShockTroop>
+  <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has an EMP attack that causes additional damage against mechanoids.-->
+  <AA_EMPShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has an EMP attack that causes additional damage against mechanoids.</AA_EMPShockTroopDesc>
+  <!--EN: The catatonic state was caused by an echolocative feedback. The sudden overwhelming sound proved too much to endure.-->
+  <AA_EcholocativeFeedbackReason>The catatonic state was caused by an echolocative feedback. The sudden overwhelming sound proved too much to endure.</AA_EcholocativeFeedbackReason>
+  <!--EN: Farm Animal-->
+  <AA_Farm>Farm Animal</AA_Farm>
+  <!--EN: This is a farm animal that produces hemogen packs.-->
+  <AA_FarmBloodDesc>This is a farm animal that produces hemogen packs.</AA_FarmBloodDesc>
+  <!--EN: This is a farm animal that produces building materials and milk.-->
+  <AA_FarmBuildingAndMilkDesc>This is a farm animal that produces building materials and milk.</AA_FarmBuildingAndMilkDesc>
+  <!--EN: This is a farm animal that produces building materials.-->
+  <AA_FarmBuildingDesc>This is a farm animal that produces building materials.</AA_FarmBuildingDesc>
+  <!--EN: This is a farm animal that produces chemfuel.-->
+  <AA_FarmChemfuelDesc>This is a farm animal that produces chemfuel.</AA_FarmChemfuelDesc>
+  <!--EN: This is a farm animal that produces drugs.-->
+  <AA_FarmDrugsDesc>This is a farm animal that produces drugs.</AA_FarmDrugsDesc>
+  <!--EN: This is a farm animal that produces food items.-->
+  <AA_FarmFoodDesc>This is a farm animal that produces food items.</AA_FarmFoodDesc>
+  <!--EN: This is a farm animal that produces implants.-->
+  <AA_FarmImplantsDesc>This is a farm animal that produces implants.</AA_FarmImplantsDesc>
+  <!--EN: This is a farm animal that produces medicines.-->
+  <AA_FarmMedicineDesc>This is a farm animal that produces medicines.</AA_FarmMedicineDesc>
+  <!--EN: This is a farm animal that produces milk.-->
+  <AA_FarmMilkDesc>This is a farm animal that produces milk.</AA_FarmMilkDesc>
+  <!--EN: This is a farm animal that produces random things.-->
+  <AA_FarmRandomDesc>This is a farm animal that produces random things.</AA_FarmRandomDesc>
+  <!--EN: This is a farm animal that produces wool / textiles and eggs.-->
+  <AA_FarmWoolAndEggsDesc>This is a farm animal that produces wool / textiles and eggs.</AA_FarmWoolAndEggsDesc>
+  <!--EN: This is a farm animal that produces wool / textiles and milk.-->
+  <AA_FarmWoolAndMilkDesc>This is a farm animal that produces wool / textiles and milk.</AA_FarmWoolAndMilkDesc>
+  <!--EN: This is a farm animal that produces wool / textiles.-->
+  <AA_FarmWoolDesc>This is a farm animal that produces wool / textiles.</AA_FarmWoolDesc>
+  <!--EN: Firey Shock Troop-->
+  <AA_FireyShockTroop>Firey Shock Troop</AA_FireyShockTroop>
+  <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that set enemies on fire.-->
+  <AA_FireyShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that set enemies on fire.</AA_FireyShockTroopDesc>
+  <!--EN: The Moribund Gallatross is untameable and quickly returns into the wild, awaiting to die-->
+  <AA_GallatrossNotTameable>The Moribund Gallatross is untameable and quickly returns into the wild, awaiting to die</AA_GallatrossNotTameable>
+  <!--EN: Hemogen pack in-->
+  <AA_HemogenPackDesc>Hemogen pack in</AA_HemogenPackDesc>
+  <!--EN: A hive entrance can't be built here-->
+  <AA_HiveInvalidPosition>A hive entrance can't be built here</AA_HiveInvalidPosition>
+  <!--EN: The Fungal Husk only exists to spread its fungal infection, it can't be tamed-->
+  <AA_HuskNotTameable>The Fungal Husk only exists to spread its fungal infection, it can't be tamed</AA_HuskNotTameable>
+  <!--EN: Infectious Shock Troop-->
+  <AA_InfectiousShockTroop>Infectious Shock Troop</AA_InfectiousShockTroop>
+  <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that get infected at a much higher rate than usual.-->
+  <AA_InfectiousShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that get infected at a much higher rate than usual.</AA_InfectiousShockTroopDesc>
+  <!--EN: KO!-->
+  <AA_KO>KO!</AA_KO>
+  <!--EN: KO failed-->
+  <AA_KOFailed>KO failed</AA_KOFailed>
+  <!--EN: Larva-->
+  <AA_Larva>Larva</AA_Larva>
+  <!--EN: This animal is a larval form, not suited for combat. You should keep it well defended if you want it to transform into its adult form.-->
+  <AA_LarvaDesc>This animal is a larval form, not suited for combat. You should keep it well defended if you want it to transform into its adult form.</AA_LarvaDesc>
+  <!--EN: Time to spawn new black larvae: {0}-->
+  <AA_LarvaeTimeSpawn>Time to spawn new black larvae: {0}</AA_LarvaeTimeSpawn>
+  <!--EN: Leg skip!-->
+  <AA_LegSkip>Leg skip!</AA_LegSkip>
+  <!--EN: Leg skip failed-->
+  <AA_LegSkipFailed>Leg skip failed</AA_LegSkipFailed>
+  <!--EN: A huge spider like creature with arcane runes carved on its exoskeleton wanders through this territory.\n\nThis creature is an Animalisk, a gigantic herbivorous insect that devours Anima grass and trees.-->
+  <AA_LetterAnimaliskEnters>A huge spider like creature with arcane runes carved on its exoskeleton wanders through this territory.\n\nThis creature is an Animalisk, a gigantic herbivorous insect that devours Anima grass and trees.</AA_LetterAnimaliskEnters>
+  <!--EN: A small herd of behemoth have wandered into the area.\n\nThese gargantuan creatures have a voracious appetite, and a very dangerous fire breath that could probably set a whole forest on fire.\n\nThey are commonly used as beasts of burden by a fearsome race known as Forsaken.-->
+  <AA_LetterBehemothPasses>A small herd of behemoth have wandered into the area.\n\nThese gargantuan creatures have a voracious appetite, and a very dangerous fire breath that could probably set a whole forest on fire.\n\nThey are commonly used as beasts of burden by a fearsome race known as Forsaken.</AA_LetterBehemothPasses>
+  <!--EN: Bloating, shambling corpses animated by a terrible weaponized fungus have entered this territory!\n\nDon't let them attack your colonists, or they will be afflicted by a fast acting fungal infection that can kill quickly if untreated.-->
+  <AA_LetterFungalHusk>Bloating, shambling corpses animated by a terrible weaponized fungus have entered this territory!\n\nDon't let them attack your colonists, or they will be afflicted by a fast acting fungal infection that can kill quickly if untreated.</AA_LetterFungalHusk>
+  <!--EN: Alpha Animals Cargo Pod-->
+  <AA_LetterLabelAlphaCargoPodCrash>Alpha Animals Cargo Pod</AA_LetterLabelAlphaCargoPodCrash>
+  <!--EN: Animalisk spotted-->
+  <AA_LetterLabelAnimaliskEnters>Animalisk spotted</AA_LetterLabelAnimaliskEnters>
+  <!--EN: Rare behemoth-->
+  <AA_LetterLabelBehemothPasses>Rare behemoth</AA_LetterLabelBehemothPasses>
+  <!--EN: Fungal Husks-->
+  <AA_LetterLabelFungalHusk>Fungal Husks</AA_LetterLabelFungalHusk>
+  <!--EN: Devoured whole-->
+  <AA_LetterLabelMatureFleshbeast>Devoured whole</AA_LetterLabelMatureFleshbeast>
+  <!--EN: Mechanoid Sappers-->
+  <AA_LetterLabelMechanoidSappers>Mechanoid Sappers</AA_LetterLabelMechanoidSappers>
+  <!--EN: Mime revealed-->
+  <AA_LetterLabelMime>Mime revealed</AA_LetterLabelMime>
+  <!--EN: A grotesque creature has swallowed {0} whole! If you act quickly, perhaps you can still save {0_objective}.-->
+  <AA_LetterMatureFleshbeast>A grotesque creature has swallowed {0} whole! If you act quickly, perhaps you can still save {0_objective}.</AA_LetterMatureFleshbeast>
+  <!--EN: A previously cloaked ancient mechanoid assembler has mysteriously appeared nearby.\n\nA swarm of mechanoids spews forth, quickly readying for an attack.\n\nOne of these mechanoids is a dangerous Demolisher, so they'll probably go straight for the walls!-->
+  <AA_LetterMechanoidSappers>A previously cloaked ancient mechanoid assembler has mysteriously appeared nearby.\n\nA swarm of mechanoids spews forth, quickly readying for an attack.\n\nOne of these mechanoids is a dangerous Demolisher, so they'll probably go straight for the walls!</AA_LetterMechanoidSappers>
+  <!--EN: {0} was a Mime all along! {0_possessive} extreme hunger was too much for {0_objective}, and {0_pronoun} will attack the rest of the colonists to try to satiate it.-->
+  <AA_LetterMime>{0} was a Mime all along! {0_possessive} extreme hunger was too much for {0_objective}, and {0_pronoun} will attack the rest of the colonists to try to satiate it.</AA_LetterMime>
+  <!--EN: Luciferium production-->
+  <AA_Luciferium>Luciferium production</AA_Luciferium>
+  <!--EN: Nutrient paste production-->
+  <AA_MealNutrientPaste>Nutrient paste production</AA_MealNutrientPaste>
+  <!--EN: Caster requires a melee weapon-->
+  <AA_MeleeWeaponNeeded>Caster requires a melee weapon</AA_MeleeWeaponNeeded>
+  <!--EN: The Mime refuses to be tamed-->
+  <AA_MimeNotTameable>The Mime refuses to be tamed</AA_MimeNotTameable>
+  <!--EN: Moth silk production-->
+  <AA_MothSilkDesc>Moth silk production</AA_MothSilkDesc>
+  <!--EN: Armoured Mount-->
+  <AA_MountArmoured>Armoured Mount</AA_MountArmoured>
+  <!--EN: This animal can be mounted by colonists, providing a considerable defense boost due to extra armour, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?-->
+  <AA_MountArmouredDesc>This animal can be mounted by colonists, providing a considerable defense boost due to extra armour, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?</AA_MountArmouredDesc>
+  <!--EN: Fast Mount-->
+  <AA_MountFast>Fast Mount</AA_MountFast>
+  <!--EN: Armoured and Fast Mount-->
+  <AA_MountFastArmoured>Armoured and Fast Mount</AA_MountFastArmoured>
+  <!--EN: This animal can be mounted by colonists, providing a considerable speed boost, a defense boost due to extra armour, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?-->
+  <AA_MountFastArmouredDesc>This animal can be mounted by colonists, providing a considerable speed boost, a defense boost due to extra armour, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?</AA_MountFastArmouredDesc>
+  <!--EN: This animal can be mounted by colonists, providing a considerable speed boost, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?-->
+  <AA_MountFastDesc>This animal can be mounted by colonists, providing a considerable speed boost, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?</AA_MountFastDesc>
+  <!--EN: Time to excise implant-->
+  <AA_MutantImplantsDesc>Time to excise implant</AA_MutantImplantsDesc>
+  <!--EN: No-->
+  <AA_No>No</AA_No>
+  <!--EN: No more larvae can spawn, as the colony already has 4 Black Hive insectoids or more-->
+  <AA_NoMoreLarvaeAllowed>No more larvae can spawn, as the colony already has 4 Black Hive insectoids or more</AA_NoMoreLarvaeAllowed>
+  <!--EN: This animal doesn't have ranged attacks. To order it to attack, it needs to be trained in Guard and Attack, then it needs to be assigned to follow a master when drafted and/or working. The "release" button on the master's commands bar will make the animal attack in melee.-->
+  <AA_NoRanged>This animal doesn't have ranged attacks. To order it to attack, it needs to be trained in Guard and Attack, then it needs to be assigned to follow a master when drafted and/or working. The "release" button on the master's commands bar will make the animal attack in melee.</AA_NoRanged>
+  <!--EN: This creature is untameable-->
+  <AA_NotTameable>This creature is untameable</AA_NotTameable>
+  <!--EN: This ability must target a Black Hive insect-->
+  <AA_OnlyBlackHive>This ability must target a Black Hive insect</AA_OnlyBlackHive>
+  <!--EN: Only {0} allowed per map-->
+  <AA_OnlyNumberAllowed>Only {0} allowed per map</AA_OnlyNumberAllowed>
+  <!--EN: Only one hive entrance can be built-->
+  <AA_OnlyOneHivePerMap>Only one hive entrance can be built</AA_OnlyOneHivePerMap>
+  <!--EN: Pack Animal-->
+  <AA_PackAnimal>Pack Animal</AA_PackAnimal>
+  <!--EN: This is a pack animal, and can carry more weight in caravans than usual.-->
+  <AA_PackAnimalDesc>This is a pack animal, and can carry more weight in caravans than usual.</AA_PackAnimalDesc>
+  <!--EN: Paralyzing Ranged-->
+  <AA_ParalizingRanged>Paralyzing Ranged</AA_ParalizingRanged>
+  <!--EN: "Paralyzing Ranged" animals use ranged attacks to immobilize attackers. Having them in melee might not be the best use for them.-->
+  <AA_ParalyzingRangedDesc>"Paralyzing Ranged" animals use ranged attacks to immobilize attackers. Having them in melee might not be the best use for them.</AA_ParalyzingRangedDesc>
+  <!--EN: Paralyzing Shock Troop-->
+  <AA_ParalyzingShockTroop>Paralyzing Shock Troop</AA_ParalyzingShockTroop>
+  <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that can be used to immobilize attackers.-->
+  <AA_ParalyzingShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that can be used to immobilize attackers.</AA_ParalyzingShockTroopDesc>
+  <!--EN: Pest-->
+  <AA_Pest>Pest</AA_Pest>
+  <!--EN: This animal is generally considered a pest, and not useful at all to have around the colony. It either has effects that are purely detrimental, or needs that outweigh its usefulness. You may find a niche use for them, though!-->
+  <AA_PestDesc>This animal is generally considered a pest, and not useful at all to have around the colony. It either has effects that are purely detrimental, or needs that outweigh its usefulness. You may find a niche use for them, though!</AA_PestDesc>
+  <!--EN: Pet-->
+  <AA_Pet>Pet</AA_Pet>
+  <!--EN: This animal is a pet. Isn't he cute?-->
+  <AA_PetDesc>This animal is a pet. Isn't he cute?</AA_PetDesc>
+  <!--EN: Plant conversion radius-->
+  <AA_PlantConversionRadius>Plant conversion radius</AA_PlantConversionRadius>
+  <!--EN: Poison Shock Troop-->
+  <AA_PoisonShockTroop>Poison Shock Troop</AA_PoisonShockTroop>
+  <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has a melee attack that causes toxic buildup.-->
+  <AA_PoisonShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has a melee attack that causes toxic buildup.</AA_PoisonShockTroopDesc>
+  <!--EN: Primary Role-->
+  <AA_PrimaryRole>Primary Role</AA_PrimaryRole>
+  <!--EN: Psychic slice!-->
+  <AA_PsychicSlice>Psychic slice!</AA_PsychicSlice>
+  <!--EN: Failed psychic slice-->
+  <AA_PsychicSliceFailed>Failed psychic slice</AA_PsychicSliceFailed>
+  <!--EN: Expansion rate-->
+  <AA_RadiusExpandRate>Expansion rate</AA_RadiusExpandRate>
+  <!--EN: Resource assembly in-->
+  <AA_RandomItems>Resource assembly in</AA_RandomItems>
+  <!--EN: This animal uses ranged attacks, and will only use melee attacks if the enemy gets into melee range. To order it to attack, it needs to be trained in Guard and Attack, then it needs to be assigned to follow a master when drafted and/or working. The "release" button on the master's commands bar will make the animal search for appropriate cover and use its ranged attack.-->
+  <AA_Ranged>This animal uses ranged attacks, and will only use melee attacks if the enemy gets into melee range. To order it to attack, it needs to be trained in Guard and Attack, then it needs to be assigned to follow a master when drafted and/or working. The "release" button on the master's commands bar will make the animal search for appropriate cover and use its ranged attack.</AA_Ranged>
+  <!--EN: Uses Ranged Attacks-->
+  <AA_RangedAttacks>Uses Ranged Attacks</AA_RangedAttacks>
+  <!--EN: Regenerating Shock Troop-->
+  <AA_RegeneratingShockTroop>Regenerating Shock Troop</AA_RegeneratingShockTroop>
+  <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal regenerates its health, making it more durable.-->
+  <AA_RegeneratingShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal regenerates its health, making it more durable.</AA_RegeneratingShockTroopDesc>
+  <!--EN: Reset multiplier-->
+  <AA_Reset>Reset multiplier</AA_Reset>
+  <!--EN: Chameleon wool production-->
+  <AA_SeasonalWoolDesc>Chameleon wool production</AA_SeasonalWoolDesc>
+  <!--EN: Secondary Role-->
+  <AA_SecondaryRole>Secondary Role</AA_SecondaryRole>
+  <!--EN: Shock Troop-->
+  <AA_ShockTroop>Shock Troop</AA_ShockTroop>
+  <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has a melee attack that causes damage over time.-->
+  <AA_ShockTroopDOTDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has a melee attack that causes damage over time.</AA_ShockTroopDOTDesc>
+  <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.-->
+  <AA_ShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.</AA_ShockTroopDesc>
+  <!--EN: Skewer!-->
+  <AA_Skewer>Skewer!</AA_Skewer>
+  <!--EN: Failed skewer-->
+  <AA_SkewerFailed>Failed skewer</AA_SkewerFailed>
+  <!--EN: Spin cut!-->
+  <AA_SpinCut>Spin cut!</AA_SpinCut>
+  <!--EN: Spin cut failed-->
+  <AA_SpinCutFailed>Spin cut failed</AA_SpinCutFailed>
+  <!--EN: {0} creatures swallowed whole.-->
+  <AA_StomachContents>{0} creatures swallowed whole.</AA_StomachContents>
+  <!--EN: Tank-->
+  <AA_Tank>Tank</AA_Tank>
+  <!--EN: Time to metamorphosis: {0}-->
+  <AA_TimeToMetamorphosis>Time to metamorphosis: {0}</AA_TimeToMetamorphosis>
+  <!--EN: Uranium crystal loosening-->
+  <AA_UraniumCrystalsDesc>Uranium crystal loosening</AA_UraniumCrystalsDesc>
+  <!--EN: Utility-->
+  <AA_Utility>Utility</AA_Utility>
+  <!--EN: This animal is not suited for combat, being quite physically weak. It will however increase the beauty of your colony.-->
+  <AA_UtilityBeautyDesc>This animal is not suited for combat, being quite physically weak. It will however increase the beauty of your colony.</AA_UtilityBeautyDesc>
+  <!--EN: This animal is not suited for combat, being quite physically weak. It will however help your colonists' health, either by healing wounds or somehow strengthening them.-->
+  <AA_UtilityHealthDesc>This animal is not suited for combat, being quite physically weak. It will however help your colonists' health, either by healing wounds or somehow strengthening them.</AA_UtilityHealthDesc>
+  <!--EN: This animal is not suited for combat, being quite physically weak. It will however increase the mood of your colonists, either through nuzzling or other alternative abilities.-->
+  <AA_UtilityMoodDesc>This animal is not suited for combat, being quite physically weak. It will however increase the mood of your colonists, either through nuzzling or other alternative abilities.</AA_UtilityMoodDesc>
+  <!--EN: This animal is not suited for combat, being quite physically weak. It will however produce items that can be used to build power generators.-->
+  <AA_UtilityPowerDesc>This animal is not suited for combat, being quite physically weak. It will however produce items that can be used to build power generators.</AA_UtilityPowerDesc>
+  <!--EN: This animal is not suited for combat, being quite physically weak. It will periodically recharge nearby batteries.-->
+  <AA_UtilityRechargerDesc>This animal is not suited for combat, being quite physically weak. It will periodically recharge nearby batteries.</AA_UtilityRechargerDesc>
+  <!--EN: This animal is not suited for combat, being quite physically weak. It will eat textiles, getting rid of unwanted items to regulate your colony's wealth.-->
+  <AA_UtilityRecycling>This animal is not suited for combat, being quite physically weak. It will eat textiles, getting rid of unwanted items to regulate your colony's wealth.</AA_UtilityRecycling>
+  <!--EN: This animal is not suited for combat, being quite physically weak. It will however help you control your colony's heat.-->
+  <AA_UtilityTemperatureDesc>This animal is not suited for combat, being quite physically weak. It will however help you control your colony's heat.</AA_UtilityTemperatureDesc>
+  <!--EN: This animal is not suited for combat, being quite physically weak. It will however help your colonists with certain tasks (Mining, Harvesting, Cleaning, etc), reducing their work load considerably.-->
+  <AA_UtilityWorkerDesc>This animal is not suited for combat, being quite physically weak. It will however help your colonists with certain tasks (Mining, Harvesting, Cleaning, etc), reducing their work load considerably.</AA_UtilityWorkerDesc>
+  <!--EN: {0} to create cocoon-->
+  <AA_VFEI_CreatingCocoon>{0} to create cocoon</AA_VFEI_CreatingCocoon>
+  <!--EN: "Tank" animals are specialized in melee combat. These animals have high attack damage, good resistance, high health, or other abilities that allow them to survive in the front lines.\n\nThis animal also has powerful venomous attacks.-->
+  <AA_VenomousTankDesc>"Tank" animals are specialized in melee combat. These animals have high attack damage, good resistance, high health, or other abilities that allow them to survive in the front lines.\n\nThis animal also has powerful venomous attacks.</AA_VenomousTankDesc>
+  <!--EN: Time to "trim" trees-->
+  <AA_Wood>Time to "trim" trees</AA_Wood>
+  <!--EN: Yes-->
+  <AA_Yes>Yes</AA_Yes>
+  <!--EN: A huge spider like creature called a Blizzarisk, adapted to cold climates, wanders through this territory.\n\nThis Blizzarisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.-->
+  <BlizzariskClutchMother>A huge spider like creature called a Blizzarisk, adapted to cold climates, wanders through this territory.\n\nThis Blizzarisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.</BlizzariskClutchMother>
+  <!--EN: Boomthread production-->
+  <BoomthreadDesc>Boomthread production</BoomthreadDesc>
+  <!--EN: The air roars with the unmistakable sound of a drop pod during re-entry. Scanners detect life signs inside, but they are REALLY weird life signs, as if the scanner couldn't tell whether it is animal or plant life.-->
+  <CactipineDropPod>The air roars with the unmistakable sound of a drop pod during re-entry. Scanners detect life signs inside, but they are REALLY weird life signs, as if the scanner couldn't tell whether it is animal or plant life.</CactipineDropPod>
+  <!--EN: Steel chunk loosening-->
+  <ChunkSlagSteelDesc>Steel chunk loosening</ChunkSlagSteelDesc>
+  <!--EN: Devilstrand production-->
+  <DevilstrandDesc>Devilstrand production</DevilstrandDesc>
+  <!--EN: A huge spider like creature called a Dunealisk, adapted to hot climates, wanders through this territory.\n\nThis Dunealisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.-->
+  <DunealiskClutchMother>A huge spider like creature called a Dunealisk, adapted to hot climates, wanders through this territory.\n\nThis Dunealisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.</DunealiskClutchMother>
+  <!--EN: A huge spider like creature called a Feralisk wanders through this territory.\n\nThis Feralisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.-->
+  <FeraliskClutchMother>A huge spider like creature called a Feralisk wanders through this territory.\n\nThis Feralisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.</FeraliskClutchMother>
+  <!--EN: Hyperweave production-->
+  <HyperweaveDesc>Hyperweave production</HyperweaveDesc>
+  <!--EN: Insectoids in the rim are genetically altered organisms designed to fight mechanoid invasions. The Black Hive was the best of the best, designed to be much more aggressive than usual, and capable of laying siege to impregnable mechanoid fortresses. Existing insectoid species were improved and several new species were created and added to the Hive to increase its lethality.\n\nA group of Black Hive insectoids has tunneled to this location, and will attack your base immediately.-->
+  <LetterBlackHiveAttack>Insectoids in the rim are genetically altered organisms designed to fight mechanoid invasions. The Black Hive was the best of the best, designed to be much more aggressive than usual, and capable of laying siege to impregnable mechanoid fortresses. Existing insectoid species were improved and several new species were created and added to the Hive to increase its lethality.\n\nA group of Black Hive insectoids has tunneled to this location, and will attack your base immediately.</LetterBlackHiveAttack>
+  <!--EN: A small group of bumbledrones, led by a bumbledrone queen, has entered this area.\n\nBumbledrones are generally not aggressive, unless threatened.\n\nThey will probably leave this area after a while in search of a quieter place, since the colony is too noisy for them.-->
+  <LetterBumbledroneMigration>A small group of bumbledrones, led by a bumbledrone queen, has entered this area.\n\nBumbledrones are generally not aggressive, unless threatened.\n\nThey will probably leave this area after a while in search of a quieter place, since the colony is too noisy for them.</LetterBumbledroneMigration>
+  <!--EN: A strange floating creature bounces around in the distance, blundering around the landscape.\n\nA small horde of smaller specimens seem to be attracted to it, and follow it at a short distance.\n\nThey seem to be mostly harmless, and will probably leave the area when they have fed.-->
+  <LetterColossalAerofleetPasses>A strange floating creature bounces around in the distance, blundering around the landscape.\n\nA small horde of smaller specimens seem to be attracted to it, and follow it at a short distance.\n\nThey seem to be mostly harmless, and will probably leave the area when they have fed.</LetterColossalAerofleetPasses>
+  <!--EN: Legends tell of a creature so huge and powerful that entire tribes fled at the sight of it. Such legends were inspired by the Gallatross, an immense creature with a ravenous appetite. Perhaps it is somehow related to the elusive Thrumbo? Such questions are probably impossible to answer.-->
+  <LetterGallatrossPasses>Legends tell of a creature so huge and powerful that entire tribes fled at the sight of it. Such legends were inspired by the Gallatross, an immense creature with a ravenous appetite. Perhaps it is somehow related to the elusive Thrumbo? Such questions are probably impossible to answer.</LetterGallatrossPasses>
+  <!--EN: Black hive attack-->
+  <LetterLabelBlackHiveAttack>Black hive attack</LetterLabelBlackHiveAttack>
+  <!--EN: Blizzarisk clutch mother-->
+  <LetterLabelBlizzariskClutchMother>Blizzarisk clutch mother</LetterLabelBlizzariskClutchMother>
+  <!--EN: Bumbledrone migration-->
+  <LetterLabelBumbledroneMigration>Bumbledrone migration</LetterLabelBumbledroneMigration>
+  <!--EN: Strange drop pod-->
+  <LetterLabelCactipinePod>Strange drop pod</LetterLabelCactipinePod>
+  <!--EN: Colossal Aerofleet-->
+  <LetterLabelColossalAerofleetPasses>Colossal Aerofleet</LetterLabelColossalAerofleetPasses>
+  <!--EN: Dunealisk clutch mother-->
+  <LetterLabelDunealiskClutchMother>Dunealisk clutch mother</LetterLabelDunealiskClutchMother>
+  <!--EN: Feralisk clutch mother-->
+  <LetterLabelFeraliskClutchMother>Feralisk clutch mother</LetterLabelFeraliskClutchMother>
+  <!--EN: Gallatross wanders-->
+  <LetterLabelGallatrossPasses>Gallatross wanders</LetterLabelGallatrossPasses>
+  <!--EN: Stalking Arctic Lion-->
+  <LetterLabelManhuntingArcticLion>Stalking Arctic Lion</LetterLabelManhuntingArcticLion>
+  <!--EN: Strange asteroid-->
+  <LetterLabelSkyAsteroid>Strange asteroid</LetterLabelSkyAsteroid>
+  <!--EN: Summit Crab-->
+  <LetterLabelSummitCrab>Summit Crab</LetterLabelSummitCrab>
+  <!--EN: A small, strange asteroid seems to have entered the atmosphere of this planet. Impact is imminent.-->
+  <LetterSkyAsteroid>A small, strange asteroid seems to have entered the atmosphere of this planet. Impact is imminent.</LetterSkyAsteroid>
+  <!--EN: An arctic lion is stalking one of your colonists from the shadows.\n\nIt will be almost invisible until it decides to attack and is damaged by your colonists. Colonists that are drafted and alert and automatic defenses will be able to detect it, so you should prepare quickly! \n\nArctic lions are fearsome, genetically engineered creatures bred for combat in cold climates.-->
+  <ManhuntingArcticLion>An arctic lion is stalking one of your colonists from the shadows.\n\nIt will be almost invisible until it decides to attack and is damaged by your colonists. Colonists that are drafted and alert and automatic defenses will be able to detect it, so you should prepare quickly! \n\nArctic lions are fearsome, genetically engineered creatures bred for combat in cold climates.</ManhuntingArcticLion>
+  <!--EN: Medicinal quill growth-->
+  <MedicinalQuillDesc>Medicinal quill growth</MedicinalQuillDesc>
+  <!--EN: Body clock-->
+  <NocturnalAnimals.BodyClock>Body clock</NocturnalAnimals.BodyClock>
+  <!--EN: Crepuscular-->
+  <NocturnalAnimals.BodyClock_Crepuscular>Crepuscular</NocturnalAnimals.BodyClock_Crepuscular>
+  <!--EN: Determines when the animal sleeps and when it is awake.\n\nDiurnal animals sleep during the night and are awake during the day, while nocturnal animals sleep during the day and are awake during the night. Crepuscular animals are mainly active during dusk.-->
+  <NocturnalAnimals.BodyClock_Description>Determines when the animal sleeps and when it is awake.\n\nDiurnal animals sleep during the night and are awake during the day, while nocturnal animals sleep during the day and are awake during the night. Crepuscular animals are mainly active during dusk.</NocturnalAnimals.BodyClock_Description>
+  <!--EN: Diurnal-->
+  <NocturnalAnimals.BodyClock_Diurnal>Diurnal</NocturnalAnimals.BodyClock_Diurnal>
+  <!--EN: Nocturnal-->
+  <NocturnalAnimals.BodyClock_Nocturnal>Nocturnal</NocturnalAnimals.BodyClock_Nocturnal>
+  <!--EN: Raw mushrooms growth-->
+  <RawMushrooms>Raw mushrooms growth</RawMushrooms>
+  <!--EN: Random stone block loosening-->
+  <StoneBlockDesc>Random stone block loosening</StoneBlockDesc>
+  <!--EN: Random stone chunk loosening-->
+  <StoneChunkDesc>Random stone chunk loosening</StoneChunkDesc>
+  <!--EN: The ground trembles as a massive hermit crab living inside a huge boulder drags itself across this region.\n\nThe gargantuan bouldermit isn't hostile, but it is almost impervious to gunfire and it will lay waste to anything in its path if not stopped.-->
+  <SummitCrab>The ground trembles as a massive hermit crab living inside a huge boulder drags itself across this region.\n\nThe gargantuan bouldermit isn't hostile, but it is almost impervious to gunfire and it will lay waste to anything in its path if not stopped.</SummitCrab>
+  <!--EN: Synthread production-->
+  <SynthreadDesc>Synthread production</SynthreadDesc>
+  <!--EN: Black insect jelly fullness:-->
+  <VFEI2_BlackInsectJelly>Black insect jelly fullness:</VFEI2_BlackInsectJelly>
+  <!--EN: Allow colossal aerofleet migrations-->
+  <allowAerofleet>Allow colossal aerofleet migrations</allowAerofleet>
+  <!--EN: Allow Alpha mechanoids on raids, clusters, etc-->
+  <allowAlphaMechanoids>Allow Alpha mechanoids on raids, clusters, etc</allowAlphaMechanoids>
+  <!--EN: Allow Animalisk (Royalty only in any case)-->
+  <allowAnimalisk>Allow Animalisk (Royalty only in any case)</allowAnimalisk>
+  <!--EN: Allow Arcturan Sky eel asteroids impacting-->
+  <allowAsteroids>Allow Arcturan Sky eel asteroids impacting</allowAsteroids>
+  <!--EN: Allow Behemoth wandering event-->
+  <allowBehemoth>Allow Behemoth wandering event</allowBehemoth>
+  <!--EN: Allow Black Hive raids-->
+  <allowBlackHive>Allow Black Hive raids</allowBlackHive>
+  <!--EN: Allow bumbledrone queen migrations-->
+  <allowBumbledrones>Allow bumbledrone queen migrations</allowBumbledrones>
+  <!--EN: Allow Cactipine droppod event-->
+  <allowCactipineDroppods>Allow Cactipine droppod event</allowCactipineDroppods>
+  <!--EN: Allow frostmites digging corpses on their own-->
+  <allowFrostmiteCorpses>Allow frostmites digging corpses on their own</allowFrostmiteCorpses>
+  <!--EN: Allow Fungal Husk attack event-->
+  <allowFungalHusk>Allow Fungal Husk attack event</allowFungalHusk>
+  <!--EN: Allow gallatross migrations-->
+  <allowGallatross>Allow gallatross migrations</allowGallatross>
+  <!--EN: Allow Helixien effect (disable if getting errors due to other mods)-->
+  <allowHelixienCorpseEffect>Allow Helixien effect (disable if getting errors due to other mods)</allowHelixienCorpseEffect>
+  <!--EN: Allow Mechanoid sappers event-->
+  <allowMechanoidSappers>Allow Mechanoid sappers event</allowMechanoidSappers>
+  <!--EN: Allow Mime Wanderer Joins event-->
+  <allowMime>Allow Mime Wanderer Joins event</allowMime>
+  <!--EN: Allow spider clutch mothers event-->
+  <allowSpiderClutchMothers>Allow spider clutch mothers event</allowSpiderClutchMothers>
+  <!--EN: Allow Stalking Arctic Lion attacks-->
+  <allowStalkingLions>Allow Stalking Arctic Lion attacks</allowStalkingLions>
+  <!--EN: Allow summit crab event-->
+  <allowSummitCrab>Allow summit crab event</allowSummitCrab>
+  <!--EN: Allow base game animals (affects only wild spawns)-->
+  <allowVanillaAnimals>Allow base game animals (affects only wild spawns)</allowVanillaAnimals>
+  <!--EN: Use alternate "cute" graphics for select animals, by Roidgy-->
+  <alternatePokemonGraphics>Use alternate "cute" graphics for select animals, by Roidgy</alternatePokemonGraphics>
+  <!--EN: If this is active, select animals will use the cool retexture by Roidgy. The following animals have a retexture: Agaripawn, Agaripod, Arctic lion, Decay drake, Desert ave, Gallatross, Gigantelope, Ground runner, Mammoth worm, Megalouse, Mycoid colossus, Overgrown colossus, Radyak, Sand lion and Thermadon-->
+  <alternatePokemonGraphics_Desc>If this is active, select animals will use the cool retexture by Roidgy. The following animals have a retexture: Agaripawn, Agaripod, Arctic lion, Decay drake, Desert ave, Gallatross, Gigantelope, Ground runner, Mammoth worm, Megalouse, Mycoid colossus, Overgrown colossus, Radyak, Sand lion and Thermadon</alternatePokemonGraphics_Desc>
+  <!--EN: Remove animal particles-->
+  <removeAnimalParticles>Remove animal particles</removeAnimalParticles>
+</LanguageData>

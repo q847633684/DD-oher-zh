@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Metallovores are repulsive creatures genetically modified to fill a very specific niche: eating metals. The writhing tentacles in the animal's mouth secrete an organic substance that is capable of quickly rusting and dissolving most common metals, turning them into small flakes that serve as sustenance for the metallovore. They prefer small chunks of metal, since they can be more easily digested, but they will resort to digging into rocks in search of new metal if they can find none available.\n\nPresumably, they were created to get rid of scrap metal, but they are mostly found in the wild now.-->
+  <AA_Metallovore.description>Metallovores are repulsive creatures genetically modified to fill a very specific niche: eating metals. The writhing tentacles in the animal's mouth secrete an organic substance that is capable of quickly rusting and dissolving most common metals, turning them into small flakes that serve as sustenance for the metallovore. They prefer small chunks of metal, since they can be more easily digested, but they will resort to digging into rocks in search of new metal if they can find none available.\n\nPresumably, they were created to get rid of scrap metal, but they are mostly found in the wild now.</AA_Metallovore.description>
+  <!--EN: metallovore-->
+  <AA_Metallovore.label>metallovore</AA_Metallovore.label>
+  <!--EN: tentacle-->
+  <AA_Metallovore.tools.0.label>tentacle</AA_Metallovore.tools.0.label>
+  <!--EN: body-->
+  <AA_Metallovore.tools.1.label>body</AA_Metallovore.tools.1.label>
+</LanguageData>

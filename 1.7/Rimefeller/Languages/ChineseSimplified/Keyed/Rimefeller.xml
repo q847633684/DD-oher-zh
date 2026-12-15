@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Allowed Crafting Skill {0}-->
+  <AllowedCraftingSkill>Allowed Crafting Skill {0}</AllowedCraftingSkill>
+  <!--EN: Cannot change mode while curing-->
+  <CantModeAutoclave>Cannot change mode while curing</CantModeAutoclave>
+  <!--EN: Clean Spill-->
+  <CleanOilSpill>Clean Spill</CleanOilSpill>
+  <!--EN: Cleanup Oil spills or Napalm trails-->
+  <CleanOilSpillDesc>Cleanup Oil spills or Napalm trails</CleanOilSpillDesc>
+  <!--EN: Toggle between curing plasteel or composite at this autoclave-->
+  <CommandCompositeModeDesc>Toggle between curing plasteel or composite at this autoclave</CommandCompositeModeDesc>
+  <!--EN: Toggle the valve open or closed-->
+  <CommandDesignateOpenCloseValveDescRimefeller>Toggle the valve open or closed</CommandDesignateOpenCloseValveDescRimefeller>
+  <!--EN: Toggle Valve-->
+  <CommandDesignateOpenCloseValveLabelRimefeller>Toggle Valve</CommandDesignateOpenCloseValveLabelRimefeller>
+  <!--EN: Products-->
+  <ConsoleProducts>Products</ConsoleProducts>
+  <!--EN: Console Settings-->
+  <ConsoleSettings>Console Settings</ConsoleSettings>
+  <!--EN: Not working-->
+  <CrackerNotWorking>Not working</CrackerNotWorking>
+  <!--EN: Cure Composite-->
+  <CureComposite>Cure Composite</CureComposite>
+  <!--EN: Cure Plasteel-->
+  <CurePlasteel>Cure Plasteel</CurePlasteel>
+  <!--EN: Curing failed due to power loss-->
+  <CuringFailed>Curing failed due to power loss</CuringFailed>
+  <!--EN: Curing Time: {0}-->
+  <CuringTime>Curing Time: {0}</CuringTime>
+  <!--EN: Deconstruct Pipeline-->
+  <DesignatorRemovePipeline>Deconstruct Pipeline</DesignatorRemovePipeline>
+  <!--EN: Deconstruct oil pipeline-->
+  <DesignatorRemovePipelineDesc>Deconstruct oil pipeline</DesignatorRemovePipelineDesc>
+  <!--EN: Discord-->
+  <DiscordButton>Discord</DiscordButton>
+  <!--EN: Drain Tank-->
+  <DrainStorageTank>Drain Tank</DrainStorageTank>
+  <!--EN: Drain the contents of this tank to other available tanks-->
+  <DrainStorageTankDesc>Drain the contents of this tank to other available tanks</DrainStorageTankDesc>
+  <!--EN: Drilling oil well-->
+  <DrillingPhase>Drilling oil well</DrillingPhase>
+  <!--EN: The oil derrick has been constructed, but the well still needs to be drilled.\n\nA colonist with the mining skill must supervise the drilling operation until it is complete.\n\nUp to 3 colonists can supervise the drilling at the same time to speed up the process\n\nProgress: {0}-->
+  <DrillingPhaseDesc>The oil derrick has been constructed, but the well still needs to be drilled.\n\nA colonist with the mining skill must supervise the drilling operation until it is complete.\n\nUp to 3 colonists can supervise the drilling at the same time to speed up the process\n\nProgress: {0}</DrillingPhaseDesc>
+  <!--EN: Drilling Progress: {0}-->
+  <DrillingProgress>Drilling Progress: {0}</DrillingProgress>
+  <!--EN: Dubs Mods Discord-->
+  <DubsModsDiscord>Dubs Mods Discord</DubsModsDiscord>
+  <!--EN: Fuel usage: {0} L/day-->
+  <FuelPowerplantUsage>Fuel usage: {0} L/day</FuelPowerplantUsage>
+  <!--EN: Fuel Pump Limit-->
+  <FuelPumpLimit>Fuel Pump Limit</FuelPumpLimit>
+  <!--EN: Pump fuel until this amount is reached, Tick to enable-->
+  <FuelPumpLimitTip>Pump fuel until this amount is reached, Tick to enable</FuelPumpLimitTip>
+  <!--EN: Fuel Storage: {0} / {1}L-->
+  <FuelStorage>Fuel Storage: {0} / {1}L</FuelStorage>
+  <!--EN: Fuel Production Limit {0}-->
+  <FuelStorageLimit>Fuel Production Limit {0}</FuelStorageLimit>
+  <!--EN: Crackers will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable-->
+  <FuelStoragelimitTip>Crackers will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable</FuelStoragelimitTip>
+  <!--EN: Generate floors-->
+  <GenerateFloors>Generate floors</GenerateFloors>
+  <!--EN: Generate synthylene floor styles from other flooring-->
+  <GenerateFloorsDesc>Generate synthylene floor styles from other flooring</GenerateFloorsDesc>
+  <!--EN: Global Settings-->
+  <GlobalSettings>Global Settings</GlobalSettings>
+  <!--EN: Kick over-->
+  <KickOver>Kick over</KickOver>
+  <!--EN: Kick the barrel over and spill the oil onto the ground-->
+  <KickOverDesc>Kick the barrel over and spill the oil onto the ground</KickOverDesc>
+  <!--EN: Reduce Power-->
+  <LowerRefinerPower>Reduce Power</LowerRefinerPower>
+  <!--EN: Reduces the power used by the refiner to reduce the output-->
+  <LowerRefinerPowerDesc>Reduces the power used by the refiner to reduce the output</LowerRefinerPowerDesc>
+  <!--EN: No connected refineries or crackers ready for work-->
+  <NoRefinerNeedsWork>No connected refineries or crackers ready for work</NoRefinerNeedsWork>
+  <!--EN: No uncured plasteel-->
+  <NoUncuredPlasteel>No uncured plasteel</NoUncuredPlasteel>
+  <!--EN: No uncured synthamide-->
+  <NoUncuredSynthamide>No uncured synthamide</NoUncuredSynthamide>
+  <!--EN: Oil Storage: {0} / {1}L-->
+  <OilStorage>Oil Storage: {0} / {1}L</OilStorage>
+  <!--EN: Oil Production Limit {0}-->
+  <OilStorageLimit>Oil Production Limit {0}</OilStorageLimit>
+  <!--EN: Oil wells will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable-->
+  <OilStoragelimitTip>Oil wells will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable</OilStoragelimitTip>
+  <!--EN: Oil:{0}/h Fuel:{1}/h-->
+  <OilToFuelReadout>Oil:{0}/h Fuel:{1}/h</OilToFuelReadout>
+  <!--EN: Well Capacity: {0} L/day-->
+  <OilWellCapacity>Well Capacity: {0} L/day</OilWellCapacity>
+  <!--EN: Pick Synthylene Colour-->
+  <PickSynthyleneColour>Pick Synthylene Colour</PickSynthyleneColour>
+  <!--EN: Pick the colour of synthylene this refiner produces-->
+  <PickSynthyleneColourDesc>Pick the colour of synthylene this refiner produces</PickSynthyleneColourDesc>
+  <!--EN: Piped Capacity: {0} L/day-->
+  <PipedOilPumpCapacity>Piped Capacity: {0} L/day</PipedOilPumpCapacity>
+  <!--EN: Too close to existing wellhead, Place directly over an unused well to access it again-->
+  <PlaceDirectlyOverWell>Too close to existing wellhead, Place directly over an unused well to access it again</PlaceDirectlyOverWell>
+  <!--EN: Production paused-->
+  <ProductionPaused>Production paused</ProductionPaused>
+  <!--EN: Increase Power-->
+  <RaiseRefinerPower>Increase Power</RaiseRefinerPower>
+  <!--EN: Increases the power used by the refiner to increase the output-->
+  <RaiseRefinerPowerDesc>Increases the power used by the refiner to increase the output</RaiseRefinerPowerDesc>
+  <!--EN: Buffer: {0}-->
+  <RefineryBuffer>Buffer: {0}</RefineryBuffer>
+  <!--EN: A working Ground-penetrating scanner is needed to see deep oil reservoirs-->
+  <RequiresDeepScanner>A working Ground-penetrating scanner is needed to see deep oil reservoirs</RequiresDeepScanner>
+  <!--EN: A working Resource console is needed to see oil reservoirs-->
+  <RequiresResourceConsole>A working Resource console is needed to see oil reservoirs</RequiresResourceConsole>
+  <!--EN: Resource console-->
+  <ResourceConsoleAlert>Resource console</ResourceConsoleAlert>
+  <!--EN: Open the bills tab on the resource console to change settings for oil and fuel production and add bills for refineries-->
+  <ResourceConsoleAlertDesc>Open the bills tab on the resource console to change settings for oil and fuel production and add bills for refineries</ResourceConsoleAlertDesc>
+  <!--EN: Rimefeller Wiki-->
+  <RimefellerWiki>Rimefeller Wiki</RimefellerWiki>
+  <!--EN: Piped Fuel Storage: {0}L-->
+  <TotalFuelStorage>Piped Fuel Storage: {0}L</TotalFuelStorage>
+  <!--EN: Piped Oil Storage: {0} L ({1})-->
+  <TotalOilStorage>Piped Oil Storage: {0} L ({1})</TotalOilStorage>
+  <!--EN: Valve Closed-->
+  <ValveClosedRimefeller>Valve Closed</ValveClosedRimefeller>
+  <!--EN: Well Pressure: x{0}-->
+  <WellPressure>Well Pressure: x{0}</WellPressure>
+  <!--EN: Wiki-->
+  <WikiButton>Wiki</WikiButton>
+</LanguageData>

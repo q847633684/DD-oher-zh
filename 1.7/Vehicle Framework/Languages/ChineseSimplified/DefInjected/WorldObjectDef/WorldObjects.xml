@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: An aerial vehicle capable of flight on the world map.-->
+  <AerialVehicle.description>An aerial vehicle capable of flight on the world map.</AerialVehicle.description>
+  <!--EN: Aerial Vehicle-->
+  <AerialVehicle.label>Aerial Vehicle</AerialVehicle.label>
+  <!--EN: A recently downed aerial vehicle with possible survivors.-->
+  <CrashedShipSite.description>A recently downed aerial vehicle with possible survivors.</CrashedShipSite.description>
+  <!--EN: Crash Site-->
+  <CrashedShipSite.label>Crash Site</CrashedShipSite.label>
+  <!--EN: Debug-->
+  <DebugSettlement.description>Debug</DebugSettlement.description>
+  <!--EN: Original Location-->
+  <DebugSettlement.label>Original Location</DebugSettlement.label>
+  <!--EN: Stashed vehicles.-->
+  <StashedVehicle.description>Stashed vehicles.</StashedVehicle.description>
+  <!--EN: Stashed Vehicle-->
+  <StashedVehicle.label>Stashed Vehicle</StashedVehicle.label>
+  <!--EN: A group of traveling people with vehicles.-->
+  <VehicleCaravan.description>A group of traveling people with vehicles.</VehicleCaravan.description>
+  <!--EN: Vehicle Caravan-->
+  <VehicleCaravan.label>Vehicle Caravan</VehicleCaravan.label>
+</LanguageData>

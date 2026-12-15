@@ -1,0 +1,2 @@
+key,text,tag,file,type
+DSC_AnimalFeedsExtended_CreateAnimalFeedCategory.description,Move Animal feed  to Animal feed category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/AnimalFoodsExtendedPatches.xml,def

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Raw Agarilux from a living Agaripod, they are very nice to eat, even when raw.-->
+  <AA_AgariluxRawFungus.description>Raw Agarilux from a living Agaripod, they are very nice to eat, even when raw.</AA_AgariluxRawFungus.description>
+  <!--EN: agarilux raw fungus-->
+  <AA_AgariluxRawFungus.label>agarilux raw fungus</AA_AgariluxRawFungus.label>
+  <!--EN: Raw black truffles. A delicious and valuable variety of fungus.-->
+  <AA_BlackTruffles.description>Raw black truffles. A delicious and valuable variety of fungus.</AA_BlackTruffles.description>
+  <!--EN: black truffles-->
+  <AA_BlackTruffles.label>black truffles</AA_BlackTruffles.label>
+  <!--EN: A syrupy residue extracted from Aerofleets which can be refined into an energy-dense compound. It can be used to build powerful batteries and generators with the appropriate research (Biofuel refining to process it further, and Batteries).-->
+  <AA_BlueGel.description>A syrupy residue extracted from Aerofleets which can be refined into an energy-dense compound. It can be used to build powerful batteries and generators with the appropriate research (Biofuel refining to process it further, and Batteries).</AA_BlueGel.description>
+  <!--EN: blue gel-->
+  <AA_BlueGel.label>blue gel</AA_BlueGel.label>
+  <!--EN: "Milk" from a frostbound behemoth. Very nutritive but the colour is more than a little unsettling.-->
+  <AA_BlueMilk.description>"Milk" from a frostbound behemoth. Very nutritive but the colour is more than a little unsettling.</AA_BlueMilk.description>
+  <!--EN: blue milk-->
+  <AA_BlueMilk.label>blue milk</AA_BlueMilk.label>
+  <!--EN: These quills are coated with a powerful anesthetic, and can be used as an alternative to herbal medicines. Not as powerful as industrial medicine, but useful in an emergency situation.-->
+  <AA_CactipineQuill.description>These quills are coated with a powerful anesthetic, and can be used as an alternative to herbal medicines. Not as powerful as industrial medicine, but useful in an emergency situation.</AA_CactipineQuill.description>
+  <!--EN: medicinal cactipine quill-->
+  <AA_CactipineQuill.label>medicinal cactipine quill</AA_CactipineQuill.label>
+  <!--EN: A synthetic mixture of protein, carbohydrates, and vitamins, amino acids and minerals. Everything the body needs, and absolutely disgusting. This paste is EVEN more disgusting than the paste produced by a nutrient paste dispenser, and people will just outright hate eating it. It was cheap, though!\n\nThis slurry is edible for carnivore and omnivore animals, but barely, and completely indigestible for herbivores.-->
+  <AA_DisgustingMealNutrientPaste.description>A synthetic mixture of protein, carbohydrates, and vitamins, amino acids and minerals. Everything the body needs, and absolutely disgusting. This paste is EVEN more disgusting than the paste produced by a nutrient paste dispenser, and people will just outright hate eating it. It was cheap, though!\n\nThis slurry is edible for carnivore and omnivore animals, but barely, and completely indigestible for herbivores.</AA_DisgustingMealNutrientPaste.description>
+  <!--EN: disgusting nutrient paste meal-->
+  <AA_DisgustingMealNutrientPaste.label>disgusting nutrient paste meal</AA_DisgustingMealNutrientPaste.label>
+  <!--EN: A Gallatross' horn. This rock-hard horn is very valuable, and given the dangers inherent in hunting a Gallatross, a scarce commodity.-->
+  <AA_GallatrossHorn.description>A Gallatross' horn. This rock-hard horn is very valuable, and given the dangers inherent in hunting a Gallatross, a scarce commodity.</AA_GallatrossHorn.description>
+  <!--EN: gallatross horn-->
+  <AA_GallatrossHorn.label>gallatross horn</AA_GallatrossHorn.label>
+  <!--EN: point-->
+  <AA_GallatrossHorn.tools.0.label>point</AA_GallatrossHorn.tools.0.label>
+  <!--EN: base-->
+  <AA_GallatrossHorn.tools.1.label>base</AA_GallatrossHorn.tools.1.label>
+  <!--EN: Milk from a spined gow. Very nutritive but the reddish colour is a little unsettling.-->
+  <AA_GowMilk.description>Milk from a spined gow. Very nutritive but the reddish colour is a little unsettling.</AA_GowMilk.description>
+  <!--EN: gow milk-->
+  <AA_GowMilk.label>gow milk</AA_GowMilk.label>
+  <!--EN: A crystallized and condensed variety of blue gel. Hexagel is capable of storing much more energy than its non-refined cousin, but it also seems to be quite unstable. Hexagel can be used to build powerful batteries and generators, with the appropiate research (Batteries and Advanced Fabrication).-->
+  <AA_Hexagel.description>A crystallized and condensed variety of blue gel. Hexagel is capable of storing much more energy than its non-refined cousin, but it also seems to be quite unstable. Hexagel can be used to build powerful batteries and generators, with the appropiate research (Batteries and Advanced Fabrication).</AA_Hexagel.description>
+  <!--EN: hexagel-->
+  <AA_Hexagel.label>hexagel</AA_Hexagel.label>
+  <!--EN: A hexagonal shaped energy core composed of -in itself highly unstable- hydrogen-rich blue gel stabilized within a uranium shell.-->
+  <AA_HexagelCore.description>A hexagonal shaped energy core composed of -in itself highly unstable- hydrogen-rich blue gel stabilized within a uranium shell.</AA_HexagelCore.description>
+  <!--EN: hexagel core-->
+  <AA_HexagelCore.label>hexagel core</AA_HexagelCore.label>
+  <!--EN: Plant huge anima pearl-->
+  <AA_HugeAnimaPearl.comps.0.useLabel>Plant huge anima pearl</AA_HugeAnimaPearl.comps.0.useLabel>
+  <!--EN: This huge anima pearl seems to be bursting with barely contained living energy. It can be planted and an anima tree will grow from it.-->
+  <AA_HugeAnimaPearl.description>This huge anima pearl seems to be bursting with barely contained living energy. It can be planted and an anima tree will grow from it.</AA_HugeAnimaPearl.description>
+  <!--EN: huge anima pearl-->
+  <AA_HugeAnimaPearl.label>huge anima pearl</AA_HugeAnimaPearl.label>
+  <!--EN: Very nutritive but the colour is more than a little unsettling.-->
+  <AA_NightMilk.description>Very nutritive but the colour is more than a little unsettling.</AA_NightMilk.description>
+  <!--EN: night milk-->
+  <AA_NightMilk.label>night milk</AA_NightMilk.label>
+  <!--EN: This should never appear ingame. If it does, it's a bug-->
+  <AA_RandomBricks.description>This should never appear ingame. If it does, it's a bug</AA_RandomBricks.description>
+  <!--EN: random bricks-->
+  <AA_RandomBricks.label>random bricks</AA_RandomBricks.label>
+  <!--EN: This should never appear ingame. If it does, it's a bug-->
+  <AA_RandomStones.description>This should never appear ingame. If it does, it's a bug</AA_RandomStones.description>
+  <!--EN: random stone-->
+  <AA_RandomStones.label>random stone</AA_RandomStones.label>
+  <!--EN: This is a clump of rotting organic matter. It has begun fermenting and reeks of rot and alcohol.-->
+  <AA_RottingMoundItem.description>This is a clump of rotting organic matter. It has begun fermenting and reeks of rot and alcohol.</AA_RottingMoundItem.description>
+  <!--EN: fermented rotting mound-->
+  <AA_RottingMoundItem.label>fermented rotting mound</AA_RottingMoundItem.label>
+  <!--EN: A weird iron based compound found in a fallen asteroid. Stronger than normal steel, but a terrible insulator.-->
+  <AA_SkySteel.description>A weird iron based compound found in a fallen asteroid. Stronger than normal steel, but a terrible insulator.</AA_SkySteel.description>
+  <!--EN: sky steel-->
+  <AA_SkySteel.label>sky steel</AA_SkySteel.label>
+  <!--EN: This crystal can be refined in a chemfuel refinery into uranium.-->
+  <AA_UraniumCrystals.description>This crystal can be refined in a chemfuel refinery into uranium.</AA_UraniumCrystals.description>
+  <!--EN: unrefined uranium crystals-->
+  <AA_UraniumCrystals.label>unrefined uranium crystals</AA_UraniumCrystals.label>
+  <!--EN: This red tinged wood is oddly strong, and a sweet scent emanates from it. Less flammable than terrestrial wood, but quite ugly.-->
+  <GU_RedWood.description>This red tinged wood is oddly strong, and a sweet scent emanates from it. Less flammable than terrestrial wood, but quite ugly.</GU_RedWood.description>
+  <!--EN: red wood-->
+  <GU_RedWood.label>red wood</GU_RedWood.label>
+  <!--EN: red wooden-->
+  <GU_RedWood.stuffProps.stuffAdjective>red wooden</GU_RedWood.stuffProps.stuffAdjective>
+  <!--EN: red wood log-->
+  <GU_RedWood.tools.0.label>red wood log</GU_RedWood.tools.0.label>
+</LanguageData>

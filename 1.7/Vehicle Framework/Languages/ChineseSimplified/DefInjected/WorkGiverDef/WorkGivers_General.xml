@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: disassembling-->
+  <DisassembleVehicle.gerund>disassembling</DisassembleVehicle.gerund>
+  <!--EN: disassemble vehicle-->
+  <DisassembleVehicle.label>disassemble vehicle</DisassembleVehicle.label>
+  <!--EN: disassemble-->
+  <DisassembleVehicle.verb>disassemble</DisassembleVehicle.verb>
+  <!--EN: fishing-->
+  <FishWithVehicle.gerund>fishing</FishWithVehicle.gerund>
+  <!--EN: fish-->
+  <FishWithVehicle.label>fish</FishWithVehicle.label>
+  <!--EN: fish-->
+  <FishWithVehicle.verb>fish</FishWithVehicle.verb>
+  <!--EN: packing-->
+  <HelpPackVehicleCaravan.gerund>packing</HelpPackVehicleCaravan.gerund>
+  <!--EN: pack vehicle-->
+  <HelpPackVehicleCaravan.label>pack vehicle</HelpPackVehicleCaravan.label>
+  <!--EN: pack-->
+  <HelpPackVehicleCaravan.verb>pack</HelpPackVehicleCaravan.verb>
+  <!--EN: loading-->
+  <LoadUpgradeMaterials.gerund>loading</LoadUpgradeMaterials.gerund>
+  <!--EN: load materials-->
+  <LoadUpgradeMaterials.label>load materials</LoadUpgradeMaterials.label>
+  <!--EN: load-->
+  <LoadUpgradeMaterials.verb>load</LoadUpgradeMaterials.verb>
+  <!--EN: packing-->
+  <PackVehicle.gerund>packing</PackVehicle.gerund>
+  <!--EN: pack vehicle-->
+  <PackVehicle.label>pack vehicle</PackVehicle.label>
+  <!--EN: pack-->
+  <PackVehicle.verb>pack</PackVehicle.verb>
+  <!--EN: packing-->
+  <PackVehicleTurret.gerund>packing</PackVehicleTurret.gerund>
+  <!--EN: pack vehicle-->
+  <PackVehicleTurret.label>pack vehicle</PackVehicleTurret.label>
+  <!--EN: pack-->
+  <PackVehicleTurret.verb>pack</PackVehicleTurret.verb>
+  <!--EN: painting-->
+  <PaintVehicle.gerund>painting</PaintVehicle.gerund>
+  <!--EN: paint vehicle-->
+  <PaintVehicle.label>paint vehicle</PaintVehicle.label>
+  <!--EN: paint-->
+  <PaintVehicle.verb>paint</PaintVehicle.verb>
+  <!--EN: refueling-->
+  <RefuelVehicle.gerund>refueling</RefuelVehicle.gerund>
+  <!--EN: refuel vehicle-->
+  <RefuelVehicle.label>refuel vehicle</RefuelVehicle.label>
+  <!--EN: refuel-->
+  <RefuelVehicle.verb>refuel</RefuelVehicle.verb>
+  <!--EN: emptying-->
+  <RemoveFuelFromVehicle.gerund>emptying</RemoveFuelFromVehicle.gerund>
+  <!--EN: remove fuel from vehicle-->
+  <RemoveFuelFromVehicle.label>remove fuel from vehicle</RemoveFuelFromVehicle.label>
+  <!--EN: refuel-->
+  <RemoveFuelFromVehicle.verb>refuel</RemoveFuelFromVehicle.verb>
+  <!--EN: repairing-->
+  <RepairVehicle.gerund>repairing</RepairVehicle.gerund>
+  <!--EN: repair vehicle-->
+  <RepairVehicle.label>repair vehicle</RepairVehicle.label>
+  <!--EN: repair-->
+  <RepairVehicle.verb>repair</RepairVehicle.verb>
+  <!--EN: upgrading-->
+  <WorkOnUpgrade.gerund>upgrading</WorkOnUpgrade.gerund>
+  <!--EN: work on upgrade-->
+  <WorkOnUpgrade.label>work on upgrade</WorkOnUpgrade.label>
+  <!--EN: upgrade-->
+  <WorkOnUpgrade.verb>upgrade</WorkOnUpgrade.verb>
+</LanguageData>

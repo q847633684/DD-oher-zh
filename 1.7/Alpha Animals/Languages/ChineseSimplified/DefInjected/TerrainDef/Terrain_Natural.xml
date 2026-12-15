@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: fertilized sand-->
+  <AA_FertilizedSand.label>fertilized sand</AA_FertilizedSand.label>
+  <!--EN: sand-->
+  <AA_FertilizedSand.tools.0.label>sand</AA_FertilizedSand.tools.0.label>
+  <!--EN: pollinated soil-->
+  <AA_PollenSoil.label>pollinated soil</AA_PollenSoil.label>
+  <!--EN: dirt-->
+  <AA_PollenSoil.tools.0.label>dirt</AA_PollenSoil.tools.0.label>
+  <!--EN: superior fertilized sand-->
+  <AA_SuperiorFertilizedSand.label>superior fertilized sand</AA_SuperiorFertilizedSand.label>
+  <!--EN: sand-->
+  <AA_SuperiorFertilizedSand.tools.0.label>sand</AA_SuperiorFertilizedSand.tools.0.label>
+</LanguageData>

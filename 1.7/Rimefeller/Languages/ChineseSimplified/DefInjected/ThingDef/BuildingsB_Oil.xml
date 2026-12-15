@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Cracks crude oil into chemfuel which must be stored on connected chemfuel tanks, chemfuel can be pumped to connected chemfuel hoppers.-->
+  <CrudeCracker.description>Cracks crude oil into chemfuel which must be stored on connected chemfuel tanks, chemfuel can be pumped to connected chemfuel hoppers.</CrudeCracker.description>
+  <!--EN: crude cracker-->
+  <CrudeCracker.label>crude cracker</CrudeCracker.label>
+  <!--EN: Extracts oil from deep underground reservoirs. Requires a resource console and ground radar to view the deep oil fields and miners to drill the well.-->
+  <DeepOilWell.description>Extracts oil from deep underground reservoirs. Requires a resource console and ground radar to view the deep oil fields and miners to drill the well.</DeepOilWell.description>
+  <!--EN: deep oil well-->
+  <DeepOilWell.label>deep oil well</DeepOilWell.label>
+  <!--EN: deep oil well head-->
+  <DeepOilWellHead.label>deep oil well head</DeepOilWellHead.label>
+  <!--EN: Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.-->
+  <FuelPowerplant.description>Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.</FuelPowerplant.description>
+  <!--EN: chemfuel powerplant-->
+  <FuelPowerplant.label>chemfuel powerplant</FuelPowerplant.label>
+  <!--EN: Stores chemfuel produced by crude crackers. Chemfuel can be pumped to connected chemfuel hoppers.-->
+  <FuelStorage.description>Stores chemfuel produced by crude crackers. Chemfuel can be pumped to connected chemfuel hoppers.</FuelStorage.description>
+  <!--EN: chemfuel storage-->
+  <FuelStorage.label>chemfuel storage</FuelStorage.label>
+  <!--EN: Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.-->
+  <LargeFuelPowerplant.description>Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.</LargeFuelPowerplant.description>
+  <!--EN: large chemfuel powerplant-->
+  <LargeFuelPowerplant.label>large chemfuel powerplant</LargeFuelPowerplant.label>
+  <!--EN: Stores crude oil from wells.-->
+  <OilStorage.description>Stores crude oil from wells.</OilStorage.description>
+  <!--EN: crude oil storage-->
+  <OilStorage.label>crude oil storage</OilStorage.label>
+  <!--EN: Extracts oil from underground reservoirs. Requires a resource console to view the oil fields and miners to drill the well.-->
+  <OilWell.description>Extracts oil from underground reservoirs. Requires a resource console to view the oil fields and miners to drill the well.</OilWell.description>
+  <!--EN: oil well-->
+  <OilWell.label>oil well</OilWell.label>
+  <!--EN: Abandoned oil well. When left unused, the pressure will rise back to full over time. Place a derrick directly over the well to continue using it.-->
+  <OilWellHead.description>Abandoned oil well. When left unused, the pressure will rise back to full over time. Place a derrick directly over the well to continue using it.</OilWellHead.description>
+  <!--EN: oil well head-->
+  <OilWellHead.label>oil well head</OilWellHead.label>
+  <!--EN: Manned computer console required to operate crude crackers and refineries.-->
+  <ResourceConsole.description>Manned computer console required to operate crude crackers and refineries.</ResourceConsole.description>
+  <!--EN: resource console-->
+  <ResourceConsole.label>resource console</ResourceConsole.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Can store more electricity than regular batteries thanks to the energetic make-up of blue gel. As a downside, they are highly flammable. Charged blue gel batteries explode when exposed to rain or fire.-->
+  <AA_BlueGelBattery.description>Can store more electricity than regular batteries thanks to the energetic make-up of blue gel. As a downside, they are highly flammable. Charged blue gel batteries explode when exposed to rain or fire.</AA_BlueGelBattery.description>
+  <!--EN: blue gel battery-->
+  <AA_BlueGelBattery.label>blue gel battery</AA_BlueGelBattery.label>
+  <!--EN: Can store more electricity than blue gel batteries. As a downside, they are highly flammable, and they will violently explode if destroyed. Charged hexagel batteries explode when exposed to rain or fire.-->
+  <AA_HexaGelBattery.description>Can store more electricity than blue gel batteries. As a downside, they are highly flammable, and they will violently explode if destroyed. Charged hexagel batteries explode when exposed to rain or fire.</AA_HexaGelBattery.description>
+  <!--EN: hexagel battery-->
+  <AA_HexaGelBattery.label>hexagel battery</AA_HexaGelBattery.label>
+  <!--EN: Produces electricity from energy stored inside hexagel cores.-->
+  <AA_HexagelCoreReactor.description>Produces electricity from energy stored inside hexagel cores.</AA_HexagelCoreReactor.description>
+  <!--EN: hexagel core reactor-->
+  <AA_HexagelCoreReactor.label>hexagel core reactor</AA_HexagelCoreReactor.label>
+</LanguageData>

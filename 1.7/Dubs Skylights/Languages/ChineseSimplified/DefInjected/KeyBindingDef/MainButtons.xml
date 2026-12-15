@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Mint Build Menu-->
+  <MintMenus_BuildMenu.label>Mint Build Menu</MintMenus_BuildMenu.label>
+  <!--EN: Mint Bill Menu-->
+  <MintMenus_MintBillMenu.label>Mint Bill Menu</MintMenus_MintBillMenu.label>
+  <!--EN: Mint Gear Menu-->
+  <MintMenus_MintGearMenu.label>Mint Gear Menu</MintMenus_MintGearMenu.label>
+  <!--EN: Mint Research Menu-->
+  <MintMenus_MintResearch.label>Mint Research Menu</MintMenus_MintResearch.label>
+  <!--EN: Mint Wheel-->
+  <MintMenus_MintWheel.label>Mint Wheel</MintMenus_MintWheel.label>
+  <!--EN: Hide resource readout (except pins)-->
+  <MintMenus_PinningHide.label>Hide resource readout (except pins)</MintMenus_PinningHide.label>
+</LanguageData>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Onboard {0}-->
+  <VF_ActivityIconOnBoardShip>Onboard {0}</VF_ActivityIconOnBoardShip>
+  <!--EN: Recon-->
+  <VF_AerialReconSite>Recon</VF_AerialReconSite>
+  <!--EN: Attack {0}: Choose Landing-->
+  <VF_AttackAndTargetLanding>Attack {0}: Choose Landing</VF_AttackAndTargetLanding>
+  <!--EN: {0} is incapable of violence-->
+  <VF_BoardFailureNonCombatant>{0} is incapable of violence</VF_BoardFailureNonCombatant>
+  <!--EN: Too many selected-->
+  <VF_BoardFailureTooMany>Too many selected</VF_BoardFailureTooMany>
+  <!--EN: Board as {0}  [{1}]-->
+  <VF_BoardVehicle>Board as {0}  [{1}]</VF_BoardVehicle>
+  <!--EN: Board {0}-->
+  <VF_BoardVehicleGroup>Board {0}</VF_BoardVehicleGroup>
+  <!--EN: Cannot board {0}. {1}-->
+  <VF_BoardVehicleGroupFail>Cannot board {0}. {1}</VF_BoardVehicleGroupFail>
+  <!--EN: {0} cannot reach this area.-->
+  <VF_CannotMoveToCell>{0} cannot reach this area.</VF_CannotMoveToCell>
+  <!--EN: Can't enter vehicle. Forbidden by ideoligion.-->
+  <VF_CantEnterVehicle_IdeoligionForbids>Can't enter vehicle. Forbidden by ideoligion.</VF_CantEnterVehicle_IdeoligionForbids>
+  <!--EN: Ram {0}-->
+  <VF_IsIncapableOfRamming>Ram {0}</VF_IsIncapableOfRamming>
+  <!--EN: Land in {0} in center.-->
+  <VF_LandVehicleCenter>Land in {0} in center.</VF_LandVehicleCenter>
+  <!--EN: Land in {0} at edge of map.-->
+  <VF_LandVehicleEdge>Land in {0} at edge of map.</VF_LandVehicleEdge>
+  <!--EN: Land Vehicle Here-->
+  <VF_LandVehicleHere>Land Vehicle Here</VF_LandVehicleHere>
+  <!--EN: Land in {0} and choose landing spot.-->
+  <VF_LandVehicleTargetedLanding>Land in {0} and choose landing spot.</VF_LandVehicleTargetedLanding>
+  <!--EN: Strafe-->
+  <VF_StrafeRun>Strafe</VF_StrafeRun>
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Move Bakes to Bakes category-->
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiBakes.description>Move Bakes to Bakes category</DSC_VCookingE_CreateMealsSubcategories_DavaiBakes.description>
+  <!--EN: Move Deep fried meals to Deep fried category-->
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiDeepFried.description>Move Deep fried meals to Deep fried category</DSC_VCookingE_CreateMealsSubcategories_DavaiDeepFried.description>
+  <!--EN: Move Desserts to Desserts category-->
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiDesserts.description>Move Desserts to Desserts category</DSC_VCookingE_CreateMealsSubcategories_DavaiDesserts.description>
+  <!--EN: Move Grills to Grills category-->
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiGrills.description>Move Grills to Grills category</DSC_VCookingE_CreateMealsSubcategories_DavaiGrills.description>
+  <!--EN: Move Ruined grills to Ruined grills category-->
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiRuinedGrills.description>Move Ruined grills to Ruined grills category</DSC_VCookingE_CreateMealsSubcategories_DavaiRuinedGrills.description>
+  <!--EN: Move Soups to Soups category-->
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiSoups.description>Move Soups to Soups category</DSC_VCookingE_CreateMealsSubcategories_DavaiSoups.description>
+  <!--EN: Move to Basic meals category-->
+  <DSC_VCookingE_CreateMealsSubcategories_VCE_MealGourmet.description>Move to Basic meals category</DSC_VCookingE_CreateMealsSubcategories_VCE_MealGourmet.description>
+  <!--EN: Remove Canned foods from Meals category-->
+  <DSC_VCookingE_RemoveCannedFoodFromMeals.description>Remove Canned foods from Meals category</DSC_VCookingE_RemoveCannedFoodFromMeals.description>
+  <!--EN: Remove Cheese from Meals category-->
+  <DSC_VCookingE_RemoveCheeseFromMealsCategory.description>Remove Cheese from Meals category</DSC_VCookingE_RemoveCheeseFromMealsCategory.description>
+</LanguageData>

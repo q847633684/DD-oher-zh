@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Abstract Large-->
+  <Abstract_Large.label>Abstract Large</Abstract_Large.label>
+  <!--EN: Abstract Medium-->
+  <Abstract_Medium.label>Abstract Medium</Abstract_Medium.label>
+  <!--EN: Default-->
+  <Default.label>Default</Default.label>
+  <!--EN: Digital-->
+  <Digital.label>Digital</Digital.label>
+  <!--EN: Hearts-->
+  <Hearts.label>Hearts</Hearts.label>
+  <!--EN: Hexagon-->
+  <Hexagon.label>Hexagon</Hexagon.label>
+  <!--EN: Lizard-->
+  <Lizard.label>Lizard</Lizard.label>
+  <!--EN: Panther-->
+  <Panther.label>Panther</Panther.label>
+  <!--EN: Polygon-->
+  <Polygon.label>Polygon</Polygon.label>
+  <!--EN: Rusty-->
+  <Rusty.label>Rusty</Rusty.label>
+  <!--EN: Tiger-->
+  <Tiger.label>Tiger</Tiger.label>
+  <!--EN: Tiger Stripes-->
+  <TigerStripes.label>Tiger Stripes</TigerStripes.label>
+  <!--EN: Waves-->
+  <Waves.label>Waves</Waves.label>
+  <!--EN: Woodland-->
+  <Woodland.label>Woodland</Woodland.label>
+  <!--EN: Zig Zag-->
+  <ZigZag.label>Zig Zag</ZigZag.label>
+</LanguageData>

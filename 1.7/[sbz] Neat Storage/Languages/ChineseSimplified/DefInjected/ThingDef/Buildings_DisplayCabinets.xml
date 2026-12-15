@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A display cabinet that can hold up to 8 stacks of various items.-->
+  <sbz_DisplayCabinet.description>A display cabinet that can hold up to 8 stacks of various items.</sbz_DisplayCabinet.description>
+  <!--EN: display cabinet-->
+  <sbz_DisplayCabinet.label>display cabinet</sbz_DisplayCabinet.label>
+  <!--EN: A narrow display cabinet that can hold up to 4 stacks of various items.-->
+  <sbz_NarrowDisplayCabinet.description>A narrow display cabinet that can hold up to 4 stacks of various items.</sbz_NarrowDisplayCabinet.description>
+  <!--EN: narrow display cabinet-->
+  <sbz_NarrowDisplayCabinet.label>narrow display cabinet</sbz_NarrowDisplayCabinet.label>
+</LanguageData>

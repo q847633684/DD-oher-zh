@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Bakes uncured plasteel or synthamide composite into the final product.-->
+  <Autoclave.description>Bakes uncured plasteel or synthamide composite into the final product.</Autoclave.description>
+  <!--EN: autoclave-->
+  <Autoclave.label>autoclave</Autoclave.label>
+  <!--EN: Pumps chemfuel from chemfuel storage tanks into usable/sellable cans.-->
+  <ChemfuelHopper.description>Pumps chemfuel from chemfuel storage tanks into usable/sellable cans.</ChemfuelHopper.description>
+  <!--EN: chemfuel pump-->
+  <ChemfuelHopper.label>chemfuel pump</ChemfuelHopper.label>
+  <!--EN: Siphons chemfuel from cans into chemfuel storage tanks.-->
+  <ChemfuelSiphon.description>Siphons chemfuel from cans into chemfuel storage tanks.</ChemfuelSiphon.description>
+  <!--EN: chemfuel siphon-->
+  <ChemfuelSiphon.label>chemfuel siphon</ChemfuelSiphon.label>
+  <!--EN: Processes chemfuel into hyperweave, a high strength synthetic fibre.-->
+  <HyperweaveRefiner.description>Processes chemfuel into hyperweave, a high strength synthetic fibre.</HyperweaveRefiner.description>
+  <!--EN: hyperweave refiner-->
+  <HyperweaveRefiner.label>hyperweave refiner</HyperweaveRefiner.label>
+  <!--EN: Processes chemfuel into napalm, a highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.-->
+  <NapalmRefiner.description>Processes chemfuel into napalm, a highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.</NapalmRefiner.description>
+  <!--EN: napalm refiner-->
+  <NapalmRefiner.label>napalm refiner</NapalmRefiner.label>
+  <!--EN: Processes chemfuel into neutroamine for making medicine.-->
+  <NeutroamineRefiner.description>Processes chemfuel into neutroamine for making medicine.</NeutroamineRefiner.description>
+  <!--EN: neutroamine refiner-->
+  <NeutroamineRefiner.label>neutroamine refiner</NeutroamineRefiner.label>
+  <!--EN: Bay required by refineries to unload product.-->
+  <RefineryLoadingBay.description>Bay required by refineries to unload product.</RefineryLoadingBay.description>
+  <!--EN: refinery unloading bay-->
+  <RefineryLoadingBay.label>refinery unloading bay</RefineryLoadingBay.label>
+  <!--EN: Processes chemfuel into synthamide weave, a high strength synthetic fibre.-->
+  <SynthamideRefiner.description>Processes chemfuel into synthamide weave, a high strength synthetic fibre.</SynthamideRefiner.description>
+  <!--EN: synthamide refiner-->
+  <SynthamideRefiner.label>synthamide refiner</SynthamideRefiner.label>
+  <!--EN: Processes chemfuel into synthread, a synthetic fibre for clothing.-->
+  <SynthreadRefiner.description>Processes chemfuel into synthread, a synthetic fibre for clothing.</SynthreadRefiner.description>
+  <!--EN: synthread refiner-->
+  <SynthreadRefiner.label>synthread refiner</SynthreadRefiner.label>
+  <!--EN: Processes chemfuel into synthylene, synthylene can be used as a generic building material and as an ingredient for components.-->
+  <SynthyleneRefiner.description>Processes chemfuel into synthylene, synthylene can be used as a generic building material and as an ingredient for components.</SynthyleneRefiner.description>
+  <!--EN: synthylene refiner-->
+  <SynthyleneRefiner.label>synthylene refiner</SynthyleneRefiner.label>
+</LanguageData>

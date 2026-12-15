@@ -1,0 +1,87 @@
+key,text,tag,file,type
+LowCoolingCap,冷却能力低。您可以增加室外机的功率。,LowCoolingCap,DubsCentralHeating.xml,keyed
+AirconLoad,Compressor load: {0},AirconLoad,DubsCentralHeating.xml,keyed
+DubsCentralHeating.label,中央供暖,label,ResearchTabDef/ResearchProjects_Hygiene.xml,def
+MultiSplitAirCon.label,多联机空调,label,ResearchProjectDef/ResearchProjects_Hygiene.xml,def
+MultiSplitAirCon.description,构建多联机空调系统，将室外机通过管道连接到室内机和冰柜。,description,ResearchProjectDef/ResearchProjects_Hygiene.xml,def
+LogBoilers.label,加热,label,ResearchProjectDef/ResearchProjects_Hygiene.xml,def
+LogBoilers.description,建造可用于房间供暖的原木锅炉，并可放置在浴室附近来加热洗澡水。,description,ResearchProjectDef/ResearchProjects_Hygiene.xml,def
+CentralHeating.label,暖气,label,ResearchProjectDef/ResearchProjects_Hygiene.xml,def
+CentralHeating.description,建造带有散热器、热水箱、锅炉和恒温器的中央供暖系统。,description,ResearchProjectDef/ResearchProjects_Hygiene.xml,def
+GeothermalHeating.label,地热供暖,label,ResearchProjectDef/ResearchProjects_Hygiene.xml,def
+GeothermalHeating.description,建造可以建在间歇泉上方的地热加热器，为中央供暖和热水箱产生热量。,description,ResearchProjectDef/ResearchProjects_Hygiene.xml,def
+HeatingPipe.label,加热管,label,ThingDef/BuildingsA_Pipes.xml,def
+HeatingPipe.description,连接中央供暖系统的管道。,description,ThingDef/BuildingsA_Pipes.xml,def
+HeatingPipeHidden.label,加热管（隐藏式）,label,ThingDef/BuildingsA_Pipes.xml,def
+HeatingPipeHidden.description,连接中央供暖系统的管道（隐藏）。,description,ThingDef/BuildingsA_Pipes.xml,def
+airPipe.label,空调管,label,ThingDef/BuildingsA_Pipes.xml,def
+airPipe.description,连接空调机组的管道。,description,ThingDef/BuildingsA_Pipes.xml,def
+airPipeHidden.label,空调管（隐藏式）,label,ThingDef/BuildingsA_Pipes.xml,def
+airPipeHidden.description,连接空调机组的管道。 （隐）,description,ThingDef/BuildingsA_Pipes.xml,def
+Thermostat.label,恒温器,label,ThingDef/BuildingsE_Heating.xml,def
+Thermostat.description,用于控制电锅炉和燃气锅炉。可以放置多个。通过标准管道连接。,description,ThingDef/BuildingsE_Heating.xml,def
+LogBoiler.label,原木锅炉,label,ThingDef/BuildingsE_Heating.xml,def
+LogBoiler.description,生产 2000 个用于管道散热器和 性感的 水箱的加热装置。为房间和相邻的浴室供暖。需要原木作为燃料。,description,ThingDef/BuildingsE_Heating.xml,def
+GasBoiler.label,燃气锅炉,label,ThingDef/BuildingsE_Heating.xml,def
+GasBoiler.description,生产 2000 个用于散热器和 性感的 水箱的加热装置。需要化学燃料作为燃料。可以通过恒温器控制。,description,ThingDef/BuildingsE_Heating.xml,def
+ElectricBoiler.label,电锅炉,label,ThingDef/BuildingsE_Heating.xml,def
+ElectricBoiler.description,为散热器和热水箱生产数量可变的加热装置。手动控制功率设置。可以通过恒温器控制。,description,ThingDef/BuildingsE_Heating.xml,def
+SolarHeater.label,太阳能热水器,label,ThingDef/BuildingsE_Heating.xml,def
+SolarHeater.description,利用阳光加热热水箱和散热器。 0-2000 单位的加热功率取决于光照强度和环境温度。,description,ThingDef/BuildingsE_Heating.xml,def
+GeothermHeater.label,地热加热器,label,ThingDef/BuildingsE_Heating.xml,def
+GeothermHeater.description,使用地热来加热 性感的 水箱和散热器。供暖3700单位。,description,ThingDef/BuildingsE_Heating.xml,def
+RadiatorStuffed.label,散热器,label,ThingDef/BuildingsE_Heating.xml,def
+RadiatorLarge.label,大散热器,label,ThingDef/BuildingsE_Heating.xml,def
+RadiatorLarge.description,输出功率是标准散热器的三倍。对于较大的房间很有用。需要300个加热装置。,description,ThingDef/BuildingsE_Heating.xml,def
+RadiatorTowelRail.label,毛巾架,label,ThingDef/BuildingsE_Heating.xml,def
+RadiatorTowelRail.description,令人印象深刻的浴室毛巾架。,description,ThingDef/BuildingsE_Heating.xml,def
+CeilingFan.label,吊扇 2x2,label,ThingDef/BuildingsE_Heating.xml,def
+CeilingFanS.label,吊扇 1x1,label,ThingDef/BuildingsE_Heating.xml,def
+AirConOutdoorUnit.label,空调室外机,label,ThingDef/BuildingsE_Heating.xml,def
+AirConOutdoorUnit.description,多联机空调机组。放置在室外并通过管道连接到室内机或冷冻机。功率模式选择，具有100-1000冷却机组容量。,description,ThingDef/BuildingsE_Heating.xml,def
+AirconIndoorUnit.label,空调室内机,label,ThingDef/BuildingsE_Heating.xml,def
+AirconIndoorUnit.description,房间的室内空调装置。连接到室外空调装置。需要 100 个冷却装置。,description,ThingDef/BuildingsE_Heating.xml,def
+FreezerUnit.label,步入式冷冻装置,label,ThingDef/BuildingsE_Heating.xml,def
+FreezerUnit.description,用于创建步入式冷冻室的冷冻装置。连接到室外空调装置。需要 300 个冷却装置。,description,ThingDef/BuildingsE_Heating.xml,def
+CentralHeating.description,建造带有散热器、热水箱、锅炉和恒温器的中央供暖系统。,CentralHeating.description,ResearchProjectDef/ResearchProjectDef.xml,def
+CentralHeating.label,暖气,CentralHeating.label,ResearchProjectDef/ResearchProjectDef.xml,def
+GeothermalHeating.description,建造可以建在间歇泉上方的地热加热器，为中央供暖和热水箱产生热量。,GeothermalHeating.description,ResearchProjectDef/ResearchProjectDef.xml,def
+GeothermalHeating.label,地热供暖,GeothermalHeating.label,ResearchProjectDef/ResearchProjectDef.xml,def
+LogBoilers.description,建造可用于房间供暖的原木锅炉，并可放置在浴室附近来加热洗澡水。,LogBoilers.description,ResearchProjectDef/ResearchProjectDef.xml,def
+LogBoilers.label,加热,LogBoilers.label,ResearchProjectDef/ResearchProjectDef.xml,def
+MultiSplitAirCon.description,构建多联机空调系统，将室外机通过管道连接到室内机和冰柜。,MultiSplitAirCon.description,ResearchProjectDef/ResearchProjectDef.xml,def
+MultiSplitAirCon.label,多联机空调,MultiSplitAirCon.label,ResearchProjectDef/ResearchProjectDef.xml,def
+DubsCentralHeating.label,中央供暖,DubsCentralHeating.label,ResearchTabDef/ResearchTabDef.xml,def
+AirConOutdoorUnit.description,多联机空调机组。放置在室外并通过管道连接到室内机或冷冻机。功率模式选择，具有100-1000冷却机组容量。,AirConOutdoorUnit.description,ThingDef/ThingDef.xml,def
+AirConOutdoorUnit.label,空调室外机,AirConOutdoorUnit.label,ThingDef/ThingDef.xml,def
+AirconIndoorUnit.description,房间的室内空调装置。连接到室外空调装置。需要 100 个冷却装置。,AirconIndoorUnit.description,ThingDef/ThingDef.xml,def
+AirconIndoorUnit.label,空调室内机,AirconIndoorUnit.label,ThingDef/ThingDef.xml,def
+CeilingFan.label,吊扇 2x2,CeilingFan.label,ThingDef/ThingDef.xml,def
+CeilingFanS.label,吊扇 1x1,CeilingFanS.label,ThingDef/ThingDef.xml,def
+ElectricBoiler.description,为散热器和热水箱生产数量可变的加热装置。手动控制功率设置。可以通过恒温器控制。,ElectricBoiler.description,ThingDef/ThingDef.xml,def
+ElectricBoiler.label,电锅炉,ElectricBoiler.label,ThingDef/ThingDef.xml,def
+FreezerUnit.description,用于创建步入式冷冻室的冷冻装置。连接到室外空调装置。需要 300 个冷却装置。,FreezerUnit.description,ThingDef/ThingDef.xml,def
+FreezerUnit.label,步入式冷冻装置,FreezerUnit.label,ThingDef/ThingDef.xml,def
+GasBoiler.description,生产 2000 个用于散热器和 性感的 水箱的加热装置。需要化学燃料作为燃料。可以通过恒温器控制。,GasBoiler.description,ThingDef/ThingDef.xml,def
+GasBoiler.label,燃气锅炉,GasBoiler.label,ThingDef/ThingDef.xml,def
+GeothermHeater.description,使用地热来加热 性感的 水箱和散热器。供暖3700单位。,GeothermHeater.description,ThingDef/ThingDef.xml,def
+GeothermHeater.label,地热加热器,GeothermHeater.label,ThingDef/ThingDef.xml,def
+HeatingPipe.description,连接中央供暖系统的管道。,HeatingPipe.description,ThingDef/ThingDef.xml,def
+HeatingPipe.label,加热管,HeatingPipe.label,ThingDef/ThingDef.xml,def
+HeatingPipeHidden.description,连接中央供暖系统的管道（隐藏）。,HeatingPipeHidden.description,ThingDef/ThingDef.xml,def
+HeatingPipeHidden.label,加热管（隐藏式）,HeatingPipeHidden.label,ThingDef/ThingDef.xml,def
+LogBoiler.description,生产 2000 个用于管道散热器和 性感的 水箱的加热装置。为房间和相邻的浴室供暖。需要原木作为燃料。,LogBoiler.description,ThingDef/ThingDef.xml,def
+LogBoiler.label,原木锅炉,LogBoiler.label,ThingDef/ThingDef.xml,def
+RadiatorLarge.description,输出功率是标准散热器的三倍。对于较大的房间很有用。需要300个加热装置。,RadiatorLarge.description,ThingDef/ThingDef.xml,def
+RadiatorLarge.label,大散热器,RadiatorLarge.label,ThingDef/ThingDef.xml,def
+RadiatorStuffed.label,散热器,RadiatorStuffed.label,ThingDef/ThingDef.xml,def
+RadiatorTowelRail.description,令人印象深刻的浴室毛巾架。,RadiatorTowelRail.description,ThingDef/ThingDef.xml,def
+RadiatorTowelRail.label,毛巾架,RadiatorTowelRail.label,ThingDef/ThingDef.xml,def
+SolarHeater.description,利用阳光加热热水箱和散热器。 0-2000 单位的加热功率取决于光照强度和环境温度。,SolarHeater.description,ThingDef/ThingDef.xml,def
+SolarHeater.label,太阳能热水器,SolarHeater.label,ThingDef/ThingDef.xml,def
+Thermostat.description,用于控制电锅炉和燃气锅炉。可以放置多个。通过标准管道连接。,Thermostat.description,ThingDef/ThingDef.xml,def
+Thermostat.label,恒温器,Thermostat.label,ThingDef/ThingDef.xml,def
+airPipe.description,连接空调机组的管道。,airPipe.description,ThingDef/ThingDef.xml,def
+airPipe.label,空调管,airPipe.label,ThingDef/ThingDef.xml,def
+airPipeHidden.description,连接空调机组的管道。 （隐）,airPipeHidden.description,ThingDef/ThingDef.xml,def
+airPipeHidden.label,空调管（隐藏式）,airPipeHidden.label,ThingDef/ThingDef.xml,def

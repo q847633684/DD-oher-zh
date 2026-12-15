@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: {0} has arrived at their destination.-->
+  <VF_AerialVehicleArrived>{0} has arrived at their destination.</VF_AerialVehicleArrived>
+  <!--EN: Unable to launch, conditions are not suitable.-->
+  <VF_AerialVehicleLaunchNotValid>Unable to launch, conditions are not suitable.</VF_AerialVehicleLaunchNotValid>
+  <!--EN: {0} has left the map.-->
+  <VF_AerialVehicleLeft>{0} has left the map.</VF_AerialVehicleLeft>
+  <!--EN: Failed to assign seats. {0}-->
+  <VF_AssignFailure>Failed to assign seats. {0}</VF_AssignFailure>
+  <!--EN: {0} cannot be added to cargo.-->
+  <VF_CannotAddToCargo>{0} cannot be added to cargo.</VF_CannotAddToCargo>
+  <!--EN: {0_labelShort} cannot reach destination. Not enough space.-->
+  <VF_CannotFit>{0_labelShort} cannot reach destination. Not enough space.</VF_CannotFit>
+  <!--EN: Not enough pawns for {0}.-->
+  <VF_CantAssignVehicle>Not enough pawns for {0}.</VF_CantAssignVehicle>
+  <!--EN: Caravan process has been terminated. No vehicles remain.-->
+  <VF_CaravanTerminatedNoVehicles>Caravan process has been terminated. No vehicles remain.</VF_CaravanTerminatedNoVehicles>
+  <!--EN: Maximum nodes for {0}'s flight path has been reached.-->
+  <VF_FlightPathMaxNodes>Maximum nodes for {0}'s flight path has been reached.</VF_FlightPathMaxNodes>
+  <!--EN: Force to Leave-->
+  <VF_ForceLeaveCaravan>Force to Leave</VF_ForceLeaveCaravan>
+  <!--EN: Force Vehicle Caravan to leave the map. Will skip loading whatever items are not currently onboard-->
+  <VF_ForceLeaveCaravanDesc>Force Vehicle Caravan to leave the map. Will skip loading whatever items are not currently onboard</VF_ForceLeaveCaravanDesc>
+  <!--EN: Crew is preparing to leave.-->
+  <VF_ForceLeaveConfirmation>Crew is preparing to leave.</VF_ForceLeaveConfirmation>
+  <!--EN: Failed to add {0} to {1}. No more space available.-->
+  <VF_HandlerNotEnoughRoom>Failed to add {0} to {1}. No more space available.</VF_HandlerNotEnoughRoom>
+  <!--EN: {0} is incapable of fulfilling this role.-->
+  <VF_IncapableStatusForRole>{0} is incapable of fulfilling this role.</VF_IncapableStatusForRole>
+  <!--EN: Name invalid for Vehicle.-->
+  <VF_InvalidName>Name invalid for Vehicle.</VF_InvalidName>
+  <!--EN: Cannot plan route for both Sea and Land vehicles. Paths will not register.-->
+  <VF_LandAndSeaRoutePlannerRestriction>Cannot plan route for both Sea and Land vehicles. Paths will not register.</VF_LandAndSeaRoutePlannerRestriction>
+  <!--EN: Cannot launch. Out of Fuel.-->
+  <VF_LaunchOutOfFuel>Cannot launch. Out of Fuel.</VF_LaunchOutOfFuel>
+  <!--EN: Are you sure you want to leave Vehicles behind? Vehicles left behind: {0}-->
+  <VF_LeaveVehicleBehindCaravan>Are you sure you want to leave Vehicles behind? Vehicles left behind: {0}</VF_LeaveVehicleBehindCaravan>
+  <!--EN: Must assign enough colonists to man vehicle.-->
+  <VF_MustAssignEnoughToVehicle>Must assign enough colonists to man vehicle.</VF_MustAssignEnoughToVehicle>
+  <!--EN: Must have a palette selected to save over.-->
+  <VF_MustSelectColorPalette>Must have a palette selected to save over.</VF_MustSelectColorPalette>
+  <!--EN: A landing destination must be chosen.-->
+  <VF_MustTargetLanding>A landing destination must be chosen.</VF_MustTargetLanding>
+  <!--EN: No ammo available in inventory.-->
+  <VF_NoAmmoAvailable>No ammo available in inventory.</VF_NoAmmoAvailable>
+  <!--EN: No ammo loaded.-->
+  <VF_NoAmmoLoadedTurret>No ammo loaded.</VF_NoAmmoLoadedTurret>
+  <!--EN: {0_labelShort} cannot reach destination.-->
+  <VF_NoPathForVehicle>{0_labelShort} cannot reach destination.</VF_NoPathForVehicle>
+  <!--EN: Not enough colonists to operate {0_labelShort}.-->
+  <VF_NotEnoughCrew>Not enough colonists to operate {0_labelShort}.</VF_NotEnoughCrew>
+  <!--EN: Not enough colonists in {0_labelShort} to operate {1}.-->
+  <VF_NotEnoughCrewFor>Not enough colonists in {0_labelShort} to operate {1}.</VF_NotEnoughCrewFor>
+  <!--EN: Cannot move. Needs more crew in order to operate.-->
+  <VF_NotEnoughToOperate>Cannot move. Needs more crew in order to operate.</VF_NotEnoughToOperate>
+  <!--EN: No food in {0} with Pawns onboard.-->
+  <VF_OutOfFood>No food in {0} with Pawns onboard.</VF_OutOfFood>
+  <!--EN: Packing Spot was not found for Vehicle caravan. It is recommended you place a Packing Spot from Misc.-->
+  <VF_PackingSpotNotFound>Packing Spot was not found for Vehicle caravan. It is recommended you place a Packing Spot from Misc.</VF_PackingSpotNotFound>
+  <!--EN: {0} has boarded the {1} and is ready for departure.-->
+  <VF_PawnBoardedFormingCaravan>{0} has boarded the {1} and is ready for departure.</VF_PawnBoardedFormingCaravan>
+  <!--EN: Cannot draft while {0} is upgrading.-->
+  <VF_UpgradeInProgress>Cannot draft while {0} is upgrading.</VF_UpgradeInProgress>
+  <!--EN: {0} is no longer able to operate their role for the vehicle caravan.-->
+  <VF_VehicleCaravanMentalBreakMovementRole>{0} is no longer able to operate their role for the vehicle caravan.</VF_VehicleCaravanMentalBreakMovementRole>
+  <!--EN: {0_labelShort} is deployed and unable to move.-->
+  <VF_VehicleImmobileDeployed>{0_labelShort} is deployed and unable to move.</VF_VehicleImmobileDeployed>
+  <!--EN: {0_labelShort} is unable to move.-->
+  <VF_VehicleUnableToMove>{0_labelShort} is unable to move.</VF_VehicleUnableToMove>
+</LanguageData>

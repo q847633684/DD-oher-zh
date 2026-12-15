@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A tall and narrow shelf that can hold up to 6 stacks of various items.-->
+  <sbz_NarrowTallDisplayShelf.description>A tall and narrow shelf that can hold up to 6 stacks of various items.</sbz_NarrowTallDisplayShelf.description>
+  <!--EN: narrow tall shelf-->
+  <sbz_NarrowTallDisplayShelf.label>narrow tall shelf</sbz_NarrowTallDisplayShelf.label>
+  <!--EN: A tall shelf that can hold up to 12 stacks of various items.-->
+  <sbz_TallDisplayShelf.description>A tall shelf that can hold up to 12 stacks of various items.</sbz_TallDisplayShelf.description>
+  <!--EN: tall shelf-->
+  <sbz_TallDisplayShelf.label>tall shelf</sbz_TallDisplayShelf.label>
+</LanguageData>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: animal reaction-->
+  <Animal_Reaction.label>动物反应</Animal_Reaction.label>
+  <Animal_Reaction.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry-&gt;*stares [stare_adv]at [RECIPIENT_nameDef]*-->
+    <li>r_logentry-&gt;* 凝视[stare_adv]在[RECIPIENT_nameDef]*</li>
+    <!--EN: r_logentry(INITIATOR_kind==husky)-&gt;[dog]-->
+    <li>r_logentry(INITIATOR_kind==husky)-&gt;[dog]</li>
+    <!--EN: r_logentry(INITIATOR_kind==labrador retriever)-&gt;[dog]-->
+    <li>r_logentry(INITIATOR_kind==labrador retriever)-&gt;[dog]</li>
+    <!--EN: r_logentry(INITIATOR_kind==yorkshire terrier)-&gt;[dog]-->
+    <li>r_logentry(INITIATOR_kind==yorkshire terrier)-&gt;[dog]</li>
+    <!--EN: dog-&gt;*barks*-->
+    <li>dog-&gt;* 吠 *</li>
+    <!--EN: dog-&gt;*barks twice*-->
+    <li>dog-&gt;* 叫两次 *</li>
+    <!--EN: dog-&gt;*pants*-->
+    <li>dog-&gt;* 裤子 *</li>
+    <!--EN: dog-&gt;*sits*-->
+    <li>dog-&gt;* 坐着 *</li>
+    <!--EN: dog-&gt;*whines*-->
+    <li>dog-&gt;* 哀叫 *</li>
+    <!--EN: dog-&gt;*drools*-->
+    <li>dog-&gt;* 下垂 *</li>
+    <!--EN: stare_adv-&gt;-->
+    <li>stare_adv-&gt;</li>
+    <!--EN: stare_adv-&gt;attentively-->
+    <li>stare_adv-&gt;专注</li>
+    <!--EN: stare_adv-&gt;thoughtfully-->
+    <li>stare_adv-&gt;沉思</li>
+    <!--EN: stare_adv-&gt;watchfully-->
+    <li>stare_adv-&gt;警惕</li>
+    <!--EN: stare_adv-&gt;obligingly-->
+    <li>stare_adv-&gt;亲切</li>
+    <!--EN: stare_adv-&gt;faithfully-->
+    <li>stare_adv-&gt;忠诚</li>
+    <!--EN: stare_adv-&gt;caringly-->
+    <li>stare_adv-&gt;欢快</li>
+    <!--EN: stare_adv-&gt;devotedly-->
+    <li>stare_adv-&gt;忠心</li>
+    <!--EN: stare_adv-&gt;fixedly-->
+    <li>stare_adv-&gt;固定</li>
+    <!--EN: stare_adv-&gt;dutifully-->
+    <li>stare_adv-&gt;尽职尽责</li>
+    <!--EN: stare_adv-&gt;understandingly-->
+    <li>stare_adv-&gt;理解地</li>
+    <!--EN: stare_adv-&gt;responsively-->
+    <li>stare_adv-&gt;回击</li>
+    <!--EN: stare_adv-&gt;cheerfully-->
+    <li>stare_adv-&gt;快乐</li>
+    <!--EN: stare_adv-&gt;dutifully-->
+    <li>stare_adv-&gt;尽职尽责</li>
+    <!--EN: stare_adv-&gt;charmingly-->
+    <li>stare_adv-&gt;迷人</li>
+    <!--EN: stare_adv-&gt;chummily-->
+    <li>stare_adv-&gt;温柔</li>
+    <!--EN: stare_adv-&gt;engagingly-->
+    <li>stare_adv-&gt;引人入胜</li>
+  </Animal_Reaction.logRulesInitiator.rulesStrings>
+</LanguageData>

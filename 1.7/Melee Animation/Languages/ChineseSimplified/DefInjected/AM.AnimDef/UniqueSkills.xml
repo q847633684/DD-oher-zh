@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Execution: Gáe Bulg-->
+  <AM_Execution_GaeBulg.label>Execution: Gáe Bulg</AM_Execution_GaeBulg.label>
+  <!--EN: Execution: You insulted m'lady-->
+  <AM_Execution_Weebstick.label>Execution: You insulted m'lady</AM_Execution_Weebstick.label>
+  <!--EN: Casting unique skill: mystic weapon summon-->
+  <AM_GilgameshVictim.description>Casting unique skill: mystic weapon summon</AM_GilgameshVictim.description>
+  <!--EN: Uh oh...-->
+  <AM_GilgameshVictim.jobString>Uh oh...</AM_GilgameshVictim.jobString>
+  <!--EN: Execution: Mystic Weapon Summon-->
+  <AM_GilgameshVictim.label>Execution: Mystic Weapon Summon</AM_GilgameshVictim.label>
+</LanguageData>

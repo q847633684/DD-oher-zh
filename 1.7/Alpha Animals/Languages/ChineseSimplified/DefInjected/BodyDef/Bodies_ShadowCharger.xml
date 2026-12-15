@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: front right leg-->
+  <FO_ShadowChargerBody.corePart.parts.10.customLabel>front right leg</FO_ShadowChargerBody.corePart.parts.10.customLabel>
+  <!--EN: front right hoof-->
+  <FO_ShadowChargerBody.corePart.parts.10.parts.0.customLabel>front right hoof</FO_ShadowChargerBody.corePart.parts.10.parts.0.customLabel>
+  <!--EN: rear left leg-->
+  <FO_ShadowChargerBody.corePart.parts.11.customLabel>rear left leg</FO_ShadowChargerBody.corePart.parts.11.customLabel>
+  <!--EN: rear left hoof-->
+  <FO_ShadowChargerBody.corePart.parts.11.parts.0.customLabel>rear left hoof</FO_ShadowChargerBody.corePart.parts.11.parts.0.customLabel>
+  <!--EN: rear right leg-->
+  <FO_ShadowChargerBody.corePart.parts.12.customLabel>rear right leg</FO_ShadowChargerBody.corePart.parts.12.customLabel>
+  <!--EN: rear right hoof-->
+  <FO_ShadowChargerBody.corePart.parts.12.parts.0.customLabel>rear right hoof</FO_ShadowChargerBody.corePart.parts.12.parts.0.customLabel>
+  <!--EN: left lung-->
+  <FO_ShadowChargerBody.corePart.parts.3.customLabel>left lung</FO_ShadowChargerBody.corePart.parts.3.customLabel>
+  <!--EN: right lung-->
+  <FO_ShadowChargerBody.corePart.parts.4.customLabel>right lung</FO_ShadowChargerBody.corePart.parts.4.customLabel>
+  <!--EN: left kidney-->
+  <FO_ShadowChargerBody.corePart.parts.5.customLabel>left kidney</FO_ShadowChargerBody.corePart.parts.5.customLabel>
+  <!--EN: right kidney-->
+  <FO_ShadowChargerBody.corePart.parts.6.customLabel>right kidney</FO_ShadowChargerBody.corePart.parts.6.customLabel>
+  <!--EN: first left eye-->
+  <FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.2.customLabel>first left eye</FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.2.customLabel>
+  <!--EN: first right eye-->
+  <FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.3.customLabel>first right eye</FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.3.customLabel>
+  <!--EN: second left eye-->
+  <FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.4.customLabel>second left eye</FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.4.customLabel>
+  <!--EN: second right eye-->
+  <FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.5.customLabel>second right eye</FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.5.customLabel>
+  <!--EN: left ear-->
+  <FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.6.customLabel>left ear</FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.6.customLabel>
+  <!--EN: right ear-->
+  <FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.7.customLabel>right ear</FO_ShadowChargerBody.corePart.parts.8.parts.0.parts.7.customLabel>
+  <!--EN: front left leg-->
+  <FO_ShadowChargerBody.corePart.parts.9.customLabel>front left leg</FO_ShadowChargerBody.corePart.parts.9.customLabel>
+  <!--EN: front left hoof-->
+  <FO_ShadowChargerBody.corePart.parts.9.parts.0.customLabel>front left hoof</FO_ShadowChargerBody.corePart.parts.9.parts.0.customLabel>
+  <!--EN: shadow charger-->
+  <FO_ShadowChargerBody.label>shadow charger</FO_ShadowChargerBody.label>
+</LanguageData>

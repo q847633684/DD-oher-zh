@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: clean oil.-->
+  <CleanOil.reportString>clean oil.</CleanOil.reportString>
+  <!--EN: Emptying Autoclave.-->
+  <EmptyAutoclave.reportString>Emptying Autoclave.</EmptyAutoclave.reportString>
+  <!--EN: Filling Autoclave.-->
+  <FillAutoclave.reportString>Filling Autoclave.</FillAutoclave.reportString>
+  <!--EN: operating TargetA.-->
+  <OperateResourceConsole.reportString>operating TargetA.</OperateResourceConsole.reportString>
+  <!--EN: Supervising drilling operation.-->
+  <SuperviseDrilling.reportString>Supervising drilling operation.</SuperviseDrilling.reportString>
+</LanguageData>

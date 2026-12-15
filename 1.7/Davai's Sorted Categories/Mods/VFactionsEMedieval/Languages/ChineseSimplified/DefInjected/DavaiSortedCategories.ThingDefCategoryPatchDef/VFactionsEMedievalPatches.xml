@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Move Raw honey to Sweets category-->
+  <DSC_VFactionsEMedieval_MoveRawHoneyToSweetsCategory.condition.caseFalse.description>Move Raw honey to Sweets category</DSC_VFactionsEMedieval_MoveRawHoneyToSweetsCategory.condition.caseFalse.description>
+  <!--EN: Move Sweetroll to Sweets category-->
+  <DSC_VFactionsEMedieval_MoveSweetrollToSweetsCategory.description>Move Sweetroll to Sweets category</DSC_VFactionsEMedieval_MoveSweetrollToSweetsCategory.description>
+  <!--EN: Move Grape must to Semi-manufactures category-->
+  <DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseFalse.condition.caseTrue.description>Move Grape must to Semi-manufactures category</DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseFalse.condition.caseTrue.description>
+  <!--EN: Move Grape must to Musts and syrups category-->
+  <DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseTrue.description>Move Grape must to Musts and syrups category</DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseTrue.description>
+</LanguageData>

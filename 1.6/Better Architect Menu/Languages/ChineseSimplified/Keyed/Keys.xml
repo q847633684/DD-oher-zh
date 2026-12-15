@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Add buildable-->
+  <BA.AddBuildable>添加可构建的</BA.AddBuildable>
+  <!--EN: Add Buildable-->
+  <BA.AddBuildableTitle>添加可构建</BA.AddBuildableTitle>
+  <!--EN: Add special designator-->
+  <BA.AddSpecialDesignator>添加特殊指示符</BA.AddSpecialDesignator>
+  <!--EN: Add Special Designator-->
+  <BA.AddSpecialDesignatorTitle>添加特殊指示符</BA.AddSpecialDesignatorTitle>
+  <!--EN: Background transparency-->
+  <BA.BackgroundAlpha>背景透明度</BA.BackgroundAlpha>
+  <!--EN: Beauty-->
+  <BA.Beauty>美观度</BA.Beauty>
+  <!--EN: {0} ({1})-->
+  <BA.CategoryOptionFormat>{0} ({1})</BA.CategoryOptionFormat>
+  <!--EN: Cleanliness-->
+  <BA.Cleanliness>洁净度</BA.Cleanliness>
+  <!--EN: Close-->
+  <BA.Close>关闭</BA.Close>
+  <!--EN: Comfort-->
+  <BA.Comfort>舒适度</BA.Comfort>
+  <!--EN: Cover effectiveness-->
+  <BA.CoverEffectiveness>掩体效能</BA.CoverEffectiveness>
+  <!--EN: Default-->
+  <BA.Default>默认</BA.Default>
+  <!--EN: Door opening speed-->
+  <BA.DoorOpeningSpeed>门开启速度</BA.DoorOpeningSpeed>
+  <!--EN: Toggle Edit Mode-->
+  <BA.EditModeToggleTooltip>切换编辑模式</BA.EditModeToggleTooltip>
+  <!--EN: Flammability-->
+  <BA.Flammability>易燃性</BA.Flammability>
+  <!--EN: Free-->
+  <BA.Free>免费</BA.Free>
+  <!--EN: Group by Tech Level-->
+  <BA.GroupByTechLevel>按科技等级分组</BA.GroupByTechLevel>
+  <!--EN: Health-->
+  <BA.Health>生命值</BA.Health>
+  <!--EN: Hide on building selection-->
+  <BA.HideOnSelection>选择时隐藏</BA.HideOnSelection>
+  <!--EN: When building is selected, fully hide the menu.-->
+  <BA.HideOnSelectionTooltip>选择建筑后完全隐藏建造菜单</BA.HideOnSelectionTooltip>
+  <!--EN: Label-->
+  <BA.Label>标签</BA.Label>
+  <!--EN: Loading Better Architect ...-->
+  <BA.LoadingLabel>正在加载更好的架构师...</BA.LoadingLabel>
+  <!--EN: Max power output-->
+  <BA.MaxPowerOutput>最大功率输出</BA.MaxPowerOutput>
+  <!--EN: Menu height-->
+  <BA.MenuHeight>菜单高度</BA.MenuHeight>
+  <!--EN: Other-->
+  <BA.More>其他</BA.More>
+  <!--EN: Move speed-->
+  <BA.MoveSpeed>移动速度</BA.MoveSpeed>
+  <!--EN: No categories available-->
+  <BA.NoCategoriesAvailable>没有可用的类别</BA.NoCategoriesAvailable>
+  <!--EN: There is nothing available to build yet.-->
+  <BA.NothingAvailableToBuild>尚无可用建造项目</BA.NothingAvailableToBuild>
+  <!--EN: Edit parent category visibility-->
+  <BA.OpenParentVisibility>编辑父类别可见性</BA.OpenParentVisibility>
+  <!--EN: Power consumption-->
+  <BA.PowerConsumption>电力消耗</BA.PowerConsumption>
+  <!--EN: Recreation power-->
+  <BA.RecreationPower>娱乐效能</BA.RecreationPower>
+  <!--EN: Remember subcategory-->
+  <BA.RememberSubcategory>记忆子分类</BA.RememberSubcategory>
+  <!--EN: When enabled, the mod will remember the last selected subcategory for each main category. When disabled, it will always default to the first subcategory.-->
+  <BA.RememberSubcategoryTooltip>启用后，模组将记忆每个主分类中最后选定的子分类。禁用后，将始终默认显示首个子分类。</BA.RememberSubcategoryTooltip>
+  <!--EN: Reset all edit-mode overrides-->
+  <BA.ResetAll>重置所有编辑模式覆盖</BA.ResetAll>
+  <!--EN: All edit-mode settings were reset.-->
+  <BA.ResetAllComplete>所有编辑模式设置均已重置。</BA.ResetAllComplete>
+  <!--EN: Showing {0} / {1}-->
+  <BA.SearchShowing>显示 {0} / {1}</BA.SearchShowing>
+  <!--EN: Optional edit-mode tools for customizing parent/child categories and designator layout.-->
+  <BA.SettingsIntro>用于自定义父/子类别和指示符布局的可选编辑模式工具。</BA.SettingsIntro>
+  <!--EN: Skill required-->
+  <BA.SkillRequired>所需技能</BA.SkillRequired>
+  <!--EN: Checked parent categories are visible. Uncheck to hide from Architect tabs.-->
+  <BA.SkipParentCategoriesDesc>选中的父类别可见。取消选中可从 Architect 选项卡中隐藏。</BA.SkipParentCategoriesDesc>
+  <!--EN: Parent Category Rendering-->
+  <BA.SkipParentCategoriesTitle>父类别渲染</BA.SkipParentCategoriesTitle>
+  <!--EN: Add buildable or special designator-->
+  <BA.TooltipAddBuildableOrSpecialDesignator>添加可构建或特殊指示符</BA.TooltipAddBuildableOrSpecialDesignator>
+  <!--EN: Add category to this parent-->
+  <BA.TooltipAddCategoryToParent>向该父级添加类别</BA.TooltipAddCategoryToParent>
+  <!--EN: Remove designator-->
+  <BA.TooltipRemoveDesignator>删除指示符</BA.TooltipRemoveDesignator>
+  <!--EN: Remove selected child category-->
+  <BA.TooltipRemoveSelectedChildCategory>删除选定的子类别</BA.TooltipRemoveSelectedChildCategory>
+  <!--EN: Reset categories for this parent-->
+  <BA.TooltipResetCategoriesForParent>重置该父级的类别</BA.TooltipResetCategoriesForParent>
+  <!--EN: Reset designator overrides for selected category-->
+  <BA.TooltipResetDesignatorsForSelectedCategory>重置所选类别的指示符覆盖</BA.TooltipResetDesignatorsForSelectedCategory>
+  <!--EN: Total storage capacity-->
+  <BA.TotalStorageCapacity>总存储容量</BA.TotalStorageCapacity>
+  <!--EN: Use custom floor menu-->
+  <BA.UseSpecialFloorsTab>使用自定义地板菜单</BA.UseSpecialFloorsTab>
+  <!--EN: Whether the menu should use subcategories for each material, or be more broadly sorted. (WIP)-->
+  <BA.UseSpecialFloorsTabTooltip>菜单是否应按材料细分子类别，或采用更宽泛的分类方式</BA.UseSpecialFloorsTabTooltip>
+  <!--EN: Value-->
+  <BA.Value>价值</BA.Value>
+  <!--EN: Work speed factor-->
+  <BA.WorkSpeedFactor>工作速度系数</BA.WorkSpeedFactor>
+  <!--EN: Work to build-->
+  <BA.WorkToBuild>建造工时</BA.WorkToBuild>
+</LanguageData>

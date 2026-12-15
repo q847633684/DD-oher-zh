@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Painting TargetA.-->
+  <DPSPaintCells.reportString>Painting TargetA.</DPSPaintCells.reportString>
+  <!--EN: Painting TargetA.-->
+  <DPSPaintThings.reportString>Painting TargetA.</DPSPaintThings.reportString>
+  <!--EN: Stripping paint from TargetA.-->
+  <DPSStripCells.reportString>Stripping paint from TargetA.</DPSStripCells.reportString>
+  <!--EN: Stripping paint from TargetA.-->
+  <DPSStripThings.reportString>Stripping paint from TargetA.</DPSStripThings.reportString>
+</LanguageData>

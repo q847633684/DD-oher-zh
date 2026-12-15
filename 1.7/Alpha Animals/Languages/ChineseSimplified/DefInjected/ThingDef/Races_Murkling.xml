@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A distant relative of the nightling, murklings are -in fact- quite their opposite. They are not as fierce nor are they proficient hunters, often scavenging in packs for scraps left behind by the more apt predators.  Their most distinctive features are the abnormally elongated structures on their snouts, which are theorized to produce specific vibrational sequences that allow for discrete communication between pack members. Their physical weakness is compensated for with above average intellect, allowing them to outsmart organisms as intelligent as the Forsaken. Their reputation for stealthily stealing supplies across the Rim has earned them the nickname 'thief of the night'.\n\nSpecial abilities: A Murkling's bite can inflict the bubonic plague. The delicate tendrils on their snouts can dissolve nearby corpses and turn them into semi-liquid carrion that can feed the Murkling.-->
+  <AA_Murkling.description>A distant relative of the nightling, murklings are -in fact- quite their opposite. They are not as fierce nor are they proficient hunters, often scavenging in packs for scraps left behind by the more apt predators.  Their most distinctive features are the abnormally elongated structures on their snouts, which are theorized to produce specific vibrational sequences that allow for discrete communication between pack members. Their physical weakness is compensated for with above average intellect, allowing them to outsmart organisms as intelligent as the Forsaken. Their reputation for stealthily stealing supplies across the Rim has earned them the nickname 'thief of the night'.\n\nSpecial abilities: A Murkling's bite can inflict the bubonic plague. The delicate tendrils on their snouts can dissolve nearby corpses and turn them into semi-liquid carrion that can feed the Murkling.</AA_Murkling.description>
+  <!--EN: murkling-->
+  <AA_Murkling.label>murkling</AA_Murkling.label>
+  <!--EN: left claw-->
+  <AA_Murkling.tools.0.label>left claw</AA_Murkling.tools.0.label>
+  <!--EN: right claw-->
+  <AA_Murkling.tools.1.label>right claw</AA_Murkling.tools.1.label>
+  <!--EN: plague carrier-->
+  <AA_Murkling.tools.2.label>plague carrier</AA_Murkling.tools.2.label>
+  <!--EN: poisonous bite-->
+  <AA_Murkling.tools.3.label>poisonous bite</AA_Murkling.tools.3.label>
+  <!--EN: head-->
+  <AA_Murkling.tools.4.label>head</AA_Murkling.tools.4.label>
+</LanguageData>

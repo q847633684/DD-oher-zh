@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Coastal weight-->
+  <VF_AdjustCoastWeight>Coastal weight</VF_AdjustCoastWeight>
+  <!--EN: River weight-->
+  <VF_AdjustRiverWeight>River weight</VF_AdjustRiverWeight>
+  <!--EN: Settlement Relocation-->
+  <VF_AdjustSettlementRadius>Settlement Relocation</VF_AdjustSettlementRadius>
+  <!--EN: Adjust settlements to nearby features for vehicle travel.-->
+  <VF_AdjustSettlementRadiusTooltip>Adjust settlements to nearby features for vehicle travel.</VF_AdjustSettlementRadiusTooltip>
+  <!--EN: Aerial Vehicle Effects-->
+  <VF_AerialVehicleEffects>Aerial Vehicle Effects</VF_AerialVehicleEffects>
+  <!--EN: When aerial vehicles takeoff and land, spawn flecks and render overlay textures.-->
+  <VF_AerialVehicleEffectsTooltip>When aerial vehicles takeoff and land, spawn flecks and render overlay textures.</VF_AerialVehicleEffectsTooltip>
+  <!--EN: Aerial-->
+  <VF_AerialVehicles>Aerial</VF_AerialVehicles>
+  <!--EN: Air Defenses-->
+  <VF_AirDefensesActive>Air Defenses</VF_AirDefensesActive>
+  <!--EN: Certain world objects are able to utilize air defenses to shoot down nearby aircraft.-->
+  <VF_AirDefensesActiveTooltip>Certain world objects are able to utilize air defenses to shoot down nearby aircraft.</VF_AirDefensesActiveTooltip>
+  <!--EN: Beach Size Multiplier-->
+  <VF_BeachGenMultiplier>Beach Size Multiplier</VF_BeachGenMultiplier>
+  <!--EN: Increase the amount of water on the coastline.-->
+  <VF_BeachGenMultiplierTooltip>Increase the amount of water on the coastline.</VF_BeachGenMultiplierTooltip>
+  <!--EN: RimWorld crashed while attempting to load Vehicle Framework's external burst library.  It has been disabled to prevent further crashes, but can re-enabled from the mod settings.  This won't affect gameplay, the external burst library is only for performance.-->
+  <VF_BurstDisabledFromCrash>RimWorld crashed while attempting to load Vehicle Framework's external burst library.  It has been disabled to prevent further crashes, but can re-enabled from the mod settings.  This won't affect gameplay, the external burst library is only for performance.</VF_BurstDisabledFromCrash>
+  <!--EN: Friendly Fire Chance-->
+  <VF_ChanceToRunOverFriendlies>Friendly Fire Chance</VF_ChanceToRunOverFriendlies>
+  <!--EN: Chance to run over friendly pawns.-->
+  <VF_ChanceToRunOverFriendliesTooltip>Chance to run over friendly pawns.</VF_ChanceToRunOverFriendliesTooltip>
+  <!--EN: Combat-->
+  <VF_CombatSettings>Combat</VF_CombatSettings>
+  <!--EN: Use RGB Shaders-->
+  <VF_CustomShaders>Use RGB Shaders</VF_CustomShaders>
+  <!--EN: Enable use of custom shaders provided by the framework.-->
+  <VF_CustomShadersTooltip>Enable use of custom shaders provided by the framework.</VF_CustomShadersTooltip>
+  <!--EN: Delay on Landing-->
+  <VF_DelayOnLanding>Delay on Landing</VF_DelayOnLanding>
+  <!--EN: When an aerial vehicle lands the deployment of all pawns will be delayed.-->
+  <VF_DelayOnLandingTooltip>When an aerial vehicle lands the deployment of all pawns will be delayed.</VF_DelayOnLandingTooltip>
+  <!--EN: seconds-->
+  <VF_DelaySeconds>seconds</VF_DelaySeconds>
+  <!--EN: Deploy on Landing-->
+  <VF_DeployOnLanding>Deploy on Landing</VF_DeployOnLanding>
+  <!--EN: When an aerial vehicle lands all pawns onboard will be unloaded.-->
+  <VF_DeployOnLandingTooltip>When an aerial vehicle lands all pawns onboard will be unloaded.</VF_DeployOnLandingTooltip>
+  <!--EN: Allow Diagonal Rendering-->
+  <VF_DiagonalVehicleRendering>Allow Diagonal Rendering</VF_DiagonalVehicleRendering>
+  <!--EN: Vehicles that support diagonal rendering will do so when set to diagonal rotations (NorthEast, SouthEast, SouthWest, NorthWest)-->
+  <VF_DiagonalVehicleRenderingTooltip>Vehicles that support diagonal rendering will do so when set to diagonal rotations (NorthEast, SouthEast, SouthWest, NorthWest)</VF_DiagonalVehicleRenderingTooltip>
+  <!--EN: Draw Landing Spot-->
+  <VF_DrawLandingGhost>Draw Landing Spot</VF_DrawLandingGhost>
+  <!--EN: Draws a transparent 'blueprint' where an aerial vehicle is landing.-->
+  <VF_DrawLandingGhostTooltip>Draws a transparent 'blueprint' where an aerial vehicle is landing.</VF_DrawLandingGhostTooltip>
+  <!--EN: Dynamic Drawing-->
+  <VF_DynamicDrawing>Dynamic Drawing</VF_DynamicDrawing>
+  <!--EN: Render aerial vehicles on the world map when zoomed in.-->
+  <VF_DynamicDrawingTooltip>Render aerial vehicles on the world map when zoomed in.</VF_DynamicDrawingTooltip>
+  <!--EN: Explosive Damage Multiplier-->
+  <VF_ExplosiveDamageMultiplier>Explosive Damage Multiplier</VF_ExplosiveDamageMultiplier>
+  <!--EN: Fishing-->
+  <VF_Fishing>Fishing</VF_Fishing>
+  <!--EN: Fishing (Inactive)-->
+  <VF_FishingInactive>Fishing (Inactive)</VF_FishingInactive>
+  <!--EN: Fishing Multiplier-->
+  <VF_FishingMultiplier>Fishing Multiplier</VF_FishingMultiplier>
+  <!--EN: Adjust the amount of fish gathered from fishing boat.-->
+  <VF_FishingMultiplierTooltip>Adjust the amount of fish gathered from fishing boat.</VF_FishingMultiplierTooltip>
+  <!--EN: Fishing Skill-->
+  <VF_FishingSkill>Fishing Skill</VF_FishingSkill>
+  <!--EN: How much exp is given by fishing on a boat-->
+  <VF_FishingSkillTooltip>How much exp is given by fishing on a boat</VF_FishingSkillTooltip>
+  <!--EN: Graphics-->
+  <VF_GraphicsSettings>Graphics</VF_GraphicsSettings>
+  <!--EN: Search...-->
+  <VF_ListSearchText>Search...</VF_ListSearchText>
+  <!--EN: Main-->
+  <VF_MainSettings>Main</VF_MainSettings>
+  <!--EN: Melee Damage Multiplier-->
+  <VF_MeleeDamageMultiplier>Melee Damage Multiplier</VF_MeleeDamageMultiplier>
+  <!--EN: Modifiable Settings-->
+  <VF_ModifiableSettings>Modifiable Settings</VF_ModifiableSettings>
+  <!--EN: Toggle Modifiable Settings. Restarting with this disabled will bypass generation of modifiable settings.
+	
+Determines whether Vehicles should use values from the mod settings or Defs-->
+  <VF_ModifiableSettingsTooltip>Toggle Modifiable Settings. Restarting with this disabled will bypass generation of modifiable settings.
+	
+Determines whether Vehicles should use values from the mod settings or Defs</VF_ModifiableSettingsTooltip>
+  <!--EN: Multi-Pawn Jobs-->
+  <VF_MultiplePawnsPerJob>Multi-Pawn Jobs</VF_MultiplePawnsPerJob>
+  <!--EN: Allows vehicle related jobs to allow more than 1 pawn to reserve and work on it. Max allowed pawns determined by modders.-->
+  <VF_MultiplePawnsPerJobTooltip>Allows vehicle related jobs to allow more than 1 pawn to reserve and work on it. Max allowed pawns determined by modders.</VF_MultiplePawnsPerJobTooltip>
+  <!--EN: This vehicle cannot be upgraded.-->
+  <VF_NonUpgradeableSettingsTooltip>This vehicle cannot be upgraded.</VF_NonUpgradeableSettingsTooltip>
+  <!--EN: Override Draw Color-->
+  <VF_OverrideDrawColor>Override Draw Color</VF_OverrideDrawColor>
+  <!--EN: When any upgrade is applied that comes with a pattern or draw color, the previous paint job will be overridden.-->
+  <VF_OverrideDrawColorTooltip>When any upgrade is applied that comes with a pattern or draw color, the previous paint job will be overridden.</VF_OverrideDrawColorTooltip>
+  <!--EN: Passive Water Waves-->
+  <VF_PassiveWaterWaves>Passive Water Waves</VF_PassiveWaterWaves>
+  <!--EN: Generate passive waves when boat is idle.-->
+  <VF_PassiveWaterWavesTooltip>Generate passive waves when boat is idle.</VF_PassiveWaterWavesTooltip>
+  <!--EN: Performance-->
+  <VF_PerformanceSettings>Performance</VF_PerformanceSettings>
+  <!--EN: Ranged Damage Multiplier-->
+  <VF_RangedDamageMultiplier>Ranged Damage Multiplier</VF_RangedDamageMultiplier>
+  <!--EN: Change default pattern-->
+  <VF_RecolorDefaultMaskTooltip>Change default pattern</VF_RecolorDefaultMaskTooltip>
+  <!--EN: River Size Multiplier-->
+  <VF_RiverGenMultiplier>River Size Multiplier</VF_RiverGenMultiplier>
+  <!--EN: Increase the width of rivers on maps.-->
+  <VF_RiverGenMultiplierTooltip>Increase the width of rivers on maps.</VF_RiverGenMultiplierTooltip>
+  <!--EN: Ignore Biomes on Roads-->
+  <VF_RoadBiomeCostPathing>Ignore Biomes on Roads</VF_RoadBiomeCostPathing>
+  <!--EN: Vehicle Caravans moving over roads on the world map ignore biome path costs.-->
+  <VF_RoadBiomeCostPathingTooltip>Vehicle Caravans moving over roads on the world map ignore biome path costs.</VF_RoadBiomeCostPathingTooltip>
+  <!--EN: Rockets Burn-->
+  <VF_RocketsBurnRadius>Rockets Burn</VF_RocketsBurnRadius>
+  <!--EN: Allow aerial vehicles which support this feature to burn all things within a small radius upon takeoff and landing.-->
+  <VF_RocketsBurnRadiusTooltip>Allow aerial vehicles which support this feature to burn all things within a small radius upon takeoff and landing.</VF_RocketsBurnRadiusTooltip>
+  <!--EN: Run Over Pawns-->
+  <VF_RunOverPawns>Run Over Pawns</VF_RunOverPawns>
+  <!--EN: Vehicles can run over pawns and apply blunt damage based on mass and speed.-->
+  <VF_RunOverPawnsTooltip>Vehicles can run over pawns and apply blunt damage based on mass and speed.</VF_RunOverPawnsTooltip>
+  <!--EN: Settings have been locked for this vehicle and cannot be modified.-->
+  <VF_SettingsDisabledTooltip>Settings have been locked for this vehicle and cannot be modified.</VF_SettingsDisabledTooltip>
+  <!--EN: General-->
+  <VF_SettingsGeneral>General</VF_SettingsGeneral>
+  <!--EN: Reduce Explosions on Water-->
+  <VF_ShellExplosionsOnWater>Reduce Explosions on Water</VF_ShellExplosionsOnWater>
+  <!--EN: Explosive shells over water have their explosion radius reduced and sound effect changed to a splash.-->
+  <VF_ShellExplosionsOnWaterTooltip>Explosive shells over water have their explosion radius reduced and sound effect changed to a splash.</VF_ShellExplosionsOnWaterTooltip>
+  <!--EN: Smooth Vehicle Paths-->
+  <VF_SmoothVehiclePathing>Smooth Vehicle Paths</VF_SmoothVehiclePathing>
+  <!--EN: Vehicle pathing will have an additional "turn" cost, preventing unnecessary zig zag patterns from shortest path.-->
+  <VF_SmoothVehiclePathingTooltip>Vehicle pathing will have an additional "turn" cost, preventing unnecessary zig zag patterns from shortest path.</VF_SmoothVehiclePathingTooltip>
+  <!--EN: Turret Overheating-->
+  <VF_TurretOverheatMechanics>Turret Overheating</VF_TurretOverheatMechanics>
+  <!--EN: Some turrets have overheat mechanics to prevent nonstop firing without consequences. Keep this enabled?-->
+  <VF_TurretOverheatMechanicsTooltip>Some turrets have overheat mechanics to prevent nonstop firing without consequences. Keep this enabled?</VF_TurretOverheatMechanicsTooltip>
+  <!--EN: Upgrades-->
+  <VF_Upgrades>Upgrades</VF_Upgrades>
+  <!--EN: Use Burst-->
+  <VF_UseBurstLib>Use Burst</VF_UseBurstLib>
+  <!--EN: Load external burst library for better performance.-->
+  <VF_UseBurstLibTooltip>Load external burst library for better performance.</VF_UseBurstLibTooltip>
+  <!--EN: Use Hand Brakes-->
+  <VF_UseHandBrakes>Use Hand Brakes</VF_UseHandBrakes>
+  <!--EN: Vehicles will apply hand brakes when signaled to stop, decelerating faster at the cost of some health.-->
+  <VF_UseHandBrakesTooltip>Vehicles will apply hand brakes when signaled to stop, decelerating faster at the cost of some health.</VF_UseHandBrakesTooltip>
+  <!--EN: Stats-->
+  <VF_VehicleStats>Stats</VF_VehicleStats>
+  <!--EN: Vehicle Turrets-->
+  <VF_VehicleTurrets>Vehicle Turrets</VF_VehicleTurrets>
+  <!--EN: This action requires a restart to take effect.-->
+  <VF_WillRequireRestart>This action requires a restart to take effect.</VF_WillRequireRestart>
+  <!--EN: World/Map Generation-->
+  <VF_WorldMapGen>World/Map Generation</VF_WorldMapGen>
+  <!--EN: tiles-->
+  <VF_WorldTiles>tiles</VF_WorldTiles>
+</LanguageData>

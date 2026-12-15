@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: left lung-->
+  <AA_SnakeWithTwoLimbs.corePart.parts.4.customLabel>left lung</AA_SnakeWithTwoLimbs.corePart.parts.4.customLabel>
+  <!--EN: right lung-->
+  <AA_SnakeWithTwoLimbs.corePart.parts.5.customLabel>right lung</AA_SnakeWithTwoLimbs.corePart.parts.5.customLabel>
+  <!--EN: left kidney-->
+  <AA_SnakeWithTwoLimbs.corePart.parts.6.customLabel>left kidney</AA_SnakeWithTwoLimbs.corePart.parts.6.customLabel>
+  <!--EN: right kidney-->
+  <AA_SnakeWithTwoLimbs.corePart.parts.7.customLabel>right kidney</AA_SnakeWithTwoLimbs.corePart.parts.7.customLabel>
+  <!--EN: left eye-->
+  <AA_SnakeWithTwoLimbs.corePart.parts.9.parts.0.parts.1.customLabel>left eye</AA_SnakeWithTwoLimbs.corePart.parts.9.parts.0.parts.1.customLabel>
+  <!--EN: right eye-->
+  <AA_SnakeWithTwoLimbs.corePart.parts.9.parts.0.parts.2.customLabel>right eye</AA_SnakeWithTwoLimbs.corePart.parts.9.parts.0.parts.2.customLabel>
+  <!--EN: left ear-->
+  <AA_SnakeWithTwoLimbs.corePart.parts.9.parts.0.parts.3.customLabel>left ear</AA_SnakeWithTwoLimbs.corePart.parts.9.parts.0.parts.3.customLabel>
+  <!--EN: right ear-->
+  <AA_SnakeWithTwoLimbs.corePart.parts.9.parts.0.parts.4.customLabel>right ear</AA_SnakeWithTwoLimbs.corePart.parts.9.parts.0.parts.4.customLabel>
+  <!--EN: SnakeWithTwoLimbs-->
+  <AA_SnakeWithTwoLimbs.label>SnakeWithTwoLimbs</AA_SnakeWithTwoLimbs.label>
+</LanguageData>

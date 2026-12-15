@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Cache Expires-->
+  <Gagarin.CacheExpires>Cache Expires</Gagarin.CacheExpires>
+  <!--EN: Determines if the cache will ever expire based on time. This does not prevent the cache being rebuilt from detecting mod changes.-->
+  <Gagarin.CacheExpires.Desc>Determines if the cache will ever expire based on time. This does not prevent the cache being rebuilt from detecting mod changes.</Gagarin.CacheExpires.Desc>
+  <!--EN: Max Cache Retention Time-->
+  <Gagarin.CacheRetentionTime>Max Cache Retention Time</Gagarin.CacheRetentionTime>
+  <!--EN: Clear cache-->
+  <Gagarin.ClearCache>Clear cache</Gagarin.ClearCache>
+  <!--EN: Clearing the cache can help resolve XML caching issues in case of a mod update.-->
+  <Gagarin.ClearCache.Description>Clearing the cache can help resolve XML caching issues in case of a mod update.</Gagarin.ClearCache.Description>
+  <!--EN: Gagarin cache will expire in: {0} days-->
+  <Gagarin.Expiry>Gagarin cache will expire in: {0} days</Gagarin.Expiry>
+  <!--EN: MissileGirl is checking for any duplicated Bases or Defs-->
+  <Gagarin.ParsingReports>MissileGirl is checking for any duplicated Bases or Defs</Gagarin.ParsingReports>
+  <!--EN: Load time optimization-->
+  <Gagarin.Tab>Load time optimization</Gagarin.Tab>
+  <!--EN: As long as load time optimization is active it will cache every XML Def. This allows you to skip XML patching. You can disable it from the main menu in MissileGirl-->
+  <Gagarin.Tip>As long as load time optimization is active it will cache every XML Def. This allows you to skip XML patching. You can disable it from the main menu in MissileGirl</Gagarin.Tip>
+  <!--EN: Adaptive mode-->
+  <MissileGirl.Adaptive>Adaptive mode</MissileGirl.Adaptive>
+  <!--EN: Enable for 30 minutes after creating a new save or changing your mod list.-->
+  <MissileGirl.Adaptive.Description>Enable for 30 minutes after creating a new save or changing your mod list.</MissileGirl.Adaptive.Description>
+  <!--EN: Disable this if you don't want the adaptive mode alert in your alert list.-->
+  <MissileGirl.AdaptiveAlert.Description>Disable this if you don't want the adaptive mode alert in your alert list.</MissileGirl.AdaptiveAlert.Description>
+  <!--EN: Enable adaptive mode alert-->
+  <MissileGirl.AdaptiveAlert.Label>Enable adaptive mode alert</MissileGirl.AdaptiveAlert.Label>
+  <!--EN: Adaptive mode has been active for {0} minutes! It is recommended to have
+        it running for {1} minutes per new save or when you change your mods.-->
+  <MissileGirl.Alert_StatsLearning.Explanation>Adaptive mode has been active for {0} minutes! It is recommended to have
+        it running for {1} minutes per new save or when you change your mods.</MissileGirl.Alert_StatsLearning.Explanation>
+  <!--EN: Adaptive mode is active-->
+  <MissileGirl.Alert_StatsLearning.Label>Adaptive mode is active</MissileGirl.Alert_StatsLearning.Label>
+  <!--EN: Building Repairable Check-->
+  <MissileGirl.BuildingRepairCheck>Building Repairable Check</MissileGirl.BuildingRepairCheck>
+  <!--EN: Short circuits check if building is not repairable or doesn't have hitpoints.-->
+  <MissileGirl.BuildingRepairCheck.Tip>Short circuits check if building is not repairable or doesn't have hitpoints.</MissileGirl.BuildingRepairCheck.Tip>
+  <!--EN: Close-->
+  <MissileGirl.Close>Close</MissileGirl.Close>
+  <!--EN: [Expand]-->
+  <MissileGirl.Collapsible.Expand>[Expand]</MissileGirl.Collapsible.Expand>
+  <!--EN: [Hide]-->
+  <MissileGirl.Collapsible.Hide>[Hide]</MissileGirl.Collapsible.Hide>
+  <!--EN: Enable automatic corpses removal.-->
+  <MissileGirl.CorpseRemoval>Enable automatic corpses removal.</MissileGirl.CorpseRemoval>
+  <!--EN: This removes corpses that aren't in view for a while and that aren't near
+        your base to avoid breaking the game balance.-->
+  <MissileGirl.CorpseRemoval.Description>This removes corpses that aren't in view for a while and that aren't near
+        your base to avoid breaking the game balance.</MissileGirl.CorpseRemoval.Description>
+  <!--EN: Enable debugging-->
+  <MissileGirl.Debugging>Enable debugging</MissileGirl.Debugging>
+  <!--EN: Only for advanced users and modders-->
+  <MissileGirl.Debugging.Description>Only for advanced users and modders</MissileGirl.Debugging.Description>
+  <!--EN: Debugging Options-->
+  <MissileGirl.DebuggingOption>Debugging Options</MissileGirl.DebuggingOption>
+  <!--EN: Fix Deep Drill Lag-->
+  <MissileGirl.DeepDrillOptimize>Fix Deep Drill Lag</MissileGirl.DeepDrillOptimize>
+  <!--EN: Reduces lag from deep drill when not on resource-->
+  <MissileGirl.DeepDrillOptimize.Tip>Reduces lag from deep drill when not on resource</MissileGirl.DeepDrillOptimize.Tip>
+  <!--EN: Disable forced slowdowns-->
+  <MissileGirl.DisableForcedSlowdowns>Disable forced slowdowns</MissileGirl.DisableForcedSlowdowns>
+  <!--EN: Disable forced slowdowns by game events. Disable this if you are
+        using SmartSpeed.-->
+  <MissileGirl.DisableForcedSlowdowns.Description>Disable forced slowdowns by game events. Disable this if you are
+        using SmartSpeed.</MissileGirl.DisableForcedSlowdowns.Description>
+  <!--EN: Enable-->
+  <MissileGirl.Enable>Enable</MissileGirl.Enable>
+  <!--EN: Enable load time reduction (Faster loading times)-->
+  <MissileGirl.EnableGagarin>Enable load time reduction (Faster loading times)</MissileGirl.EnableGagarin>
+  <!--EN: MissileGirl will attempt to reduce your loading time by caching Xml patch operations. After you active this settings restart your game twice in order for MissileGirl to create the cache. Depending on how many mods you use and what mods you could see several minutes shaved off loading time. This is recommended to be used with Xml patch heavy mods such as Combat Extended.-->
+  <MissileGirl.EnableGagarin.Tip>MissileGirl will attempt to reduce your loading time by caching Xml patch operations. After you active this settings restart your game twice in order for MissileGirl to create the cache. Depending on how many mods you use and what mods you could see several minutes shaved off loading time. This is recommended to be used with Xml patch heavy mods such as Combat Extended.</MissileGirl.EnableGagarin.Tip>
+  <!--EN: Enable gear stat caching-->
+  <MissileGirl.EnableGearStatCaching>Enable gear stat caching</MissileGirl.EnableGearStatCaching>
+  <!--EN: Experimental features-->
+  <MissileGirl.Experimental>Experimental features</MissileGirl.Experimental>
+  <!--EN: Here you can opt in MissileGirl Beta features.\nWarning: do not do this if you
+        don't know what you're doing.-->
+  <MissileGirl.Experimental.Description>Here you can opt in MissileGirl Beta features.\nWarning: do not do this if you
+        don't know what you're doing.</MissileGirl.Experimental.Description>
+  <!--EN: Opt in MissileGirl beta features-->
+  <MissileGirl.Experimental.OptInBeta>Opt in MissileGirl beta features</MissileGirl.Experimental.OptInBeta>
+  <!--EN: Dynamic beauty scan radius-->
+  <MissileGirl.FixBeauty>Dynamic beauty scan radius</MissileGirl.FixBeauty>
+  <!--EN: Beauty scan radius will change depending on what the pawn is doing. Use at your own
+        risk.-->
+  <MissileGirl.FixBeauty.Tip>Beauty scan radius will change depending on what the pawn is doing. Use at your own
+        risk.</MissileGirl.FixBeauty.Tip>
+  <!--EN: Game speed settings-->
+  <MissileGirl.GameSpeed>Game speed settings</MissileGirl.GameSpeed>
+  <!--EN: Map Size Generation Override-->
+  <MissileGirl.GenMapSize>Map Size Generation Override</MissileGirl.GenMapSize>
+  <!--EN: Height-->
+  <MissileGirl.GenMapSize.Height>Height</MissileGirl.GenMapSize.Height>
+  <!--EN: Custom-->
+  <MissileGirl.GenMapSize.Mode.Custom>Custom</MissileGirl.GenMapSize.Mode.Custom>
+  <!--EN: Vanilla-->
+  <MissileGirl.GenMapSize.Mode.Vanilla>Vanilla</MissileGirl.GenMapSize.Mode.Vanilla>
+  <!--EN: Please note that the new map will have a width/height that is dividable by region
+        height (this rounding process is automatic).-->
+  <MissileGirl.GenMapSize.Note>Please note that the new map will have a width/height that is dividable by region
+        height (this rounding process is automatic).</MissileGirl.GenMapSize.Note>
+  <!--EN: Set the map size/shape for the next generated map. (after generating said map this
+        option will reset back to default)-->
+  <MissileGirl.GenMapSize.Text>Set the map size/shape for the next generated map. (after generating said map this
+        option will reset back to default)</MissileGirl.GenMapSize.Text>
+  <!--EN: Width-->
+  <MissileGirl.GenMapSize.Width>Width</MissileGirl.GenMapSize.Width>
+  <!--EN: You can hide/disable in MissileGirl's settings-->
+  <MissileGirl.HideProgressBar>You can hide/disable in MissileGirl's settings</MissileGirl.HideProgressBar>
+  <!--EN: Yes, I understand! Continue!-->
+  <MissileGirl.IncompatibilityWindow.Continue>Yes, I understand! Continue!</MissileGirl.IncompatibilityWindow.Continue>
+  <!--EN: You are running incompatible mods with MissileGirl. This type of
+        incompatibility will nuke/destroy your save! You can Disable MissileGirl or You continue on your own
+        responsibility.\nCurrent incompatible mods are:\n-->
+  <MissileGirl.IncompatibilityWindow.Description>You are running incompatible mods with MissileGirl. This type of
+        incompatibility will nuke/destroy your save! You can Disable MissileGirl or You continue on your own
+        responsibility.\nCurrent incompatible mods are:\n</MissileGirl.IncompatibilityWindow.Description>
+  <!--EN: The MissileGirl team will provide no support if you choose to ignore
+        this message or continue!-->
+  <MissileGirl.IncompatibilityWindow.Disclaimer>The MissileGirl team will provide no support if you choose to ignore
+        this message or continue!</MissileGirl.IncompatibilityWindow.Disclaimer>
+  <!--EN: Open the mod manager-->
+  <MissileGirl.IncompatibilityWindow.OpenModManager>Open the mod manager</MissileGirl.IncompatibilityWindow.OpenModManager>
+  <!--EN: You are running incompatible mods-->
+  <MissileGirl.IncompatibilityWindow.Title>You are running incompatible mods</MissileGirl.IncompatibilityWindow.Title>
+  <!--EN: Junk-->
+  <MissileGirl.Junk>Junk</MissileGirl.Junk>
+  <!--EN: MissileGirl-->
+  <MissileGirl.MissileGirl>MissileGirl</MissileGirl.MissileGirl>
+  <!--EN: Missile Girl-->
+  <MissileGirl.ModNameShort>Missile Girl</MissileGirl.ModNameShort>
+  <!--EN: Notify Pawn Damage Tweak-->
+  <MissileGirl.NotifyPawnDamage>Notify Pawn Damage Tweak</MissileGirl.NotifyPawnDamage>
+  <!--EN: Helps with stuttering by preventing pawn damage notification spam if current's
+        pawn LordToil is Assault or Sapper.-->
+  <MissileGirl.NotifyPawnDamage.Tip>Helps with stuttering by preventing pawn damage notification spam if current's
+        pawn LordToil is Assault or Sapper.</MissileGirl.NotifyPawnDamage.Tip>
+  <!--EN: Vanilla Optimizations-->
+  <MissileGirl.OptimizationSettings>Vanilla Optimizations</MissileGirl.OptimizationSettings>
+  <!--EN: Show warmup progress bar on startup-->
+  <MissileGirl.ProgressBar>Show warmup progress bar on startup</MissileGirl.ProgressBar>
+  <!--EN: This will show a warmup progress bar when you load a new map.-->
+  <MissileGirl.ProgressBar.Description>This will show a warmup progress bar when you load a new map.</MissileGirl.ProgressBar.Description>
+  <!--EN: Pause after warmup-->
+  <MissileGirl.ProgressBar.Pause>Pause after warmup</MissileGirl.ProgressBar.Pause>
+  <!--EN: Reset to Default-->
+  <MissileGirl.ResetDefault>Reset to Default</MissileGirl.ResetDefault>
+  <!--EN: Selection: {0}-->
+  <MissileGirl.Selection>Selection: {0}</MissileGirl.Selection>
+  <!--EN: Settings-->
+  <MissileGirl.Settings>Settings</MissileGirl.Settings>
+  <!--EN: Debug Settings-->
+  <MissileGirl.Settings.Debugging>Debug Settings</MissileGirl.Settings.Debugging>
+  <!--EN: Please unpause the game... MissileGirl is warming up!-->
+  <MissileGirl.Settings.PleaseUnpause>Please unpause the game... MissileGirl is warming up!</MissileGirl.Settings.PleaseUnpause>
+  <!--EN: Please wait... MissileGirl is warming up!-->
+  <MissileGirl.Settings.PleaseWait>Please wait... MissileGirl is warming up!</MissileGirl.Settings.PleaseWait>
+  <!--EN: Show MissileGirl button/icon-->
+  <MissileGirl.ShowIcon>Show MissileGirl button/icon</MissileGirl.ShowIcon>
+  <!--EN: Due to game limitations some options aren't available from the game menu
+        settings.-->
+  <MissileGirl.ShowIcon.Description>Due to game limitations some options aren't available from the game menu
+        settings.</MissileGirl.ShowIcon.Description>
+  <!--EN: Stats cache settings-->
+  <MissileGirl.StatCacheSettings>Stats cache settings</MissileGirl.StatCacheSettings>
+  <!--EN: Home-->
+  <MissileGirl.Tab>Home</MissileGirl.Tab>
+  <!--EN: Cache Temperature Check-->
+  <MissileGirl.TemperatureTickCheck>Cache Temperature Check</MissileGirl.TemperatureTickCheck>
+  <!--EN: Caches pawn temperature check to once per tick.-->
+  <MissileGirl.TemperatureTickCheck.Tip>Caches pawn temperature check to once per tick.</MissileGirl.TemperatureTickCheck.Tip>
+  <!--EN: Enable text size caching-->
+  <MissileGirl.TranslationCaching>Enable text size caching</MissileGirl.TranslationCaching>
+  <!--EN: Please unpause the game!-->
+  <MissileGirl.Unpause>Please unpause the game!</MissileGirl.Unpause>
+  <!--EN: is warming up! Please wait...-->
+  <MissileGirl.Warming>is warming up! Please wait...</MissileGirl.Warming>
+  <!--EN: Alert name-->
+  <Proton.AlertName>Alert name</Proton.AlertName>
+  <!--EN: All alerts are disabled-->
+  <Proton.AlertsDisabled>All alerts are disabled</Proton.AlertsDisabled>
+  <!--EN: Average execution time-->
+  <Proton.Avg>Average execution time</Proton.Avg>
+  <!--EN: Active now-->
+  <Proton.Colored.ActiveNow>Active now</Proton.Colored.ActiveNow>
+  <!--EN: Disabled or behaving badly-->
+  <Proton.Colored.DisabledOrBad>Disabled or behaving badly</Proton.Colored.DisabledOrBad>
+  <!--EN: Ignored (for critical alerts)-->
+  <Proton.Colored.Ignored>Ignored (for critical alerts)</Proton.Colored.Ignored>
+  <!--EN: Ignored and behaving badly-->
+  <Proton.Colored.IgnoredAndBad>Ignored and behaving badly</Proton.Colored.IgnoredAndBad>
+  <!--EN: DISABLE-->
+  <Proton.DisableAll.P1>DISABLE</Proton.DisableAll.P1>
+  <!--EN: all alerts-->
+  <Proton.DisableAll.P2>all alerts</Proton.DisableAll.P2>
+  <!--EN: Controls disabled-->
+  <Proton.Disabled>Controls disabled</Proton.Disabled>
+  <!--EN: If you have Dub's performance analyzer installed MissileGirl will override its alert control
+        system. Use this one instead.-->
+  <Proton.DisalbeAllInfo>If you have Dub's performance analyzer installed MissileGirl will override its alert control
+        system. Use this one instead.</Proton.DisalbeAllInfo>
+  <!--EN: Enable-->
+  <Proton.Enable>Enable</Proton.Enable>
+  <!--EN: Enabled-->
+  <Proton.Enabled>Enabled</Proton.Enabled>
+  <!--EN: Ignore this (will revert to vanilla behavior)-->
+  <Proton.IgnoreThis>Ignore this (will revert to vanilla behavior)</Proton.IgnoreThis>
+  <!--EN: Max execution in-->
+  <Proton.MaxIn>Max execution in</Proton.MaxIn>
+  <!--EN: Min update interval-->
+  <Proton.MinUpdate>Min update interval</Proton.MinUpdate>
+  <!--EN: Alert management-->
+  <Proton.Tab>Alert management</Proton.Tab>
+  <!--EN: Time since last update-->
+  <Proton.TimeSinceLast>Time since last update</Proton.TimeSinceLast>
+  <!--EN: Time dilation control-->
+  <Soyuz.Tab>Time dilation control</Soyuz.Tab>
+</LanguageData>

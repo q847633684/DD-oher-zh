@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Ignite-->
+  <Filth_NapalmTrail.comps.0.useLabel>Ignite</Filth_NapalmTrail.comps.0.useLabel>
+  <!--EN: A trail of napalm.-->
+  <Filth_NapalmTrail.description>A trail of napalm.</Filth_NapalmTrail.description>
+  <!--EN: napalm trail-->
+  <Filth_NapalmTrail.label>napalm trail</Filth_NapalmTrail.label>
+  <!--EN: Ignite-->
+  <Filth_OilSlick.comps.0.useLabel>Ignite</Filth_OilSlick.comps.0.useLabel>
+  <!--EN: A puddle of flammable oil.-->
+  <Filth_OilSlick.description>A puddle of flammable oil.</Filth_OilSlick.description>
+  <!--EN: oil slick-->
+  <Filth_OilSlick.label>oil slick</Filth_OilSlick.label>
+  <!--EN: Ignite-->
+  <NapalmBomb.comps.0.useLabel>Ignite</NapalmBomb.comps.0.useLabel>
+  <!--EN: A powerful explosive device filled with napalm.-->
+  <NapalmBomb.description>A powerful explosive device filled with napalm.</NapalmBomb.description>
+  <!--EN: napalm bomb-->
+  <NapalmBomb.label>napalm bomb</NapalmBomb.label>
+  <!--EN: Plumbing for connecting oil-related structures.-->
+  <OilPipeline.description>Plumbing for connecting oil-related structures.</OilPipeline.description>
+  <!--EN: oil pipeline-->
+  <OilPipeline.label>oil pipeline</OilPipeline.label>
+  <!--EN: Plumbing for connecting oil-related structures. Invisible when built.-->
+  <OilPipelineHidden.description>Plumbing for connecting oil-related structures. Invisible when built.</OilPipelineHidden.description>
+  <!--EN: oil pipeline (hidden)-->
+  <OilPipelineHidden.label>oil pipeline (hidden)</OilPipelineHidden.label>
+  <!--EN: Ignites flammable things such as napalm when powered.-->
+  <SparkGrid.description>Ignites flammable things such as napalm when powered.</SparkGrid.description>
+  <!--EN: spark grid-->
+  <SparkGrid.label>spark grid</SparkGrid.label>
+  <!--EN: Opens or closes connections between pipelines.-->
+  <pipelineValve.description>Opens or closes connections between pipelines.</pipelineValve.description>
+  <!--EN: pipeline valve-->
+  <pipelineValve.label>pipeline valve</pipelineValve.label>
+</LanguageData>

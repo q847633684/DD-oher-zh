@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: This mechanoid's targeting, speed and agility are being dirupted by a nearby bio mechanoid disruptor building.-->
+  <AA_MechDisruption.description>This mechanoid's targeting, speed and agility are being dirupted by a nearby bio mechanoid disruptor building.</AA_MechDisruption.description>
+  <!--EN: mech disruption-->
+  <AA_MechDisruption.label>mech disruption</AA_MechDisruption.label>
+</LanguageData>

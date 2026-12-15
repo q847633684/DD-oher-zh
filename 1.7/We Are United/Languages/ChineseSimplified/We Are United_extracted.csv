@@ -1,0 +1,10 @@
+key,text,tag,file,type
+WeAreUnited_FloatMenu,Ask to reunite,WeAreUnited_FloatMenu,English.xml,keyed
+WeAreUnited_FloatMenu_NotRelated,Ask to unite,WeAreUnited_FloatMenu_NotRelated,English.xml,keyed
+WeAreUnited_TooRecently,Tried too recently,WeAreUnited_TooRecently,English.xml,keyed
+WeAreUnited_Verb,ask,WeAreUnited_Verb,English.xml,keyed
+WeAreUnited_FailedMessage,{0} declined to unite.,WeAreUnited_FailedMessage,English.xml,keyed
+WeAreUnited_FailedMote,Unconvincing\n{0} chance,WeAreUnited_FailedMote,English.xml,keyed
+WeAreUnited_SucceededMessage,{0} was convinced.,WeAreUnited_SucceededMessage,English.xml,keyed
+WeAreUnited_SucceededMote,Convincing\n{0} chance,WeAreUnited_SucceededMote,English.xml,keyed
+AskPawnToUnite.reportString,convincing to unite.,reportString,JobDef/Jobs.xml,def

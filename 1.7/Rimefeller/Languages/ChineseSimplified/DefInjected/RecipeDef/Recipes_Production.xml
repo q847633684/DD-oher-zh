@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Make a component.-->
+  <Make_ComponentIndustrialPlastic.description>Make a component.</Make_ComponentIndustrialPlastic.description>
+  <!--EN: Making component.-->
+  <Make_ComponentIndustrialPlastic.jobString>Making component.</Make_ComponentIndustrialPlastic.jobString>
+  <!--EN: make synthylene component-->
+  <Make_ComponentIndustrialPlastic.label>make synthylene component</Make_ComponentIndustrialPlastic.label>
+  <!--EN: Make a component.-->
+  <Make_ComponentIndustrialPlasticX5.description>Make a component.</Make_ComponentIndustrialPlasticX5.description>
+  <!--EN: Making component.-->
+  <Make_ComponentIndustrialPlasticX5.jobString>Making component.</Make_ComponentIndustrialPlasticX5.jobString>
+  <!--EN: make synthylene component x5-->
+  <Make_ComponentIndustrialPlasticX5.label>make synthylene component x5</Make_ComponentIndustrialPlasticX5.label>
+  <!--EN: Make an advanced synthylene component.-->
+  <Make_ComponentSpacerSynthylene.description>Make an advanced synthylene component.</Make_ComponentSpacerSynthylene.description>
+  <!--EN: Making advanced component.-->
+  <Make_ComponentSpacerSynthylene.jobString>Making advanced component.</Make_ComponentSpacerSynthylene.jobString>
+  <!--EN: make advanced synthylene component-->
+  <Make_ComponentSpacerSynthylene.label>make advanced synthylene component</Make_ComponentSpacerSynthylene.label>
+  <!--EN: Make a batch of napalm by mixing chemfuel and synthylene. (Machining Table)-->
+  <Make_Napalm.description>Make a batch of napalm by mixing chemfuel and synthylene. (Machining Table)</Make_Napalm.description>
+  <!--EN: Mixing napalm.-->
+  <Make_Napalm.jobString>Mixing napalm.</Make_Napalm.jobString>
+  <!--EN: make napalm-->
+  <Make_Napalm.label>make napalm</Make_Napalm.label>
+  <!--EN: Make plasteel.-->
+  <Make_PlasteelComposite.description>Make plasteel.</Make_PlasteelComposite.description>
+  <!--EN: Making plasteel.-->
+  <Make_PlasteelComposite.jobString>Making plasteel.</Make_PlasteelComposite.jobString>
+  <!--EN: make plasteel-->
+  <Make_PlasteelComposite.label>make plasteel</Make_PlasteelComposite.label>
+  <!--EN: bah-->
+  <Make_RefiningStub.description>bah</Make_RefiningStub.description>
+  <!--EN: RefiningStub-->
+  <Make_RefiningStub.label>RefiningStub</Make_RefiningStub.label>
+  <!--EN: Make synthamide composite.-->
+  <Make_SynthamideComposite.description>Make synthamide composite.</Make_SynthamideComposite.description>
+  <!--EN: Making synthamide composite.-->
+  <Make_SynthamideComposite.jobString>Making synthamide composite.</Make_SynthamideComposite.jobString>
+  <!--EN: make synthamide composite-->
+  <Make_SynthamideComposite.label>make synthamide composite</Make_SynthamideComposite.label>
+</LanguageData>

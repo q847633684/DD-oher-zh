@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: left ear-->
+  <AA_DualJawedQuadruped.corePart.parts.10.parts.0.parts.2.customLabel>left ear</AA_DualJawedQuadruped.corePart.parts.10.parts.0.parts.2.customLabel>
+  <!--EN: right ear-->
+  <AA_DualJawedQuadruped.corePart.parts.10.parts.0.parts.3.customLabel>right ear</AA_DualJawedQuadruped.corePart.parts.10.parts.0.parts.3.customLabel>
+  <!--EN: front left leg-->
+  <AA_DualJawedQuadruped.corePart.parts.11.customLabel>front left leg</AA_DualJawedQuadruped.corePart.parts.11.customLabel>
+  <!--EN: front left paw-->
+  <AA_DualJawedQuadruped.corePart.parts.11.parts.0.customLabel>front left paw</AA_DualJawedQuadruped.corePart.parts.11.parts.0.customLabel>
+  <!--EN: front right leg-->
+  <AA_DualJawedQuadruped.corePart.parts.12.customLabel>front right leg</AA_DualJawedQuadruped.corePart.parts.12.customLabel>
+  <!--EN: front right paw-->
+  <AA_DualJawedQuadruped.corePart.parts.12.parts.0.customLabel>front right paw</AA_DualJawedQuadruped.corePart.parts.12.parts.0.customLabel>
+  <!--EN: rear left leg-->
+  <AA_DualJawedQuadruped.corePart.parts.13.customLabel>rear left leg</AA_DualJawedQuadruped.corePart.parts.13.customLabel>
+  <!--EN: rear left paw-->
+  <AA_DualJawedQuadruped.corePart.parts.13.parts.0.customLabel>rear left paw</AA_DualJawedQuadruped.corePart.parts.13.parts.0.customLabel>
+  <!--EN: rear right leg-->
+  <AA_DualJawedQuadruped.corePart.parts.14.customLabel>rear right leg</AA_DualJawedQuadruped.corePart.parts.14.customLabel>
+  <!--EN: rear right paw-->
+  <AA_DualJawedQuadruped.corePart.parts.14.parts.0.customLabel>rear right paw</AA_DualJawedQuadruped.corePart.parts.14.parts.0.customLabel>
+  <!--EN: first stomach-->
+  <AA_DualJawedQuadruped.corePart.parts.2.customLabel>first stomach</AA_DualJawedQuadruped.corePart.parts.2.customLabel>
+  <!--EN: second stomach-->
+  <AA_DualJawedQuadruped.corePart.parts.3.customLabel>second stomach</AA_DualJawedQuadruped.corePart.parts.3.customLabel>
+  <!--EN: left lung-->
+  <AA_DualJawedQuadruped.corePart.parts.5.customLabel>left lung</AA_DualJawedQuadruped.corePart.parts.5.customLabel>
+  <!--EN: right lung-->
+  <AA_DualJawedQuadruped.corePart.parts.6.customLabel>right lung</AA_DualJawedQuadruped.corePart.parts.6.customLabel>
+  <!--EN: left kidney-->
+  <AA_DualJawedQuadruped.corePart.parts.7.customLabel>left kidney</AA_DualJawedQuadruped.corePart.parts.7.customLabel>
+  <!--EN: right kidney-->
+  <AA_DualJawedQuadruped.corePart.parts.8.customLabel>right kidney</AA_DualJawedQuadruped.corePart.parts.8.customLabel>
+  <!--EN: dual jawed quadruped animal-->
+  <AA_DualJawedQuadruped.label>dual jawed quadruped animal</AA_DualJawedQuadruped.label>
+</LanguageData>

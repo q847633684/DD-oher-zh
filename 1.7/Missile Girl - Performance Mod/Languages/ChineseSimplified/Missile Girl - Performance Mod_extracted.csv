@@ -1,0 +1,9 @@
+key,text,tag,file,type
+RocketKeyBindingCategory.label,MissileGirl - Performance Mod,label,KeyBindingCategoryDef/KeyBinding.xml,def
+RocketKeyBindingCategory.description,Disable/Enable MissileGirl features from anywhere using KeyBinds.,description,KeyBindingCategoryDef/KeyBinding.xml,def
+RocketKeyBindingDisable.label,Toggle MissileGirl,label,KeyBindingDef/KeyBinding.xml,def
+RocketKeyToggleAlerts.label,Toggle all alerts,label,KeyBindingDef/KeyBinding.xml,def
+RocketKeyToggleDebugging.label,Toggle MissileGirl debugging mode,label,KeyBindingDef/KeyBinding.xml,def
+RocketKeyToggleForcedSlowdowns.label,Toggle global forced slowdowns,label,KeyBindingDef/KeyBinding.xml,def
+RocketWindow.label,MissileGirl,label,MainButtonDef/MainButton.xml,def
+RocketWindow.description,Open MissileGirl.,description,MainButtonDef/MainButton.xml,def

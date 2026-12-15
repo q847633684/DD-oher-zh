@@ -1,0 +1,669 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Default-->
+  <AM.AMSettings.Presets.Default>Default</AM.AMSettings.Presets.Default>
+  <!--EN: Enables all features the mod has to offer-->
+  <AM.AMSettings.Presets.Default.Desc>Enables all features the mod has to offer</AM.AMSettings.Presets.Default.Desc>
+  <!--EN: No Lassos-->
+  <AM.AMSettings.Presets.NoLassos>No Lassos</AM.AMSettings.Presets.NoLassos>
+  <!--EN: Everything is enabled except lassos. You can still craft and use lassos manually if you want but enemies will not spawn with or use lassos.
+
+* Adds melee attack animations.
+* Adds melee weapon idle animations
+* Adds duels
+* Adds execution animations
+* Adds Unique Skills-->
+  <AM.AMSettings.Presets.NoLassos.Desc>Everything is enabled except lassos. You can still craft and use lassos manually if you want but enemies will not spawn with or use lassos.
+
+* Adds melee attack animations.
+* Adds melee weapon idle animations
+* Adds duels
+* Adds execution animations
+* Adds Unique Skills</AM.AMSettings.Presets.NoLassos.Desc>
+  <!--EN: Vanilla+-->
+  <AM.AMSettings.Presets.VanillaPlus>Vanilla+</AM.AMSettings.Presets.VanillaPlus>
+  <!--EN: Keeps things very close to vanilla combat. Your pawns will not use lassos unless you manually instruct them to. Your pawns can not do executions, ever. Enemies will never do executions or use lassos.
+
+* Adds melee attack animations.
+* Adds melee weapon idle animations
+* Lassos can be used by friendly pawns, but must be equipped and triggered manually.-->
+  <AM.AMSettings.Presets.VanillaPlus.Desc>Keeps things very close to vanilla combat. Your pawns will not use lassos unless you manually instruct them to. Your pawns can not do executions, ever. Enemies will never do executions or use lassos.
+
+* Adds melee attack animations.
+* Adds melee weapon idle animations
+* Lassos can be used by friendly pawns, but must be equipped and triggered manually.</AM.AMSettings.Presets.VanillaPlus.Desc>
+  <!--EN: Animated Pawns Considered Invisible-->
+  <AM.AMSettings.Settings.AllowInvisiblePawns>Animated Pawns Considered Invisible</AM.AMSettings.Settings.AllowInvisiblePawns>
+  <!--EN: When in an animation, such as an execution, pawns are considered invisible by all other pawns and turrets: they will not be actively targeted or shot at. This makes executions less risky.
+Note that pawns in animations can still take damage, such as from stray gunfire or explosions.-->
+  <AM.AMSettings.Settings.AllowInvisiblePawns.Desc>When in an animation, such as an execution, pawns are considered invisible by all other pawns and turrets: they will not be actively targeted or shot at. This makes executions less risky.
+Note that pawns in animations can still take damage, such as from stray gunfire or explosions.</AM.AMSettings.Settings.AllowInvisiblePawns.Desc>
+  <!--EN: Animals Can Be Executed-->
+  <AM.AMSettings.Settings.AnimalsCanBeExecuted>Animals Can Be Executed</AM.AMSettings.Settings.AnimalsCanBeExecuted>
+  <!--EN: Allows animals to be executed.
+You are a bad person if you enable this.-->
+  <AM.AMSettings.Settings.AnimalsCanBeExecuted.Desc>Allows animals to be executed.
+You are a bad person if you enable this.</AM.AMSettings.Settings.AnimalsCanBeExecuted.Desc>
+  <!--EN: Always Animate Weapons-->
+  <AM.AMSettings.Settings.AnimateAtIdle>Always Animate Weapons</AM.AMSettings.Settings.AnimateAtIdle>
+  <!--EN: If enabled, melee weapons are animated whenever they are held, such as when standing drafted or while moving in combat.
+If disabled, animations are limited to duels, special skills and executions.
+
+<b>Leaving this enabled can have a large performance impact on densely populated maps.
+Please reload your save after changing this setting.</b>-->
+  <AM.AMSettings.Settings.AnimateAtIdle.Desc>If enabled, melee weapons are animated whenever they are held, such as when standing drafted or while moving in combat.
+If disabled, animations are limited to duels, special skills and executions.
+
+&lt;b&gt;Leaving this enabled can have a large performance impact on densely populated maps.
+Please reload your save after changing this setting.&lt;/b&gt;</AM.AMSettings.Settings.AnimateAtIdle.Desc>
+  <!--EN: Attack Pause Duration-->
+  <AM.AMSettings.Settings.AttackPauseDuration>Attack Pause Duration</AM.AMSettings.Settings.AttackPauseDuration>
+  <!--EN: When doing a regular melee attack, the animation will very briefly pause at the point when the weapon intersects the target.
+This lets you know whether an attack connected, as well as giving the hit a bit more visual <i>oomph</i>.
+This setting changes the duration of that pause, or disables it entirely. This is a purely visual change and does not affect combat.-->
+  <AM.AMSettings.Settings.AttackPauseDuration.Desc>When doing a regular melee attack, the animation will very briefly pause at the point when the weapon intersects the target.
+This lets you know whether an attack connected, as well as giving the hit a bit more visual &lt;i&gt;oomph&lt;/i&gt;.
+This setting changes the duration of that pause, or disables it entirely. This is a purely visual change and does not affect combat.</AM.AMSettings.Settings.AttackPauseDuration.Desc>
+  <!--EN: Auto Execute-->
+  <AM.AMSettings.Settings.AutoExecute>Auto Execute</AM.AMSettings.Settings.AutoExecute>
+  <!--EN: If true, your pawns will automatically execute enemy pawns in combat, without your input.
+This may include opportunistically using their grappling hooks if the Auto Grapple setting is enabled.
+
+This only changes the <b>default</b> setting. It can also be configured on a per-pawn basis.-->
+  <AM.AMSettings.Settings.AutoExecute.Desc>If true, your pawns will automatically execute enemy pawns in combat, without your input.
+This may include opportunistically using their grappling hooks if the Auto Grapple setting is enabled.
+
+This only changes the &lt;b&gt;default&lt;/b&gt; setting. It can also be configured on a per-pawn basis.</AM.AMSettings.Settings.AutoExecute.Desc>
+  <!--EN: Auto Lasso-->
+  <AM.AMSettings.Settings.AutoGrapple>Auto Lasso</AM.AMSettings.Settings.AutoGrapple>
+  <!--EN: If true, your colonists will automatically use their lassos against enemies.
+
+This only changes the <b>default</b> setting. It can also be configured on a per-pawn basis.-->
+  <AM.AMSettings.Settings.AutoGrapple.Desc>If true, your colonists will automatically use their lassos against enemies.
+
+This only changes the &lt;b&gt;default&lt;/b&gt; setting. It can also be configured on a per-pawn basis.</AM.AMSettings.Settings.AutoGrapple.Desc>
+  <!--EN: Execution Failure Chance (High Skill)-->
+  <AM.AMSettings.Settings.ChanceToFailMaxSkill>Execution Failure Chance (High Skill)</AM.AMSettings.Settings.ChanceToFailMaxSkill>
+  <!--EN: The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time.
+This is the chance when a pawn has 20 melee skill.
+Affects all pawns.-->
+  <AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time.
+This is the chance when a pawn has 20 melee skill.
+Affects all pawns.</AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>
+  <!--EN: Execution Failure Chance (Low Skill)-->
+  <AM.AMSettings.Settings.ChanceToFailMinSkill>Execution Failure Chance (Low Skill)</AM.AMSettings.Settings.ChanceToFailMinSkill>
+  <!--EN: The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time.
+This is the chance when a pawn has 0 melee skill.
+Affects all pawns.-->
+  <AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time.
+This is the chance when a pawn has 0 melee skill.
+Affects all pawns.</AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>
+  <!--EN: Corpse Offset Mode-->
+  <AM.AMSettings.Settings.CorpseOffsetMode>Corpse Offset Mode</AM.AMSettings.Settings.CorpseOffsetMode>
+  <!--EN: In order for the animation to transition seamlessly to regular gameplay, execution animations leave the corpse of the victim in non-vanilla positions and rotations.
+This offset can be confusing however, because the corpse no longer occupies the center of the tile.
+<b>Note:</b> The offset corpses are reset after a save-reload.-->
+  <AM.AMSettings.Settings.CorpseOffsetMode.Desc>In order for the animation to transition seamlessly to regular gameplay, execution animations leave the corpse of the victim in non-vanilla positions and rotations.
+This offset can be confusing however, because the corpse no longer occupies the center of the tile.
+&lt;b&gt;Note:&lt;/b&gt; The offset corpses are reset after a save-reload.</AM.AMSettings.Settings.CorpseOffsetMode.Desc>
+  <!--EN: Draw Names In Animation-->
+  <AM.AMSettings.Settings.DrawNamesInAnimation>Draw Names In Animation</AM.AMSettings.Settings.DrawNamesInAnimation>
+  <!--EN: If true, the name of pawns is drawn below them, just like in the base game.
+If false, the name is not drawn, for a more cinematic animation.-->
+  <AM.AMSettings.Settings.DrawNamesInAnimation.Desc>If true, the name of pawns is drawn below them, just like in the base game.
+If false, the name is not drawn, for a more cinematic animation.</AM.AMSettings.Settings.DrawNamesInAnimation.Desc>
+  <!--EN: Enable Executions-->
+  <AM.AMSettings.Settings.EnableExecutions>Enable Executions</AM.AMSettings.Settings.EnableExecutions>
+  <!--EN: Entirely enables or disables the execution system. Disabling this means that no pawns will ever be able to do executions, and the option is removed from the UI.-->
+  <AM.AMSettings.Settings.EnableExecutions.Desc>Entirely enables or disables the execution system. Disabling this means that no pawns will ever be able to do executions, and the option is removed from the UI.</AM.AMSettings.Settings.EnableExecutions.Desc>
+  <!--EN: Enable Unique Skills-->
+  <AM.AMSettings.Settings.EnableUniqueSkills>Enable Unique Skills</AM.AMSettings.Settings.EnableUniqueSkills>
+  <!--EN: Enables or disables the Unique Skill system.
+Unique Skills are powerful attacks or abilities that are unlocked under certain conditions.
+Only your colonists can use these skills and they must be activated manually. See the Steam workshop page for more info.-->
+  <AM.AMSettings.Settings.EnableUniqueSkills.Desc>Enables or disables the Unique Skill system.
+Unique Skills are powerful attacks or abilities that are unlocked under certain conditions.
+Only your colonists can use these skills and they must be activated manually. See the Steam workshop page for more info.</AM.AMSettings.Settings.EnableUniqueSkills.Desc>
+  <!--EN: Enemies Can Perform Executions-->
+  <AM.AMSettings.Settings.EnemiesCanExecute>Enemies Can Perform Executions</AM.AMSettings.Settings.EnemiesCanExecute>
+  <!--EN: Can enemies perform execution animations?-->
+  <AM.AMSettings.Settings.EnemiesCanExecute.Desc>Can enemies perform execution animations?</AM.AMSettings.Settings.EnemiesCanExecute.Desc>
+  <!--EN: Enemies Can Lasso-->
+  <AM.AMSettings.Settings.EnemiesCanGrapple>Enemies Can Lasso</AM.AMSettings.Settings.EnemiesCanGrapple>
+  <!--EN: Can enemies use lassos (if they have any) to pull your colonists into melee range?-->
+  <AM.AMSettings.Settings.EnemiesCanGrapple.Desc>Can enemies use lassos (if they have any) to pull your colonists into melee range?</AM.AMSettings.Settings.EnemiesCanGrapple.Desc>
+  <!--EN: Execution Cooldown Factor (Enemy)-->
+  <AM.AMSettings.Settings.EnemyExecCooldownFactor>Execution Cooldown Factor (Enemy)</AM.AMSettings.Settings.EnemyExecCooldownFactor>
+  <!--EN: This adjust the execution cooldown time for hostile pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats.-->
+  <AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>This adjust the execution cooldown time for hostile pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats.</AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>
+  <!--EN: Automatic Execution Average Interval (Friendly)-->
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>Automatic Execution Average Interval (Friendly)</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>
+  <!--EN: This is the average time, in seconds, at which friendly pawns will attempt to start an execution animation on the enemy they are currently fighting.
+For example, if this is set to 5 and your pawn is fighting in melee, an execution animation will be triggered on average after 5 seconds.
+This does not affect execution cooldown, which is a pawn-specific stat.
+
+Lower values can greatly impact performance on populated maps.-->
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>This is the average time, in seconds, at which friendly pawns will attempt to start an execution animation on the enemy they are currently fighting.
+For example, if this is set to 5 and your pawn is fighting in melee, an execution animation will be triggered on average after 5 seconds.
+This does not affect execution cooldown, which is a pawn-specific stat.
+
+Lower values can greatly impact performance on populated maps.</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>
+  <!--EN: Automatic Execution Average Interval (Enemy)-->
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>Automatic Execution Average Interval (Enemy)</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>
+  <!--EN: This is the average time, in seconds, at which enemy pawns will attempt to start an execution animation on the target they are currently fighting.
+For example, if this is set to 5 and an enemy is fighting in melee, an execution animation will be triggered on average after 5 seconds.
+This does not affect execution cooldown, which is a pawn-specific stat.
+
+Lower values can greatly impact performance on populated maps.-->
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>This is the average time, in seconds, at which enemy pawns will attempt to start an execution animation on the target they are currently fighting.
+For example, if this is set to 5 and an enemy is fighting in melee, an execution animation will be triggered on average after 5 seconds.
+This does not affect execution cooldown, which is a pawn-specific stat.
+
+Lower values can greatly impact performance on populated maps.</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>
+  <!--EN: Execution Armor Strength-->
+  <AM.AMSettings.Settings.ExecutionArmorCoefficient>Execution Armor Strength</AM.AMSettings.Settings.ExecutionArmorCoefficient>
+  <!--EN: A multiplier on the effectiveness of armor when calculating execution animation outcome.
+Lower values decrease the effect of armor on the outcome, higher values increase the strength of armor.
+Set to 0% to make armor be ignored.-->
+  <AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>A multiplier on the effectiveness of armor when calculating execution animation outcome.
+Lower values decrease the effect of armor on the outcome, higher values increase the strength of armor.
+Set to 0% to make armor be ignored.</AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>
+  <!--EN: Execution Lethality Modifier-->
+  <AM.AMSettings.Settings.ExecutionLethalityModifier>Execution Lethality Modifier</AM.AMSettings.Settings.ExecutionLethalityModifier>
+  <!--EN: A general modifier on the lethality of execution animations. Higher values make executions more lethal. Affects all pawns.-->
+  <AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>A general modifier on the lethality of execution animations. Higher values make executions more lethal. Affects all pawns.</AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>
+  <!--EN: Executions Can Destroy Body Parts-->
+  <AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>Executions Can Destroy Body Parts</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>
+  <!--EN: If true, executions can destroy specific vital body parts, such as the heart or head.
+If false, the pawn is simply killed by 'magic' (no specific part takes damage)
+Note: if disabled, combat log generation does not work properly for the execution, and will give a default message: "<i>name was killed.</i>"-->
+  <AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>If true, executions can destroy specific vital body parts, such as the heart or head.
+If false, the pawn is simply killed by 'magic' (no specific part takes damage)
+Note: if disabled, combat log generation does not work properly for the execution, and will give a default message: "&lt;i&gt;name was killed.&lt;/i&gt;"</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>
+  <!--EN: Executions Are Non Lethal On Friendlies-->
+  <AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>Executions Are Non Lethal On Friendlies</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>
+  <!--EN: If enabled, execution animations on friendly pawns are always non-lethal regardless of other settings.
+Prisoners and slaves are considered friendly.
+
+Useful when trying to stop a mental break or prisoner uprising without causing a bloodbath.-->
+  <AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>If enabled, execution animations on friendly pawns are always non-lethal regardless of other settings.
+Prisoners and slaves are considered friendly.
+
+Useful when trying to stop a mental break or prisoner uprising without causing a bloodbath.</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>
+  <!--EN: Idle Animation Average Interval-->
+  <AM.AMSettings.Settings.FlavourMTB>Idle Animation Average Interval</AM.AMSettings.Settings.FlavourMTB>
+  <!--EN: Pawns standing with their weapon out (such as when drafted) will sometimes play an animation where they swing their weapon about, flourish it etc.
+This option controls the average time, in seconds, between the occurrence of this animation.
+Set to 0 to disable the animations entirely.-->
+  <AM.AMSettings.Settings.FlavourMTB.Desc>Pawns standing with their weapon out (such as when drafted) will sometimes play an animation where they swing their weapon about, flourish it etc.
+This option controls the average time, in seconds, between the occurrence of this animation.
+Set to 0 to disable the animations entirely.</AM.AMSettings.Settings.FlavourMTB.Desc>
+  <!--EN: Friendly Duel Cooldown-->
+  <AM.AMSettings.Settings.FriendlyDuelCooldown>Friendly Duel Cooldown</AM.AMSettings.Settings.FriendlyDuelCooldown>
+  <!--EN: The cooldown time, in seconds, after a friendly duel where a friendly duel cannot be started again.-->
+  <AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>The cooldown time, in seconds, after a friendly duel where a friendly duel cannot be started again.</AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>
+  <!--EN: Execution Cooldown Factor (Friendly)-->
+  <AM.AMSettings.Settings.FriendlyExecCooldownFactor>Execution Cooldown Factor (Friendly)</AM.AMSettings.Settings.FriendlyExecCooldownFactor>
+  <!--EN: This adjust the execution cooldown time for friendly pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats.-->
+  <AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>This adjust the execution cooldown time for friendly pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats.</AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>
+  <!--EN: Friendly Pawn Duel Ability Bonus-->
+  <AM.AMSettings.Settings.FriendlyPawnDuelBonus>Friendly Pawn Duel Ability Bonus</AM.AMSettings.Settings.FriendlyPawnDuelBonus>
+  <!--EN: Positive values act as a duel ability bonus for friendly pawns (including slaves), meaning that they will win duels more often.-->
+  <AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>Positive values act as a duel ability bonus for friendly pawns (including slaves), meaning that they will win duels more often.</AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>
+  <!--EN: Friendly Pawn Lethality Bonus-->
+  <AM.AMSettings.Settings.FriendlyPawnLethalityBonus>Friendly Pawn Lethality Bonus</AM.AMSettings.Settings.FriendlyPawnLethalityBonus>
+  <!--EN: Positive values act as a lethality bonus for friendly pawns (including slaves) in execution & duel outcomes, meaning that they will be lethal more often.-->
+  <AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>Positive values act as a lethality bonus for friendly pawns (including slaves) in execution &amp; duel outcomes, meaning that they will be lethal more often.</AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>
+  <!--EN: Global Animation Speed-->
+  <AM.AMSettings.Settings.GlobalAnimationSpeed>Global Animation Speed</AM.AMSettings.Settings.GlobalAnimationSpeed>
+  <!--EN: A modifier on the speed of all animations.
+Higher is faster.-->
+  <AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>A modifier on the speed of all animations.
+Higher is faster.</AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>
+  <!--EN: Damage Effect-->
+  <AM.AMSettings.Settings.Gore_DamageEffect>Damage Effect</AM.AMSettings.Settings.Gore_DamageEffect>
+  <!--EN: Enable or disable the damage affect in animations.
+The damage effect is normally a small, temporary puff of blood.-->
+  <AM.AMSettings.Settings.Gore_DamageEffect.Desc>Enable or disable the damage affect in animations.
+The damage effect is normally a small, temporary puff of blood.</AM.AMSettings.Settings.Gore_DamageEffect.Desc>
+  <!--EN: Blood (filth)-->
+  <AM.AMSettings.Settings.Gore_FloorBlood>Blood (filth)</AM.AMSettings.Settings.Gore_FloorBlood>
+  <!--EN: Enable or disable the spawning of blood in animations.
+The blood is filth that must be cleaned up. Includes modded blood and mechanoid blood (oil).-->
+  <AM.AMSettings.Settings.Gore_FloorBlood.Desc>Enable or disable the spawning of blood in animations.
+The blood is filth that must be cleaned up. Includes modded blood and mechanoid blood (oil).</AM.AMSettings.Settings.Gore_FloorBlood.Desc>
+  <!--EN: Automatic Lasso Average Interval (Friendly)-->
+  <AM.AMSettings.Settings.GrappleAttemptMTBSeconds>Automatic Lasso Average Interval (Friendly)</AM.AMSettings.Settings.GrappleAttemptMTBSeconds>
+  <!--EN: This is the average time, in seconds, at which friendly pawns will attempt to use their lasso to pull an enemy into melee range.
+If their execution is off cooldown and Auto Execute is enabled, they will immediately execute the lassoed target too.-->
+  <AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>This is the average time, in seconds, at which friendly pawns will attempt to use their lasso to pull an enemy into melee range.
+If their execution is off cooldown and Auto Execute is enabled, they will immediately execute the lassoed target too.</AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>
+  <!--EN: Automatic Lasso Average Interval (Enemy)-->
+  <AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>Automatic Lasso Average Interval (Enemy)</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>
+  <!--EN: This is the average time, in seconds, at which enemy pawns will attempt to use their lasso to pull a target into melee range.
+If their execution is off cooldown and 'Enemies Can Perform Executions' is enabled, they will immediately execute the lassoed target too.-->
+  <AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>This is the average time, in seconds, at which enemy pawns will attempt to use their lasso to pull a target into melee range.
+If their execution is off cooldown and 'Enemies Can Perform Executions' is enabled, they will immediately execute the lassoed target too.</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>
+  <!--EN: Lasso Travel Speed-->
+  <AM.AMSettings.Settings.GrappleSpeed>Lasso Travel Speed</AM.AMSettings.Settings.GrappleSpeed>
+  <!--EN: Adjusts the speed <b>(not cooldown)</b> of lassos, making it faster or slower to ensnare and pull in an enemy.
+Higher values make the lasso faster.
+Affects all pawns.-->
+  <AM.AMSettings.Settings.GrappleSpeed.Desc>Adjusts the speed &lt;b&gt;(not cooldown)&lt;/b&gt; of lassos, making it faster or slower to ensnare and pull in an enemy.
+Higher values make the lasso faster.
+Affects all pawns.</AM.AMSettings.Settings.GrappleSpeed.Desc>
+  <!--EN: Executions & Duels-->
+  <AM.AMSettings.Settings.Header.Executions___Duels>Executions &amp; Duels</AM.AMSettings.Settings.Header.Executions___Duels>
+  <!--EN: General-->
+  <AM.AMSettings.Settings.Header.General>General</AM.AMSettings.Settings.Header.General>
+  <!--EN: Lasso-->
+  <AM.AMSettings.Settings.Header.Lasso>Lasso</AM.AMSettings.Settings.Header.Lasso>
+  <!--EN: Other-->
+  <AM.AMSettings.Settings.Header.Other>Other</AM.AMSettings.Settings.Header.Other>
+  <!--EN: Performance-->
+  <AM.AMSettings.Settings.Header.Performance>Performance</AM.AMSettings.Settings.Header.Performance>
+  <!--EN: Visuals-->
+  <AM.AMSettings.Settings.Header.Visuals>Visuals</AM.AMSettings.Settings.Header.Visuals>
+  <!--EN: Lasso Commonality-->
+  <AM.AMSettings.Settings.LassoSpawnChance>Lasso Commonality</AM.AMSettings.Settings.LassoSpawnChance>
+  <!--EN: This is the % chance for any <b>melee fighter</b> pawn to spawn with a lasso equipped.
+Set this to 0% to disable natural lasso generation on pawns.-->
+  <AM.AMSettings.Settings.LassoSpawnChance.Desc>This is the % chance for any &lt;b&gt;melee fighter&lt;/b&gt; pawn to spawn with a lasso equipped.
+Set this to 0% to disable natural lasso generation on pawns.</AM.AMSettings.Settings.LassoSpawnChance.Desc>
+  <!--EN: Max Duel Duration-->
+  <AM.AMSettings.Settings.MaxDuelDuration>Max Duel Duration</AM.AMSettings.Settings.MaxDuelDuration>
+  <!--EN: The maximum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel.-->
+  <AM.AMSettings.Settings.MaxDuelDuration.Desc>The maximum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel.</AM.AMSettings.Settings.MaxDuelDuration.Desc>
+  <!--EN: Max Building Fill For Lasso Drag-->
+  <AM.AMSettings.Settings.MaxFillPctForLasso>Max Building Fill For Lasso Drag</AM.AMSettings.Settings.MaxFillPctForLasso>
+  <!--EN: The maximum 'fill' percentage of a building that a pawn can be dragged through by a lasso.
+Lower values mean that pawns can <b>not</b> be dragged through/over partial cover such as sand bags or embrasures. A value of 100% means that the lasso can pull pawns though/over anything except completely solid walls and buildings.-->
+  <AM.AMSettings.Settings.MaxFillPctForLasso.Desc>The maximum 'fill' percentage of a building that a pawn can be dragged through by a lasso.
+Lower values mean that pawns can &lt;b&gt;not&lt;/b&gt; be dragged through/over partial cover such as sand bags or embrasures. A value of 100% means that the lasso can pull pawns though/over anything except completely solid walls and buildings.</AM.AMSettings.Settings.MaxFillPctForLasso.Desc>
+  <!--EN: Max Pawn Size-->
+  <AM.AMSettings.Settings.MaxLassoBodySize>Max Pawn Size</AM.AMSettings.Settings.MaxLassoBodySize>
+  <!--EN: The maximum 'body size' that a pawn can have in order for it to be lassoed.
+For reference, here are some example body sizes:
+• Chicken: 0.3
+• Human: 1
+• Boomalope: 2
+• Warg: 3
+• Thrumbo: 4
+
+
+Set to zero to disable the body size limit.-->
+  <AM.AMSettings.Settings.MaxLassoBodySize.Desc>The maximum 'body size' that a pawn can have in order for it to be lassoed.
+For reference, here are some example body sizes:
+• Chicken: 0.3
+• Human: 1
+• Boomalope: 2
+• Warg: 3
+• Thrumbo: 4
+
+
+Set to zero to disable the body size limit.</AM.AMSettings.Settings.MaxLassoBodySize.Desc>
+  <!--EN: Max Pawn Mass-->
+  <AM.AMSettings.Settings.MaxLassoMass>Max Pawn Mass</AM.AMSettings.Settings.MaxLassoMass>
+  <!--EN: The maximum mass that a pawn can have in order for it to be lassoed. The mass is measured in kilograms. You can check the mass of pawns in their Stat sheet.
+Set to zero to disable the mass limit.-->
+  <AM.AMSettings.Settings.MaxLassoMass.Desc>The maximum mass that a pawn can have in order for it to be lassoed. The mass is measured in kilograms. You can check the mass of pawns in their Stat sheet.
+Set to zero to disable the mass limit.</AM.AMSettings.Settings.MaxLassoMass.Desc>
+  <!--EN: Max Processing Threads-->
+  <AM.AMSettings.Settings.MaxProcessingThreads>Max Processing Threads</AM.AMSettings.Settings.MaxProcessingThreads>
+  <!--EN: The maximum number of CPU threads to use when processing pawns for automatic executions & lasso usage.
+If set to 0, the thread count is automatically determined based on your CPU, and if set to 1 then multi-threaded processing is disabled.
+Set to 1 if you experience error spam caused by a mod conflict, although it will decrease performance considerably.-->
+  <AM.AMSettings.Settings.MaxProcessingThreads.Desc>The maximum number of CPU threads to use when processing pawns for automatic executions &amp; lasso usage.
+If set to 0, the thread count is automatically determined based on your CPU, and if set to 1 then multi-threaded processing is disabled.
+Set to 1 if you experience error spam caused by a mod conflict, although it will decrease performance considerably.</AM.AMSettings.Settings.MaxProcessingThreads.Desc>
+  <!--EN: Amount Skill Affects Execution Cooldown-->
+  <AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>Amount Skill Affects Execution Cooldown</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>
+  <!--EN: The amount that melee skill affects execution cooldown time.
+Higher melee skill means lower cooldown, changing this value increases or decreases the effect of melee skill.
+Set to 0% to disable melee skill as a factor.
+
+Note: only affects friendly pawns.-->
+  <AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>The amount that melee skill affects execution cooldown time.
+Higher melee skill means lower cooldown, changing this value increases or decreases the effect of melee skill.
+Set to 0% to disable melee skill as a factor.
+
+Note: only affects friendly pawns.</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>
+  <!--EN: Min Duel Duration-->
+  <AM.AMSettings.Settings.MinDuelDuration>Min Duel Duration</AM.AMSettings.Settings.MinDuelDuration>
+  <!--EN: The minimum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel.-->
+  <AM.AMSettings.Settings.MinDuelDuration.Desc>The minimum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel.</AM.AMSettings.Settings.MinDuelDuration.Desc>
+  <!--EN: Minimum Manipulation-->
+  <AM.AMSettings.Settings.MinManipulationToLasso>Minimum Manipulation</AM.AMSettings.Settings.MinManipulationToLasso>
+  <!--EN: The minimum Manipulation stat required to use a lasso.
+Affects all pawns.-->
+  <AM.AMSettings.Settings.MinManipulationToLasso.Desc>The minimum Manipulation stat required to use a lasso.
+Affects all pawns.</AM.AMSettings.Settings.MinManipulationToLasso.Desc>
+  <!--EN: Minimum Melee Skill-->
+  <AM.AMSettings.Settings.MinMeleeSkillToLasso>Minimum Melee Skill</AM.AMSettings.Settings.MinMeleeSkillToLasso>
+  <!--EN: The minumum melee skill required to use a lasso.
+Affects all pawns.-->
+  <AM.AMSettings.Settings.MinMeleeSkillToLasso.Desc>The minumum melee skill required to use a lasso.
+Affects all pawns.</AM.AMSettings.Settings.MinMeleeSkillToLasso.Desc>
+  <!--EN: Move Animation Speed-->
+  <AM.AMSettings.Settings.MoveAnimSpeedCoef>Move Animation Speed</AM.AMSettings.Settings.MoveAnimSpeedCoef>
+  <!--EN: Changes the speed of the movement animations.
+Higher values increase the speed. This is just a visual change, it obviously doesn't change the pawn's movement speed.-->
+  <AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>Changes the speed of the movement animations.
+Higher values increase the speed. This is just a visual change, it obviously doesn't change the pawn's movement speed.</AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>
+  <!--EN: Multithreaded Matrix Calculations-->
+  <AM.AMSettings.Settings.MultithreadedMatrixCalculations>Multithreaded Matrix Calculations</AM.AMSettings.Settings.MultithreadedMatrixCalculations>
+  <!--EN: When enabled, multiple CPU threads are used to calculate complex matrix transformation needed for animations.
+The number of threads is given by the Max Processing Threads setting.-->
+  <AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>When enabled, multiple CPU threads are used to calculate complex matrix transformation needed for animations.
+The number of threads is given by the Max Processing Threads setting.</AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>
+  <!--EN: Duel Normal Distribution-->
+  <AM.AMSettings.Settings.NormalDist>Duel Normal Distribution</AM.AMSettings.Settings.NormalDist>
+  <!--EN: Higher values make duel outcomes less dependent on duel ability and more on randomness, lower values make the outcome more dependent on duel ability and less on randomness.
+
+Technical: This is the standard deviation used in the duel outcome normal distribution curve.-->
+  <AM.AMSettings.Settings.NormalDist.Desc>Higher values make duel outcomes less dependent on duel ability and more on randomness, lower values make the outcome more dependent on duel ability and less on randomness.
+
+Technical: This is the standard deviation used in the duel outcome normal distribution curve.</AM.AMSettings.Settings.NormalDist.Desc>
+  <!--EN: Offscreen Culling-->
+  <AM.AMSettings.Settings.OffscreenCulling>Offscreen Culling</AM.AMSettings.Settings.OffscreenCulling>
+  <!--EN: When enabled, offscreen animations are not drawn to save time and increase FPS.
+This option is only here in case there are unexpected bugs related to this culling.-->
+  <AM.AMSettings.Settings.OffscreenCulling.Desc>When enabled, offscreen animations are not drawn to save time and increase FPS.
+This option is only here in case there are unexpected bugs related to this culling.</AM.AMSettings.Settings.OffscreenCulling.Desc>
+  <!--EN: Scan Tick Interval-->
+  <AM.AMSettings.Settings.ScanTickInterval>Scan Tick Interval</AM.AMSettings.Settings.ScanTickInterval>
+  <!--EN: The number of ticks between scanning all pawns on the map for automatic execution/duel/lasso opportunities.
+Higher values can increase FPS at the cost of less responsiveness.-->
+  <AM.AMSettings.Settings.ScanTickInterval.Desc>The number of ticks between scanning all pawns on the map for automatic execution/duel/lasso opportunities.
+Higher values can increase FPS at the cost of less responsiveness.</AM.AMSettings.Settings.ScanTickInterval.Desc>
+  <!--EN: Send Anonymous Patch Statistics-->
+  <AM.AMSettings.Settings.SendStatistics>Send Anonymous Patch Statistics</AM.AMSettings.Settings.SendStatistics>
+  <!--EN: When a mod is missing a patch (that allows the melee weapons to do animations), the ID of said mod is anonymously logged to let this mod's author know that a patch is needed. The <b>only</b> information logged is: mod ID, mod name, weapon count.
+You can opt out of this functionality by disabling this option.
+Note: logging does not occur the first time you run the game with this mod.-->
+  <AM.AMSettings.Settings.SendStatistics.Desc>When a mod is missing a patch (that allows the melee weapons to do animations), the ID of said mod is anonymously logged to let this mod's author know that a patch is needed. The &lt;b&gt;only&lt;/b&gt; information logged is: mod ID, mod name, weapon count.
+You can opt out of this functionality by disabling this option.
+Note: logging does not occur the first time you run the game with this mod.</AM.AMSettings.Settings.SendStatistics.Desc>
+  <!--EN: Show Execution Outcome Text-->
+  <AM.AMSettings.Settings.ShowExecutionMotes>Show Execution Outcome Text</AM.AMSettings.Settings.ShowExecutionMotes>
+  <!--EN: Enables or disables the text popup that shows the outcome of an execution (i.e. injure, down or kill) when an execution animation plays.-->
+  <AM.AMSettings.Settings.ShowExecutionMotes.Desc>Enables or disables the text popup that shows the outcome of an execution (i.e. injure, down or kill) when an execution animation plays.</AM.AMSettings.Settings.ShowExecutionMotes.Desc>
+  <!--EN: Show Hands-->
+  <AM.AMSettings.Settings.ShowHands>Show Hands</AM.AMSettings.Settings.ShowHands>
+  <!--EN: Should pawn hands be displayed holding melee weapons?-->
+  <AM.AMSettings.Settings.ShowHands.Desc>Should pawn hands be displayed holding melee weapons?</AM.AMSettings.Settings.ShowHands.Desc>
+  <!--EN: Increase Animation Speed When Attacks Are Fast-->
+  <AM.AMSettings.Settings.SpeedUpAttackAnims>Increase Animation Speed When Attacks Are Fast</AM.AMSettings.Settings.SpeedUpAttackAnims>
+  <!--EN: If enabled, the speed of melee attack animations will be automatically increased to match the pawn's melee speed.
+If false, the attack animation speed will never change however the animation may be interrupted by the next attack animation starting before the last one ended.
+This is a purely visual change and does not affect combat.-->
+  <AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>If enabled, the speed of melee attack animations will be automatically increased to match the pawn's melee speed.
+If false, the attack animation speed will never change however the animation may be interrupted by the next attack animation starting before the last one ended.
+This is a purely visual change and does not affect combat.</AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>
+  <!--EN: Weapon Trail Color-->
+  <AM.AMSettings.Settings.TrailColor>Weapon Trail Color</AM.AMSettings.Settings.TrailColor>
+  <!--EN: The base color of weapon trails. If you set the alpha to 0, trails will be disabled.-->
+  <AM.AMSettings.Settings.TrailColor.Desc>The base color of weapon trails. If you set the alpha to 0, trails will be disabled.</AM.AMSettings.Settings.TrailColor.Desc>
+  <!--EN: Weapon Trail Length-->
+  <AM.AMSettings.Settings.TrailLengthScale>Weapon Trail Length</AM.AMSettings.Settings.TrailLengthScale>
+  <!--EN: A multiplier on the length of weapon trails. If 0%, trails are disabled.-->
+  <AM.AMSettings.Settings.TrailLengthScale.Desc>A multiplier on the length of weapon trails. If 0%, trails are disabled.</AM.AMSettings.Settings.TrailLengthScale.Desc>
+  <!--EN: Show Warning Before Executing Friendly-->
+  <AM.AMSettings.Settings.WarnOfFriendlyExecution>Show Warning Before Executing Friendly</AM.AMSettings.Settings.WarnOfFriendlyExecution>
+  <!--EN: Prevents you from accidentally executing a friendly pawn by requiring you to hold the [Shift] key when selecting a friendly pawn for execution.-->
+  <AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>Prevents you from accidentally executing a friendly pawn by requiring you to hold the [Shift] key when selecting a friendly pawn for execution.</AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>
+  <!--EN: Individual Animation Settings-->
+  <AM.AMSettings.Settings.animSettings>Individual Animation Settings</AM.AMSettings.Settings.animSettings>
+  <!--EN: Animation-->
+  <AM.Animation>Animation</AM.Animation>
+  <!--EN: {Pawn} is dead-->
+  <AM.Error.Duel.Dead>{Pawn} is dead</AM.Error.Duel.Dead>
+  <!--EN: {Pawn} is downed-->
+  <AM.Error.Duel.Down>{Pawn} is downed</AM.Error.Duel.Down>
+  <!--EN: Int.Error: {Error}-->
+  <AM.Error.Duel.Internal>Int.Error: {Error}</AM.Error.Duel.Internal>
+  <!--EN: {Pawn} does not have a valid melee weapon-->
+  <AM.Error.Duel.MissingWeapon>{Pawn} does not have a valid melee weapon</AM.Error.Duel.MissingWeapon>
+  <!--EN: The weapon(s) these pawns are carrying cannot be used to duel with.-->
+  <AM.Error.Duel.NoAnim>The weapon(s) these pawns are carrying cannot be used to duel with.</AM.Error.Duel.NoAnim>
+  <!--EN: These melee weapons cannot be used to duel-->
+  <AM.Error.Duel.NoAnim.Short>These melee weapons cannot be used to duel</AM.Error.Duel.NoAnim.Short>
+  <!--EN: {0} cannot reach {1} to start a duel-->
+  <AM.Error.Duel.NoPath>{0} cannot reach {1} to start a duel</AM.Error.Duel.NoPath>
+  <!--EN: {Pawn} cannot be dueled right now-->
+  <AM.Error.Duel.NotSpawned>{Pawn} cannot be dueled right now</AM.Error.Duel.NotSpawned>
+  <!--EN: {Pawn} is not available-->
+  <AM.Error.Duel.NotSpawned.Short>{Pawn} is not available</AM.Error.Duel.NotSpawned.Short>
+  <!--EN: {0}'s duel is on cooldown-->
+  <AM.Error.Duel.OnCooldown>{0}'s duel is on cooldown</AM.Error.Duel.OnCooldown>
+  <!--EN: {0} got tired of waiting for {1} to arrive to their duel, and called it off.-->
+  <AM.Error.Duel.WaitedTooLong>{0} got tired of waiting for {1} to arrive to their duel, and called it off.</AM.Error.Duel.WaitedTooLong>
+  <!--EN: {Exec} use their fists for execution: {Additional}.-->
+  <AM.Error.Exec.BadFists>{Exec} use their fists for execution: {Additional}.</AM.Error.Exec.BadFists>
+  <!--EN: Cannot use their fists for execution-->
+  <AM.Error.Exec.BadFists.Short>Cannot use their fists for execution</AM.Error.Exec.BadFists.Short>
+  <!--EN: {Target} is not a valid target.-->
+  <AM.Error.Exec.BadRace>{Target} is not a valid target.</AM.Error.Exec.BadRace>
+  <!--EN: {Target} is not a valid target-->
+  <AM.Error.Exec.BadRace.Short>{Target} is not a valid target</AM.Error.Exec.BadRace.Short>
+  <!--EN: {Exec} has no weapon and cannot use their fists: {Additional}-->
+  <AM.Error.Exec.CannotFist>{Exec} has no weapon and cannot use their fists: {Additional}</AM.Error.Exec.CannotFist>
+  <!--EN: {Exec} cannot use their fists-->
+  <AM.Error.Exec.CannotFist.Short>{Exec} cannot use their fists</AM.Error.Exec.CannotFist.Short>
+  <!--EN: {Exec}'s execution is on cooldown-->
+  <AM.Error.Exec.Cooldown>{Exec}'s execution is on cooldown</AM.Error.Exec.Cooldown>
+  <!--EN: Execution on cooldown-->
+  <AM.Error.Exec.Cooldown.Short>Execution on cooldown</AM.Error.Exec.Cooldown.Short>
+  <!--EN: {Exec} is dead-->
+  <AM.Error.Exec.Dead>{Exec} is dead</AM.Error.Exec.Dead>
+  <!--EN: {Target} is dead-->
+  <AM.Error.Exec.DeadTarget>{Target} is dead</AM.Error.Exec.DeadTarget>
+  <!--EN: {Exec} is downed-->
+  <AM.Error.Exec.Downed>{Exec} is downed</AM.Error.Exec.Downed>
+  <!--EN: {Target} is downed. Downed pawns cannot be executed.-->
+  <AM.Error.Exec.DownedTarget>{Target} is downed. Downed pawns cannot be executed.</AM.Error.Exec.DownedTarget>
+  <!--EN: {Target} is downed-->
+  <AM.Error.Exec.DownedTarget.Short>{Target} is downed</AM.Error.Exec.DownedTarget.Short>
+  <!--EN: Cannot execute: {0}-->
+  <AM.Error.Exec.FloatMenu>Cannot execute: {0}</AM.Error.Exec.FloatMenu>
+  <!--EN: {Target} cannot be executed right now-->
+  <AM.Error.Exec.InAnimation>{Target} cannot be executed right now</AM.Error.Exec.InAnimation>
+  <!--EN: Int.Error: {Error}-->
+  <AM.Error.Exec.Internal>Int.Error: {Error}</AM.Error.Exec.Internal>
+  <!--EN: {Exec} cannot perform any execution animations using their {Weapon}.\nThis is probably due to a lack of melee skill or because all animations are disabled in the mod settings.-->
+  <AM.Error.Exec.NoAnims>{Exec} cannot perform any execution animations using their {Weapon}.\nThis is probably due to a lack of melee skill or because all animations are disabled in the mod settings.</AM.Error.Exec.NoAnims>
+  <!--EN: No animations available-->
+  <AM.Error.Exec.NoAnims.Short>No animations available</AM.Error.Exec.NoAnims.Short>
+  <!--EN: {Exec} cannot reach {Target} by walking, and their lasso is unavailable or unusable.-->
+  <AM.Error.Exec.NoPath>{Exec} cannot reach {Target} by walking, and their lasso is unavailable or unusable.</AM.Error.Exec.NoPath>
+  <!--EN: No path to target-->
+  <AM.Error.Exec.NoPath.Short>No path to target</AM.Error.Exec.NoPath.Short>
+  <!--EN: There is not enough space to perform any execution animation here-->
+  <AM.Error.Exec.NoSpace>There is not enough space to perform any execution animation here</AM.Error.Exec.NoSpace>
+  <!--EN: Not enough space-->
+  <AM.Error.Exec.NoSpace.Short>Not enough space</AM.Error.Exec.NoSpace.Short>
+  <!--EN: {Target} is not adjacent to {Exec}, and cannot be lassoed or walked to.-->
+  <AM.Error.Exec.NoWalk>{Target} is not adjacent to {Exec}, and cannot be lassoed or walked to.</AM.Error.Exec.NoWalk>
+  <!--EN: {Target} cannot be reached-->
+  <AM.Error.Exec.NoWalk.Short>{Target} cannot be reached</AM.Error.Exec.NoWalk.Short>
+  <!--EN: {Exec} is not wielding a valid melee weapon-->
+  <AM.Error.Exec.NoWeapon>{Exec} is not wielding a valid melee weapon</AM.Error.Exec.NoWeapon>
+  <!--EN: No melee weapon-->
+  <AM.Error.Exec.NoWeapon.Short>No melee weapon</AM.Error.Exec.NoWeapon.Short>
+  <!--EN: {Exec} cannot execute anyone right now-->
+  <AM.Error.Exec.SelfInAnimation>{Exec} cannot execute anyone right now</AM.Error.Exec.SelfInAnimation>
+  <!--EN: {Exec} is stunned-->
+  <AM.Error.Exec.Stunned>{Exec} is stunned</AM.Error.Exec.Stunned>
+  <!--EN: {Target} is already in melee range-->
+  <AM.Error.Grapple.AlreadyAtTarget>{Target} is already in melee range</AM.Error.Grapple.AlreadyAtTarget>
+  <!--EN: {Target} is already being lassoed-->
+  <AM.Error.Grapple.AlreadyTarget>{Target} is already being lassoed</AM.Error.Grapple.AlreadyTarget>
+  <!--EN: Already being lassoed-->
+  <AM.Error.Grapple.AlreadyTarget.Short>Already being lassoed</AM.Error.Grapple.AlreadyTarget.Short>
+  <!--EN: {Target} is not a valid lasso target.-->
+  <AM.Error.Grapple.BadRace>{Target} is not a valid lasso target.</AM.Error.Grapple.BadRace>
+  <!--EN: {Target} is not a valid lasso target-->
+  <AM.Error.Grapple.BadRace.Short>{Target} is not a valid lasso target</AM.Error.Grapple.BadRace.Short>
+  <!--EN: {Grappler}'s lasso is on cooldown-->
+  <AM.Error.Grapple.Cooldown>{Grappler}'s lasso is on cooldown</AM.Error.Grapple.Cooldown>
+  <!--EN: Lasso on cooldown-->
+  <AM.Error.Grapple.Cooldown.Short>Lasso on cooldown</AM.Error.Grapple.Cooldown.Short>
+  <!--EN: {Grappler} is dead-->
+  <AM.Error.Grapple.Dead>{Grappler} is dead</AM.Error.Grapple.Dead>
+  <!--EN: {Target} is dead-->
+  <AM.Error.Grapple.DeadTarget>{Target} is dead</AM.Error.Grapple.DeadTarget>
+  <!--EN: {Grappler} is downed-->
+  <AM.Error.Grapple.Downed>{Grappler} is downed</AM.Error.Grapple.Downed>
+  <!--EN: Cannot lasso: {0}-->
+  <AM.Error.Grapple.FloatMenu>Cannot lasso: {0}</AM.Error.Grapple.FloatMenu>
+  <!--EN: {Target} cannot be lassoed right now-->
+  <AM.Error.Grapple.InAnimation>{Target} cannot be lassoed right now</AM.Error.Grapple.InAnimation>
+  <!--EN: Int.Error: {Error}-->
+  <AM.Error.Grapple.Internal>Int.Error: {Error}</AM.Error.Grapple.Internal>
+  <!--EN: {Grappler} does not have the required manipulation to use their lasso-->
+  <AM.Error.Grapple.Manipulation>{Grappler} does not have the required manipulation to use their lasso</AM.Error.Grapple.Manipulation>
+  <!--EN: Not enough manipulation-->
+  <AM.Error.Grapple.Manipulation.Short>Not enough manipulation</AM.Error.Grapple.Manipulation.Short>
+  <!--EN: {Target} is too heavy for {Grappler} to lasso-->
+  <AM.Error.Grapple.Mass>{Target} is too heavy for {Grappler} to lasso</AM.Error.Grapple.Mass>
+  <!--EN: {Target} is too heavy-->
+  <AM.Error.Grapple.Mass.Short>{Target} is too heavy</AM.Error.Grapple.Mass.Short>
+  <!--EN: No line of sight-->
+  <AM.Error.Grapple.MissingLOS>No line of sight</AM.Error.Grapple.MissingLOS>
+  <!--EN: There is no free spot around {Grappler} to drag {Target} to-->
+  <AM.Error.Grapple.NoDest>There is no free spot around {Grappler} to drag {Target} to</AM.Error.Grapple.NoDest>
+  <!--EN: No free spot around {Grappler}-->
+  <AM.Error.Grapple.NoDest.Short>No free spot around {Grappler}</AM.Error.Grapple.NoDest.Short>
+  <!--EN: {Grappler} cannot lasso right now-->
+  <AM.Error.Grapple.SelfInAnimation>{Grappler} cannot lasso right now</AM.Error.Grapple.SelfInAnimation>
+  <!--EN: {Target} is too large for {Grappler} to lasso-->
+  <AM.Error.Grapple.Size>{Target} is too large for {Grappler} to lasso</AM.Error.Grapple.Size>
+  <!--EN: {Target} is too large-->
+  <AM.Error.Grapple.Size.Short>{Target} is too large</AM.Error.Grapple.Size.Short>
+  <!--EN: {Grappler} does not have the required melee skill ({MeleeSkill}) to use their lasso-->
+  <AM.Error.Grapple.SkillIssue>{Grappler} does not have the required melee skill ({MeleeSkill}) to use their lasso</AM.Error.Grapple.SkillIssue>
+  <!--EN: Not enough melee skill-->
+  <AM.Error.Grapple.SkillIssue.Short>Not enough melee skill</AM.Error.Grapple.SkillIssue.Short>
+  <!--EN: {Grappler} is stunned-->
+  <AM.Error.Grapple.Stunned>{Grappler} is stunned</AM.Error.Grapple.Stunned>
+  <!--EN: {Target} is out of reach of {Grappler}'s lasso-->
+  <AM.Error.Grapple.TooFar>{Target} is out of reach of {Grappler}'s lasso</AM.Error.Grapple.TooFar>
+  <!--EN: Too far away-->
+  <AM.Error.Grapple.TooFar.Short>Too far away</AM.Error.Grapple.TooFar.Short>
+  <!--EN: Execute {0}-->
+  <AM.Exec.FloatMenu>Execute {0}</AM.Exec.FloatMenu>
+  <!--EN: (lasso)-->
+  <AM.Exec.FloatMenu.Lasso>(lasso)</AM.Exec.FloatMenu.Lasso>
+  <!--EN: Perform an execution animation on {1}.\nPossible outcomes based on weapon, melee skill, armor, mod settings etc:\n{2}-->
+  <AM.Exec.FloatMenu.Tip>Perform an execution animation on {1}.\nPossible outcomes based on weapon, melee skill, armor, mod settings etc:\n{2}</AM.Exec.FloatMenu.Tip>
+  <!--EN: (walk to target)-->
+  <AM.Exec.FloatMenu.Walk>(walk to target)</AM.Exec.FloatMenu.Walk>
+  <!--EN: Downed-->
+  <AM.ExecutionOutcome.Downed>Downed</AM.ExecutionOutcome.Downed>
+  <!--EN: Failed!-->
+  <AM.ExecutionOutcome.Failed>Failed!</AM.ExecutionOutcome.Failed>
+  <!--EN: Injured-->
+  <AM.ExecutionOutcome.Injured>Injured</AM.ExecutionOutcome.Injured>
+  <!--EN: Killed-->
+  <AM.ExecutionOutcome.Killed>Killed</AM.ExecutionOutcome.Killed>
+  <!--EN: {0}'s current job cannot be interrupted-->
+  <AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>{0}'s current job cannot be interrupted</AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>
+  <!--EN: Manually start a duel between two friendly pawns with valid weapons. Prisoners cannot participate.\n\nThis is a friendly duel, nobody will be hurt.-->
+  <AM.Gizmos.DuelSpot.StartDuel.Desc>Manually start a duel between two friendly pawns with valid weapons. Prisoners cannot participate.\n\nThis is a friendly duel, nobody will be hurt.</AM.Gizmos.DuelSpot.StartDuel.Desc>
+  <!--EN: An unexpected error caused the duel to not be able to be started. Please send logs to the mod author.-->
+  <AM.Gizmos.DuelSpot.StartDuel.FailedToStart>An unexpected error caused the duel to not be able to be started. Please send logs to the mod author.</AM.Gizmos.DuelSpot.StartDuel.FailedToStart>
+  <!--EN: Select a pawn to duel-->
+  <AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>Select a pawn to duel</AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>
+  <!--EN: The duel spot is forbidden-->
+  <AM.Gizmos.DuelSpot.StartDuel.Forbidden>The duel spot is forbidden</AM.Gizmos.DuelSpot.StartDuel.Forbidden>
+  <!--EN: The duel spot is currently in use-->
+  <AM.Gizmos.DuelSpot.StartDuel.InUse>The duel spot is currently in use</AM.Gizmos.DuelSpot.StartDuel.InUse>
+  <!--EN: {0}'s weapon cannot be used to duel {1}, their weapons are incompatible (must be long weapons, not short)-->
+  <AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>{0}'s weapon cannot be used to duel {1}, their weapons are incompatible (must be long weapons, not short)</AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>
+  <!--EN: Start duel-->
+  <AM.Gizmos.DuelSpot.StartDuel.Label>Start duel</AM.Gizmos.DuelSpot.StartDuel.Label>
+  <!--EN: {0} does not have a valid melee weapon (must be long weapon, not short)-->
+  <AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>{0} does not have a valid melee weapon (must be long weapon, not short)</AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>
+  <!--EN: {0} cannot reach the duel spot-->
+  <AM.Gizmos.DuelSpot.StartDuel.NoPath>{0} cannot reach the duel spot</AM.Gizmos.DuelSpot.StartDuel.NoPath>
+  <!--EN: {0} cannot do a friendly duel for another {2} seconds-->
+  <AM.Gizmos.DuelSpot.StartDuel.OnCooldown>{0} cannot do a friendly duel for another {2} seconds</AM.Gizmos.DuelSpot.StartDuel.OnCooldown>
+  <!--EN: Toggle visibility-->
+  <AM.Gizmos.DuelSpot.ToggleVisibility>Toggle visibility</AM.Gizmos.DuelSpot.ToggleVisibility>
+  <!--EN: Makes this duel spot invisible, or shows it again.\nWarning: it really is invisible! Don't forget where you put it down or you may struggle to find it again...-->
+  <AM.Gizmos.DuelSpot.ToggleVisibility.Desc>Makes this duel spot invisible, or shows it again.\nWarning: it really is invisible! Don't forget where you put it down or you may struggle to find it again...</AM.Gizmos.DuelSpot.ToggleVisibility.Desc>
+  <!--EN: Lasso {0}-->
+  <AM.Grapple.FloatMenu>Lasso {0}</AM.Grapple.FloatMenu>
+  <!--EN: Use a lasso to pull {1} towards {0}.\nThis does not harm {1}.-->
+  <AM.Grapple.FloatMenu.Tip>Use a lasso to pull {1} towards {0}.\nThis does not harm {1}.</AM.Grapple.FloatMenu.Tip>
+  <!--EN: Use a lasso to pull {1} towards {0}.\nThis does not harm {1}, but it does put them into melee/execution range.-->
+  <AM.Grapple.FloatMenu.TipEnemy>Use a lasso to pull {1} towards {0}.\nThis does not harm {1}, but it does put them into melee/execution range.</AM.Grapple.FloatMenu.TipEnemy>
+  <!--EN: Loading Melee Animation-->
+  <AM.LoadingText>Loading Melee Animation</AM.LoadingText>
+  <!--EN: Epicguru's Melee Animation-->
+  <AM.ModTitle>Epicguru's Melee Animation</AM.ModTitle>
+  <!--EN: The invisibilty optimization has been disabled by the Melee Animation mod due to visual bugs.-->
+  <AM.Patch.OptDisabled>The invisibilty optimization has been disabled by the Melee Animation mod due to visual bugs.</AM.Patch.OptDisabled>
+  <!--EN: Down-->
+  <AM.ProbReport.Down>Down</AM.ProbReport.Down>
+  <!--EN: Fail-->
+  <AM.ProbReport.Fail>Fail</AM.ProbReport.Fail>
+  <!--EN: Injure-->
+  <AM.ProbReport.Injure>Injure</AM.ProbReport.Injure>
+  <!--EN: Kill-->
+  <AM.ProbReport.Kill>Kill</AM.ProbReport.Kill>
+  <!--EN: The skill is already active.-->
+  <AM.Skill.AlreadyActive>The skill is already active.</AM.Skill.AlreadyActive>
+  <!--EN: Target invalid state.-->
+  <AM.Skill.BadTargetState>Target invalid state.</AM.Skill.BadTargetState>
+  <!--EN: Missing required weapon.-->
+  <AM.Skill.BadWeapon>Missing required weapon.</AM.Skill.BadWeapon>
+  <!--EN: Can't cast {0}: {1}-->
+  <AM.Skill.CantCast>Can't cast {0}: {1}</AM.Skill.CantCast>
+  <!--EN: Can't cast {0} on {1} right now.-->
+  <AM.Skill.CantCastGeneric>Can't cast {0} on {1} right now.</AM.Skill.CantCastGeneric>
+  <!--EN: Cast unique skill '{0}' on {1}-->
+  <AM.Skill.Cast>Cast unique skill '{0}' on {1}</AM.Skill.Cast>
+  <!--EN: Melee level {0} is below required level {1}.-->
+  <AM.Skill.Gilgamesh.LowMelee>Melee level {0} is below required level {1}.</AM.Skill.Gilgamesh.LowMelee>
+  <!--EN: Psylink level {0} is below required level {1}.-->
+  <AM.Skill.Gilgamesh.LowPsy>Psylink level {0} is below required level {1}.</AM.Skill.Gilgamesh.LowPsy>
+  <!--EN: On cooldown for {0} seconds.-->
+  <AM.Skill.OnCooldown>On cooldown for {0} seconds.</AM.Skill.OnCooldown>
+  <!--EN: On cooldown for {0} seconds (because of recent execution).-->
+  <AM.Skill.OnCooldownExec>On cooldown for {0} seconds (because of recent execution).</AM.Skill.OnCooldownExec>
+  <!--EN: Base Value: {0}-->
+  <AM.Stats.BaseValue>Base Value: {0}</AM.Stats.BaseValue>
+  <!--EN: Consciousness ({0}) Effect: {1}-->
+  <AM.Stats.ConsciousnessOffset>Consciousness ({0}) Effect: {1}</AM.Stats.ConsciousnessOffset>
+  <!--EN: duel ability-->
+  <AM.Stats.DuelAbility>duel ability</AM.Stats.DuelAbility>
+  <!--EN: Hostile Pawn Multiplier (from mod settings): x{0}-->
+  <AM.Stats.EnemyCoef>Hostile Pawn Multiplier (from mod settings): x{0}</AM.Stats.EnemyCoef>
+  <!--EN: Friendly Pawn Multiplier (from mod settings): x{0}-->
+  <AM.Stats.FriendlyCoef>Friendly Pawn Multiplier (from mod settings): x{0}</AM.Stats.FriendlyCoef>
+  <!--EN: Friendly Pawn Bonus (from mod settings): {0}-->
+  <AM.Stats.FriendlyPawnBonus>Friendly Pawn Bonus (from mod settings): {0}</AM.Stats.FriendlyPawnBonus>
+  <!--EN: Global {0} Multiplier (from mod settings): {1}-->
+  <AM.Stats.GlobalCoef>Global {0} Multiplier (from mod settings): {1}</AM.Stats.GlobalCoef>
+  <!--EN: lethality-->
+  <AM.Stats.Lethality>lethality</AM.Stats.Lethality>
+  <!--EN: Manipulation ({0}) Effect: {1}-->
+  <AM.Stats.ManipulationOffset>Manipulation ({0}) Effect: {1}</AM.Stats.ManipulationOffset>
+  <!--EN: Melee Skill ({0}) Effect: {1}-->
+  <AM.Stats.MeleeSkillOffset>Melee Skill ({0}) Effect: {1}</AM.Stats.MeleeSkillOffset>
+  <!--EN: No Melee Weapon Equipped: {0}-->
+  <AM.Stats.NoWeapon>No Melee Weapon Equipped: {0}</AM.Stats.NoWeapon>
+  <!--EN: Melee Skill Multiplier: x{0}-->
+  <AM.Stats.SkillCoef>Melee Skill Multiplier: x{0}</AM.Stats.SkillCoef>
+  <!--EN: Weapon DPS ({0}) Effect: {1}-->
+  <AM.Stats.WeaponDPSCoef>Weapon DPS ({0}) Effect: {1}</AM.Stats.WeaponDPSCoef>
+  <!--EN: Weapon Damage Type ({0}) Effect: {1}-->
+  <AM.Stats.WeaponDamageTypeOffset>Weapon Damage Type ({0}) Effect: {1}</AM.Stats.WeaponDamageTypeOffset>
+  <!--EN: Right-click to set an option back to its default value.-->
+  <SimpleSettings.ClickToReset>Right-click to set an option back to its default value.</SimpleSettings.ClickToReset>
+  <!--EN: Preset:-->
+  <SimpleSettings.Preset>Preset:</SimpleSettings.Preset>
+  <!--EN: Custom-->
+  <SimpleSettings.Preset.Custom>Custom</SimpleSettings.Preset.Custom>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: This bizarre, mutant snail has a very strange way of defending itself against predators. Inside its armoured shell made of iron sulphide, specialized organs along the Plasmorph's body generate an electric discharge similar to those found in electric eels. This discharge is very low voltage, not powerful enough to damage most creatures. However, the Plasmorph uses it as a spark to ignite its own flammable spit, and lob it at its prey.\n\nSuch a strange mechanism is surely not natural, but what was its intended purpose is a mystery lost to the ages.-->
+  <AA_Plasmorph.description>This bizarre, mutant snail has a very strange way of defending itself against predators. Inside its armoured shell made of iron sulphide, specialized organs along the Plasmorph's body generate an electric discharge similar to those found in electric eels. This discharge is very low voltage, not powerful enough to damage most creatures. However, the Plasmorph uses it as a spark to ignite its own flammable spit, and lob it at its prey.\n\nSuch a strange mechanism is surely not natural, but what was its intended purpose is a mystery lost to the ages.</AA_Plasmorph.description>
+  <!--EN: plasmorph-->
+  <AA_Plasmorph.label>plasmorph</AA_Plasmorph.label>
+  <!--EN: eyestalk-->
+  <AA_Plasmorph.tools.0.label>eyestalk</AA_Plasmorph.tools.0.label>
+</LanguageData>

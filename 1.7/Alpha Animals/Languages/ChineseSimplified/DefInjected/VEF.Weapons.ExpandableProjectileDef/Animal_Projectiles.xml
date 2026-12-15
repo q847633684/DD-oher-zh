@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: acidic vomit-->
+  <AA_AcidicVomit.label>acidic vomit</AA_AcidicVomit.label>
+  <!--EN: melting gaze-->
+  <AA_GazeAttack.label>melting gaze</AA_GazeAttack.label>
+  <!--EN: laser-->
+  <AA_LaserBullet.label>laser</AA_LaserBullet.label>
+  <!--EN: flame breath-->
+  <FF_FlameBreathAnimated.label>flame breath</FF_FlameBreathAnimated.label>
+</LanguageData>

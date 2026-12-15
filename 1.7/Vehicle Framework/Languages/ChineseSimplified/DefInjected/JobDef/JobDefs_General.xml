@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Entering TargetA.-->
+  <Board.reportString>Entering TargetA.</Board.reportString>
+  <!--EN: Loading TargetA onto TargetB-->
+  <CarryItemToVehicle.reportString>Loading TargetA onto TargetB</CarryItemToVehicle.reportString>
+  <!--EN: Carrying TargetA to TargetB.-->
+  <CarryPawnToVehicle.reportString>Carrying TargetA to TargetB.</CarryPawnToVehicle.reportString>
+  <!--EN: Deploying.-->
+  <DeployVehicle.reportString>Deploying.</DeployVehicle.reportString>
+  <!--EN: Disassembling TargetA.-->
+  <DisassembleVehicle.reportString>Disassembling TargetA.</DisassembleVehicle.reportString>
+  <!--EN: Escorting TargetA.-->
+  <EscortVehicle.reportString>Escorting TargetA.</EscortVehicle.reportString>
+  <!--EN: Following TargetA.-->
+  <FollowVehicle.reportString>Following TargetA.</FollowVehicle.reportString>
+  <!--EN: Idle.-->
+  <IdleVehicle.reportString>Idle.</IdleVehicle.reportString>
+  <!--EN: Idle.-->
+  <IdleVehicleDeSpawned.reportString>Idle.</IdleVehicleDeSpawned.reportString>
+  <!--EN: Loading upgrade materials into TargetB.-->
+  <LoadUpgradeMaterials.reportString>Loading upgrade materials into TargetB.</LoadUpgradeMaterials.reportString>
+  <!--EN: Loading TargetA onto TargetB-->
+  <LoadVehicle.reportString>Loading TargetA onto TargetB</LoadVehicle.reportString>
+  <!--EN: Painting TargetA.-->
+  <PaintVehicle.reportString>Painting TargetA.</PaintVehicle.reportString>
+  <!--EN: Loading cargo for TargetB.-->
+  <PrepareCaravan_GatheringVehicle.reportString>Loading cargo for TargetB.</PrepareCaravan_GatheringVehicle.reportString>
+  <!--EN: Refueling TargetA-->
+  <RefuelVehicle.reportString>Refueling TargetA</RefuelVehicle.reportString>
+  <!--EN: Refueling TargetA-->
+  <RefuelVehicleAtomic.reportString>Refueling TargetA</RefuelVehicleAtomic.reportString>
+  <!--EN: Emptying TargetA-->
+  <RemoveFuelFromVehicle.reportString>Emptying TargetA</RemoveFuelFromVehicle.reportString>
+  <!--EN: Repairing TargetA.-->
+  <RepairVehicle.reportString>Repairing TargetA.</RepairVehicle.reportString>
+  <!--EN: Roping {0} to TargetA.-->
+  <RopeAnimalToVehicle.reportString>Roping {0} to TargetA.</RopeAnimalToVehicle.reportString>
+  <!--EN: Working on TargetA.-->
+  <UpgradeVehicle.reportString>Working on TargetA.</UpgradeVehicle.reportString>
+  <!--EN: Capturing TargetA in TargetB.-->
+  <VF_CapturePawnToVehicle.reportString>Capturing TargetA in TargetB.</VF_CapturePawnToVehicle.reportString>
+  <!--EN: Carrying TargetA to TargetB.-->
+  <VF_RescuePawnToVehicle.reportString>Carrying TargetA to TargetB.</VF_RescuePawnToVehicle.reportString>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Cracked bricks from a damaged wall.-->
+  <Filth_LWD_Bricks.description>Cracked bricks from a damaged wall.</Filth_LWD_Bricks.description>
+  <!--EN: broken bricks-->
+  <Filth_LWD_Bricks.label>broken bricks</Filth_LWD_Bricks.label>
+  <!--EN: Splinters from a damaged wall.-->
+  <Filth_LWD_Planks.description>Splinters from a damaged wall.</Filth_LWD_Planks.description>
+  <!--EN: broken planks-->
+  <Filth_LWD_Planks.label>broken planks</Filth_LWD_Planks.label>
+  <!--EN: Trash from a damaged wall.-->
+  <Filth_LWD_Smooth.description>Trash from a damaged wall.</Filth_LWD_Smooth.description>
+  <!--EN: broken rebar-->
+  <Filth_LWD_Smooth.label>broken rebar</Filth_LWD_Smooth.label>
+</LanguageData>

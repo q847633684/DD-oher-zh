@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: thunderox-->
+  <AA_Thunderox.label>thunderox</AA_Thunderox.label>
+  <!--EN: thunderox calf-->
+  <AA_Thunderox.lifeStages.0.label>thunderox calf</AA_Thunderox.lifeStages.0.label>
+  <!--EN: thunderox calves-->
+  <AA_Thunderox.lifeStages.0.labelPlural>thunderox calves</AA_Thunderox.lifeStages.0.labelPlural>
+</LanguageData>

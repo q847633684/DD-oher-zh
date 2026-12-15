@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Fertilized agaripawn spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into an agaripawn.-->
+  <AA_AgaripawnSpores.description>Fertilized agaripawn spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into an agaripawn.</AA_AgaripawnSpores.description>
+  <!--EN: agaripawn spore clump (fert.)-->
+  <AA_AgaripawnSpores.label>agaripawn spore clump (fert.)</AA_AgaripawnSpores.label>
+  <!--EN: Fertilized agaripod spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into an agaripod.-->
+  <AA_AgaripodSpores.description>Fertilized agaripod spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into an agaripod.</AA_AgaripodSpores.description>
+  <!--EN: agaripod spore clump (fert.)-->
+  <AA_AgaripodSpores.label>agaripod spore clump (fert.)</AA_AgaripodSpores.label>
+  <!--EN: Fertilized angel moth egg. If all goes well, it should hatch into an angel moth larva. It can be eaten raw, but it's much better cooked.-->
+  <AA_AngelMothEggFertilized.description>Fertilized angel moth egg. If all goes well, it should hatch into an angel moth larva. It can be eaten raw, but it's much better cooked.</AA_AngelMothEggFertilized.description>
+  <!--EN: angel moth egg (fert.)-->
+  <AA_AngelMothEggFertilized.label>angel moth egg (fert.)</AA_AngelMothEggFertilized.label>
+  <!--EN: Fertilized animalisk egg. If all goes well, it should hatch into an animalisk. It can be eaten raw, but it's much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way...-->
+  <AA_AnimaliskEggFertilized.description>Fertilized animalisk egg. If all goes well, it should hatch into an animalisk. It can be eaten raw, but it's much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way...</AA_AnimaliskEggFertilized.description>
+  <!--EN: animalisk egg (fert.)-->
+  <AA_AnimaliskEggFertilized.label>animalisk egg (fert.)</AA_AnimaliskEggFertilized.label>
+  <!--EN: Fertilized atispec egg. If all goes well, it should hatch into a larval atispec. It can be eaten raw, but it's much better cooked.-->
+  <AA_AtispecEggFertilized.description>Fertilized atispec egg. If all goes well, it should hatch into a larval atispec. It can be eaten raw, but it's much better cooked.</AA_AtispecEggFertilized.description>
+  <!--EN: atispec egg (fert.)-->
+  <AA_AtispecEggFertilized.label>atispec egg (fert.)</AA_AtispecEggFertilized.label>
+  <!--EN: Unfertilized atispec egg. It can be eaten raw, but it's much better cooked.-->
+  <AA_AtispecEggUnfertilized.description>Unfertilized atispec egg. It can be eaten raw, but it's much better cooked.</AA_AtispecEggUnfertilized.description>
+  <!--EN: atispec egg (unfert.)-->
+  <AA_AtispecEggUnfertilized.label>atispec egg (unfert.)</AA_AtispecEggUnfertilized.label>
+  <!--EN: Fertilized bedbug egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into a bedbug.-->
+  <AA_BedBugEggFertilized.description>Fertilized bedbug egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into a bedbug.</AA_BedBugEggFertilized.description>
+  <!--EN: bedbug egg (fert.)-->
+  <AA_BedBugEggFertilized.label>bedbug egg (fert.)</AA_BedBugEggFertilized.label>
+  <!--EN: Unfertilized bedbug egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...-->
+  <AA_BedBugEggUnfertilized.description>Unfertilized bedbug egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...</AA_BedBugEggUnfertilized.description>
+  <!--EN: bedbug egg (unfert.)-->
+  <AA_BedBugEggUnfertilized.label>bedbug egg (unfert.)</AA_BedBugEggUnfertilized.label>
+  <!--EN: Fertilized blizzarisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a blizzarisk.-->
+  <AA_BlizzariskEggFertilized.description>Fertilized blizzarisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a blizzarisk.</AA_BlizzariskEggFertilized.description>
+  <!--EN: blizzarisk egg (fert.)-->
+  <AA_BlizzariskEggFertilized.label>blizzarisk egg (fert.)</AA_BlizzariskEggFertilized.label>
+  <!--EN: Fertilized blizzarisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a blizzarisk. This egg seems to be developing at an alarmingly accelerated rate!-->
+  <AA_BlizzariskSuperEggFertilized.description>Fertilized blizzarisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a blizzarisk. This egg seems to be developing at an alarmingly accelerated rate!</AA_BlizzariskSuperEggFertilized.description>
+  <!--EN: charged blizzarisk egg (fert.)-->
+  <AA_BlizzariskSuperEggFertilized.label>charged blizzarisk egg (fert.)</AA_BlizzariskSuperEggFertilized.label>
+  <!--EN: Fertilized bumbledrone eggs. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a bumbledrone.-->
+  <AA_BumbledroneQueenEggFertilized.description>Fertilized bumbledrone eggs. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a bumbledrone.</AA_BumbledroneQueenEggFertilized.description>
+  <!--EN: bumbledrone egg (fert.)-->
+  <AA_BumbledroneQueenEggFertilized.label>bumbledrone egg (fert.)</AA_BumbledroneQueenEggFertilized.label>
+  <!--EN: Unfertilized butterfly egg. It can be eaten raw, but it's much better cooked.-->
+  <AA_ButterflyEggUnfertilized.description>Unfertilized butterfly egg. It can be eaten raw, but it's much better cooked.</AA_ButterflyEggUnfertilized.description>
+  <!--EN: butterfly egg (unfert.)-->
+  <AA_ButterflyEggUnfertilized.label>butterfly egg (unfert.)</AA_ButterflyEggUnfertilized.label>
+  <!--EN: Fertilized cinderlisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a cinderlisk.-->
+  <AA_CinderliskEggFertilized.description>Fertilized cinderlisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a cinderlisk.</AA_CinderliskEggFertilized.description>
+  <!--EN: cinderlisk egg (fert.)-->
+  <AA_CinderliskEggFertilized.label>cinderlisk egg (fert.)</AA_CinderliskEggFertilized.label>
+  <!--EN: Fertilized crepuscular beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into a crepuscular beetle.-->
+  <AA_CrepuscularBeetleEggFertilized.description>Fertilized crepuscular beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into a crepuscular beetle.</AA_CrepuscularBeetleEggFertilized.description>
+  <!--EN: crepuscular beetle egg (fert.)-->
+  <AA_CrepuscularBeetleEggFertilized.label>crepuscular beetle egg (fert.)</AA_CrepuscularBeetleEggFertilized.label>
+  <!--EN: Unfertilized crepuscular beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...-->
+  <AA_CrepuscularBeetleEggUnfertilized.description>Unfertilized crepuscular beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...</AA_CrepuscularBeetleEggUnfertilized.description>
+  <!--EN: crepuscular beetle egg (unfert.)-->
+  <AA_CrepuscularBeetleEggUnfertilized.label>crepuscular beetle egg (unfert.)</AA_CrepuscularBeetleEggUnfertilized.label>
+  <!--EN: Fertilized drainer egg. If all goes well, it should hatch into a drainer larva. It can be eaten raw, but it's much better cooked.-->
+  <AA_DrainerEggFertilized.description>Fertilized drainer egg. If all goes well, it should hatch into a drainer larva. It can be eaten raw, but it's much better cooked.</AA_DrainerEggFertilized.description>
+  <!--EN: drainer egg (fert.)-->
+  <AA_DrainerEggFertilized.label>drainer egg (fert.)</AA_DrainerEggFertilized.label>
+  <!--EN: Fertilized dunealisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a dunealisk.-->
+  <AA_DunealiskEggFertilized.description>Fertilized dunealisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a dunealisk.</AA_DunealiskEggFertilized.description>
+  <!--EN: dunealisk egg (fert.)-->
+  <AA_DunealiskEggFertilized.label>dunealisk egg (fert.)</AA_DunealiskEggFertilized.label>
+  <!--EN: Fertilized dunealisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a dunealisk. This egg seems to be developing at an alarmingly accelerated rate!-->
+  <AA_DunealiskSuperEggFertilized.description>Fertilized dunealisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a dunealisk. This egg seems to be developing at an alarmingly accelerated rate!</AA_DunealiskSuperEggFertilized.description>
+  <!--EN: charged dunealisk egg (fert.)-->
+  <AA_DunealiskSuperEggFertilized.label>charged dunealisk egg (fert.)</AA_DunealiskSuperEggFertilized.label>
+  <!--EN: Fertilized crescendo anole egg. If all goes well, it should hatch into a crescendo anole. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggCrescendoAnoleFertilized.description>Fertilized crescendo anole egg. If all goes well, it should hatch into a crescendo anole. It can be eaten raw, but it's much better cooked.</AA_EggCrescendoAnoleFertilized.description>
+  <!--EN: crescendo anole egg (fert.)-->
+  <AA_EggCrescendoAnoleFertilized.label>crescendo anole egg (fert.)</AA_EggCrescendoAnoleFertilized.label>
+  <!--EN: Unfertilized crescendo anole egg. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggCrescendoAnoleUnfertilized.description>Unfertilized crescendo anole egg. It can be eaten raw, but it's much better cooked.</AA_EggCrescendoAnoleUnfertilized.description>
+  <!--EN: crescendo anole egg (unfert.)-->
+  <AA_EggCrescendoAnoleUnfertilized.label>crescendo anole egg (unfert.)</AA_EggCrescendoAnoleUnfertilized.label>
+  <!--EN: Fertilized desert ave egg. If all goes well, it should hatch into a baby desert ave. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggDesertAveFertilized.description>Fertilized desert ave egg. If all goes well, it should hatch into a baby desert ave. It can be eaten raw, but it's much better cooked.</AA_EggDesertAveFertilized.description>
+  <!--EN: desert ave egg (fert.)-->
+  <AA_EggDesertAveFertilized.label>desert ave egg (fert.)</AA_EggDesertAveFertilized.label>
+  <!--EN: Fertilized flamingo phoenix egg. If all goes well, it should hatch into a flamingo phoenix chick. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggFlamingoPhoenixFertilized.description>Fertilized flamingo phoenix egg. If all goes well, it should hatch into a flamingo phoenix chick. It can be eaten raw, but it's much better cooked.</AA_EggFlamingoPhoenixFertilized.description>
+  <!--EN: flamingo phoenix egg (fert.)-->
+  <AA_EggFlamingoPhoenixFertilized.label>flamingo phoenix egg (fert.)</AA_EggFlamingoPhoenixFertilized.label>
+  <!--EN: A fertilized giant crowned silkie egg. If all goes well, it should hatch into a giant crowned silkie. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggGiantCrownedSilkieFertilized.description>A fertilized giant crowned silkie egg. If all goes well, it should hatch into a giant crowned silkie. It can be eaten raw, but it's much better cooked.</AA_EggGiantCrownedSilkieFertilized.description>
+  <!--EN: giant crowned silkie egg (fert.)-->
+  <AA_EggGiantCrownedSilkieFertilized.label>giant crowned silkie egg (fert.)</AA_EggGiantCrownedSilkieFertilized.label>
+  <!--EN: An unfertilized giant crowned silkie egg. It can be eaten raw, but it's much, much better cooked.-->
+  <AA_EggGiantCrownedSilkieUnfertilized.description>An unfertilized giant crowned silkie egg. It can be eaten raw, but it's much, much better cooked.</AA_EggGiantCrownedSilkieUnfertilized.description>
+  <!--EN: giant crowned silkie egg (unfert.)-->
+  <AA_EggGiantCrownedSilkieUnfertilized.label>giant crowned silkie egg (unfert.)</AA_EggGiantCrownedSilkieUnfertilized.label>
+  <!--EN: Fertilized meadow ave egg. If all goes well, it should hatch into a baby meadow ave. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggMeadowAveFertilized.description>Fertilized meadow ave egg. If all goes well, it should hatch into a baby meadow ave. It can be eaten raw, but it's much better cooked.</AA_EggMeadowAveFertilized.description>
+  <!--EN: meadow ave egg (fert.)-->
+  <AA_EggMeadowAveFertilized.label>meadow ave egg (fert.)</AA_EggMeadowAveFertilized.label>
+  <!--EN: Unfertilized ave egg. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggMeadowAveUnfertilized.description>Unfertilized ave egg. It can be eaten raw, but it's much better cooked.</AA_EggMeadowAveUnfertilized.description>
+  <!--EN: meadow ave egg (unfert.)-->
+  <AA_EggMeadowAveUnfertilized.label>meadow ave egg (unfert.)</AA_EggMeadowAveUnfertilized.label>
+  <!--EN: Fertilized night ave egg. If all goes well, it should hatch into a baby night ave. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggNightAveFertilized.description>Fertilized night ave egg. If all goes well, it should hatch into a baby night ave. It can be eaten raw, but it's much better cooked.</AA_EggNightAveFertilized.description>
+  <!--EN: night ave egg (fert.)-->
+  <AA_EggNightAveFertilized.label>night ave egg (fert.)</AA_EggNightAveFertilized.label>
+  <!--EN: Fertilized nightling egg. If all goes well, it should hatch into a baby nightling. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggNightlingFertilized.description>Fertilized nightling egg. If all goes well, it should hatch into a baby nightling. It can be eaten raw, but it's much better cooked.</AA_EggNightlingFertilized.description>
+  <!--EN: nightling egg (fert.)-->
+  <AA_EggNightlingFertilized.label>nightling egg (fert.)</AA_EggNightlingFertilized.label>
+  <!--EN: Unfertilized nightling egg. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggNightlingUnfertilized.description>Unfertilized nightling egg. It can be eaten raw, but it's much better cooked.</AA_EggNightlingUnfertilized.description>
+  <!--EN: nightling egg (unfert.)-->
+  <AA_EggNightlingUnfertilized.label>nightling egg (unfert.)</AA_EggNightlingUnfertilized.label>
+  <!--EN: Fertilized pedigreed raptor egg. If all goes well, it should hatch into a pedigreed raptor. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggPedigreedRaptorFertilized.description>Fertilized pedigreed raptor egg. If all goes well, it should hatch into a pedigreed raptor. It can be eaten raw, but it's much better cooked.</AA_EggPedigreedRaptorFertilized.description>
+  <!--EN: pedigreed raptor egg (fert.)-->
+  <AA_EggPedigreedRaptorFertilized.label>pedigreed raptor egg (fert.)</AA_EggPedigreedRaptorFertilized.label>
+  <!--EN: Unfertilized pedigreed raptor egg. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggPedigreedRaptorUnfertilized.description>Unfertilized pedigreed raptor egg. It can be eaten raw, but it's much better cooked.</AA_EggPedigreedRaptorUnfertilized.description>
+  <!--EN: pedigreed raptor egg (unfert.)-->
+  <AA_EggPedigreedRaptorUnfertilized.label>pedigreed raptor egg (unfert.)</AA_EggPedigreedRaptorUnfertilized.label>
+  <!--EN: Fertilized rough-plated monitor egg. If all goes well, it should hatch into a baby rough-plated monitor. It can be eaten raw, but it's much better cooked. BE WARNED: Rough-plated Monitor eggs are violently unstable, and they explode when they hatch!-->
+  <AA_EggRoughPlatedMonitorFertilized.description>Fertilized rough-plated monitor egg. If all goes well, it should hatch into a baby rough-plated monitor. It can be eaten raw, but it's much better cooked. BE WARNED: Rough-plated Monitor eggs are violently unstable, and they explode when they hatch!</AA_EggRoughPlatedMonitorFertilized.description>
+  <!--EN: rough-plated monitor egg (fert.)-->
+  <AA_EggRoughPlatedMonitorFertilized.label>rough-plated monitor egg (fert.)</AA_EggRoughPlatedMonitorFertilized.label>
+  <!--EN: Fertilized royal ave egg. If all goes well, it should hatch into a baby royal ave. It can be eaten raw, but it's much better cooked.-->
+  <AA_EggRoyalAveFertilized.description>Fertilized royal ave egg. If all goes well, it should hatch into a baby royal ave. It can be eaten raw, but it's much better cooked.</AA_EggRoyalAveFertilized.description>
+  <!--EN: royal ave egg (fert.)-->
+  <AA_EggRoyalAveFertilized.label>royal ave egg (fert.)</AA_EggRoyalAveFertilized.label>
+  <!--EN: Fertilized empress butterfly egg. If all goes well, it should hatch into an empress butterfly larva. It can be eaten raw, but it's much better cooked.-->
+  <AA_EmpressButterflyEggFertilized.description>Fertilized empress butterfly egg. If all goes well, it should hatch into an empress butterfly larva. It can be eaten raw, but it's much better cooked.</AA_EmpressButterflyEggFertilized.description>
+  <!--EN: empress butterfly egg (fert.)-->
+  <AA_EmpressButterflyEggFertilized.label>empress butterfly egg (fert.)</AA_EmpressButterflyEggFertilized.label>
+  <!--EN: Fertilized feralisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a feralisk.-->
+  <AA_FeraliskEggFertilized.description>Fertilized feralisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a feralisk.</AA_FeraliskEggFertilized.description>
+  <!--EN: feralisk egg (fert.)-->
+  <AA_FeraliskEggFertilized.label>feralisk egg (fert.)</AA_FeraliskEggFertilized.label>
+  <!--EN: Unfertilized 'lisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way...-->
+  <AA_FeraliskEggUnfertilized.description>Unfertilized 'lisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way...</AA_FeraliskEggUnfertilized.description>
+  <!--EN: 'lisk egg (unfert.)-->
+  <AA_FeraliskEggUnfertilized.label>'lisk egg (unfert.)</AA_FeraliskEggUnfertilized.label>
+  <!--EN: Fertilized feralisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a feralisk. This egg seems to be developing at an alarmingly accelerated rate!-->
+  <AA_FeraliskSuperEggFertilized.description>Fertilized feralisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a feralisk. This egg seems to be developing at an alarmingly accelerated rate!</AA_FeraliskSuperEggFertilized.description>
+  <!--EN: charged feralisk egg (fert.)-->
+  <AA_FeraliskSuperEggFertilized.label>charged feralisk egg (fert.)</AA_FeraliskSuperEggFertilized.label>
+  <!--EN: Fertilized fire wasp egg. If all goes well, it should hatch into a fire wasp. Fire Wasp Eggs radiate an incredible amount of heat, and they can be dangerous if left unchecked, and extremely uncomfortable to eat.-->
+  <AA_FireWaspEggFertilized.description>Fertilized fire wasp egg. If all goes well, it should hatch into a fire wasp. Fire Wasp Eggs radiate an incredible amount of heat, and they can be dangerous if left unchecked, and extremely uncomfortable to eat.</AA_FireWaspEggFertilized.description>
+  <!--EN: fire wasp egg (fert.)-->
+  <AA_FireWaspEggFertilized.label>fire wasp egg (fert.)</AA_FireWaspEggFertilized.label>
+  <!--EN: Unfertilized fire wasp egg. Fire Wasp Eggs radiate an incredible amount of heat, and they can be dangerous if left unchecked, and extremely uncomfortable to eat.-->
+  <AA_FireWaspEggUnfertilized.description>Unfertilized fire wasp egg. Fire Wasp Eggs radiate an incredible amount of heat, and they can be dangerous if left unchecked, and extremely uncomfortable to eat.</AA_FireWaspEggUnfertilized.description>
+  <!--EN: fire wasp egg (unfert.)-->
+  <AA_FireWaspEggUnfertilized.label>fire wasp egg (unfert.)</AA_FireWaspEggUnfertilized.label>
+  <!--EN: Fertilized great devourer egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way... If all goes well, it should hatch into a great devourer.-->
+  <AA_GreatDevourerEggFertilized.description>Fertilized great devourer egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way... If all goes well, it should hatch into a great devourer.</AA_GreatDevourerEggFertilized.description>
+  <!--EN: great devourer egg (fert.)-->
+  <AA_GreatDevourerEggFertilized.label>great devourer egg (fert.)</AA_GreatDevourerEggFertilized.label>
+  <!--EN: Unfertilized great devourer egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way...-->
+  <AA_GreatDevourerEggUnfertilized.description>Unfertilized great devourer egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way...</AA_GreatDevourerEggUnfertilized.description>
+  <!--EN: great devourer egg (unfert.)-->
+  <AA_GreatDevourerEggUnfertilized.label>great devourer egg (unfert.)</AA_GreatDevourerEggUnfertilized.label>
+  <!--EN: Fertilized ironhusk beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into an ironhusk beetle.-->
+  <AA_IronhuskEggFertilized.description>Fertilized ironhusk beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into an ironhusk beetle.</AA_IronhuskEggFertilized.description>
+  <!--EN: ironhusk beetle egg (fert.)-->
+  <AA_IronhuskEggFertilized.label>ironhusk beetle egg (fert.)</AA_IronhuskEggFertilized.label>
+  <!--EN: Unfertilized ironhusk beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...-->
+  <AA_IronhuskEggUnfertilized.description>Unfertilized ironhusk beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...</AA_IronhuskEggUnfertilized.description>
+  <!--EN: ironhusk beetle egg (unfert.)-->
+  <AA_IronhuskEggUnfertilized.label>ironhusk beetle egg (unfert.)</AA_IronhuskEggUnfertilized.label>
+  <!--EN: Fertilized junglelisk egg. Non-edible. If all goes well, it should hatch into a junglelisk.-->
+  <AA_JungleliskEggFertilized.description>Fertilized junglelisk egg. Non-edible. If all goes well, it should hatch into a junglelisk.</AA_JungleliskEggFertilized.description>
+  <!--EN: junglelisk egg (fert.)-->
+  <AA_JungleliskEggFertilized.label>junglelisk egg (fert.)</AA_JungleliskEggFertilized.label>
+  <!--EN: Fertilized mammoth worm egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way... If all goes well, it should hatch into a mammoth worm.-->
+  <AA_MammothWormEggFertilized.description>Fertilized mammoth worm egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way... If all goes well, it should hatch into a mammoth worm.</AA_MammothWormEggFertilized.description>
+  <!--EN: mammoth worm egg (fert.)-->
+  <AA_MammothWormEggFertilized.label>mammoth worm egg (fert.)</AA_MammothWormEggFertilized.label>
+  <!--EN: Unfertilized mammoth worm egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way...-->
+  <AA_MammothWormEggUnfertilized.description>Unfertilized mammoth worm egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way...</AA_MammothWormEggUnfertilized.description>
+  <!--EN: mammoth worm egg (unfert.)-->
+  <AA_MammothWormEggUnfertilized.label>mammoth worm egg (unfert.)</AA_MammothWormEggUnfertilized.label>
+  <!--EN: Fertilized megalouse egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a louse egg, it is disgusting either way... If all goes well, it should hatch into a megalouse.-->
+  <AA_MegalouseEggFertilized.description>Fertilized megalouse egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a louse egg, it is disgusting either way... If all goes well, it should hatch into a megalouse.</AA_MegalouseEggFertilized.description>
+  <!--EN: megalouse egg (fert.)-->
+  <AA_MegalouseEggFertilized.label>megalouse egg (fert.)</AA_MegalouseEggFertilized.label>
+  <!--EN: Unfertilized megalouse egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a louse egg, it is disgusting either way...-->
+  <AA_MegalouseEggUnfertilized.description>Unfertilized megalouse egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a louse egg, it is disgusting either way...</AA_MegalouseEggUnfertilized.description>
+  <!--EN: megalouse egg (unfert.)-->
+  <AA_MegalouseEggUnfertilized.label>megalouse egg (unfert.)</AA_MegalouseEggUnfertilized.label>
+  <!--EN: Fertilized mycoid colossus spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a mycoid colossus.-->
+  <AA_MycoidColossusSpores.description>Fertilized mycoid colossus spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a mycoid colossus.</AA_MycoidColossusSpores.description>
+  <!--EN: mycoid colossus spore clump (fert.)-->
+  <AA_MycoidColossusSpores.label>mycoid colossus spore clump (fert.)</AA_MycoidColossusSpores.label>
+  <!--EN: Fertilized wildpawn spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a wildpawn.-->
+  <AA_WildpawnSpores.description>Fertilized wildpawn spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a wildpawn.</AA_WildpawnSpores.description>
+  <!--EN: wildpawn spore clump (fert.)-->
+  <AA_WildpawnSpores.label>wildpawn spore clump (fert.)</AA_WildpawnSpores.label>
+  <!--EN: Fertilized wildpod spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a wildpod.-->
+  <AA_WildpodSpores.description>Fertilized wildpod spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a wildpod.</AA_WildpodSpores.description>
+  <!--EN: wildpod spore clump (fert.)-->
+  <AA_WildpodSpores.label>wildpod spore clump (fert.)</AA_WildpodSpores.label>
+</LanguageData>

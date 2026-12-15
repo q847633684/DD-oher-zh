@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Move Hemogen to Hemogen category-->
+  <DSC_Biotech_CreateHemogenCategory_HemogenPack.description>Move Hemogen to Hemogen category</DSC_Biotech_CreateHemogenCategory_HemogenPack.description>
+  <!--EN: Move Toxic wastepack to Trash category-->
+  <DSC_Biotech_CreateTrashCategory_Wastepack.description>Move Toxic wastepack to Trash category</DSC_Biotech_CreateTrashCategory_Wastepack.description>
+  <!--EN: Move Baby food to Meals category-->
+  <DSC_Biotech_MoveBabyFoodToMealsCategory.description>Move Baby food to Meals category</DSC_Biotech_MoveBabyFoodToMealsCategory.description>
+</LanguageData>

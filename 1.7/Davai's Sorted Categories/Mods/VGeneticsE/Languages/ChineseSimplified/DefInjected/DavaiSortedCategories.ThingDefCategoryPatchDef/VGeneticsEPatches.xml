@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Move Chickenbear feathers to Manufactured category-->
+  <DSC_VGeneticsE_MoveChickenbearFeathersToManufacturedCategory.description>Move Chickenbear feathers to Manufactured category</DSC_VGeneticsE_MoveChickenbearFeathersToManufacturedCategory.description>
+  <!--EN: Add Eldritch insect jelly to Sweets category-->
+  <DSC_VGeneticsE_MoveEldritchInsectJellyToSweetsCategory.description>Add Eldritch insect jelly to Sweets category</DSC_VGeneticsE_MoveEldritchInsectJellyToSweetsCategory.description>
+  <!--EN: Move Mechanoid egg to Sweets category-->
+  <DSC_VGeneticsE_MoveMechanoidEggToSweetsCategory.description>Move Mechanoid egg to Sweets category</DSC_VGeneticsE_MoveMechanoidEggToSweetsCategory.description>
+  <!--EN: Move Pelts to Misc category-->
+  <DSC_VGeneticsE_MovePeltsToMiscCategory.description>Move Pelts to Misc category</DSC_VGeneticsE_MovePeltsToMiscCategory.description>
+</LanguageData>

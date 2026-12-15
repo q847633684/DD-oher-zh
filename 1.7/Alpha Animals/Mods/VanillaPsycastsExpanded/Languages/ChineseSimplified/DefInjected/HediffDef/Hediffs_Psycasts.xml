@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: This colonist or animal had its blood charged with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change is permanent, and quite traumatic.-->
+  <AAVPE_Electrified.description>This colonist or animal had its blood charged with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change is permanent, and quite traumatic.</AAVPE_Electrified.description>
+  <!--EN: electrified-->
+  <AAVPE_Electrified.label>electrified</AAVPE_Electrified.label>
+  <!--EN: Psychically implanted nodules of chemfuel will cause this person or animal to blow up when killed.-->
+  <AAVPE_Exploder.description>Psychically implanted nodules of chemfuel will cause this person or animal to blow up when killed.</AAVPE_Exploder.description>
+  <!--EN: chemfuel nodules-->
+  <AAVPE_Exploder.label>chemfuel nodules</AAVPE_Exploder.label>
+  <!--EN: Several giant fungi are sprouting from this person or animal's skin. These fungi cause them no pain and provide a considerable amount of natural armor, at the cost of making them VERY vulnerable to fire.-->
+  <AAVPE_FungalSkin.description>Several giant fungi are sprouting from this person or animal's skin. These fungi cause them no pain and provide a considerable amount of natural armor, at the cost of making them VERY vulnerable to fire.</AAVPE_FungalSkin.description>
+  <!--EN: fungal skin-->
+  <AAVPE_FungalSkin.label>fungal skin</AAVPE_FungalSkin.label>
+  <!--EN: Limited psychic flight that allows this colonist or animal to hop and glide small distances over terrain. They will ignore terrain movement costs for the duration of the ability.-->
+  <AAVPE_Hover.description>Limited psychic flight that allows this colonist or animal to hop and glide small distances over terrain. They will ignore terrain movement costs for the duration of the ability.</AAVPE_Hover.description>
+  <!--EN: hover-->
+  <AAVPE_Hover.label>hover</AAVPE_Hover.label>
+  <!--EN: This person was struck by such psychic energy that they are unable to move.-->
+  <AAVPE_KO.description>This person was struck by such psychic energy that they are unable to move.</AAVPE_KO.description>
+  <!--EN: knocked out-->
+  <AAVPE_KO.label>knocked out</AAVPE_KO.label>
+  <!--EN: knocked out-->
+  <AAVPE_KO.labelNoun>knocked out</AAVPE_KO.labelNoun>
+  <!--EN: This colonist or animal has had part of its skin replaced with plant material, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change is permanent, and quite traumatic.-->
+  <AAVPE_LightSustenance.description>This colonist or animal has had part of its skin replaced with plant material, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change is permanent, and quite traumatic.</AAVPE_LightSustenance.description>
+  <!--EN: reduced need to eat-->
+  <AAVPE_LightSustenance.label>reduced need to eat</AAVPE_LightSustenance.label>
+  <!--EN: This colonist or animal has a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.-->
+  <AAVPE_Regeneration.description>This colonist or animal has a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.</AAVPE_Regeneration.description>
+  <!--EN: regeneration-->
+  <AAVPE_Regeneration.label>regeneration</AAVPE_Regeneration.label>
+  <!--EN: This Black Hive insect has been strengthened and will be more proficient in combat.-->
+  <AAVPE_StrengthenBlackHive.description>This Black Hive insect has been strengthened and will be more proficient in combat.</AAVPE_StrengthenBlackHive.description>
+  <!--EN: insectoid strengthened-->
+  <AAVPE_StrengthenBlackHive.label>insectoid strengthened</AAVPE_StrengthenBlackHive.label>
+  <!--EN: A malevolent looking, bloodshot eye is emerging from this wound, blinking and peering wildly around it. Without treatment, it will cause rotting of the local tissue, eventually causing blood poisoning and death. They will however allow the afflicted to see through them.-->
+  <AA_MalevolentEye.description>A malevolent looking, bloodshot eye is emerging from this wound, blinking and peering wildly around it. Without treatment, it will cause rotting of the local tissue, eventually causing blood poisoning and death. They will however allow the afflicted to see through them.</AA_MalevolentEye.description>
+  <!--EN: malevolent eye-->
+  <AA_MalevolentEye.label>malevolent eye</AA_MalevolentEye.label>
+  <!--EN: a malevolent eye-->
+  <AA_MalevolentEye.labelNoun>a malevolent eye</AA_MalevolentEye.labelNoun>
+  <!--EN: minor-->
+  <AA_MalevolentEye.stages.0.label>minor</AA_MalevolentEye.stages.0.label>
+  <!--EN: major-->
+  <AA_MalevolentEye.stages.1.label>major</AA_MalevolentEye.stages.1.label>
+  <!--EN: extreme-->
+  <AA_MalevolentEye.stages.2.label>extreme</AA_MalevolentEye.stages.2.label>
+  <!--EN: extreme-->
+  <AA_MalevolentEye.stages.3.label>extreme</AA_MalevolentEye.stages.3.label>
+</LanguageData>

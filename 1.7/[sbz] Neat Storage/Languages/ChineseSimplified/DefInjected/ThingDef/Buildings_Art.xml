@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A display case that can showcase a single item. Colonists can admire it like a work of art.-->
+  <sbz_DisplayTable.description>A display case that can showcase a single item. Colonists can admire it like a work of art.</sbz_DisplayTable.description>
+  <!--EN: display case-->
+  <sbz_DisplayTable.label>display case</sbz_DisplayTable.label>
+  <!--EN: A round pedestal that can showcase a single item. Colonists can admire it like a work of art.-->
+  <sbz_RoundPedestal.description>A round pedestal that can showcase a single item. Colonists can admire it like a work of art.</sbz_RoundPedestal.description>
+  <!--EN: round pedestal-->
+  <sbz_RoundPedestal.label>round pedestal</sbz_RoundPedestal.label>
+</LanguageData>

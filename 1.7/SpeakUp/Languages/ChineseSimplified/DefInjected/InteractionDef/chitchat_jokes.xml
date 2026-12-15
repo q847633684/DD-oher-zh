@@ -1,0 +1,313 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: joke — reaction-->
+  <JokeReaction.label>笑话-反应</JokeReaction.label>
+  <JokeReaction.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(RECIPIENT_social_level&gt;=0)-&gt;[good]-->
+    <li>r_logentry(RECIPIENT_social_level&gt;=0)-&gt;[good]</li>
+    <!--EN: r_logentry(RECIPIENT_social_level&gt;=5)-&gt;[good]-->
+    <li>r_logentry(RECIPIENT_social_level&gt;=5)-&gt;[good]</li>
+    <!--EN: r_logentry(RECIPIENT_social_level&gt;=10)-&gt;[good]-->
+    <li>r_logentry(RECIPIENT_social_level&gt;=10)-&gt;[good]</li>
+    <!--EN: r_logentry(RECIPIENT_social_level&gt;=15)-&gt;[good]-->
+    <li>r_logentry(RECIPIENT_social_level&gt;=15)-&gt;[good]</li>
+    <!--EN: r_logentry(RECIPIENT_social_level&lt;5)-&gt;[bad]-->
+    <li>r_logentry(RECIPIENT_social_level&lt;5)-&gt;[bad]</li>
+    <!--EN: r_logentry(RECIPIENT_social_level&lt;10)-&gt;[bad]-->
+    <li>r_logentry(RECIPIENT_social_level&lt;10)-&gt;[bad]</li>
+    <!--EN: r_logentry(RECIPIENT_social_level&lt;15)-&gt;[bad]-->
+    <li>r_logentry(RECIPIENT_social_level&lt;15)-&gt;[bad]</li>
+    <!--EN: r_logentry(RECIPIENT_social_level&lt;=20)-&gt;[bad]-->
+    <li>r_logentry(RECIPIENT_social_level&lt;=20)-&gt;[bad]</li>
+    <!--EN: good(INITIATOR_mood&gt;=0.7)-&gt;*laughs hard*-->
+    <li>good(INITIATOR_mood&gt;=0.7)-&gt; * 笑得很开心 *</li>
+    <!--EN: good(INITIATOR_mood&gt;=0.4,INITIATOR_mood&lt;0.7)-&gt;*laughs*-->
+    <li>good(INITIATOR_mood&gt;=0.4,INITIATOR_mood&lt;0.7)-&gt; * 笑 *</li>
+    <!--EN: good(INITIATOR_mood&gt;=0.2,INITIATOR_mood&lt;0.4)-&gt;*smiles*-->
+    <li>good(INITIATOR_mood&gt;=0.2,INITIATOR_mood&lt;0.4)-&gt; * 微笑 *</li>
+    <!--EN: good(INITIATOR_mood&lt;0.2)-&gt;*sighs*-->
+    <li>good(INITIATOR_mood&lt;0.2)-&gt; * 叹气 *</li>
+    <!--EN: bad(INITIATOR_trait==kind,priority=1)-&gt;*polite laugh*-->
+    <li>bad(INITIATOR_trait==kind,priority=1)-&gt; * 礼貌的笑 *</li>
+    <!--EN: bad(INITIATOR_mood&gt;=0.7)-&gt;*giggles*-->
+    <li>bad(INITIATOR_mood&gt;=0.7)-&gt; * 咯咯笑 *</li>
+    <!--EN: bad(INITIATOR_mood&gt;=0.4,INITIATOR_mood&lt;0.7)-&gt;[mid_mood]-->
+    <li>bad(INITIATOR_mood&gt;=0.4,INITIATOR_mood&lt;0.7)-&gt;[mid_mood]</li>
+    <!--EN: mid_mood-&gt;I already knew this joke...-->
+    <li>mid_mood-&gt;我早就知道这个笑话了...</li>
+    <!--EN: mid_mood-&gt;Mmm... not very funny...-->
+    <li>mid_mood-&gt;嗯... 不太好笑...</li>
+    <!--EN: bad(INITIATOR_mood&gt;=0.2,INITIATOR_mood&lt;0.4)-&gt;*cringes*-->
+    <li>bad(INITIATOR_mood&gt;=0.2,INITIATOR_mood&lt;0.4)-&gt; * 畏缩 *</li>
+    <!--EN: bad(INITIATOR_mood&lt;0.2)-&gt;*scowls*-->
+    <li>bad(INITIATOR_mood&lt;0.2)-&gt; * 怒容 *</li>
+  </JokeReaction.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 00-->
+  <Joke_00.label>笑话-00</Joke_00.label>
+  <Joke_00.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_00b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;What, [recipient]?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_00b)-&gt;[good_opinion]</li>
+  </Joke_00.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 00b-->
+  <Joke_00b.label>笑话-00b</Joke_00b.label>
+  <Joke_00b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;This tastes a little funny!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 这味道有点滑稽!</li>
+  </Joke_00b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 01-->
+  <Joke_01.label>笑话 01</Joke_01.label>
+  <Joke_01.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_01b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Why, [recipient]?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_01b)-&gt;[good_opinion]</li>
+  </Joke_01.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 01b-->
+  <Joke_01b.label>笑话-01b</Joke_01b.label>
+  <Joke_01b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;They always take things literally!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 他们总是从字面上理解事物!</li>
+  </Joke_01b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 02-->
+  <Joke_02.label>笑话-02</Joke_02.label>
+  <Joke_02.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_02b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;No, what about [him_her]?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_02b)-&gt;[good_opinion]</li>
+    <!--EN: him_her-&gt;him-->
+    <li>good_opinion-&gt;不，怎么样[him_her]什么？</li>
+    <!--EN: him_her-&gt;her-->
+    <li>him_her-&gt;他</li>
+  </Joke_02.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 02b-->
+  <Joke_02b.label>笑话-02b</Joke_02b.label>
+  <Joke_02b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;He'll stop at nothing to avoid them!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 他会停止不择手段地躲避它们!</li>
+  </Joke_02b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 03-->
+  <Joke_03.label>笑话-03</Joke_03.label>
+  <Joke_03.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_03b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Why wouldn't they?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_03b)-&gt;[good_opinion]</li>
+  </Joke_03.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 03b-->
+  <Joke_03b.label>笑话-03 b</Joke_03b.label>
+  <Joke_03b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;Because they make up everything!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 因为他们编造了一切!</li>
+  </Joke_03b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 04-->
+  <Joke_04.label>笑话-04</Joke_04.label>
+  <Joke_04.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_04b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Rich? How, [recipient]? That job can't have paid well...-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_04b)-&gt;[good_opinion]</li>
+  </Joke_04.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 04b-->
+  <Joke_04b.label>笑话-04b</Joke_04b.label>
+  <Joke_04b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;No, but the tips were enormous!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 不，但是小费是巨大的!</li>
+  </Joke_04b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 05-->
+  <Joke_05.label>笑话-05</Joke_05.label>
+  <Joke_05.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_05b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;What is it, [recipient]?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_05b)-&gt;[good_opinion]</li>
+  </Joke_05.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 05b-->
+  <Joke_05b.label>笑话-05b</Joke_05b.label>
+  <Joke_05b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;A nervous wreck!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 精神崩溃!</li>
+  </Joke_05b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 06-->
+  <Joke_06.label>笑话-06</Joke_06.label>
+  <Joke_06.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_06b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;No, [recipient] — what happened to them?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_06b)-&gt;[good_opinion]</li>
+  </Joke_06.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 06b-->
+  <Joke_06b.label>笑话-06b</Joke_06b.label>
+  <Joke_06b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;They each got six months!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 他们每个人都有六个月!</li>
+  </Joke_06b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 07-->
+  <Joke_07.label>笑话-07</Joke_07.label>
+  <Joke_07.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_07b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Why, [recipient]?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_07b)-&gt;[good_opinion]</li>
+  </Joke_07.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 07b-->
+  <Joke_07b.label>笑话-07 b</Joke_07b.label>
+  <Joke_07b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;In case [he_she] needed to draw blood.-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 以防万一[he_she]需要画画血没有。</li>
+    <!--EN: he_she-&gt;he-->
+    <li>he_she-&gt;他</li>
+    <!--EN: he_she-&gt;she-->
+    <li>he_she-&gt;她</li>
+  </Joke_07b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 08-->
+  <Joke_08.label>笑话-08</Joke_08.label>
+  <Joke_08.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_08b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Yes, [recipient]. Go ahead!-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_08b)-&gt;[good_opinion]</li>
+  </Joke_08.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 08b-->
+  <Joke_08b.label>笑话-08 b</Joke_08b.label>
+  <Joke_08b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;Oh never mind — I'm still working on that one!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 哦，没关系 -- 我还在努力呢!</li>
+    <!--EN: he_she-&gt;he-->
+    <li>he_she-&gt;他</li>
+    <!--EN: he_she-&gt;she-->
+    <li>he_she-&gt;她</li>
+  </Joke_08b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 09-->
+  <Joke_09.label>笑话-09</Joke_09.label>
+  <Joke_09.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_09b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Why, [recipient]?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_09b)-&gt;[good_opinion]</li>
+  </Joke_09.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 09b-->
+  <Joke_09b.label>笑话-09b</Joke_09b.label>
+  <Joke_09b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;Because nothing gets under their skin!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 因为没有任何东西进入他们的皮肤!</li>
+  </Joke_09b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 10-->
+  <Joke_10.label>笑话-10</Joke_10.label>
+  <Joke_10.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_10b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Why, [recipient]?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_10b)-&gt;[good_opinion]</li>
+  </Joke_10.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 10b-->
+  <Joke_10b.label>笑话-10b</Joke_10b.label>
+  <Joke_10b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;Because it was always spotted!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 因为它总是被发现!</li>
+  </Joke_10b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 11-->
+  <Joke_11.label>笑话-11</Joke_11.label>
+  <Joke_11.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_11b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Why, [recipient]?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_11b)-&gt;[good_opinion]</li>
+  </Joke_11.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 11b-->
+  <Joke_11b.label>笑话-11b</Joke_11b.label>
+  <Joke_11b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;It's pointless!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 这毫无意义!</li>
+  </Joke_11b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 12-->
+  <Joke_12.label>笑话-12</Joke_12.label>
+  <Joke_12.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_12b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Hmmm... I don't know, [recipient]. What do you call it?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_12b)-&gt;[good_opinion]</li>
+  </Joke_12.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 12b-->
+  <Joke_12b.label>笑话-12b</Joke_12b.label>
+  <Joke_12b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;Ground beef!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 绞碎的牛肉!</li>
+  </Joke_12b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 13-->
+  <Joke_13.label>笑话-13</Joke_13.label>
+  <Joke_13.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_13b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Hmmm... I don't know, [recipient]. What do they call each other?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_13b)-&gt;[good_opinion]</li>
+  </Joke_13.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 13b-->
+  <Joke_13b.label>笑话-13b</Joke_13b.label>
+  <Joke_13b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;Thrumb-bros!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 敲击兽!</li>
+  </Joke_13b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 14-->
+  <Joke_14.label>笑话-14</Joke_14.label>
+  <Joke_14.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_14b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;And what did the doctor say?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_14b)-&gt;[good_opinion]</li>
+  </Joke_14.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 14b-->
+  <Joke_14b.label>笑话-14b</Joke_14b.label>
+  <Joke_14b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;Don't go to those places, then!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 那就不要去那些地方!</li>
+  </Joke_14b.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 15-->
+  <Joke_15.label>笑话-15</Joke_15.label>
+  <Joke_15.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_15b)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion-&gt;No, how was it?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=Joke_15b)-&gt;[good_opinion]</li>
+  </Joke_15.logRulesInitiator.rulesStrings>
+  <!--EN: joke — 15b-->
+  <Joke_15b.label>笑话-15b</Joke_15b.label>
+  <Joke_15b.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(tag=JokeReaction)-&gt;The entire audience was stunned!-->
+    <li>r_logentry(tag=JokeReaction)-&gt; 整个观众都惊呆了!</li>
+  </Joke_15b.logRulesInitiator.rulesStrings>
+</LanguageData>

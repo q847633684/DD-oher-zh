@@ -1,0 +1,109 @@
+key,text,tag,file,type
+MissileGirl.ModNameShort,Missile Girl,MissileGirl.ModNameShort,Translations.xml,keyed
+MissileGirl.Settings,Settings,MissileGirl.Settings,Translations.xml,keyed
+MissileGirl.Settings.Debugging,Debug Settings,MissileGirl.Settings.Debugging,Translations.xml,keyed
+MissileGirl.Collapsible.Expand,[Expand],MissileGirl.Collapsible.Expand,Translations.xml,keyed
+MissileGirl.Collapsible.Hide,[Hide],MissileGirl.Collapsible.Hide,Translations.xml,keyed
+MissileGirl.Selection,Selection: {0},MissileGirl.Selection,Translations.xml,keyed
+MissileGirl.ResetDefault,Reset to Default,MissileGirl.ResetDefault,Translations.xml,keyed
+MissileGirl.Settings.PleaseUnpause,Please unpause the game... MissileGirl is warming up!,MissileGirl.Settings.PleaseUnpause,Translations.xml,keyed
+MissileGirl.Settings.PleaseWait,Please wait... MissileGirl is warming up!,MissileGirl.Settings.PleaseWait,Translations.xml,keyed
+MissileGirl.IncompatibilityWindow.Title,You are running incompatible mods,MissileGirl.IncompatibilityWindow.Title,Translations.xml,keyed
+MissileGirl.IncompatibilityWindow.Description,"You are running incompatible mods with MissileGirl. This type of
+        incompatibility will nuke/destroy your save! You can Disable MissileGirl or You continue on your own
+        responsibility.\nCurrent incompatible mods are:\n",MissileGirl.IncompatibilityWindow.Description,Translations.xml,keyed
+MissileGirl.IncompatibilityWindow.Continue,"Yes, I understand! Continue!",MissileGirl.IncompatibilityWindow.Continue,Translations.xml,keyed
+MissileGirl.IncompatibilityWindow.OpenModManager,Open the mod manager,MissileGirl.IncompatibilityWindow.OpenModManager,Translations.xml,keyed
+MissileGirl.IncompatibilityWindow.Disclaimer,"The MissileGirl team will provide no support if you choose to ignore
+        this message or continue!",MissileGirl.IncompatibilityWindow.Disclaimer,Translations.xml,keyed
+MissileGirl.Alert_StatsLearning.Label,Adaptive mode is active,MissileGirl.Alert_StatsLearning.Label,Translations.xml,keyed
+MissileGirl.Alert_StatsLearning.Explanation,"Adaptive mode has been active for {0} minutes! It is recommended to have
+        it running for {1} minutes per new save or when you change your mods.",MissileGirl.Alert_StatsLearning.Explanation,Translations.xml,keyed
+MissileGirl.AdaptiveAlert.Label,Enable adaptive mode alert,MissileGirl.AdaptiveAlert.Label,Translations.xml,keyed
+MissileGirl.AdaptiveAlert.Description,Disable this if you don't want the adaptive mode alert in your alert list.,MissileGirl.AdaptiveAlert.Description,Translations.xml,keyed
+MissileGirl.Unpause,Please unpause the game!,MissileGirl.Unpause,Translations.xml,keyed
+MissileGirl.Warming,is warming up! Please wait...,MissileGirl.Warming,Translations.xml,keyed
+MissileGirl.HideProgressBar,You can hide/disable in MissileGirl's settings,MissileGirl.HideProgressBar,Translations.xml,keyed
+MissileGirl.MissileGirl,MissileGirl,MissileGirl.MissileGirl,Translations.xml,keyed
+MissileGirl.Tab,Home,MissileGirl.Tab,Translations.xml,keyed
+MissileGirl.FixBeauty,Dynamic beauty scan radius,MissileGirl.FixBeauty,Translations.xml,keyed
+MissileGirl.FixBeauty.Tip,"Beauty scan radius will change depending on what the pawn is doing. Use at your own
+        risk.",MissileGirl.FixBeauty.Tip,Translations.xml,keyed
+MissileGirl.DeepDrillOptimize,Fix Deep Drill Lag,MissileGirl.DeepDrillOptimize,Translations.xml,keyed
+MissileGirl.DeepDrillOptimize.Tip,Reduces lag from deep drill when not on resource,MissileGirl.DeepDrillOptimize.Tip,Translations.xml,keyed
+MissileGirl.TemperatureTickCheck,Cache Temperature Check,MissileGirl.TemperatureTickCheck,Translations.xml,keyed
+MissileGirl.TemperatureTickCheck.Tip,Caches pawn temperature check to once per tick.,MissileGirl.TemperatureTickCheck.Tip,Translations.xml,keyed
+MissileGirl.BuildingRepairCheck,Building Repairable Check,MissileGirl.BuildingRepairCheck,Translations.xml,keyed
+MissileGirl.BuildingRepairCheck.Tip,Short circuits check if building is not repairable or doesn't have hitpoints.,MissileGirl.BuildingRepairCheck.Tip,Translations.xml,keyed
+MissileGirl.NotifyPawnDamage,Notify Pawn Damage Tweak,MissileGirl.NotifyPawnDamage,Translations.xml,keyed
+MissileGirl.NotifyPawnDamage.Tip,"Helps with stuttering by preventing pawn damage notification spam if current's
+        pawn LordToil is Assault or Sapper.",MissileGirl.NotifyPawnDamage.Tip,Translations.xml,keyed
+MissileGirl.GenMapSize,Map Size Generation Override,MissileGirl.GenMapSize,Translations.xml,keyed
+MissileGirl.GenMapSize.Text,"Set the map size/shape for the next generated map. (after generating said map this
+        option will reset back to default)",MissileGirl.GenMapSize.Text,Translations.xml,keyed
+MissileGirl.GenMapSize.Note,"Please note that the new map will have a width/height that is dividable by region
+        height (this rounding process is automatic).",MissileGirl.GenMapSize.Note,Translations.xml,keyed
+MissileGirl.GenMapSize.Mode.Custom,Custom,MissileGirl.GenMapSize.Mode.Custom,Translations.xml,keyed
+MissileGirl.GenMapSize.Mode.Vanilla,Vanilla,MissileGirl.GenMapSize.Mode.Vanilla,Translations.xml,keyed
+MissileGirl.GenMapSize.Width,Width,MissileGirl.GenMapSize.Width,Translations.xml,keyed
+MissileGirl.GenMapSize.Height,Height,MissileGirl.GenMapSize.Height,Translations.xml,keyed
+MissileGirl.Close,Close,MissileGirl.Close,Translations.xml,keyed
+MissileGirl.Enable,Enable,MissileGirl.Enable,Translations.xml,keyed
+MissileGirl.TranslationCaching,Enable text size caching,MissileGirl.TranslationCaching,Translations.xml,keyed
+MissileGirl.Experimental,Experimental features,MissileGirl.Experimental,Translations.xml,keyed
+MissileGirl.Experimental.Description,"Here you can opt in MissileGirl Beta features.\nWarning: do not do this if you
+        don't know what you're doing.",MissileGirl.Experimental.Description,Translations.xml,keyed
+MissileGirl.Experimental.OptInBeta,Opt in MissileGirl beta features,MissileGirl.Experimental.OptInBeta,Translations.xml,keyed
+MissileGirl.EnableGagarin,Enable load time reduction (Faster loading times),MissileGirl.EnableGagarin,Translations.xml,keyed
+MissileGirl.EnableGagarin.Tip,MissileGirl will attempt to reduce your loading time by caching Xml patch operations. After you active this settings restart your game twice in order for MissileGirl to create the cache. Depending on how many mods you use and what mods you could see several minutes shaved off loading time. This is recommended to be used with Xml patch heavy mods such as Combat Extended.,MissileGirl.EnableGagarin.Tip,Translations.xml,keyed
+MissileGirl.ShowIcon,Show MissileGirl button/icon,MissileGirl.ShowIcon,Translations.xml,keyed
+MissileGirl.ShowIcon.Description,"Due to game limitations some options aren't available from the game menu
+        settings.",MissileGirl.ShowIcon.Description,Translations.xml,keyed
+MissileGirl.ProgressBar,Show warmup progress bar on startup,MissileGirl.ProgressBar,Translations.xml,keyed
+MissileGirl.ProgressBar.Pause,Pause after warmup,MissileGirl.ProgressBar.Pause,Translations.xml,keyed
+MissileGirl.ProgressBar.Description,This will show a warmup progress bar when you load a new map.,MissileGirl.ProgressBar.Description,Translations.xml,keyed
+MissileGirl.Junk,Junk,MissileGirl.Junk,Translations.xml,keyed
+MissileGirl.CorpseRemoval,Enable automatic corpses removal.,MissileGirl.CorpseRemoval,Translations.xml,keyed
+MissileGirl.CorpseRemoval.Description,"This removes corpses that aren't in view for a while and that aren't near
+        your base to avoid breaking the game balance.",MissileGirl.CorpseRemoval.Description,Translations.xml,keyed
+MissileGirl.GameSpeed,Game speed settings,MissileGirl.GameSpeed,Translations.xml,keyed
+MissileGirl.DisableForcedSlowdowns,Disable forced slowdowns,MissileGirl.DisableForcedSlowdowns,Translations.xml,keyed
+MissileGirl.DisableForcedSlowdowns.Description,"Disable forced slowdowns by game events. Disable this if you are
+        using SmartSpeed.",MissileGirl.DisableForcedSlowdowns.Description,Translations.xml,keyed
+MissileGirl.StatCacheSettings,Stats cache settings,MissileGirl.StatCacheSettings,Translations.xml,keyed
+MissileGirl.Adaptive,Adaptive mode,MissileGirl.Adaptive,Translations.xml,keyed
+MissileGirl.Adaptive.Description,Enable for 30 minutes after creating a new save or changing your mod list.,MissileGirl.Adaptive.Description,Translations.xml,keyed
+MissileGirl.EnableGearStatCaching,Enable gear stat caching,MissileGirl.EnableGearStatCaching,Translations.xml,keyed
+MissileGirl.DebuggingOption,Debugging Options,MissileGirl.DebuggingOption,Translations.xml,keyed
+MissileGirl.Debugging,Enable debugging,MissileGirl.Debugging,Translations.xml,keyed
+MissileGirl.Debugging.Description,Only for advanced users and modders,MissileGirl.Debugging.Description,Translations.xml,keyed
+MissileGirl.OptimizationSettings,Vanilla Optimizations,MissileGirl.OptimizationSettings,Translations.xml,keyed
+Soyuz.Tab,Time dilation control,Soyuz.Tab,Translations.xml,keyed
+Proton.Tab,Alert management,Proton.Tab,Translations.xml,keyed
+Proton.Colored.ActiveNow,Active now,Proton.Colored.ActiveNow,Translations.xml,keyed
+Proton.Colored.IgnoredAndBad,Ignored and behaving badly,Proton.Colored.IgnoredAndBad,Translations.xml,keyed
+Proton.Colored.DisabledOrBad,Disabled or behaving badly,Proton.Colored.DisabledOrBad,Translations.xml,keyed
+Proton.Colored.Ignored,Ignored (for critical alerts),Proton.Colored.Ignored,Translations.xml,keyed
+Proton.Enable,Enable,Proton.Enable,Translations.xml,keyed
+Proton.DisalbeAllInfo,"If you have Dub's performance analyzer installed MissileGirl will override its alert control
+        system. Use this one instead.",Proton.DisalbeAllInfo,Translations.xml,keyed
+Proton.DisableAll.P1,DISABLE,Proton.DisableAll.P1,Translations.xml,keyed
+Proton.DisableAll.P2,all alerts,Proton.DisableAll.P2,Translations.xml,keyed
+Proton.Disabled,Controls disabled,Proton.Disabled,Translations.xml,keyed
+Proton.AlertsDisabled,All alerts are disabled,Proton.AlertsDisabled,Translations.xml,keyed
+Proton.MaxIn,Max execution in,Proton.MaxIn,Translations.xml,keyed
+Proton.MinUpdate,Min update interval,Proton.MinUpdate,Translations.xml,keyed
+Proton.Enabled,Enabled,Proton.Enabled,Translations.xml,keyed
+Proton.IgnoreThis,Ignore this (will revert to vanilla behavior),Proton.IgnoreThis,Translations.xml,keyed
+Proton.AlertName,Alert name,Proton.AlertName,Translations.xml,keyed
+Proton.Avg,Average execution time,Proton.Avg,Translations.xml,keyed
+Proton.TimeSinceLast,Time since last update,Proton.TimeSinceLast,Translations.xml,keyed
+Gagarin.ParsingReports,MissileGirl is checking for any duplicated Bases or Defs,Gagarin.ParsingReports,Translations.xml,keyed
+Gagarin.Tab,Load time optimization,Gagarin.Tab,Translations.xml,keyed
+Gagarin.Expiry,Gagarin cache will expire in: {0} days,Gagarin.Expiry,Translations.xml,keyed
+Gagarin.CacheExpires,Cache Expires,Gagarin.CacheExpires,Translations.xml,keyed
+Gagarin.CacheExpires.Desc,Determines if the cache will ever expire based on time. This does not prevent the cache being rebuilt from detecting mod changes.,Gagarin.CacheExpires.Desc,Translations.xml,keyed
+Gagarin.CacheRetentionTime,Max Cache Retention Time,Gagarin.CacheRetentionTime,Translations.xml,keyed
+Gagarin.Tip,As long as load time optimization is active it will cache every XML Def. This allows you to skip XML patching. You can disable it from the main menu in MissileGirl,Gagarin.Tip,Translations.xml,keyed
+Gagarin.ClearCache,Clear cache,Gagarin.ClearCache,Translations.xml,keyed
+Gagarin.ClearCache.Description,Clearing the cache can help resolve XML caching issues in case of a mod update.,Gagarin.ClearCache.Description,Translations.xml,keyed

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A creature often seen in the colder reaches of the Rim, the Thunderox is recognized by its shaggy thick fur and stumpy but effective horn. They get their name from their tendency to bray out during the dawn of thunderstorms, which is still used as a signal by farmers and drifters alike to seek refuge. They are reared in several farming colonies in the cold wastelands for their thick milk, comfortable fur and tough but satiating meat.\n\nSpecial abilities: Besides from being a reliable farm animal that can be sheared for wool and milked, Thunderox are resilient beasts, slowly regenerating their health.-->
+  <AA_Thunderox.description>A creature often seen in the colder reaches of the Rim, the Thunderox is recognized by its shaggy thick fur and stumpy but effective horn. They get their name from their tendency to bray out during the dawn of thunderstorms, which is still used as a signal by farmers and drifters alike to seek refuge. They are reared in several farming colonies in the cold wastelands for their thick milk, comfortable fur and tough but satiating meat.\n\nSpecial abilities: Besides from being a reliable farm animal that can be sheared for wool and milked, Thunderox are resilient beasts, slowly regenerating their health.</AA_Thunderox.description>
+  <!--EN: thunderox-->
+  <AA_Thunderox.label>thunderox</AA_Thunderox.label>
+  <!--EN: battleram-->
+  <AA_Thunderox.tools.0.label>battleram</AA_Thunderox.tools.0.label>
+  <!--EN: runehorn-->
+  <AA_Thunderox.tools.1.label>runehorn</AA_Thunderox.tools.1.label>
+  <!--EN: left hoof-->
+  <AA_Thunderox.tools.2.label>left hoof</AA_Thunderox.tools.2.label>
+  <!--EN: right hoof-->
+  <AA_Thunderox.tools.3.label>right hoof</AA_Thunderox.tools.3.label>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.-->
+  <AA_AlienGrass.description>This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.</AA_AlienGrass.description>
+  <!--EN: ocular grass-->
+  <AA_AlienGrass.label>ocular grass</AA_AlienGrass.label>
+  <!--EN: This tree is completely otherworldly, probably not even 100% carbon based, and it seems to be struggling to grow from exposure to a terrestrial environment. Strange fruits resembling eyeballs hang from the tree, but they are probably not edible. Its wood releases a powerful, sweet scent. Perhaps it can be somehow useful?-->
+  <AA_AlienTree.description>This tree is completely otherworldly, probably not even 100% carbon based, and it seems to be struggling to grow from exposure to a terrestrial environment. Strange fruits resembling eyeballs hang from the tree, but they are probably not edible. Its wood releases a powerful, sweet scent. Perhaps it can be somehow useful?</AA_AlienTree.description>
+  <!--EN: ocular tree-->
+  <AA_AlienTree.label>ocular tree</AA_AlienTree.label>
+  <!--EN: This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.-->
+  <AA_RedLeaves.description>This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.</AA_RedLeaves.description>
+  <!--EN: ocular plant-->
+  <AA_RedLeaves.label>ocular plant</AA_RedLeaves.label>
+  <!--EN: This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.-->
+  <AA_RedPlantsTall.description>This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.</AA_RedPlantsTall.description>
+  <!--EN: ocular plant-->
+  <AA_RedPlantsTall.label>ocular plant</AA_RedPlantsTall.label>
+</LanguageData>

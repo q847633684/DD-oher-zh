@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: cleaning up oil-->
+  <CleanOil.gerund>cleaning up oil</CleanOil.gerund>
+  <!--EN: clean oil-->
+  <CleanOil.label>clean oil</CleanOil.label>
+  <!--EN: cleanup oil-->
+  <CleanOil.verb>cleanup oil</CleanOil.verb>
+  <!--EN: Emptying autoclave-->
+  <EmptyAutoclave.gerund>Emptying autoclave</EmptyAutoclave.gerund>
+  <!--EN: empty autoclave-->
+  <EmptyAutoclave.label>empty autoclave</EmptyAutoclave.label>
+  <!--EN: Empty autoclave-->
+  <EmptyAutoclave.verb>Empty autoclave</EmptyAutoclave.verb>
+  <!--EN: Filling autoclave-->
+  <FillAutoclave.gerund>Filling autoclave</FillAutoclave.gerund>
+  <!--EN: fill autoclave-->
+  <FillAutoclave.label>fill autoclave</FillAutoclave.label>
+  <!--EN: Fill autoclave-->
+  <FillAutoclave.verb>Fill autoclave</FillAutoclave.verb>
+  <!--EN: operating-->
+  <OperateResourceConsole.gerund>operating</OperateResourceConsole.gerund>
+  <!--EN: operate resource console-->
+  <OperateResourceConsole.label>operate resource console</OperateResourceConsole.label>
+  <!--EN: operate-->
+  <OperateResourceConsole.verb>operate</OperateResourceConsole.verb>
+  <!--EN: supervising-->
+  <SuperviseDrilling.gerund>supervising</SuperviseDrilling.gerund>
+  <!--EN: supervise drilling-->
+  <SuperviseDrilling.label>supervise drilling</SuperviseDrilling.label>
+  <!--EN: supervise-->
+  <SuperviseDrilling.verb>supervise</SuperviseDrilling.verb>
+</LanguageData>

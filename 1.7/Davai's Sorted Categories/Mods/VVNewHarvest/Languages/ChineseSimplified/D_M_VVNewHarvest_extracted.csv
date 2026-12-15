@@ -1,0 +1,3 @@
+key,text,tag,file,type
+DSC_VVNewHarvest_CreateAnimalFeedCategory.description,Move Animal feed to Animal feed category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/VVNewHarvestPatches.xml,def
+DSC_VVNewHarvest_VBE_DrinksNonAlcoholic.description,Move Non-alcoholic drinks to Non-alcoholic drinks category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/VVNewHarvestPatches.xml,def

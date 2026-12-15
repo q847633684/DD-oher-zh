@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: View all bills.-->
+  <MintBillMenu.description>View all bills.</MintBillMenu.description>
+  <!--EN: mint bill menu-->
+  <MintBillMenu.label>mint bill menu</MintBillMenu.label>
+  <!--EN: Quick select designators.-->
+  <MintDesignators.description>Quick select designators.</MintDesignators.description>
+  <!--EN: mint designators-->
+  <MintDesignators.label>mint designators</MintDesignators.label>
+  <!--EN: View all pawns gear.-->
+  <MintGearMenu.description>View all pawns gear.</MintGearMenu.description>
+  <!--EN: mint gear menu-->
+  <MintGearMenu.label>mint gear menu</MintGearMenu.label>
+  <!--EN: Search all buildings of all mods.-->
+  <MintMenus.description>Search all buildings of all mods.</MintMenus.description>
+  <!--EN: mint menus-->
+  <MintMenus.label>mint menus</MintMenus.label>
+  <!--EN: Search research projects.-->
+  <MintResearch.description>Search research projects.</MintResearch.description>
+  <!--EN: mint research-->
+  <MintResearch.label>mint research</MintResearch.label>
+</LanguageData>

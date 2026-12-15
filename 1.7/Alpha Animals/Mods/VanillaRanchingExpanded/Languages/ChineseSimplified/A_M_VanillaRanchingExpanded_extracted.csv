@@ -1,0 +1,91 @@
+key,text,tag,file,type
+VRE_Packbeast.description,"This creature possesses an exceptional carrying capacity, allowing it to haul enormous loads on caravans.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Packbeast.label,packbeast,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Strongbacked.description,"This creature can carry a substantial amount of weight, making it highly useful for transporting supplies on caravans.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Strongbacked.label,strongbacked,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_AverageCarryingCapacity.description,"This creature has an ordinary carrying capacity, suitable for routine caravan travel.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_AverageCarryingCapacity.label,normal carrying capacity,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Lightbacked.description,"This creature has a limited carrying capacity, restricting how much it can transport.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Lightbacked.label,lightbacked,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Weakbacked.description,"This creature can carry very little weight, making it poorly suited for carrying supplies on caravans.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Weakbacked.label,weakbacked,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_LegendaryBulkCarry.description,"Carrier of this gene can carry an enormous amount of extra weight, both while hauling and on caravans, barely slowing under burdens that would overwhelm other creatures.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_LegendaryBulkCarry.label,legendary bulk carry,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_ExcellentBulkCarry.description,"Carrier of this gene can carry a substantial amount of extra weight, making it an excellent hauler and caravan animal.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_ExcellentBulkCarry.label,excellent bulk carry,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_NormalBulkCarry.description,Carrier of this gene can carry a reasonable amount of extra weight both while hauling and on caravans.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_NormalBulkCarry.label,normal bulk carry,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_PoorBulkCarry.description,"Carrier of this gene can carry a modest amount of extra weight, but is easily burdened by heavy loads.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_PoorBulkCarry.label,poor bulk carry,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_AwfulBulkCarry.description,"Carrier of this gene can carry only a little extra weight, making it a poor hauler and caravan animal.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_AwfulBulkCarry.label,awful bulk carry,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_AbundantBeetleEggYield.description,"This beetle produces an exceptional number of eggs, rapidly expanding its population when allowed to breed.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_AbundantBeetleEggYield.label,abundant beetle egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_ProlificBeetleEggYield.description,"This beetle lays eggs more frequently than normal, producing clutches in shorter intervals.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_ProlificBeetleEggYield.label,prolific beetle egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_AverageBeetleEggYield.description,This beetle lays an average number of eggs.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_AverageBeetleEggYield.label,average beetle egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_SparseBeetleEggYield.description,This beetle lays eggs less frequently than normal.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_SparseBeetleEggYield.label,sparse beetle egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_BarrenBeetleEggYield.description,"This beetle produces eggs only rarely, making it poorly suited for breeding.",description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_BarrenBeetleEggYield.label,barren beetle egg yield,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Tireless.description,Carrier of this gene requires almost no sleep compared to other animals.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Tireless.label,tireless,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Sleepless.description,Carrier of this gene requires considerably less sleep than other animals.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_Sleepless.label,sleepless,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_ReducedRestRate.description,Carrier of this gene requires less sleep than most animals.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_ReducedRestRate.label,reduced sleep need,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_MildlyEfficientSleeper.description,Carrier of this gene requires somewhat less sleep than other animals.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_MildlyEfficientSleeper.label,mildly efficient sleeper,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_NormalSleeper.description,Carrier of this gene has the normal need for sleep.,description,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_NormalSleeper.label,normal sleeper,label,VEF.AnimalGenes.AnimalGeneDef/AnimalGeneDefs_AlphaAnimals.xml,def
+VRE_BulkCarry.label,bulk carry,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs_AlphaAnimals.xml,def
+VRE_CarryingCapacity.label,carrying capacity,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs_AlphaAnimals.xml,def
+VRE_BeetleEggsYield.label,beetle eggs yield,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs_AlphaAnimals.xml,def
+VRE_RestRate.label,rest rate,label,VEF.AnimalGenes.AnimalGeneFamilyTagDef/AnimalGeneFamilyTagDefs_AlphaAnimals.xml,def
+AA_IronhuskBeetle.description,"Peaceful farm animals that occasionally shed metallic husks that can be used as steel, thus negating the need for heavy machinery in mining operations.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Beetle_AlphaAnimals.xml,def
+AA_IronhuskBeetle.label,ironhusk beetle,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Beetle_AlphaAnimals.xml,def
+AA_CrepuscularBeetle.description,"Very large arthropods reminiscent of oversized Hercules beetles, they are peaceful herbivores that originate from a mysterious Rimworld orbiting a very faint star, perpetually covered in darkness.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Beetle_AlphaAnimals.xml,def
+AA_CrepuscularBeetle.label,crepuscular beetle,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Beetle_AlphaAnimals.xml,def
+AA_FrostboundBehemoth.description,"A large arthropod adapted to extreme low temperatures, feeding on half inorganic vegetation. Its slow metabolism makes it a very efficient creature, which allows it to survive in such environments.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Behemoth_AlphaAnimals.xml,def
+AA_FrostboundBehemoth.label,frostbound behemoth,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Behemoth_AlphaAnimals.xml,def
+AA_Gigantelope.description,"Ideal pack beasts that carry more weight than their body mass would usually allow. While they are mammals, Gigantelopes have pneumatized bones: strong, dense and sturdy without being heavy.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Boomalope_AlphaAnimals.xml,def
+AA_Gigantelope.label,gigantelope,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Boomalope_AlphaAnimals.xml,def
+AA_SpinedGow.description,"Farm animals with cow and goat characteristics, bred to survive in extreme environments.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_SpinedGow.label,spined gow,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_Radyak.description,"Peaceful herbivores bred to thrive in high radiation environments. Their ruminant digestive tract is composed of six bionic stomachs, reinforced with a lead-lined biolattice designed to extract residual radioactive material from grass cells.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_Radyak.label,radyak,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_Thunderox.description,"Often seen in the colder reaches of the Rim, the Thunderox are recognized by their shaggy thick fur and stumpy but effective horn. They get their name from their tendency to bray out during the dawn of thunderstorms.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_Thunderox.label,thunderox,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_Bobeene.description,"Huge insects created specifically to feed on the gigantic flowers of an utopìan Idyllic Meadow. Although based on an obviously insectoid geneline, they have been carefully designed to produce meat that is virtually indistinguishable from beef.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_Bobeene.label,bobeene,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_ChameleonYak.description,"A long-haired domesticated bovid that has evolved a fascinating survival mechanism involving camouflage, similar to the way a chameleon changes its skin colour in response to different stimuli.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_ChameleonYak.label,chameleon yak,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_ShadowCharger.description,"A creature known for its mighty elongated horns, the Shadow Charger is actually rather passive, their horns only being used upon provocation or during mating. Mostly raised across the Rim for their creamy milk and abundant meat.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_ShadowCharger.label,shadow charger,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Cows_AlphaAnimals.xml,def
+AA_GreyCoatedMouflon.description,A genetically modified variant of wild sheep that produces a thick grey wool that acts as a great insulator.,description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Goats_AlphaAnimals.xml,def
+AA_GreyCoatedMouflon.label,grey-coated mouflon,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Goats_AlphaAnimals.xml,def
+AA_NightRam.description,"A stubborn herbivore that shares much of its genome with the predatory Nightling, hinting at a common origin.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Goats_AlphaAnimals.xml,def
+AA_NightRam.label,nightram,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Goats_AlphaAnimals.xml,def
+AA_LuciferBug.description,"A small insectoid, genetically modified to produce small batches of Luciferium extract every few days. Even though they are useful as a source of the dangerous drug, the fact that Luciferium is a mechanite-based drug makes luciferbugs extremely unstable, and prone to violent detonation if damaged.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_LuciferBug_AlphaAnimals.xml,def
+AA_LuciferBug.label,lucifer bug,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_LuciferBug_AlphaAnimals.xml,def
+AA_ChemfuelMyrmidon.description,"An ant-like creature created as a replacement for the ubiquitous boomalope. Chemfuel Myrmidons consume both meat and vegetables and ferment them into a powerful chemfuel mixture, which can be periodically extracted from the animal.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Myrmidon_AlphaAnimals.xml,def
+AA_ChemfuelMyrmidon.label,myrmidon,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Myrmidon_AlphaAnimals.xml,def
+AA_NightMule.description,"A hardy pack beast, used for transporting loads or doing other heavy work. Nightmules originate from a RimWorld orbiting a very faint star -the native planet of an elusive race know as the Forsaken- so they have adapted to environments with low sunlight.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_NightMule_AlphaAnimals.xml,def
+AA_NightMule.label,night mule,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_NightMule_AlphaAnimals.xml,def
+AA_DevilSheep.description,A genetically engineered sheep capable of producing extremely strong and valuable red wool.,description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep_AlphaAnimals.xml,def
+AA_DevilSheep.label,devil sheep,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Sheep_AlphaAnimals.xml,def
+AA_GiantCrownedSilkie.description,"A large flightless bird, genetically modified to produce both edible eggs and a valuable silk-like textile. The giant crowned silkie was designed from the ground up as a versatile farm animal, perfectly domesticated and -contrary to other ratites- showing very little aggression.",description,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Silkie_AlphaAnimals.xml,def
+AA_GiantCrownedSilkie.label,giant crowned silkie,label,VEF.AnimalGenes.FeratypeDef/FeratypeDefs_Silkie_AlphaAnimals.xml,def
+VRE_Myrmidon.label,myrmidon,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+VRE_Myrmidon.description,"Ant-derived creatures bred into diverse forms of livestock, retaining aspects of their ancestral biology beneath their oversized forms.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+VRE_Beetle.label,beetle,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+VRE_Beetle.description,"Hardy arthropods prized for their resilience and diverse adaptations, selectively bred into livestock suited to a variety of environments and purposes.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+AA_FrostboundBehemoth.label,behemoth,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+AA_FrostboundBehemoth.description,Large arthropods adapted to extreme low temperatures.,description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+AA_LuciferBug.label,lucifer bugs,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+AA_LuciferBug.description,"Small insectoids, genetically modified to produce small batches of Luciferium extract every few days.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+AA_GiantCrownedSilkie.label,silkies,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+AA_GiantCrownedSilkie.description,"Large flightless birds, genetically modified to produce both edible eggs and a valuable silk-like textile.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+AA_NightMule.label,night mule,label,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def
+AA_NightMule.description,"A hardy pack beasts, used for transporting loads or doing other heavy work, they originate from a RimWorld orbiting a very faint star and thus they have adapted to environments with low sunlight.",description,VEF.AnimalGenes.FeratypeFamilyDef/FeratypeFamilyDefs_AlphaAnimals.xml,def

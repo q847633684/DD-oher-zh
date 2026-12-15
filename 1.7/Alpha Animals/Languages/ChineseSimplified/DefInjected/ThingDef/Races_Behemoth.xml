@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A Forsaken creature, which is believed to reside in the outer star belts. Legends speak of incredibly intelligent and fierce dragons, ruling over whole planets with their devastating fire breaths and incomprehensible power. The thunder is their voice and announces their coming. They were once hundreds, and are now but a few. On the last days of the Forsaken, they will rise again and darken the skies, when the day of judgement comes.\n\nSpecial abilities: Behemoths were used as powerful beasts of burden by the Forsaken, and they can defend themselves quite well. Their flame attacks are quite dangerous. They can regenerate their wounds quite fast.-->
+  <AA_Behemoth.description>A Forsaken creature, which is believed to reside in the outer star belts. Legends speak of incredibly intelligent and fierce dragons, ruling over whole planets with their devastating fire breaths and incomprehensible power. The thunder is their voice and announces their coming. They were once hundreds, and are now but a few. On the last days of the Forsaken, they will rise again and darken the skies, when the day of judgement comes.\n\nSpecial abilities: Behemoths were used as powerful beasts of burden by the Forsaken, and they can defend themselves quite well. Their flame attacks are quite dangerous. They can regenerate their wounds quite fast.</AA_Behemoth.description>
+  <!--EN: Behemoth-->
+  <AA_Behemoth.label>Behemoth</AA_Behemoth.label>
+  <!--EN: left dragonclaw-->
+  <AA_Behemoth.tools.0.label>left dragonclaw</AA_Behemoth.tools.0.label>
+  <!--EN: right dragonclaw-->
+  <AA_Behemoth.tools.1.label>right dragonclaw</AA_Behemoth.tools.1.label>
+  <!--EN: razorfangs-->
+  <AA_Behemoth.tools.2.label>razorfangs</AA_Behemoth.tools.2.label>
+  <!--EN: devour-->
+  <AA_Behemoth.tools.3.label>devour</AA_Behemoth.tools.3.label>
+</LanguageData>

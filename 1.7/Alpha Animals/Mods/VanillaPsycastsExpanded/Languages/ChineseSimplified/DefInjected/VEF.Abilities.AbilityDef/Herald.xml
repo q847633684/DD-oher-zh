@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Creates an aura of psychic power around a Black Hive insect, making it more proficient in combat.-->
+  <AAVPE_StrengthenInsect.description>Creates an aura of psychic power around a Black Hive insect, making it more proficient in combat.</AAVPE_StrengthenInsect.description>
+  <!--EN: strengthen insect-->
+  <AAVPE_StrengthenInsect.label>strengthen insect</AAVPE_StrengthenInsect.label>
+  <!--EN: Psychically skips a black queen to help defend the colony. The black queen will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
+  <AAVPE_SummonBlackQueen.description>Psychically skips a black queen to help defend the colony. The black queen will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonBlackQueen.description>
+  <!--EN: summon black queen-->
+  <AAVPE_SummonBlackQueen.label>summon black queen</AAVPE_SummonBlackQueen.label>
+  <!--EN: Psychically skips a black scarab to help defend the colony. The black scarab will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
+  <AAVPE_SummonBlackScarab.description>Psychically skips a black scarab to help defend the colony. The black scarab will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonBlackScarab.description>
+  <!--EN: summon black scarab-->
+  <AAVPE_SummonBlackScarab.label>summon black scarab</AAVPE_SummonBlackScarab.label>
+  <!--EN: Psychically skips a black spelopede to help defend the colony. The black spelopede will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
+  <AAVPE_SummonBlackSpelopede.description>Psychically skips a black spelopede to help defend the colony. The black spelopede will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonBlackSpelopede.description>
+  <!--EN: summon black spelopede-->
+  <AAVPE_SummonBlackSpelopede.label>summon black spelopede</AAVPE_SummonBlackSpelopede.label>
+  <!--EN: Psychically skips a black spider to help defend the colony. The black spider will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
+  <AAVPE_SummonBlackSpider.description>Psychically skips a black spider to help defend the colony. The black spider will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonBlackSpider.description>
+  <!--EN: summon black spider-->
+  <AAVPE_SummonBlackSpider.label>summon black spider</AAVPE_SummonBlackSpider.label>
+  <!--EN: Psychically forces a black hive insect to open a connection to the deep underground tunnels of the black hive. This hive entrance will produce black larva periodically, which will mature into random black hive insects. These are not temporary and the colonists can tame them as normal animals. Your colony can only have one hive entrance, and no more than four insects will be present at the same time.-->
+  <AAVPE_SummonHive.description>Psychically forces a black hive insect to open a connection to the deep underground tunnels of the black hive. This hive entrance will produce black larva periodically, which will mature into random black hive insects. These are not temporary and the colonists can tame them as normal animals. Your colony can only have one hive entrance, and no more than four insects will be present at the same time.</AAVPE_SummonHive.description>
+  <!--EN: summon entrance to the hive-->
+  <AAVPE_SummonHive.label>summon entrance to the hive</AAVPE_SummonHive.label>
+  <!--EN: Psychically skips a mammoth worm to help defend the colony. The mammoth worm will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
+  <AAVPE_SummonMammothWorm.description>Psychically skips a mammoth worm to help defend the colony. The mammoth worm will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonMammothWorm.description>
+  <!--EN: summon mammoth worm-->
+  <AAVPE_SummonMammothWorm.label>summon mammoth worm</AAVPE_SummonMammothWorm.label>
+  <!--EN: Generates a small blob of caustic liquid by linking a microscopic skipgate to an underground reservoir of acid. This blob is then psychically charged and accelerated in the desired direction.-->
+  <AAVPE_VenomSpit.description>Generates a small blob of caustic liquid by linking a microscopic skipgate to an underground reservoir of acid. This blob is then psychically charged and accelerated in the desired direction.</AAVPE_VenomSpit.description>
+  <!--EN: venom spit-->
+  <AAVPE_VenomSpit.label>venom spit</AAVPE_VenomSpit.label>
+</LanguageData>

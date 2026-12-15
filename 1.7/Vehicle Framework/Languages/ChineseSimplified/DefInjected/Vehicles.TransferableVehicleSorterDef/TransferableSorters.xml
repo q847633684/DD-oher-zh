@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: cargo capacity-->
+  <CargoCapacity.label>cargo capacity</CargoCapacity.label>
+  <!--EN: mass-->
+  <Mass.label>mass</Mass.label>
+  <!--EN: move speed-->
+  <MoveSpeed.label>move speed</MoveSpeed.label>
+  <!--EN: type-->
+  <Type.label>type</Type.label>
+</LanguageData>

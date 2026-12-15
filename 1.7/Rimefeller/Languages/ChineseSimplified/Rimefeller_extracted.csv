@@ -1,0 +1,321 @@
+key,text,tag,file,type
+AutoclaveEmpty,"Empty, holds up to {0} {1}",AutoclaveEmpty,Rimefeller_Autoclave.xml,keyed
+AutoclaveContains,Contains {0} / {1} {2},AutoclaveContains,Rimefeller_Autoclave.xml,keyed
+AutoclaveProgress,Curing progress: {0},AutoclaveProgress,Rimefeller_Autoclave.xml,keyed
+AutoclaveCured,"Cured: {0} {1}, ready to take out",AutoclaveCured,Rimefeller_Autoclave.xml,keyed
+GenerateFloorsDesc,Generate synthylene floor styles from other flooring,GenerateFloorsDesc,Rimefeller.xml,keyed
+GenerateFloors,Generate floors,GenerateFloors,Rimefeller.xml,keyed
+CommandDesignateOpenCloseValveLabelRimefeller,Toggle Valve,CommandDesignateOpenCloseValveLabelRimefeller,Rimefeller.xml,keyed
+CommandDesignateOpenCloseValveDescRimefeller,Toggle the valve open or closed,CommandDesignateOpenCloseValveDescRimefeller,Rimefeller.xml,keyed
+ValveClosedRimefeller,Valve Closed,ValveClosedRimefeller,Rimefeller.xml,keyed
+OilToFuelReadout,Oil:{0}/h Fuel:{1}/h,OilToFuelReadout,Rimefeller.xml,keyed
+CrackerNotWorking,Not working,CrackerNotWorking,Rimefeller.xml,keyed
+NoUncuredPlasteel,No uncured plasteel,NoUncuredPlasteel,Rimefeller.xml,keyed
+NoUncuredSynthamide,No uncured synthamide,NoUncuredSynthamide,Rimefeller.xml,keyed
+CantModeAutoclave,Cannot change mode while curing,CantModeAutoclave,Rimefeller.xml,keyed
+CuringTime,Curing Time: {0},CuringTime,Rimefeller.xml,keyed
+ProductionPaused,Production paused,ProductionPaused,Rimefeller.xml,keyed
+CurePlasteel,Cure Plasteel,CurePlasteel,Rimefeller.xml,keyed
+CureComposite,Cure Composite,CureComposite,Rimefeller.xml,keyed
+CommandCompositeModeDesc,Toggle between curing plasteel or composite at this autoclave,CommandCompositeModeDesc,Rimefeller.xml,keyed
+FuelStorage,Fuel Storage: {0} / {1}L,FuelStorage,Rimefeller.xml,keyed
+TotalFuelStorage,Piped Fuel Storage: {0}L,TotalFuelStorage,Rimefeller.xml,keyed
+DrillingPhase,Drilling oil well,DrillingPhase,Rimefeller.xml,keyed
+DrillingPhaseDesc,"The oil derrick has been constructed, but the well still needs to be drilled.\n\nA colonist with the mining skill must supervise the drilling operation until it is complete.\n\nUp to 3 colonists can supervise the drilling at the same time to speed up the process\n\nProgress: {0}",DrillingPhaseDesc,Rimefeller.xml,keyed
+OilStorage,Oil Storage: {0} / {1}L,OilStorage,Rimefeller.xml,keyed
+WellPressure,Well Pressure: x{0},WellPressure,Rimefeller.xml,keyed
+OilWellCapacity,Well Capacity: {0} L/day,OilWellCapacity,Rimefeller.xml,keyed
+TotalOilStorage,Piped Oil Storage: {0} L ({1}),TotalOilStorage,Rimefeller.xml,keyed
+PipedOilPumpCapacity,Piped Capacity: {0} L/day,PipedOilPumpCapacity,Rimefeller.xml,keyed
+DrillingProgress,Drilling Progress: {0},DrillingProgress,Rimefeller.xml,keyed
+CleanOilSpill,Clean Spill,CleanOilSpill,Rimefeller.xml,keyed
+CleanOilSpillDesc,Cleanup Oil spills or Napalm trails,CleanOilSpillDesc,Rimefeller.xml,keyed
+DesignatorRemovePipeline,Deconstruct Pipeline,DesignatorRemovePipeline,Rimefeller.xml,keyed
+DesignatorRemovePipelineDesc,Deconstruct oil pipeline,DesignatorRemovePipelineDesc,Rimefeller.xml,keyed
+PlaceDirectlyOverWell,"Too close to existing wellhead, Place directly over an unused well to access it again",PlaceDirectlyOverWell,Rimefeller.xml,keyed
+FuelPowerplantUsage,Fuel usage: {0} L/day,FuelPowerplantUsage,Rimefeller.xml,keyed
+CuringFailed,Curing failed due to power loss,CuringFailed,Rimefeller.xml,keyed
+DrainStorageTank,Drain Tank,DrainStorageTank,Rimefeller.xml,keyed
+DrainStorageTankDesc,Drain the contents of this tank to other available tanks,DrainStorageTankDesc,Rimefeller.xml,keyed
+RaiseRefinerPower,Increase Power,RaiseRefinerPower,Rimefeller.xml,keyed
+LowerRefinerPower,Reduce Power,LowerRefinerPower,Rimefeller.xml,keyed
+LowerRefinerPowerDesc,Reduces the power used by the refiner to reduce the output,LowerRefinerPowerDesc,Rimefeller.xml,keyed
+RaiseRefinerPowerDesc,Increases the power used by the refiner to increase the output,RaiseRefinerPowerDesc,Rimefeller.xml,keyed
+NoRefinerNeedsWork,No connected refineries or crackers ready for work,NoRefinerNeedsWork,Rimefeller.xml,keyed
+RequiresDeepScanner,A working Ground-penetrating scanner is needed to see deep oil reservoirs,RequiresDeepScanner,Rimefeller.xml,keyed
+RequiresResourceConsole,A working Resource console is needed to see oil reservoirs,RequiresResourceConsole,Rimefeller.xml,keyed
+AllowedCraftingSkill,Allowed Crafting Skill {0},AllowedCraftingSkill,Rimefeller.xml,keyed
+FuelStorageLimit,Fuel Production Limit {0},FuelStorageLimit,Rimefeller.xml,keyed
+OilStorageLimit,Oil Production Limit {0},OilStorageLimit,Rimefeller.xml,keyed
+FuelStoragelimitTip,"Crackers will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable",FuelStoragelimitTip,Rimefeller.xml,keyed
+OilStoragelimitTip,"Oil wells will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable",OilStoragelimitTip,Rimefeller.xml,keyed
+FuelPumpLimit,Fuel Pump Limit,FuelPumpLimit,Rimefeller.xml,keyed
+FuelPumpLimitTip,"Pump fuel until this amount is reached, Tick to enable",FuelPumpLimitTip,Rimefeller.xml,keyed
+ResourceConsoleAlert,Resource console,ResourceConsoleAlert,Rimefeller.xml,keyed
+ResourceConsoleAlertDesc,Open the bills tab on the resource console to change settings for oil and fuel production and add bills for refineries,ResourceConsoleAlertDesc,Rimefeller.xml,keyed
+ConsoleSettings,Console Settings,ConsoleSettings,Rimefeller.xml,keyed
+GlobalSettings,Global Settings,GlobalSettings,Rimefeller.xml,keyed
+PickSynthyleneColour,Pick Synthylene Colour,PickSynthyleneColour,Rimefeller.xml,keyed
+PickSynthyleneColourDesc,Pick the colour of synthylene this refiner produces,PickSynthyleneColourDesc,Rimefeller.xml,keyed
+RefineryBuffer,Buffer: {0},RefineryBuffer,Rimefeller.xml,keyed
+KickOver,Kick over,KickOver,Rimefeller.xml,keyed
+KickOverDesc,Kick the barrel over and spill the oil onto the ground,KickOverDesc,Rimefeller.xml,keyed
+ConsoleProducts,Products,ConsoleProducts,Rimefeller.xml,keyed
+WikiButton,Wiki,WikiButton,Rimefeller.xml,keyed
+DiscordButton,Discord,DiscordButton,Rimefeller.xml,keyed
+RimefellerWiki,Rimefeller Wiki,RimefellerWiki,Rimefeller.xml,keyed
+DubsModsDiscord,Dubs Mods Discord,DubsModsDiscord,Rimefeller.xml,keyed
+Rimefeller.label,Rimefeller,label,DesignationCategoryDef/DesignationCategories.xml,def
+Rimefeller.description,Things for oil and plastic production.,description,DesignationCategoryDef/DesignationCategories.xml,def
+CleanOil.reportString,clean oil.,reportString,JobDef/Jobs_Rimefeller.xml,def
+SuperviseDrilling.reportString,Supervising drilling operation.,reportString,JobDef/Jobs_Rimefeller.xml,def
+EmptyAutoclave.reportString,Emptying Autoclave.,reportString,JobDef/Jobs_Rimefeller.xml,def
+FillAutoclave.reportString,Filling Autoclave.,reportString,JobDef/Jobs_Rimefeller.xml,def
+OperateResourceConsole.reportString,operating TargetA.,reportString,JobDef/Jobs_Rimefeller.xml,def
+CrudeToFuelRatio.label,Crude To Fuel Ratio,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+CrudeToFuelRatio.options.0.label,Cheat,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+CrudeToFuelRatio.options.1.label,0.5:1,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+CrudeToFuelRatio.options.2.label,1:1,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+CrudeToFuelRatio.options.3.label,1.5:1,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+CrudeToFuelRatio.options.4.label,2:1,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+CrudeToFuelRatio.options.5.label,2.5:1,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+CrudeToFuelRatio.options.6.label,3:1,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+CrudeToFuelRatio.options.7.label,4:1,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+CrudeToFuelRatio.options.8.label,5:1,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.label,Oil well capacity,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.options.0.label,Cheat,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.options.1.label,250%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.options.2.label,200%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.options.3.label,150%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.options.4.label,100%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.options.5.label,75%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.options.6.label,50%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.options.7.label,25%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilPumpCapacity.options.8.label,10%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.label,Oil reservoir regen rate,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.options.0.label,Cheat,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.options.1.label,250%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.options.2.label,200%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.options.3.label,150%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.options.4.label,100%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.options.5.label,75%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.options.6.label,50%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.options.7.label,25%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilRegenRate.options.8.label,0%,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilGridCapacity.label,Oil spill limit per cell,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilGridCapacity.options.0.label,Cheat,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilGridCapacity.options.1.label,Baby,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilGridCapacity.options.2.label,Easy,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilGridCapacity.options.3.label,Normal,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilGridCapacity.options.4.label,Challenge,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilGridCapacity.options.5.label,Nasty,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+OilGridCapacity.options.6.label,Extreme,label,Rimefeller.DubsModOptions/ModOptions.xml,def
+Make_RefiningStub.label,RefiningStub,label,RecipeDef/Recipes_Production.xml,def
+Make_RefiningStub.description,bah,description,RecipeDef/Recipes_Production.xml,def
+Make_Napalm.label,make napalm,label,RecipeDef/Recipes_Production.xml,def
+Make_Napalm.description,Make a batch of napalm by mixing chemfuel and synthylene. (Machining Table),description,RecipeDef/Recipes_Production.xml,def
+Make_Napalm.jobString,Mixing napalm.,jobString,RecipeDef/Recipes_Production.xml,def
+Make_ComponentIndustrialPlastic.label,make synthylene component,label,RecipeDef/Recipes_Production.xml,def
+Make_ComponentIndustrialPlastic.description,Make a component.,description,RecipeDef/Recipes_Production.xml,def
+Make_ComponentIndustrialPlastic.jobString,Making component.,jobString,RecipeDef/Recipes_Production.xml,def
+Make_ComponentIndustrialPlasticX5.label,make synthylene component x5,label,RecipeDef/Recipes_Production.xml,def
+Make_ComponentIndustrialPlasticX5.description,Make a component.,description,RecipeDef/Recipes_Production.xml,def
+Make_ComponentIndustrialPlasticX5.jobString,Making component.,jobString,RecipeDef/Recipes_Production.xml,def
+Make_ComponentSpacerSynthylene.label,make advanced synthylene component,label,RecipeDef/Recipes_Production.xml,def
+Make_ComponentSpacerSynthylene.description,Make an advanced synthylene component.,description,RecipeDef/Recipes_Production.xml,def
+Make_ComponentSpacerSynthylene.jobString,Making advanced component.,jobString,RecipeDef/Recipes_Production.xml,def
+Make_PlasteelComposite.label,make plasteel,label,RecipeDef/Recipes_Production.xml,def
+Make_PlasteelComposite.description,Make plasteel.,description,RecipeDef/Recipes_Production.xml,def
+Make_PlasteelComposite.jobString,Making plasteel.,jobString,RecipeDef/Recipes_Production.xml,def
+Make_SynthamideComposite.label,make synthamide composite,label,RecipeDef/Recipes_Production.xml,def
+Make_SynthamideComposite.description,Make synthamide composite.,description,RecipeDef/Recipes_Production.xml,def
+Make_SynthamideComposite.jobString,Making synthamide composite.,jobString,RecipeDef/Recipes_Production.xml,def
+Rimefeller.label,Rimefeller,label,ResearchTabDef/ResearchProjects_Rimefeller.xml,def
+OilDrilling.label,drill for oil,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+OilDrilling.description,Oil Drilling.,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+DeepOilWells.label,deep wells,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+DeepOilWells.description,Drill deeper wells to access new larger oil reservoirs.,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+ChemfuelRefining.label,chemfuel refining,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+ChemfuelRefining.description,Refine crude oil into chemfuel to be stored in chemfuel tanks.,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+NeutroamineProduction.label,neutroamine,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+NeutroamineProduction.description,"Produce neutroamine from stored chemfuel, used for making medicine",description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthyleneProduction.label,synthylene,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthyleneProduction.description,Produce the generic building material synthylene from stored chemfuel,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+Napalm.label,napalm,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+Napalm.description,"Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene",description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+ArtificialFloors.label,artificial flooring,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+ArtificialFloors.description,Produce artificial flooring from synthylene,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthyleneComponents.label,synthylene components,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthyleneComponents.description,Stretch out your steel reserves by making components using synthylene and steel,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthyleneAdvComponents.label,advanced synthylene components,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthyleneAdvComponents.description,Stretch out your steel reserves by making advanced components using synthylene,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthreadProduction.label,synthread,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthreadProduction.description,Produce synthread from stored chemfuel,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthamideProduction.label,synthamide,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthamideProduction.description,"Produce synthamide. Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing.",description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthamideCompositeProduction.label,synthamide composite,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+SynthamideCompositeProduction.description,"Produce synthamide composite, a high strength light weight fire resistant spacer tech composite material, made of a synthylene matrix reinforced with synthamide fibres",description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+PlasteelProduction.label,plasteel,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+PlasteelProduction.description,Discover the secrets of making Plasteel,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+HyperweaveProduction.label,hyperweave,label,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+HyperweaveProduction.description,Discover the secrets of making Hyperweave,description,ResearchProjectDef/ResearchProjects_Rimefeller.xml,def
+CE_FsxProduction.label,FSX Refining,label,ResearchProjectDef/ResearchProjects_Rimefeller_CE_FSX.xml,def
+CE_FsxProduction.description,"Produce FSX from stored chemfuel, used for making explosives and specialty ammunition.",description,ResearchProjectDef/ResearchProjects_Rimefeller_CE_FSX.xml,def
+OilSpill.label,oil spill,label,IncidentDef/Incidents_Map_Misc.xml,def
+OilSpill.letterLabel,Oil Spill,letterLabel,IncidentDef/Incidents_Map_Misc.xml,def
+OilSpill.letterText,"A section of pipeline has broken and Oil has spilled out, Oil can be cleaned using the clean oil designator.",letterText,IncidentDef/Incidents_Map_Misc.xml,def
+DrillQuake.label,tremors,label,IncidentDef/Incidents_Map_Misc.xml,def
+DrillQuake.letterLabel,Tremors,letterLabel,IncidentDef/Incidents_Map_Misc.xml,def
+DrillQuake.letterText,Excessive oil drilling has caused ground instability.,letterText,IncidentDef/Incidents_Map_Misc.xml,def
+Oil.label,oil,label,ThingCategoryDef/ThingCategories.xml,def
+Plastic.label,plastic,label,StuffCategoryDef/ThingCategories.xml,def
+Composite.label,composite,label,StuffCategoryDef/ThingCategories.xml,def
+Filth_OilSlick.label,oil slick,label,ThingDef/BuildingsA_Pipes.xml,def
+Filth_OilSlick.description,A puddle of flammable oil.,description,ThingDef/BuildingsA_Pipes.xml,def
+Filth_OilSlick.comps.0.useLabel,Ignite,useLabel,ThingDef/BuildingsA_Pipes.xml,def
+Filth_NapalmTrail.label,napalm trail,label,ThingDef/BuildingsA_Pipes.xml,def
+Filth_NapalmTrail.description,A trail of napalm.,description,ThingDef/BuildingsA_Pipes.xml,def
+Filth_NapalmTrail.comps.0.useLabel,Ignite,useLabel,ThingDef/BuildingsA_Pipes.xml,def
+NapalmBomb.label,napalm bomb,label,ThingDef/BuildingsA_Pipes.xml,def
+NapalmBomb.description,A powerful explosive device filled with napalm.,description,ThingDef/BuildingsA_Pipes.xml,def
+NapalmBomb.comps.0.useLabel,Ignite,useLabel,ThingDef/BuildingsA_Pipes.xml,def
+SparkGrid.label,spark grid,label,ThingDef/BuildingsA_Pipes.xml,def
+SparkGrid.description,Ignites flammable things such as napalm when powered.,description,ThingDef/BuildingsA_Pipes.xml,def
+OilPipeline.label,oil pipeline,label,ThingDef/BuildingsA_Pipes.xml,def
+OilPipeline.description,Plumbing for connecting oil-related structures.,description,ThingDef/BuildingsA_Pipes.xml,def
+OilPipelineHidden.label,oil pipeline (hidden),label,ThingDef/BuildingsA_Pipes.xml,def
+OilPipelineHidden.description,Plumbing for connecting oil-related structures. Invisible when built.,description,ThingDef/BuildingsA_Pipes.xml,def
+pipelineValve.label,pipeline valve,label,ThingDef/BuildingsA_Pipes.xml,def
+pipelineValve.description,Opens or closes connections between pipelines.,description,ThingDef/BuildingsA_Pipes.xml,def
+OilWellHead.label,oil well head,label,ThingDef/BuildingsB_Oil.xml,def
+OilWellHead.description,"Abandoned oil well. When left unused, the pressure will rise back to full over time. Place a derrick directly over the well to continue using it.",description,ThingDef/BuildingsB_Oil.xml,def
+DeepOilWellHead.label,deep oil well head,label,ThingDef/BuildingsB_Oil.xml,def
+OilWell.label,oil well,label,ThingDef/BuildingsB_Oil.xml,def
+OilWell.description,Extracts oil from underground reservoirs. Requires a resource console to view the oil fields and miners to drill the well.,description,ThingDef/BuildingsB_Oil.xml,def
+DeepOilWell.label,deep oil well,label,ThingDef/BuildingsB_Oil.xml,def
+DeepOilWell.description,Extracts oil from deep underground reservoirs. Requires a resource console and ground radar to view the deep oil fields and miners to drill the well.,description,ThingDef/BuildingsB_Oil.xml,def
+OilStorage.label,crude oil storage,label,ThingDef/BuildingsB_Oil.xml,def
+OilStorage.description,Stores crude oil from wells.,description,ThingDef/BuildingsB_Oil.xml,def
+FuelStorage.label,chemfuel storage,label,ThingDef/BuildingsB_Oil.xml,def
+FuelStorage.description,Stores chemfuel produced by crude crackers. Chemfuel can be pumped to connected chemfuel hoppers.,description,ThingDef/BuildingsB_Oil.xml,def
+ResourceConsole.label,resource console,label,ThingDef/BuildingsB_Oil.xml,def
+ResourceConsole.description,Manned computer console required to operate crude crackers and refineries.,description,ThingDef/BuildingsB_Oil.xml,def
+CrudeCracker.label,crude cracker,label,ThingDef/BuildingsB_Oil.xml,def
+CrudeCracker.description,"Cracks crude oil into chemfuel which must be stored on connected chemfuel tanks, chemfuel can be pumped to connected chemfuel hoppers.",description,ThingDef/BuildingsB_Oil.xml,def
+FuelPowerplant.label,chemfuel powerplant,label,ThingDef/BuildingsB_Oil.xml,def
+FuelPowerplant.description,Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.,description,ThingDef/BuildingsB_Oil.xml,def
+LargeFuelPowerplant.label,large chemfuel powerplant,label,ThingDef/BuildingsB_Oil.xml,def
+LargeFuelPowerplant.description,Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.,description,ThingDef/BuildingsB_Oil.xml,def
+ChemfuelHopper.label,chemfuel pump,label,ThingDef/BuildingsB_Refining.xml,def
+ChemfuelHopper.description,Pumps chemfuel from chemfuel storage tanks into usable/sellable cans.,description,ThingDef/BuildingsB_Refining.xml,def
+ChemfuelSiphon.label,chemfuel siphon,label,ThingDef/BuildingsB_Refining.xml,def
+ChemfuelSiphon.description,Siphons chemfuel from cans into chemfuel storage tanks.,description,ThingDef/BuildingsB_Refining.xml,def
+RefineryLoadingBay.label,refinery unloading bay,label,ThingDef/BuildingsB_Refining.xml,def
+RefineryLoadingBay.description,Bay required by refineries to unload product.,description,ThingDef/BuildingsB_Refining.xml,def
+SynthyleneRefiner.label,synthylene refiner,label,ThingDef/BuildingsB_Refining.xml,def
+SynthyleneRefiner.description,"Processes chemfuel into synthylene, synthylene can be used as a generic building material and as an ingredient for components.",description,ThingDef/BuildingsB_Refining.xml,def
+NapalmRefiner.label,napalm refiner,label,ThingDef/BuildingsB_Refining.xml,def
+NapalmRefiner.description,"Processes chemfuel into napalm, a highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.",description,ThingDef/BuildingsB_Refining.xml,def
+SynthreadRefiner.label,synthread refiner,label,ThingDef/BuildingsB_Refining.xml,def
+SynthreadRefiner.description,"Processes chemfuel into synthread, a synthetic fibre for clothing.",description,ThingDef/BuildingsB_Refining.xml,def
+SynthamideRefiner.label,synthamide refiner,label,ThingDef/BuildingsB_Refining.xml,def
+SynthamideRefiner.description,"Processes chemfuel into synthamide weave, a high strength synthetic fibre.",description,ThingDef/BuildingsB_Refining.xml,def
+HyperweaveRefiner.label,hyperweave refiner,label,ThingDef/BuildingsB_Refining.xml,def
+HyperweaveRefiner.description,"Processes chemfuel into hyperweave, a high strength synthetic fibre.",description,ThingDef/BuildingsB_Refining.xml,def
+NeutroamineRefiner.label,neutroamine refiner,label,ThingDef/BuildingsB_Refining.xml,def
+NeutroamineRefiner.description,Processes chemfuel into neutroamine for making medicine.,description,ThingDef/BuildingsB_Refining.xml,def
+Autoclave.label,autoclave,label,ThingDef/BuildingsB_Refining.xml,def
+Autoclave.description,Bakes uncured plasteel or synthamide composite into the final product.,description,ThingDef/BuildingsB_Refining.xml,def
+CombatExtendedFsxRefiner.label,FSX Refiner,label,ThingDef/BuildingsB_Refining_CE_FSX.xml,def
+CombatExtendedFsxRefiner.description,"Processes chemfuel into FSX, a high-explosive chemical used in a variety of industrial and military applications.",description,ThingDef/BuildingsB_Refining_CE_FSX.xml,def
+Lino_TilesDiagonal.label,tiles diagonal,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_TilesDiamond.label,tiles diamond,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_TactileTile.label,tactile tile,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_SterileTile.label,sterile tile,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_Red.label,red lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_Green.label,green lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_Blue.label,blue lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_White.label,white lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_Dark.label,dark lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_Gold.label,gold lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+LinoTile_Red.label,red tile lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+LinoTile_Green.label,green tile lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+LinoTile_Blue.label,blue tile lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+LinoTile_White.label,white tile lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+LinoTile_Dark.label,dark tile lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+LinoTile_Gold.label,gold tile lino,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_WoodPlankFloor.label,wood floor,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_Wood_ParquetHerring.label,herringbone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_Wood_ParquetVersailles.label,versailles,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Wood_ParquetHerring.label,parquet herringbone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Wood_ParquetVersailles.label,parquet versailles,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_MosaicRed.label,red mosaic,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_MosaicGreen.label,green mosaic,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_MosaicBlue.label,blue mosaic,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_MosaicCream.label,white mosaic,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_MosaicDark.label,dark mosaic,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_MosaicGold.label,gold mosaic,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_PavementSandstone.label,sandstone pavement,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_PavementGranite.label,granite pavement,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_PavementLimestone.label,limestone pavement,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_PavementSlate.label,slate pavement,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_PavementMarble.label,marble pavement,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_PavementGold.label,gold pavement,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_HerringboneSandstone.label,sandstone herringbone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_HerringboneGranite.label,granite herringbone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_HerringboneLimestone.label,limestone herringbone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_HerringboneSlate.label,slate herringbone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_HerringboneMarble.label,marble herringbone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_TileSandstone.label,sandstone tile,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_TileGranite.label,granite tile,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_TileLimestone.label,limestone tile,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_TileSlate.label,slate tile,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_TileMarble.label,marble tile,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_FlagstoneSandstone.label,sandstone flagstone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_FlagstoneGranite.label,granite flagstone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_FlagstoneLimestone.label,limestone flagstone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_FlagstoneSlate.label,slate flagstone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Lino_FlagstoneMarble.label,marble flagstone,label,TerrainDef/Terrain_Floors_Synthylene.xml,def
+Shell_Napalm.label,napalm shell,label,ThingDef/Items_Resource_Stuff.xml,def
+Shell_Napalm.description,A shell filled with flammable gel and a small explosive charge. Starts fires when detonated. Can be fired from mortars. Explodes when damaged.,description,ThingDef/Items_Resource_Stuff.xml,def
+Bullet_Shell_Napalm.label,napalm shell,label,ThingDef/Items_Resource_Stuff.xml,def
+Napalm.label,napalm,label,ThingDef/Items_Resource_Stuff.xml,def
+Napalm.description,"Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.",description,ThingDef/Items_Resource_Stuff.xml,def
+OilBarrel.label,oil barrel,label,ThingDef/Items_Resource_Stuff.xml,def
+OilBarrel.description,"A barrel filled with crude oil, can be dumped, burned, or processed.",description,ThingDef/Items_Resource_Stuff.xml,def
+UncuredPlasteel.label,uncured plasteel,label,ThingDef/Items_Resource_Stuff.xml,def
+UncuredPlasteel.description,"Uncured plasteel, requires curing in an autoclave.",description,ThingDef/Items_Resource_Stuff.xml,def
+Synthamide.label,synthamide,label,ThingDef/Items_Resource_Stuff.xml,def
+Synthamide.description,"Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing or to create high strength composite materials.",description,ThingDef/Items_Resource_Stuff.xml,def
+Synthylene.label,synthylene,label,ThingCategoryDef/Items_Resource_Stuff.xml,def
+Synthylene.label,synthylene,label,Synthylene/Items_Resource_Stuff.xml,def
+Synthylene.stuffProps.stuffAdjective,synthylene,stuffAdjective,Synthylene/Items_Resource_Stuff.xml,def
+FiberComposite.label,synthamide,label,ThingCategoryDef/Items_Resource_Stuff.xml,def
+UncuredComposite.label,uncured synthamide composite,label,ThingDef/Items_Resource_Stuff.xml,def
+UncuredComposite.description,"Uncured synthamide composite, requires curing in an autoclave.",description,ThingDef/Items_Resource_Stuff.xml,def
+FiberComposite.label,synthamide composite,label,ThingDef/Items_Resource_Stuff.xml,def
+FiberComposite.description,"Synthamide composite is a high strength light weight fire resistant spacer tech composite material, made of a polymer matrix reinforced with aramid fibres.",description,ThingDef/Items_Resource_Stuff.xml,def
+FiberComposite.label,composite,label,FiberComposite/Items_Resource_Stuff.xml,def
+FiberComposite.stuffProps.stuffAdjective,Composite,stuffAdjective,FiberComposite/Items_Resource_Stuff.xml,def
+FilthOil.label,oil,label,ThingDef/Filth_Various.xml,def
+FilthOil.description,Oil on the ground.,description,ThingDef/Filth_Various.xml,def
+RimefellerCrafting.labelShort,Resource,labelShort,WorkTypeDef/WorkGivers.xml,def
+RimefellerCrafting.pawnLabel,Resource console operator,pawnLabel,WorkTypeDef/WorkGivers.xml,def
+RimefellerCrafting.gerundLabel,resource consoles,gerundLabel,WorkTypeDef/WorkGivers.xml,def
+RimefellerCrafting.description,Operate Rimefeller resource consoles.,description,WorkTypeDef/WorkGivers.xml,def
+RimefellerCrafting.verb,Resource,verb,WorkTypeDef/WorkGivers.xml,def
+EmptyAutoclave.label,empty autoclave,label,WorkGiverDef/WorkGivers.xml,def
+EmptyAutoclave.verb,Empty autoclave,verb,WorkGiverDef/WorkGivers.xml,def
+EmptyAutoclave.gerund,Emptying autoclave,gerund,WorkGiverDef/WorkGivers.xml,def
+FillAutoclave.label,fill autoclave,label,WorkGiverDef/WorkGivers.xml,def
+FillAutoclave.verb,Fill autoclave,verb,WorkGiverDef/WorkGivers.xml,def
+FillAutoclave.gerund,Filling autoclave,gerund,WorkGiverDef/WorkGivers.xml,def
+CleanOil.label,clean oil,label,WorkGiverDef/WorkGivers.xml,def
+CleanOil.verb,cleanup oil,verb,WorkGiverDef/WorkGivers.xml,def
+CleanOil.gerund,cleaning up oil,gerund,WorkGiverDef/WorkGivers.xml,def
+SuperviseDrilling.label,supervise drilling,label,WorkGiverDef/WorkGivers.xml,def
+SuperviseDrilling.verb,supervise,verb,WorkGiverDef/WorkGivers.xml,def
+SuperviseDrilling.gerund,supervising,gerund,WorkGiverDef/WorkGivers.xml,def
+OperateResourceConsole.label,operate resource console,label,WorkGiverDef/WorkGivers.xml,def
+OperateResourceConsole.verb,operate,verb,WorkGiverDef/WorkGivers.xml,def
+OperateResourceConsole.gerund,operating,gerund,WorkGiverDef/WorkGivers.xml,def

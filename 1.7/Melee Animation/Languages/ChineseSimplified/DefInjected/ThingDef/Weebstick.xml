@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A legendary weapon of origin unknown.
+The wielder of this mighty weapon feels compelled to wear a dark trenchcoat and answer questions with a grunt. Some may find this unsettling but none can deny its effectiveness in combat.
+Unlocks a unique and deadly Special Skill animation.-->
+  <AM_Weebstick.description>A legendary weapon of origin unknown.
+The wielder of this mighty weapon feels compelled to wear a dark trenchcoat and answer questions with a grunt. Some may find this unsettling but none can deny its effectiveness in combat.
+Unlocks a unique and deadly Special Skill animation.</AM_Weebstick.description>
+  <!--EN: Scarlet Edge-->
+  <AM_Weebstick.label>Scarlet Edge</AM_Weebstick.label>
+  <!--EN: point-->
+  <AM_Weebstick.tools.0.label>point</AM_Weebstick.tools.0.label>
+  <!--EN: edge-->
+  <AM_Weebstick.tools.1.label>edge</AM_Weebstick.tools.1.label>
+</LanguageData>

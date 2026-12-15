@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Pebblemits are bouldermits that have evolved in Rimworlds rich in narrow, labyrinthine caves, where massive size is more a hindrance than an advantage.\n\nInstead of huge boulders, pebblemits use much smaller rocks as protection, slowly dragging them along the ground. Small blocks of stone periodically get loose from this rock, and they can be used as building materials.-->
+  <AA_PebbleMit.description>Pebblemits are bouldermits that have evolved in Rimworlds rich in narrow, labyrinthine caves, where massive size is more a hindrance than an advantage.\n\nInstead of huge boulders, pebblemits use much smaller rocks as protection, slowly dragging them along the ground. Small blocks of stone periodically get loose from this rock, and they can be used as building materials.</AA_PebbleMit.description>
+  <!--EN: pebblemit-->
+  <AA_PebbleMit.label>pebblemit</AA_PebbleMit.label>
+  <!--EN: head-->
+  <AA_PebbleMit.tools.1.label>head</AA_PebbleMit.tools.1.label>
+</LanguageData>

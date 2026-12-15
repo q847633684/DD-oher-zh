@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Remove Canned food from Meals category-->
+  <Davai_RemoveCannedFoodFromMeals_Label>Remove Canned food from Meals category</Davai_RemoveCannedFoodFromMeals_Label>
+  <!--EN: Canned foods from Vanilla Cooking Expanded mod will remain only in Raw food category.-->
+  <Davai_RemoveCannedFoodFromMeals_Tooltip>Canned foods from Vanilla Cooking Expanded mod will remain only in Raw food category.</Davai_RemoveCannedFoodFromMeals_Tooltip>
+  <!--EN: Remove Cheese from Meals category-->
+  <Davai_RemoveCheeseFromMealsCategory_Label>Remove Cheese from Meals category</Davai_RemoveCheeseFromMealsCategory_Label>
+  <!--EN: Cheese, including ones from Vanilla Genetics Expanded, will remain only in Animal products category.-->
+  <Davai_RemoveCheeseFromMealsCategory_Tooltip>Cheese, including ones from Vanilla Genetics Expanded, will remain only in Animal products category.</Davai_RemoveCheeseFromMealsCategory_Tooltip>
+</LanguageData>

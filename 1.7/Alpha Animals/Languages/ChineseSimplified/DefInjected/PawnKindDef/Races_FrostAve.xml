@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: frost ave-->
+  <AA_FrostAve.label>frost ave</AA_FrostAve.label>
+  <!--EN: frost aves-->
+  <AA_FrostAve.labelPlural>frost aves</AA_FrostAve.labelPlural>
+  <!--EN: frost ave chick-->
+  <AA_FrostAve.lifeStages.0.label>frost ave chick</AA_FrostAve.lifeStages.0.label>
+</LanguageData>

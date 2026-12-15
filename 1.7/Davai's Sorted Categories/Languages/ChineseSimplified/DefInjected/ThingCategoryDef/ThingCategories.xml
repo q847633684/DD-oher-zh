@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: animal feed-->
+  <DavaiAnimalFeed.label>animal feed</DavaiAnimalFeed.label>
+  <!--EN: caravan food-->
+  <DavaiCaravanFood.label>caravan food</DavaiCaravanFood.label>
+  <!--EN: cigarettes-->
+  <DavaiCigarettes.label>cigarettes</DavaiCigarettes.label>
+  <!--EN: components-->
+  <DavaiComponents.label>components</DavaiComponents.label>
+  <!--EN: Draughts-->
+  <DavaiDraughts.label>Draughts</DavaiDraughts.label>
+  <!--EN: drinks-->
+  <DavaiDrinks.label>drinks</DavaiDrinks.label>
+  <!--EN: hard-->
+  <DavaiHardDrugs.label>hard</DavaiHardDrugs.label>
+  <!--EN: medical-->
+  <DavaiMedicalDrugs.label>medical</DavaiMedicalDrugs.label>
+  <!--EN: milk-->
+  <DavaiMilk.label>milk</DavaiMilk.label>
+  <!--EN: nasty meat-->
+  <DavaiNastyMeat.label>nasty meat</DavaiNastyMeat.label>
+  <!--EN: raw tasty-->
+  <DavaiRawTasty.label>raw tasty</DavaiRawTasty.label>
+  <!--EN: semi-manufactures-->
+  <DavaiSemimanufactures.label>semi-manufactures</DavaiSemimanufactures.label>
+  <!--EN: sera-->
+  <DavaiSera.label>sera</DavaiSera.label>
+  <!--EN: social-->
+  <DavaiSocialDrugs.label>social</DavaiSocialDrugs.label>
+  <!--EN: sweets-->
+  <DavaiSweets.label>sweets</DavaiSweets.label>
+</LanguageData>

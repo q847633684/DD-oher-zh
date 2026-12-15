@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Channels the wild energy of felines to perform a psychic jump that charges into the target, furiously striking it twice.-->
+  <AAVPE_Charge.description>Channels the wild energy of felines to perform a psychic jump that charges into the target, furiously striking it twice.</AAVPE_Charge.description>
+  <!--EN: leaping charge-->
+  <AAVPE_Charge.label>leaping charge</AAVPE_Charge.label>
+  <!--EN: Charges the caster's weapon with an obscene amount of energy, and then performs a psychic jump that charges into the target, furiously striking it twice and skewering it straight through the torso, dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.-->
+  <AAVPE_ChargeAndSkewer.description>Charges the caster's weapon with an obscene amount of energy, and then performs a psychic jump that charges into the target, furiously striking it twice and skewering it straight through the torso, dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.</AAVPE_ChargeAndSkewer.description>
+  <!--EN: charge and skewer-->
+  <AAVPE_ChargeAndSkewer.label>charge and skewer</AAVPE_ChargeAndSkewer.label>
+  <!--EN: Envelopes the caster's melee weapon on terrifyingly sharp psychic claws, striking the target with three consecutive ferocious attacks. Only usable on melee range.-->
+  <AAVPE_ClawFrenzy.description>Envelopes the caster's melee weapon on terrifyingly sharp psychic claws, striking the target with three consecutive ferocious attacks. Only usable on melee range.</AAVPE_ClawFrenzy.description>
+  <!--EN: claw frenzy-->
+  <AAVPE_ClawFrenzy.label>claw frenzy</AAVPE_ClawFrenzy.label>
+  <!--EN: Psychically charges the hilt of the caster's weapon to strike with it, in an attempt to disable the target for capture. Ineffective against armour.-->
+  <AAVPE_DisablingStrike.description>Psychically charges the hilt of the caster's weapon to strike with it, in an attempt to disable the target for capture. Ineffective against armour.</AAVPE_DisablingStrike.description>
+  <!--EN: disabling strike-->
+  <AAVPE_DisablingStrike.label>disabling strike</AAVPE_DisablingStrike.label>
+  <!--EN: Strike the target with such powerful psychic energy that it sends an electromagnetic pulse through their body. Mechanoids will adapt after one blow.-->
+  <AAVPE_EmpBlow.description>Strike the target with such powerful psychic energy that it sends an electromagnetic pulse through their body. Mechanoids will adapt after one blow.</AAVPE_EmpBlow.description>
+  <!--EN: EMP blow-->
+  <AAVPE_EmpBlow.label>EMP blow</AAVPE_EmpBlow.label>
+  <!--EN: Calling upon the latent psychic potentials of wild animals, the caster analyzes their target to find their weakest point, striking it mercilessly and killing them on the spot.-->
+  <AAVPE_FatalBlow.description>Calling upon the latent psychic potentials of wild animals, the caster analyzes their target to find their weakest point, striking it mercilessly and killing them on the spot.</AAVPE_FatalBlow.description>
+  <!--EN: fatal blow-->
+  <AAVPE_FatalBlow.label>fatal blow</AAVPE_FatalBlow.label>
+  <!--EN: Imbues the caster's melee weapon with an overcharged pulse of psychic energy that will knock the target unconscious, with the goal of leaving no lasting damage.-->
+  <AAVPE_KO.description>Imbues the caster's melee weapon with an overcharged pulse of psychic energy that will knock the target unconscious, with the goal of leaving no lasting damage.</AAVPE_KO.description>
+  <!--EN: KO-->
+  <AAVPE_KO.label>KO</AAVPE_KO.label>
+  <!--EN: Charging their weapon with psychic energy, the caster teleports besides the target and mercilessly strikes at their legs, instantly destroying them. Likely -but not always- fatal.-->
+  <AAVPE_LegSkip.description>Charging their weapon with psychic energy, the caster teleports besides the target and mercilessly strikes at their legs, instantly destroying them. Likely -but not always- fatal.</AAVPE_LegSkip.description>
+  <!--EN: leg skip-->
+  <AAVPE_LegSkip.label>leg skip</AAVPE_LegSkip.label>
+  <!--EN: Psychically charges the caster's weapon with an obscene amount of energy, skewering the target straight through the torso and dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.-->
+  <AAVPE_Skewer.description>Psychically charges the caster's weapon with an obscene amount of energy, skewering the target straight through the torso and dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.</AAVPE_Skewer.description>
+  <!--EN: skewer-->
+  <AAVPE_Skewer.label>skewer</AAVPE_Skewer.label>
+  <!--EN: Teleport a short distance to a target and slice a random body part.-->
+  <AAVPE_Slice.description>Teleport a short distance to a target and slice a random body part.</AAVPE_Slice.description>
+  <!--EN: savage psychic slice-->
+  <AAVPE_Slice.label>savage psychic slice</AAVPE_Slice.label>
+  <!--EN: The caster skips a short distance and spins their melee weapon around, cutting anyone adjacent to the original target.-->
+  <AAVPE_SpinCut.description>The caster skips a short distance and spins their melee weapon around, cutting anyone adjacent to the original target.</AAVPE_SpinCut.description>
+  <!--EN: spin cut-->
+  <AAVPE_SpinCut.label>spin cut</AAVPE_SpinCut.label>
+</LanguageData>

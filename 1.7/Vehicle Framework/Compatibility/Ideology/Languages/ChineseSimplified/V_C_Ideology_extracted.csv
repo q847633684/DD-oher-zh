@@ -1,0 +1,9 @@
+key,text,tag,file,type
+VF_BoardLandVehicle.label,boarding land vehicle,label,HistoryEventDef/Precepts_BoardingVehicles.xml,def
+VF_BoardAirVehicle.label,boarding air vehicle,label,HistoryEventDef/Precepts_BoardingVehicles.xml,def
+VF_BoardSeaVehicle.label,boarding sea vehicle,label,HistoryEventDef/Precepts_BoardingVehicles.xml,def
+VF_BoardUniversalVehicle.label,boarding universal vehicle,label,HistoryEventDef/Precepts_BoardingVehicles.xml,def
+VF_BoardedLandVehicle.label,boarded land vehicle,label,HistoryEventDef/Precepts_BoardingVehicles.xml,def
+VF_BoardedAirVehicle.label,boarded air vehicle,label,HistoryEventDef/Precepts_BoardingVehicles.xml,def
+VF_BoardedSeaVehicle.label,boarded sea vehicle,label,HistoryEventDef/Precepts_BoardingVehicles.xml,def
+VF_BoardedUniversalVehicle.label,boarded universal vehicle,label,HistoryEventDef/Precepts_BoardingVehicles.xml,def

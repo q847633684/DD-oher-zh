@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: {0} has been corroded to death.-->
+  <AA_AcidRainDamage.deathMessage>{0} has been corroded to death.</AA_AcidRainDamage.deathMessage>
+  <!--EN: acid rain-->
+  <AA_AcidRainDamage.label>acid rain</AA_AcidRainDamage.label>
+  <!--EN: {0} has been corroded to death.-->
+  <AA_AcidSpit.deathMessage>{0} has been corroded to death.</AA_AcidSpit.deathMessage>
+  <!--EN: acid spit-->
+  <AA_AcidSpit.label>acid spit</AA_AcidSpit.label>
+  <!--EN: {0} has been poisoned to death.-->
+  <AA_BlackHiveBolt.deathMessage>{0} has been poisoned to death.</AA_BlackHiveBolt.deathMessage>
+  <!--EN: vile spit-->
+  <AA_BlackHiveBolt.label>vile spit</AA_BlackHiveBolt.label>
+  <!--EN: {0} has been killed by crushing.-->
+  <AA_BoulderScratch.deathMessage>{0} has been killed by crushing.</AA_BoulderScratch.deathMessage>
+  <!--EN: scratch-->
+  <AA_BoulderScratch.label>scratch</AA_BoulderScratch.label>
+  <!--EN: {0} has been burned and gored to death.-->
+  <AA_BurningAndFeedingBite.deathMessage>{0} has been burned and gored to death.</AA_BurningAndFeedingBite.deathMessage>
+  <!--EN: burning attack-->
+  <AA_BurningAndFeedingBite.label>burning attack</AA_BurningAndFeedingBite.label>
+  <!--EN: {0} has been bitten to death.-->
+  <AA_BurningBite.deathMessage>{0} has been bitten to death.</AA_BurningBite.deathMessage>
+  <!--EN: burning bite-->
+  <AA_BurningBite.label>burning bite</AA_BurningBite.label>
+  <!--EN: EMP pulse-->
+  <AA_EMPBlunt.label>EMP pulse</AA_EMPBlunt.label>
+  <!--EN: EMP slash-->
+  <AA_EMPSlash.label>EMP slash</AA_EMPSlash.label>
+  <!--EN: {0} has been electrocuted to death.-->
+  <AA_Electric.deathMessage>{0} has been electrocuted to death.</AA_Electric.deathMessage>
+  <!--EN: electric shock-->
+  <AA_Electric.label>electric shock</AA_Electric.label>
+  <!--EN: rending claws-->
+  <AA_ExtraDamageInsectoidsClaws.label>rending claws</AA_ExtraDamageInsectoidsClaws.label>
+  <!--EN: rending bite-->
+  <AA_ExtraDamageMechanoidsBite.label>rending bite</AA_ExtraDamageMechanoidsBite.label>
+  <!--EN: rending claws-->
+  <AA_ExtraDamageMechanoidsClaws.label>rending claws</AA_ExtraDamageMechanoidsClaws.label>
+  <!--EN: rending tusk-->
+  <AA_ExtraDamageMechanoidsTusk.label>rending tusk</AA_ExtraDamageMechanoidsTusk.label>
+  <!--EN: {0} has been frozen to death.-->
+  <AA_FrostBite.deathMessage>{0} has been frozen to death.</AA_FrostBite.deathMessage>
+  <!--EN: frost bite-->
+  <AA_FrostBite.label>frost bite</AA_FrostBite.label>
+  <!--EN: {0} has been frozen to death.-->
+  <AA_FrostBomb.deathMessage>{0} has been frozen to death.</AA_FrostBomb.deathMessage>
+  <!--EN: frost explosion-->
+  <AA_FrostBomb.label>frost explosion</AA_FrostBomb.label>
+  <!--EN: {0} has been frozen to death.-->
+  <AA_FrostClaws.deathMessage>{0} has been frozen to death.</AA_FrostClaws.deathMessage>
+  <!--EN: frost claws-->
+  <AA_FrostClaws.label>frost claws</AA_FrostClaws.label>
+  <!--EN: infected claws-->
+  <AA_FungalClaws.label>infected claws</AA_FungalClaws.label>
+  <!--EN: infected claws-->
+  <AA_InfectedClaws.label>infected claws</AA_InfectedClaws.label>
+  <!--EN: lockjaw bite-->
+  <AA_LockJawDamage.label>lockjaw bite</AA_LockJawDamage.label>
+  <!--EN: {0} has been overdosed to death.-->
+  <AA_LuciferiumExplosion.deathMessage>{0} has been overdosed to death.</AA_LuciferiumExplosion.deathMessage>
+  <!--EN: luciferium burst-->
+  <AA_LuciferiumExplosion.label>luciferium burst</AA_LuciferiumExplosion.label>
+  <!--EN: {0} has been corroded to death.-->
+  <AA_OverpoweringSecondaryAcidBurn.deathMessage>{0} has been corroded to death.</AA_OverpoweringSecondaryAcidBurn.deathMessage>
+  <!--EN: acid burn-->
+  <AA_OverpoweringSecondaryAcidBurn.label>acid burn</AA_OverpoweringSecondaryAcidBurn.label>
+  <!--EN: paralysing bite-->
+  <AA_ParalysingBite.label>paralysing bite</AA_ParalysingBite.label>
+  <!--EN: {0} has been killed by burning.-->
+  <AA_PermanentBurn.deathMessage>{0} has been killed by burning.</AA_PermanentBurn.deathMessage>
+  <!--EN: permanent burn-->
+  <AA_PermanentBurn.label>permanent burn</AA_PermanentBurn.label>
+  <!--EN: {0} has been gored to death.-->
+  <AA_Pierce.deathMessage>{0} has been gored to death.</AA_Pierce.deathMessage>
+  <!--EN: pierce-->
+  <AA_Pierce.label>pierce</AA_Pierce.label>
+  <!--EN: {0} has been gored to death.-->
+  <AA_RegenerativePierce.deathMessage>{0} has been gored to death.</AA_RegenerativePierce.deathMessage>
+  <!--EN: vampiric stab-->
+  <AA_RegenerativePierce.label>vampiric stab</AA_RegenerativePierce.label>
+  <!--EN: {0} has been crushed to death.-->
+  <AA_SiegeBlunt.deathMessage>{0} has been crushed to death.</AA_SiegeBlunt.deathMessage>
+  <!--EN: crush-->
+  <AA_SiegeBlunt.label>crush</AA_SiegeBlunt.label>
+  <!--EN: {0} has been bitten to death.-->
+  <AA_SwallowWhole.deathMessage>{0} has been bitten to death.</AA_SwallowWhole.deathMessage>
+  <!--EN: swallow whole-->
+  <AA_SwallowWhole.label>swallow whole</AA_SwallowWhole.label>
+  <!--EN: swarmling claws-->
+  <AA_SwarmlingClaws.label>swarmling claws</AA_SwarmlingClaws.label>
+  <!--EN: {0} has been bitten to death.-->
+  <AA_ToxicBite.deathMessage>{0} has been bitten to death.</AA_ToxicBite.deathMessage>
+  <!--EN: toxic bite-->
+  <AA_ToxicBite.label>toxic bite</AA_ToxicBite.label>
+  <!--EN: {0} has been stung to death.-->
+  <AA_ToxicBolt.deathMessage>{0} has been stung to death.</AA_ToxicBolt.deathMessage>
+  <!--EN: toxic sting-->
+  <AA_ToxicBolt.label>toxic sting</AA_ToxicBolt.label>
+  <!--EN: {0} has been stung to death.-->
+  <AA_ToxicSting.deathMessage>{0} has been stung to death.</AA_ToxicSting.deathMessage>
+  <!--EN: toxic sting-->
+  <AA_ToxicSting.label>toxic sting</AA_ToxicSting.label>
+  <!--EN: {0} has been stung to death.-->
+  <AA_VeryToxicSting.deathMessage>{0} has been stung to death.</AA_VeryToxicSting.deathMessage>
+  <!--EN: very toxic sting-->
+  <AA_VeryToxicSting.label>very toxic sting</AA_VeryToxicSting.label>
+  <!--EN: {0} has been crushed to death.-->
+  <BodyCrush.deathMessage>{0} has been crushed to death.</BodyCrush.deathMessage>
+  <!--EN: crush-->
+  <BodyCrush.label>crush</BodyCrush.label>
+  <!--EN: {0} has succumbed to frostbite.-->
+  <Frostbite.deathMessage>{0} has succumbed to frostbite.</Frostbite.deathMessage>
+  <!--EN: frostbite-->
+  <Frostbite.label>frostbite</Frostbite.label>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Very strong blast doors that are reinforced with depleted uranium, providing full shielding against radiation.-->
+  <DU_Blastdoor.description>用贫铀加固的非常坚固的防护门，可屏蔽辐射。</DU_Blastdoor.description>
+  <!--EN: DU Blast door-->
+  <DU_Blastdoor.label>贫铀防护门</DU_Blastdoor.label>
+</LanguageData>

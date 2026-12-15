@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Spit a glob of acidic bile that causes periodic acid burns for a long time.-->
+  <AA_AcidBolt.description>Spit a glob of acidic bile that causes periodic acid burns for a long time.</AA_AcidBolt.description>
+  <!--EN: acidic spit-->
+  <AA_AcidBolt.label>acidic spit</AA_AcidBolt.label>
+  <!--EN: Spew a corrosive, acidic bile that melts through armor and flesh, leaving a sizzling trail of destruction.-->
+  <AA_AcidicVomit.description>Spew a corrosive, acidic bile that melts through armor and flesh, leaving a sizzling trail of destruction.</AA_AcidicVomit.description>
+  <!--EN: acidic vomit-->
+  <AA_AcidicVomit.label>acidic vomit</AA_AcidicVomit.label>
+  <!--EN: Throw a web of sticky silk that can stun its target and cause periodic acid burns.-->
+  <AA_AcidicWeb.description>Throw a web of sticky silk that can stun its target and cause periodic acid burns.</AA_AcidicWeb.description>
+  <!--EN: acidic 'lisk web-->
+  <AA_AcidicWeb.label>acidic 'lisk web</AA_AcidicWeb.label>
+  <!--EN: Throw three quills characterized by microscopic, backward-facing barbs that make them difficult to remove once embedded in flesh.-->
+  <AA_BarbedQuills.description>Throw three quills characterized by microscopic, backward-facing barbs that make them difficult to remove once embedded in flesh.</AA_BarbedQuills.description>
+  <!--EN: barbed quills-->
+  <AA_BarbedQuills.label>barbed quills</AA_BarbedQuills.label>
+  <!--EN: Spit a glob of venom that burns flesh and increases toxic buildup in the target. Very effective against mechanoids.-->
+  <AA_BlackHiveBolt.description>Spit a glob of venom that burns flesh and increases toxic buildup in the target. Very effective against mechanoids.</AA_BlackHiveBolt.description>
+  <!--EN: vile spit-->
+  <AA_BlackHiveBolt.label>vile spit</AA_BlackHiveBolt.label>
+  <!--EN: Hurl a massive, psychically-charged rock that crackles with energy, exploding on impact and sending shockwaves through the air.-->
+  <AA_Bullet_Rock.description>Hurl a massive, psychically-charged rock that crackles with energy, exploding on impact and sending shockwaves through the air.</AA_Bullet_Rock.description>
+  <!--EN: psy-charged rock-->
+  <AA_Bullet_Rock.label>psy-charged rock</AA_Bullet_Rock.label>
+  <!--EN: Launch a venomous barb that pierces flesh and delivers a potent toxin.-->
+  <AA_Bullet_VenomBarb.description>Launch a venomous barb that pierces flesh and delivers a potent toxin.</AA_Bullet_VenomBarb.description>
+  <!--EN: venomous barb-->
+  <AA_Bullet_VenomBarb.label>venomous barb</AA_Bullet_VenomBarb.label>
+  <!--EN: Launch a venomous barb that pierces flesh and delivers a potent toxin.-->
+  <AA_Bullet_VenomBarb_Minor.description>Launch a venomous barb that pierces flesh and delivers a potent toxin.</AA_Bullet_VenomBarb_Minor.description>
+  <!--EN: venomous barb-->
+  <AA_Bullet_VenomBarb_Minor.label>venomous barb</AA_Bullet_VenomBarb_Minor.label>
+  <!--EN: Fire a bolt of concentrated dark energy that burns everything it touches.-->
+  <AA_DarkBolt.description>Fire a bolt of concentrated dark energy that burns everything it touches.</AA_DarkBolt.description>
+  <!--EN: dark bolt-->
+  <AA_DarkBolt.label>dark bolt</AA_DarkBolt.label>
+  <!--EN: Unleash a searing electric bolt that scorches flesh and leaves the air crackling with residual heat.-->
+  <AA_ElectricBolt.description>Unleash a searing electric bolt that scorches flesh and leaves the air crackling with residual heat.</AA_ElectricBolt.description>
+  <!--EN: electric bolt-->
+  <AA_ElectricBolt.label>electric bolt</AA_ElectricBolt.label>
+  <!--EN: Spit a glob of self-igniting fluid that burns its target.-->
+  <AA_FireSpit.description>Spit a glob of self-igniting fluid that burns its target.</AA_FireSpit.description>
+  <!--EN: fire spit-->
+  <AA_FireSpit.label>fire spit</AA_FireSpit.label>
+  <!--EN: Throw a web of sticky silk that can stun its target and cause burns.-->
+  <AA_FireWeb.description>Throw a web of sticky silk that can stun its target and cause burns.</AA_FireWeb.description>
+  <!--EN: fire 'lisk web-->
+  <AA_FireWeb.label>fire 'lisk web</AA_FireWeb.label>
+  <!--EN: Exhale a cone of superheated flame that ignites flammable objects and scorches anything caught in its path.-->
+  <AA_FlameBreathAnimated.description>Exhale a cone of superheated flame that ignites flammable objects and scorches anything caught in its path.</AA_FlameBreathAnimated.description>
+  <!--EN: flame breath-->
+  <AA_FlameBreathAnimated.label>flame breath</AA_FlameBreathAnimated.label>
+  <!--EN: Fire a chilling frost bolt that freezes flesh on contact and slows the target with frostbite.-->
+  <AA_FrostBolt.description>Fire a chilling frost bolt that freezes flesh on contact and slows the target with frostbite.</AA_FrostBolt.description>
+  <!--EN: frost bolt-->
+  <AA_FrostBolt.label>frost bolt</AA_FrostBolt.label>
+  <!--EN: Throw a web of sticky silk that can stun its target and cause frostbite wounds.-->
+  <AA_FrostWeb.description>Throw a web of sticky silk that can stun its target and cause frostbite wounds.</AA_FrostWeb.description>
+  <!--EN: frost 'lisk web-->
+  <AA_FrostWeb.label>frost 'lisk web</AA_FrostWeb.label>
+  <!--EN: Emit a melting gaze that causes flesh and armor to blister and liquefy under intense, focused heat.-->
+  <AA_GazeAttack.description>Emit a melting gaze that causes flesh and armor to blister and liquefy under intense, focused heat.</AA_GazeAttack.description>
+  <!--EN: gaze attack-->
+  <AA_GazeAttack.label>gaze attack</AA_GazeAttack.label>
+  <!--EN: Spit a volatile glob that sticks to surfaces and detonates moments later in a burst of searing heat.-->
+  <AA_IncendiaryMote.description>Spit a volatile glob that sticks to surfaces and detonates moments later in a burst of searing heat.</AA_IncendiaryMote.description>
+  <!--EN: thermal detonating spit-->
+  <AA_IncendiaryMote.label>thermal detonating spit</AA_IncendiaryMote.label>
+  <!--EN: Fire a concentrated burst of pink laser energy that sears through targets with precision and speed.-->
+  <AA_LaserBullet.description>Fire a concentrated burst of pink laser energy that sears through targets with precision and speed.</AA_LaserBullet.description>
+  <!--EN: laser burst-->
+  <AA_LaserBullet.label>laser burst</AA_LaserBullet.label>
+  <!--EN: Fire a volley of ionized plasma projectiles. Mainly used defensively.-->
+  <AA_Plasma.description>Fire a volley of ionized plasma projectiles. Mainly used defensively.</AA_Plasma.description>
+  <!--EN: quad tesla cannon-->
+  <AA_Plasma.label>quad tesla cannon</AA_Plasma.label>
+  <!--EN: Spit a glob of venomous bile that increases toxic buildup in the target.-->
+  <AA_PoisonBolt.description>Spit a glob of venomous bile that increases toxic buildup in the target.</AA_PoisonBolt.description>
+  <!--EN: venomous spit-->
+  <AA_PoisonBolt.label>venomous spit</AA_PoisonBolt.label>
+  <!--EN: Throw three quills characterized by microscopic, backward-facing barbs that make them difficult to remove once embedded in flesh.-->
+  <AA_Quill.description>Throw three quills characterized by microscopic, backward-facing barbs that make them difficult to remove once embedded in flesh.</AA_Quill.description>
+  <!--EN: barbed quills-->
+  <AA_Quill.label>barbed quills</AA_Quill.label>
+  <!--EN: Launch a venomous barb that pierces flesh and delivers a potent toxin.-->
+  <AA_RedPoisonBolt.description>Launch a venomous barb that pierces flesh and delivers a potent toxin.</AA_RedPoisonBolt.description>
+  <!--EN: venomous barb-->
+  <AA_RedPoisonBolt.label>venomous barb</AA_RedPoisonBolt.label>
+  <!--EN: Throw a web of sticky silk that can stun its target.-->
+  <AA_Web.description>Throw a web of sticky silk that can stun its target.</AA_Web.description>
+  <!--EN: 'lisk web-->
+  <AA_Web.label>'lisk web</AA_Web.label>
+  <!--EN: Release a powerful blast of wind that causes blunt force trauma.-->
+  <AA_WindBolt.description>Release a powerful blast of wind that causes blunt force trauma.</AA_WindBolt.description>
+  <!--EN: wind blast-->
+  <AA_WindBolt.label>wind blast</AA_WindBolt.label>
+</LanguageData>

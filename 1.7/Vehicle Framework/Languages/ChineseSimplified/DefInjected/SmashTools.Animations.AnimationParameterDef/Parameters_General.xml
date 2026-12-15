@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Is Disabled-->
+  <VF_VehicleIsDisabled.label>Is Disabled</VF_VehicleIsDisabled.label>
+  <!--EN: Is Drafted-->
+  <VF_VehicleIsIgnitionOn.label>Is Drafted</VF_VehicleIsIgnitionOn.label>
+  <!--EN: Is Moving-->
+  <VF_VehicleIsMoving.label>Is Moving</VF_VehicleIsMoving.label>
+</LanguageData>

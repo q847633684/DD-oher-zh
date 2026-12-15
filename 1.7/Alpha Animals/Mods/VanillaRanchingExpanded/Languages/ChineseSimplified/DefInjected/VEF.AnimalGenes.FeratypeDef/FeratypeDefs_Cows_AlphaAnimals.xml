@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Huge insects created specifically to feed on the gigantic flowers of an utopìan Idyllic Meadow. Although based on an obviously insectoid geneline, they have been carefully designed to produce meat that is virtually indistinguishable from beef.-->
+  <AA_Bobeene.description>Huge insects created specifically to feed on the gigantic flowers of an utopìan Idyllic Meadow. Although based on an obviously insectoid geneline, they have been carefully designed to produce meat that is virtually indistinguishable from beef.</AA_Bobeene.description>
+  <!--EN: bobeene-->
+  <AA_Bobeene.label>bobeene</AA_Bobeene.label>
+  <!--EN: A long-haired domesticated bovid that has evolved a fascinating survival mechanism involving camouflage, similar to the way a chameleon changes its skin colour in response to different stimuli.-->
+  <AA_ChameleonYak.description>A long-haired domesticated bovid that has evolved a fascinating survival mechanism involving camouflage, similar to the way a chameleon changes its skin colour in response to different stimuli.</AA_ChameleonYak.description>
+  <!--EN: chameleon yak-->
+  <AA_ChameleonYak.label>chameleon yak</AA_ChameleonYak.label>
+  <!--EN: Peaceful herbivores bred to thrive in high radiation environments. Their ruminant digestive tract is composed of six bionic stomachs, reinforced with a lead-lined biolattice designed to extract residual radioactive material from grass cells.-->
+  <AA_Radyak.description>Peaceful herbivores bred to thrive in high radiation environments. Their ruminant digestive tract is composed of six bionic stomachs, reinforced with a lead-lined biolattice designed to extract residual radioactive material from grass cells.</AA_Radyak.description>
+  <!--EN: radyak-->
+  <AA_Radyak.label>radyak</AA_Radyak.label>
+  <!--EN: A creature known for its mighty elongated horns, the Shadow Charger is actually rather passive, their horns only being used upon provocation or during mating. Mostly raised across the Rim for their creamy milk and abundant meat.-->
+  <AA_ShadowCharger.description>A creature known for its mighty elongated horns, the Shadow Charger is actually rather passive, their horns only being used upon provocation or during mating. Mostly raised across the Rim for their creamy milk and abundant meat.</AA_ShadowCharger.description>
+  <!--EN: shadow charger-->
+  <AA_ShadowCharger.label>shadow charger</AA_ShadowCharger.label>
+  <!--EN: Farm animals with cow and goat characteristics, bred to survive in extreme environments.-->
+  <AA_SpinedGow.description>Farm animals with cow and goat characteristics, bred to survive in extreme environments.</AA_SpinedGow.description>
+  <!--EN: spined gow-->
+  <AA_SpinedGow.label>spined gow</AA_SpinedGow.label>
+  <!--EN: Often seen in the colder reaches of the Rim, the Thunderox are recognized by their shaggy thick fur and stumpy but effective horn. They get their name from their tendency to bray out during the dawn of thunderstorms.-->
+  <AA_Thunderox.description>Often seen in the colder reaches of the Rim, the Thunderox are recognized by their shaggy thick fur and stumpy but effective horn. They get their name from their tendency to bray out during the dawn of thunderstorms.</AA_Thunderox.description>
+  <!--EN: thunderox-->
+  <AA_Thunderox.label>thunderox</AA_Thunderox.label>
+</LanguageData>

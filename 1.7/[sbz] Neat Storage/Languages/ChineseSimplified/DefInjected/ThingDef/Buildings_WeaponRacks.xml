@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A horizontal weapon rack that can display up to 12 weapons.-->
+  <sbz_HorizontalWeaponRack.description>A horizontal weapon rack that can display up to 12 weapons.</sbz_HorizontalWeaponRack.description>
+  <!--EN: horizontal weapon rack-->
+  <sbz_HorizontalWeaponRack.label>horizontal weapon rack</sbz_HorizontalWeaponRack.label>
+  <!--EN: A vertical weapon rack that can display up to 12 weapons.-->
+  <sbz_VerticalWeaponRack.description>A vertical weapon rack that can display up to 12 weapons.</sbz_VerticalWeaponRack.description>
+  <!--EN: vertical weapon rack-->
+  <sbz_VerticalWeaponRack.label>vertical weapon rack</sbz_VerticalWeaponRack.label>
+  <!--EN: A weapon rack that can display up to 6 weapons.-->
+  <sbz_WeaponRack.description>A weapon rack that can display up to 6 weapons.</sbz_WeaponRack.description>
+  <!--EN: weapon rack-->
+  <sbz_WeaponRack.label>weapon rack</sbz_WeaponRack.label>
+</LanguageData>

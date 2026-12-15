@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Automatic-->
+  <Automatic>Automatic</Automatic>
+  <!--EN: Combat-->
+  <Combat>Combat</Combat>
+  <!--EN: Colonist Driven-->
+  <DriverNeeded>Colonist Driven</DriverNeeded>
+  <!--EN: Hybrid-->
+  <Hybrid>Hybrid</Hybrid>
+  <!--EN: Manual-->
+  <Manual>Manual</Manual>
+  <!--EN: Other-->
+  <Misc>Other</Misc>
+  <!--EN: AI Driven-->
+  <NoDriverNeeded>AI Driven</NoDriverNeeded>
+  <!--EN: Disabled-->
+  <NotAllowed>Disabled</NotAllowed>
+  <!--EN: Opportunistic-->
+  <Opportunistic>Opportunistic</Opportunistic>
+  <!--EN: Trader-->
+  <Trader>Trader</Trader>
+  <!--EN: Transport-->
+  <Transport>Transport</Transport>
+  <!--EN: Avoid-->
+  <VF_RoadType_Avoid>Avoid</VF_RoadType_Avoid>
+  <!--EN: Prioritize-->
+  <VF_RoadType_Prioritize>Prioritize</VF_RoadType_Prioritize>
+  <!--EN: Full-->
+  <VF_VehicleTracksFull>Full</VF_VehicleTracksFull>
+  <!--EN: None-->
+  <VF_VehicleTracksNone>None</VF_VehicleTracksNone>
+  <!--EN: Vanilla-->
+  <VF_VehicleTracksVanilla>Vanilla</VF_VehicleTracksVanilla>
+</LanguageData>

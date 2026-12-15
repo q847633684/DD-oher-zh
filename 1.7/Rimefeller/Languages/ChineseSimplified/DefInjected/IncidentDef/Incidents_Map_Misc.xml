@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: tremors-->
+  <DrillQuake.label>tremors</DrillQuake.label>
+  <!--EN: Tremors-->
+  <DrillQuake.letterLabel>Tremors</DrillQuake.letterLabel>
+  <!--EN: Excessive oil drilling has caused ground instability.-->
+  <DrillQuake.letterText>Excessive oil drilling has caused ground instability.</DrillQuake.letterText>
+  <!--EN: oil spill-->
+  <OilSpill.label>oil spill</OilSpill.label>
+  <!--EN: Oil Spill-->
+  <OilSpill.letterLabel>Oil Spill</OilSpill.letterLabel>
+  <!--EN: A section of pipeline has broken and Oil has spilled out, Oil can be cleaned using the clean oil designator.-->
+  <OilSpill.letterText>A section of pipeline has broken and Oil has spilled out, Oil can be cleaned using the clean oil designator.</OilSpill.letterText>
+</LanguageData>

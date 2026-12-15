@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Spined Gows are farm animals with cow and goat characteristics, bred to survive in extreme environments.\n\nSpined Gows are herbivorous, happy to graze in any grassy meadow. However, their neural spine sails provide a different and additional type of sustenance: when the creature is near a geologically active terrain, such as liquid lava, the sail absorbs part of the intense radiating heat and converts it into chemical energy.\n\nSpìned Gows provide a very nutritious milk.\n\n<color=#E5E54C>Gameplay effect:</color> The part about the sail absorbing heat is just fluff text, there is no real gameplay effect. Many people have tried to look for the code controlling that, when it's just some bullshit lore I cooked up in a couple of minutes XD-->
+  <AA_SpinedGow.description>Spined Gows are farm animals with cow and goat characteristics, bred to survive in extreme environments.\n\nSpined Gows are herbivorous, happy to graze in any grassy meadow. However, their neural spine sails provide a different and additional type of sustenance: when the creature is near a geologically active terrain, such as liquid lava, the sail absorbs part of the intense radiating heat and converts it into chemical energy.\n\nSpìned Gows provide a very nutritious milk.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; The part about the sail absorbing heat is just fluff text, there is no real gameplay effect. Many people have tried to look for the code controlling that, when it's just some bullshit lore I cooked up in a couple of minutes XD</AA_SpinedGow.description>
+  <!--EN: spined gow-->
+  <AA_SpinedGow.label>spined gow</AA_SpinedGow.label>
+  <!--EN: head-->
+  <AA_SpinedGow.tools.0.label>head</AA_SpinedGow.tools.0.label>
+  <!--EN: left hoof-->
+  <AA_SpinedGow.tools.1.label>left hoof</AA_SpinedGow.tools.1.label>
+  <!--EN: right hoof-->
+  <AA_SpinedGow.tools.2.label>right hoof</AA_SpinedGow.tools.2.label>
+</LanguageData>

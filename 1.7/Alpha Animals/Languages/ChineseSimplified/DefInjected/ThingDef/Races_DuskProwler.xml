@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A result of failed animal weaponization trials, the dusk prowler is an ideal killing machine, built and modified to satisfy the requirements of fast-paced warfare. The fierce nature of the prowler is reinforced further by the muscular protrusions on their back, which simultaneously act as both accelerators and as weapons. Their capability to overrun even the most well defended military facilities resulted in the systematic purge that was commissioned by the intergalactic federations centuries ago, in hopes of driving the prowlers to extinction. Thus, very few prowler sightings are reported across the Rim nowadays, with those who see one almost never making it out alive to tell the tale.-->
+  <AA_DuskProwler.description>A result of failed animal weaponization trials, the dusk prowler is an ideal killing machine, built and modified to satisfy the requirements of fast-paced warfare. The fierce nature of the prowler is reinforced further by the muscular protrusions on their back, which simultaneously act as both accelerators and as weapons. Their capability to overrun even the most well defended military facilities resulted in the systematic purge that was commissioned by the intergalactic federations centuries ago, in hopes of driving the prowlers to extinction. Thus, very few prowler sightings are reported across the Rim nowadays, with those who see one almost never making it out alive to tell the tale.</AA_DuskProwler.description>
+  <!--EN: dusk prowler-->
+  <AA_DuskProwler.label>dusk prowler</AA_DuskProwler.label>
+  <!--EN: ninetails-->
+  <AA_DuskProwler.tools.0.label>ninetails</AA_DuskProwler.tools.0.label>
+  <!--EN: left claw-->
+  <AA_DuskProwler.tools.1.label>left claw</AA_DuskProwler.tools.1.label>
+  <!--EN: right claw-->
+  <AA_DuskProwler.tools.2.label>right claw</AA_DuskProwler.tools.2.label>
+  <!--EN: head-->
+  <AA_DuskProwler.tools.4.label>head</AA_DuskProwler.tools.4.label>
+</LanguageData>

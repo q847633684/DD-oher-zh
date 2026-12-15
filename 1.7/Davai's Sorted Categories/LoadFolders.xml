@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+    <li IfModActive="ludeon.rimworld.biotech">1.7/Mods/Biotech</li>
+    <li IfModActive="oskarpotocki.vfe.insectoid2">1.7/Mods/VFactionsEInsectoids</li>
+    <li IfModActive="oskarpotocki.vfe.classical">1.7/Mods/VFactionsEClassical</li>
+    <li IfModActive="oskarpotocki.vfe.mechanoid">1.7/Mods/VFactionsEMechanoids</li>
+    <li IfModActive="oskarpotocki.vfe.medieval2">1.7/Mods/VFactionsEMedieval</li>
+    <li IfModActive="vanillaexpanded.vgeneticse">1.7/Mods/VGeneticsE</li>
+    <li IfModActive="vanillaexpanded.vplantsemore">1.7/Mods/VPlantsEMorePlants</li>
+    <li IfModActive="vanillaexpanded.vplantsemushrooms">1.7/Mods/VPlantsEMushrooms</li>
+    <li IfModActive="vanillaexpanded.vcooke">1.7/Mods/VCookingE</li>
+    <li IfModActive="vanillaexpanded.vcookestews">1.7/Mods/VCookingEStews</li>
+    <li IfModActive="vanillaexpanded.vcookesushi">1.7/Mods/VCookingESushi</li>
+    <li IfModActive="vanillaexpanded.vcookebakery">1.7/Mods/VCookingEBakery</li>
+    <li IfModActive="argon.vcemp">1.7/Mods/CarnivoreVegetarianMeals</li>
+    <li IfModActive="vanillaexpanded.vbrewe">1.7/Mods/VBrewingE</li>
+    <li IfModActive="vanillaracesexpanded.sanguophage">1.7/Mods/VRacesESanguophage</li>
+    <li IfModActive="vanillaexpanded.vanillaanimalsexpanded">1.7/Mods/VAnimalsE</li>
+    <li IfModActive="vanillaexpanded.recycling">1.7/Mods/VRecyclingE</li>
+    <li IfModActive="mlie.yayoscombat3">1.7/Mods/YayoCombat</li>
+    <li IfModActive="dankpyon.medieval.overhaul">1.7/Mods/MedievalOverhaul</li>
+    <li IfModActive="moxie.nutrientpellets.kotobike">1.7/Mods/VNutrientPasteENutrientPellets</li>
+    <li IfModActive="thevillain.animalfoodsextended">1.7/Mods/AnimalFoodsExtended</li>
+    <li IfModActive="vvenchov.vvnewharvest">1.7/Mods/VVNewHarvest</li>
+    <li IfModActive="ebsg.aio">1.7/Mods/EBSGAIO</li>
+    <li IfModActive="ebsg.depenency">1.7/Mods/EBSGEDependencyG</li>
+    <li IfModActive="spacemoth.wastecremate">1.7/Mods/WasteCremate</li>
+  </v1.7>
+</loadFolders>

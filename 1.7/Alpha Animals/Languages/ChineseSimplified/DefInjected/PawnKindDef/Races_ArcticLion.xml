@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: arctic lion-->
+  <AA_ArcticLion.label>arctic lion</AA_ArcticLion.label>
+  <!--EN: arctic lion-->
+  <AA_ArcticLion.labelPlural>arctic lion</AA_ArcticLion.labelPlural>
+  <!--EN: arctic lion cub-->
+  <AA_ArcticLion.lifeStages.0.label>arctic lion cub</AA_ArcticLion.lifeStages.0.label>
+  <!--EN: arctic lion juvenile-->
+  <AA_ArcticLion.lifeStages.1.label>arctic lion juvenile</AA_ArcticLion.lifeStages.1.label>
+</LanguageData>

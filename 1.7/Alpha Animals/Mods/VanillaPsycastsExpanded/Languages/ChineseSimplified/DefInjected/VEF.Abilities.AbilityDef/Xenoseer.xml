@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Creates a very powerful stream of acidic liquid that doesn't hurt the caster. This acid will cause burns on its target, as well as residual damage afterwards.-->
+  <AAVPE_AcidSpit.description>Creates a very powerful stream of acidic liquid that doesn't hurt the caster. This acid will cause burns on its target, as well as residual damage afterwards.</AAVPE_AcidSpit.description>
+  <!--EN: acid spit-->
+  <AAVPE_AcidSpit.label>acid spit</AAVPE_AcidSpit.label>
+  <!--EN: Skips small amounts of chemfuel inside the target's skin, carefully covering with a psychic barrier to avoid the target suffering from pain and organ rejection. When the target dies, the chemfuel nodules will explode. This change in the target is permanent.-->
+  <AAVPE_ChemfuelNodules.description>Skips small amounts of chemfuel inside the target's skin, carefully covering with a psychic barrier to avoid the target suffering from pain and organ rejection. When the target dies, the chemfuel nodules will explode. This change in the target is permanent.</AAVPE_ChemfuelNodules.description>
+  <!--EN: chemfuel nodules-->
+  <AAVPE_ChemfuelNodules.label>chemfuel nodules</AAVPE_ChemfuelNodules.label>
+  <!--EN: Creates an intense psychic discharge that fills the target's blood with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change in the target is permanent, and quite traumatic.-->
+  <AAVPE_Electrify.description>Creates an intense psychic discharge that fills the target's blood with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change in the target is permanent, and quite traumatic.</AAVPE_Electrify.description>
+  <!--EN: electrify-->
+  <AAVPE_Electrify.label>electrify</AAVPE_Electrify.label>
+  <!--EN: Causes several giant fungi to sprout from the target's skin. These fungi cause no pain to the target and provide a considerable amount of natural armor, at the cost of making the target VERY vulnerable to fire.-->
+  <AAVPE_FungalSkin.description>Causes several giant fungi to sprout from the target's skin. These fungi cause no pain to the target and provide a considerable amount of natural armor, at the cost of making the target VERY vulnerable to fire.</AAVPE_FungalSkin.description>
+  <!--EN: fungal skin-->
+  <AAVPE_FungalSkin.label>fungal skin</AAVPE_FungalSkin.label>
+  <!--EN: Confers the ability of limited psychic flight, allowing the target to hop and glide small distances over terrain. The target will ignore terrain movement costs for the duration of the ability.-->
+  <AAVPE_Hover.description>Confers the ability of limited psychic flight, allowing the target to hop and glide small distances over terrain. The target will ignore terrain movement costs for the duration of the ability.</AAVPE_Hover.description>
+  <!--EN: hover-->
+  <AAVPE_Hover.label>hover</AAVPE_Hover.label>
+  <!--EN: Psychically redirects sunlight and concentrates it in a brutal laser blast.-->
+  <AAVPE_Laser.description>Psychically redirects sunlight and concentrates it in a brutal laser blast.</AAVPE_Laser.description>
+  <!--EN: concentrated light-->
+  <AAVPE_Laser.label>concentrated light</AAVPE_Laser.label>
+  <!--EN: Psychically changes the target's skin to be part plant, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change in the target is permanent, and quite traumatic.-->
+  <AAVPE_LightSustenance.description>Psychically changes the target's skin to be part plant, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change in the target is permanent, and quite traumatic.</AAVPE_LightSustenance.description>
+  <!--EN: light sustenance-->
+  <AAVPE_LightSustenance.label>light sustenance</AAVPE_LightSustenance.label>
+  <!--EN: Imbues the target with a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.-->
+  <AAVPE_Regeneration.description>Imbues the target with a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.</AAVPE_Regeneration.description>
+  <!--EN: regeneration-->
+  <AAVPE_Regeneration.label>regeneration</AAVPE_Regeneration.label>
+  <!--EN: Psychically generates strands of pure mental energy in the form of a glowing psy web. These webs will stun and burn the target.-->
+  <AAVPE_WebSlinging.description>Psychically generates strands of pure mental energy in the form of a glowing psy web. These webs will stun and burn the target.</AAVPE_WebSlinging.description>
+  <!--EN: web slinging-->
+  <AAVPE_WebSlinging.label>web slinging</AAVPE_WebSlinging.label>
+</LanguageData>

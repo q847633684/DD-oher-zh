@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: bouldermit-->
+  <AA_BoulderMit.label>bouldermit</AA_BoulderMit.label>
+  <!--EN: bouldermit-->
+  <AA_BoulderMit.lifeStages.0.label>bouldermit</AA_BoulderMit.lifeStages.0.label>
+  <!--EN: bouldermit-->
+  <AA_BoulderMit.lifeStages.1.label>bouldermit</AA_BoulderMit.lifeStages.1.label>
+  <!--EN: summit crab-->
+  <AA_SummitCrab.label>summit crab</AA_SummitCrab.label>
+  <!--EN: summit crab-->
+  <AA_SummitCrab.lifeStages.0.label>summit crab</AA_SummitCrab.lifeStages.0.label>
+  <!--EN: summit crab-->
+  <AA_SummitCrab.lifeStages.1.label>summit crab</AA_SummitCrab.lifeStages.1.label>
+</LanguageData>

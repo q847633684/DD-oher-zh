@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: napalm shell-->
+  <Bullet_Shell_Napalm.label>napalm shell</Bullet_Shell_Napalm.label>
+  <!--EN: Synthamide composite is a high strength light weight fire resistant spacer tech composite material, made of a polymer matrix reinforced with aramid fibres.-->
+  <FiberComposite.description>Synthamide composite is a high strength light weight fire resistant spacer tech composite material, made of a polymer matrix reinforced with aramid fibres.</FiberComposite.description>
+  <!--EN: synthamide composite-->
+  <FiberComposite.label>synthamide composite</FiberComposite.label>
+  <!--EN: Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.-->
+  <Napalm.description>Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.</Napalm.description>
+  <!--EN: napalm-->
+  <Napalm.label>napalm</Napalm.label>
+  <!--EN: A barrel filled with crude oil, can be dumped, burned, or processed.-->
+  <OilBarrel.description>A barrel filled with crude oil, can be dumped, burned, or processed.</OilBarrel.description>
+  <!--EN: oil barrel-->
+  <OilBarrel.label>oil barrel</OilBarrel.label>
+  <!--EN: A shell filled with flammable gel and a small explosive charge. Starts fires when detonated. Can be fired from mortars. Explodes when damaged.-->
+  <Shell_Napalm.description>A shell filled with flammable gel and a small explosive charge. Starts fires when detonated. Can be fired from mortars. Explodes when damaged.</Shell_Napalm.description>
+  <!--EN: napalm shell-->
+  <Shell_Napalm.label>napalm shell</Shell_Napalm.label>
+  <!--EN: Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing or to create high strength composite materials.-->
+  <Synthamide.description>Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing or to create high strength composite materials.</Synthamide.description>
+  <!--EN: synthamide-->
+  <Synthamide.label>synthamide</Synthamide.label>
+  <!--EN: Uncured synthamide composite, requires curing in an autoclave.-->
+  <UncuredComposite.description>Uncured synthamide composite, requires curing in an autoclave.</UncuredComposite.description>
+  <!--EN: uncured synthamide composite-->
+  <UncuredComposite.label>uncured synthamide composite</UncuredComposite.label>
+  <!--EN: Uncured plasteel, requires curing in an autoclave.-->
+  <UncuredPlasteel.description>Uncured plasteel, requires curing in an autoclave.</UncuredPlasteel.description>
+  <!--EN: uncured plasteel-->
+  <UncuredPlasteel.label>uncured plasteel</UncuredPlasteel.label>
+</LanguageData>

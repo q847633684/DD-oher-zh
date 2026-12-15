@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: White thick leather covered in a long, rugged mat of fur. Harvested from an arctic lion. This thick skin insulates and protects really well.-->
+  <AA_ArcticLion_Leather.description>White thick leather covered in a long, rugged mat of fur. Harvested from an arctic lion. This thick skin insulates and protects really well.</AA_ArcticLion_Leather.description>
+  <!--EN: arctic lion fur-->
+  <AA_ArcticLion_Leather.label>arctic lion fur</AA_ArcticLion_Leather.label>
+  <!--EN: A coarse tan wool with long fibers and a pseudo-crystalline lattice of organic support structures underneath. Quite strong, and very good at keeping the desert heat out.-->
+  <AA_ChameleonYakWoolDesert.description>A coarse tan wool with long fibers and a pseudo-crystalline lattice of organic support structures underneath. Quite strong, and very good at keeping the desert heat out.</AA_ChameleonYakWoolDesert.description>
+  <!--EN: chameleon yak wool, desert-->
+  <AA_ChameleonYakWoolDesert.label>chameleon yak wool, desert</AA_ChameleonYakWoolDesert.label>
+  <!--EN: A coarse green wool with long fibers intertwined with a keratin like substance. Super strong, but not very good for insulation.-->
+  <AA_ChameleonYakWoolJungle.description>A coarse green wool with long fibers intertwined with a keratin like substance. Super strong, but not very good for insulation.</AA_ChameleonYakWoolJungle.description>
+  <!--EN: chameleon yak wool, jungle-->
+  <AA_ChameleonYakWoolJungle.label>chameleon yak wool, jungle</AA_ChameleonYakWoolJungle.label>
+  <!--EN: A coarse brown wool with long fibers. Quite strong and warm.-->
+  <AA_ChameleonYakWoolTemperate.description>A coarse brown wool with long fibers. Quite strong and warm.</AA_ChameleonYakWoolTemperate.description>
+  <!--EN: chameleon yak wool, temperate-->
+  <AA_ChameleonYakWoolTemperate.label>chameleon yak wool, temperate</AA_ChameleonYakWoolTemperate.label>
+  <!--EN: A coarse white wool with long fibers. Quite strong and specifically adapted to extremely cold climates.-->
+  <AA_ChameleonYakWoolWinter.description>A coarse white wool with long fibers. Quite strong and specifically adapted to extremely cold climates.</AA_ChameleonYakWoolWinter.description>
+  <!--EN: chameleon yak wool, winter-->
+  <AA_ChameleonYakWoolWinter.label>chameleon yak wool, winter</AA_ChameleonYakWoolWinter.label>
+  <!--EN: This silk is as strong as synthread, but it is also an excellent thermal insulator. It is completely non-flammable.-->
+  <AA_CinderSilk.description>This silk is as strong as synthread, but it is also an excellent thermal insulator. It is completely non-flammable.</AA_CinderSilk.description>
+  <!--EN: cindersilk-->
+  <AA_CinderSilk.label>cindersilk</AA_CinderSilk.label>
+  <!--EN: A soft silk produced by the giant crowned silkie. Once woven it has a very similar texture to sheep wool, but softer. Considered a luxury item.-->
+  <AA_GiantCrownedSilkieSilk.description>A soft silk produced by the giant crowned silkie. Once woven it has a very similar texture to sheep wool, but softer. Considered a luxury item.</AA_GiantCrownedSilkieSilk.description>
+  <!--EN: giant crowned silkie silk-->
+  <AA_GiantCrownedSilkieSilk.label>giant crowned silkie silk</AA_GiantCrownedSilkieSilk.label>
+  <!--EN: Grey-coated mouflon wool. It provides good insulation.-->
+  <AA_GreyCoatedMouflonWool.description>Grey-coated mouflon wool. It provides good insulation.</AA_GreyCoatedMouflonWool.description>
+  <!--EN: grey-coated mouflon wool-->
+  <AA_GreyCoatedMouflonWool.label>grey-coated mouflon wool</AA_GreyCoatedMouflonWool.label>
+  <!--EN: A fuzzy, soft layer of pliable material. Not as tough as other types of leather, but a decent insulator.-->
+  <AA_Leather_Aerofleet.description>A fuzzy, soft layer of pliable material. Not as tough as other types of leather, but a decent insulator.</AA_Leather_Aerofleet.description>
+  <!--EN: aerofleet fur-->
+  <AA_Leather_Aerofleet.label>aerofleet fur</AA_Leather_Aerofleet.label>
+  <!--EN: Hard overlapping scales of draconic chitin. It is exceptionally durable in combat, but provides little protection from weather.-->
+  <AA_Leather_Behemoth.description>Hard overlapping scales of draconic chitin. It is exceptionally durable in combat, but provides little protection from weather.</AA_Leather_Behemoth.description>
+  <!--EN: behemoth scales-->
+  <AA_Leather_Behemoth.label>behemoth scales</AA_Leather_Behemoth.label>
+  <!--EN: A very tough silk extracted from Angel moths. Very poor insulator.-->
+  <AA_MothSilk.description>A very tough silk extracted from Angel moths. Very poor insulator.</AA_MothSilk.description>
+  <!--EN: moth silk-->
+  <AA_MothSilk.label>moth silk</AA_MothSilk.label>
+  <!--EN: This dark hued wool is soft, light and provides very good insulation. Stronger than other similar wools.-->
+  <AA_NightWool.description>This dark hued wool is soft, light and provides very good insulation. Stronger than other similar wools.</AA_NightWool.description>
+  <!--EN: night wool-->
+  <AA_NightWool.label>night wool</AA_NightWool.label>
+  <!--EN: Cream coloured thick leather covered in a long, rugged mat of fur. Harvested from a sand lion. This thick skin insulates from heat and protects really well.-->
+  <AA_SandLion_Leather.description>Cream coloured thick leather covered in a long, rugged mat of fur. Harvested from a sand lion. This thick skin insulates from heat and protects really well.</AA_SandLion_Leather.description>
+  <!--EN: sand lion fur-->
+  <AA_SandLion_Leather.label>sand lion fur</AA_SandLion_Leather.label>
+  <!--EN: Hard overlapping scales of insectoid chitin. It is exceptionally durable in combat, but provides little protection from weather.-->
+  <Leather_BlackChitin.description>Hard overlapping scales of insectoid chitin. It is exceptionally durable in combat, but provides little protection from weather.</Leather_BlackChitin.description>
+  <!--EN: black insect chitin-->
+  <Leather_BlackChitin.label>black insect chitin</Leather_BlackChitin.label>
+  <!--EN: This strange material seems to be part animal hide, part living plant tissue. It traps cold water inside, acting as an incredibly good thermal insulator for hot climates.-->
+  <Leather_Cactus.description>This strange material seems to be part animal hide, part living plant tissue. It traps cold water inside, acting as an incredibly good thermal insulator for hot climates.</Leather_Cactus.description>
+  <!--EN: sentient plant skin-->
+  <Leather_Cactus.label>sentient plant skin</Leather_Cactus.label>
+  <!--EN: Hard overlapping scales of insect chitin. It is exceptionally durable in combat, but provides little protection from weather.-->
+  <Leather_Chitin.description>Hard overlapping scales of insect chitin. It is exceptionally durable in combat, but provides little protection from weather.</Leather_Chitin.description>
+  <!--EN: hard chitin-->
+  <Leather_Chitin.label>hard chitin</Leather_Chitin.label>
+  <!--EN: This furry hide is of exceptional quality. Probably one of the best possible leathers on the Rim.-->
+  <Leather_Gallatross.description>This furry hide is of exceptional quality. Probably one of the best possible leathers on the Rim.</Leather_Gallatross.description>
+  <!--EN: gallatross leather-->
+  <Leather_Gallatross.label>gallatross leather</Leather_Gallatross.label>
+  <!--EN: Super hard overlapping scales of insect chitin. It seems to be reinforced with some kind of iron lattice.-->
+  <Leather_IronChitin.description>Super hard overlapping scales of insect chitin. It seems to be reinforced with some kind of iron lattice.</Leather_IronChitin.description>
+  <!--EN: iron chitin-->
+  <Leather_IronChitin.label>iron chitin</Leather_IronChitin.label>
+  <!--EN: Thick leather, darker than the darkest night. This thick skin insulates and protects very well.-->
+  <Leather_Night.description>Thick leather, darker than the darkest night. This thick skin insulates and protects very well.</Leather_Night.description>
+  <!--EN: night leather-->
+  <Leather_Night.label>night leather</Leather_Night.label>
+  <!--EN: Overlapping plates of hardened chitin. Really durable in combat, but provides little protection from weather.-->
+  <Leather_RaptorPlates.description>Overlapping plates of hardened chitin. Really durable in combat, but provides little protection from weather.</Leather_RaptorPlates.description>
+  <!--EN: hardened chitin-->
+  <Leather_RaptorPlates.label>hardened chitin</Leather_RaptorPlates.label>
+</LanguageData>

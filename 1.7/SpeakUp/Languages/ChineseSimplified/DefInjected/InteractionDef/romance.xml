@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: propose — fail break-->
+  <ProposalBreakup.label>提议-故障中断</ProposalBreakup.label>
+  <ProposalBreakup.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry-&gt;Wow, [RECIPIENT_nameDef]... I wasn't expecting this — too much pressure... [extra]...-->
+    <li>r_logentry-&gt;哇哦,[RECIPIENT_nameDef]。我没想到会这样 -- 压力太大了...[extra]...</li>
+    <!--EN: extra-&gt;I need some breathing space for myself-->
+    <li>extra-&gt;我需要一点喘息的空间</li>
+    <!--EN: extra-&gt;This isn't working out anymore-->
+    <li>extra-&gt;这样下去了</li>
+    <!--EN: extra-&gt;I think it'd be best to see other people-->
+    <li>extra-&gt;我想最好还是见见其他人</li>
+  </ProposalBreakup.logRulesInitiator.rulesStrings>
+  <!--EN: propose — fail-->
+  <ProposalFail.label>提议-失败</ProposalFail.label>
+  <ProposalFail.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry-&gt;Oh, [RECIPIENT_nameDef]... I'm sorry... I'm not ready for this... I need more time to think about it...-->
+    <li>r_logentry-&gt;哦,[RECIPIENT_nameDef]。对不起我还没准备好我需要更多的时间考虑一下...</li>
+  </ProposalFail.logRulesInitiator.rulesStrings>
+  <!--EN: propose — success-->
+  <ProposalSuccess.label>提议-成功</ProposalSuccess.label>
+  <ProposalSuccess.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry-&gt;Oh! I thought you'd never ask, [RECIPIENT_nameDef] — yes, I will!-->
+    <li>r_logentry-&gt;哦!我以为你永远不会问,[RECIPIENT_nameDef]-是的，我会的!</li>
+    <!--EN: r_logentry-&gt;Yes, [RECIPIENT_nameDef] — I will!-->
+    <li>r_logentry-&gt;是的,[RECIPIENT_nameDef]我会的!</li>
+  </ProposalSuccess.logRulesInitiator.rulesStrings>
+  <!--EN: romance — fail-->
+  <RomanceFail.label>浪漫-失败</RomanceFail.label>
+  <RomanceFail.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: bad_opinion-&gt;...-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]</li>
+    <!--EN: bad_opinion-&gt;*glares*-->
+    <li>bad_opinion-&gt;...</li>
+    <!--EN: bad_opinion-&gt;[stop], [RECIPIENT_nameDef] — [no_chance]!-->
+    <li>bad_opinion-&gt;* 眩光 *</li>
+    <!--EN: stop-&gt;stop that-->
+    <li>bad_opinion-&gt;[停止],[RECIPIENT_nameDef]X[no_chance]不!</li>
+    <!--EN: stop-&gt;cut it out-->
+    <li>停止-&gt;停止那个</li>
+    <!--EN: no_chance-&gt;you have no chance with me-->
+    <li>停止-&gt;将其切除</li>
+    <!--EN: no_chance-&gt;you're wasting your time-->
+    <li>no_chance-&gt;你没有机会和我在一起</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
+    <li>no_chance-&gt;你在浪费时间</li>
+    <!--EN: good_opinion-&gt;Er, thank you, [RECIPIENT_nameDef]...-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
+    <!--EN: good_opinion-&gt;Uh, [RECIPIENT_nameDef]... thanks...-->
+    <li>good_opinion-&gt;呃，谢谢,[RECIPIENT_nameDef]...</li>
+    <!--EN: good_opinion-&gt;Oh, [RECIPIENT_nameDef]... I don't know what to say...-->
+    <li>good_opinion-&gt;呃,[RECIPIENT_nameDef]...谢谢</li>
+    <!--EN: good_opinion-&gt;*blushes lightly*-->
+    <li>good_opinion-&gt;哦,[RECIPIENT_nameDef]。我都不知道说些什么...</li>
+    <!--EN: good_opinion-&gt;*awkward cough*-->
+    <li>good_opinion-&gt;* 轻轻一红 *</li>
+  </RomanceFail.logRulesInitiator.rulesStrings>
+  <!--EN: romance — success-->
+  <RomanceSuccess.label>浪漫-成功</RomanceSuccess.label>
+  <RomanceSuccess.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry-&gt;Oh! I'm so in love with you, [RECIPIENT_nameDef] — let's be together!-->
+    <li>r_logentry-&gt;哦!我好爱你,[RECIPIENT_nameDef]-让我们在一起!</li>
+  </RomanceSuccess.logRulesInitiator.rulesStrings>
+</LanguageData>

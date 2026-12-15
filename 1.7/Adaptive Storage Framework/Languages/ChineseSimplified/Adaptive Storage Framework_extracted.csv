@@ -1,0 +1,37 @@
+key,text,tag,file,type
+Automatic.label,自动,label,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+Automatic.description,自动选择显示模式：当存储内容隐藏或建筑仅接受一种物品时，显示带有计数的物品名称；当存储内容可见时，仅显示数量。,description,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+TotalCount.label,总堆叠数,label,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+TotalCount.description,以“[总堆叠数]”的格式显示存储中所有物品的总堆叠数。,description,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+NamesWithCount.label,物品名称及数量,label,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+NamesWithCount.description,以“物品名称 x数量”的格式显示物品名称及其数量，每行一条。,description,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+NamesWithCountOrTotalCount.label,物品名称及数量或总堆叠数,label,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+NamesWithCountOrTotalCount.description,以“物品名称 x数量”的格式显示最多3个物品的名称及其数量，每行一条；若物品类型超过3种，则显示所有物品的总堆叠数。,description,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+Names.label,物品名称,label,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+Names.description,显示已存储物品的名称，每行一条。,description,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+NamesOrTotalCount.label,物品名称或总堆叠数,label,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+NamesOrTotalCount.description,显示最多3个已存储物品的名称，每行一条；若物品类型超过3种，则显示所有物品的总堆叠数。,description,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+NamesOrNameCount.label,物品名称或名称计数,label,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+NamesOrNameCount.description,显示最多3个已存储物品的名称，每行一条；若物品类型超过3种，则显示不同类型名称的总数。,description,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+None.label,无,label,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+None.description,不显示任何标签。,description,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+Vanilla.label,原版,label,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+Vanilla.description,在每个物品上单独显示其堆叠数（原版样式）。,description,AdaptiveStorage.ContentLabelStyleDef/ContentLabelStyles.xml,def
+Automatic.description,自动选择显示模式：当存储内容隐藏或建筑仅接受一种物品时，显示带有计数的物品名称；当存储内容可见时，仅显示数量。,Automatic.description,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+Automatic.label,自动,Automatic.label,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+Names.description,显示已存储物品的名称，每行一条。,Names.description,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+Names.label,物品名称,Names.label,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+NamesOrNameCount.description,显示最多3个已存储物品的名称，每行一条；若物品类型超过3种，则显示不同类型名称的总数。,NamesOrNameCount.description,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+NamesOrNameCount.label,物品名称或名称计数,NamesOrNameCount.label,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+NamesOrTotalCount.description,显示最多3个已存储物品的名称，每行一条；若物品类型超过3种，则显示所有物品的总堆叠数。,NamesOrTotalCount.description,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+NamesOrTotalCount.label,物品名称或总堆叠数,NamesOrTotalCount.label,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+NamesWithCount.description,以“物品名称 x数量”的格式显示物品名称及其数量，每行一条。,NamesWithCount.description,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+NamesWithCount.label,物品名称及数量,NamesWithCount.label,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+NamesWithCountOrTotalCount.description,以“物品名称 x数量”的格式显示最多3个物品的名称及其数量，每行一条；若物品类型超过3种，则显示所有物品的总堆叠数。,NamesWithCountOrTotalCount.description,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+NamesWithCountOrTotalCount.label,物品名称及数量或总堆叠数,NamesWithCountOrTotalCount.label,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+None.description,不显示任何标签。,None.description,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+None.label,无,None.label,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+TotalCount.description,以“[总堆叠数]”的格式显示存储中所有物品的总堆叠数。,TotalCount.description,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+TotalCount.label,总堆叠数,TotalCount.label,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+Vanilla.description,在每个物品上单独显示其堆叠数（原版样式）。,Vanilla.description,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def
+Vanilla.label,原版,Vanilla.label,AdaptiveStorage.ContentLabelStyleDef/AdaptiveStorage.ContentLabelStyleDef.xml,def

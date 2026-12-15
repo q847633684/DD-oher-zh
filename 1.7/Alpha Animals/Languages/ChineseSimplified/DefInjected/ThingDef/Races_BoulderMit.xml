@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A large genetically-engineered crab which uses a boulder for a shell. It is alternatively known as the Atlas Crab throughout various colonized planets. These massive creatures sport incredible strength and are commonly seen carrying giant boulders that would normally crush living things and machinery alike. Legends tell of one such creature that has grown so large and so powerful that it had entire mountains for a home.\n\nDespite first impressions, it is quite peaceful, preferring to ignore any form of assault it may receive. Its predators are more likely to die of old age than to take down such an armored creature.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
+  <AA_BoulderMit.description>A large genetically-engineered crab which uses a boulder for a shell. It is alternatively known as the Atlas Crab throughout various colonized planets. These massive creatures sport incredible strength and are commonly seen carrying giant boulders that would normally crush living things and machinery alike. Legends tell of one such creature that has grown so large and so powerful that it had entire mountains for a home.\n\nDespite first impressions, it is quite peaceful, preferring to ignore any form of assault it may receive. Its predators are more likely to die of old age than to take down such an armored creature.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BoulderMit.description>
+  <!--EN: bouldermit-->
+  <AA_BoulderMit.label>bouldermit</AA_BoulderMit.label>
+  <!--EN: head-->
+  <AA_BoulderMit.tools.1.label>head</AA_BoulderMit.tools.1.label>
+  <!--EN: AA_NotTameable-->
+  <AA_SummitCrab.comps.0.message>AA_NotTameable</AA_SummitCrab.comps.0.message>
+  <!--EN: Legends tell of a great bouldermit that had grown so large and so powerful that it had entire mountains for a home.\n\nThis one probably isn't the sole originator of such tales, but it is a fine example of a creature whose path you certainly don't want to cross.-->
+  <AA_SummitCrab.description>Legends tell of a great bouldermit that had grown so large and so powerful that it had entire mountains for a home.\n\nThis one probably isn't the sole originator of such tales, but it is a fine example of a creature whose path you certainly don't want to cross.</AA_SummitCrab.description>
+  <!--EN: summit crab-->
+  <AA_SummitCrab.label>summit crab</AA_SummitCrab.label>
+  <!--EN: head-->
+  <AA_SummitCrab.tools.1.label>head</AA_SummitCrab.tools.1.label>
+</LanguageData>

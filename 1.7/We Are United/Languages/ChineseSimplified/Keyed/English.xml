@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: {0} declined to unite.-->
+  <WeAreUnited_FailedMessage>{0} declined to unite.</WeAreUnited_FailedMessage>
+  <!--EN: Unconvincing\n{0} chance-->
+  <WeAreUnited_FailedMote>Unconvincing\n{0} chance</WeAreUnited_FailedMote>
+  <!--EN: Ask to reunite-->
+  <WeAreUnited_FloatMenu>Ask to reunite</WeAreUnited_FloatMenu>
+  <!--EN: Ask to unite-->
+  <WeAreUnited_FloatMenu_NotRelated>Ask to unite</WeAreUnited_FloatMenu_NotRelated>
+  <!--EN: {0} was convinced.-->
+  <WeAreUnited_SucceededMessage>{0} was convinced.</WeAreUnited_SucceededMessage>
+  <!--EN: Convincing\n{0} chance-->
+  <WeAreUnited_SucceededMote>Convincing\n{0} chance</WeAreUnited_SucceededMote>
+  <!--EN: Tried too recently-->
+  <WeAreUnited_TooRecently>Tried too recently</WeAreUnited_TooRecently>
+  <!--EN: ask-->
+  <WeAreUnited_Verb>ask</WeAreUnited_Verb>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A rare wild bush which yields the ambrosia fruit. Ambrosia fruit is delicious and produces a drug-like mood boost. Ambrosia cannot be farmed, which makes wild ambrosia groves very valuable.\n\nIts rarity, beauty, and desirability are why ambrosia was named after the food of the ancient Greek gods.\n\nThis particular plant has been genetically modified to withstand low terrain fertility.-->
+  <AA_Heat_Ambrosia.description>A rare wild bush which yields the ambrosia fruit. Ambrosia fruit is delicious and produces a drug-like mood boost. Ambrosia cannot be farmed, which makes wild ambrosia groves very valuable.\n\nIts rarity, beauty, and desirability are why ambrosia was named after the food of the ancient Greek gods.\n\nThis particular plant has been genetically modified to withstand low terrain fertility.</AA_Heat_Ambrosia.description>
+  <!--EN: heat resistant ambrosia bush-->
+  <AA_Heat_Ambrosia.label>heat resistant ambrosia bush</AA_Heat_Ambrosia.label>
+  <!--EN: This is a clump of rotting organic matter. It has begun fermenting and reeks of rot and alcohol.-->
+  <AA_RottingMound.description>This is a clump of rotting organic matter. It has begun fermenting and reeks of rot and alcohol.</AA_RottingMound.description>
+  <!--EN: fermented rotting mound-->
+  <AA_RottingMound.label>fermented rotting mound</AA_RottingMound.label>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Move Uncooked stews category to Semi-manufactures category-->
+  <DSC_VCookingEStews_CreateSemiManufacturesCategory_VCE_UncookedStews.description>Move Uncooked stews category to Semi-manufactures category</DSC_VCookingEStews_CreateSemiManufacturesCategory_VCE_UncookedStews.description>
+  <!--EN: Fix Uncooked stews category name-->
+  <DSC_VCookingEStews_VCE_UncookedStews_replaceLabel.description>Fix Uncooked stews category name</DSC_VCookingEStews_VCE_UncookedStews_replaceLabel.description>
+  <!--EN: Remove Uncooked stews category from resource readout root-->
+  <DSC_VCookingEStews_VCE_UncookedStews_resourceReadoutRoot.description>Remove Uncooked stews category from resource readout root</DSC_VCookingEStews_VCE_UncookedStews_resourceReadoutRoot.description>
+</LanguageData>

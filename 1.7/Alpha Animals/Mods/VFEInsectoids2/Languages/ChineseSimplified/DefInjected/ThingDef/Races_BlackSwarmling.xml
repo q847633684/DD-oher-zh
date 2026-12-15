@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The juvenile form of Black Hive insectoids, black swarmlings are more or less harmless, slow and easy to kill. After some time has passed, they undergo a metamorphosis, forming a cocoon from which an adult Black Hive insectoid will emerge. There is no way to tell what kind of insect will crawl out of its cocoon.-->
+  <VFEI2_BlackSwarmling.description>The juvenile form of Black Hive insectoids, black swarmlings are more or less harmless, slow and easy to kill. After some time has passed, they undergo a metamorphosis, forming a cocoon from which an adult Black Hive insectoid will emerge. There is no way to tell what kind of insect will crawl out of its cocoon.</VFEI2_BlackSwarmling.description>
+  <!--EN: black swarmlings-->
+  <VFEI2_BlackSwarmling.label>black swarmlings</VFEI2_BlackSwarmling.label>
+  <!--EN: mouth-->
+  <VFEI2_BlackSwarmling.tools.0.label>mouth</VFEI2_BlackSwarmling.tools.0.label>
+</LanguageData>

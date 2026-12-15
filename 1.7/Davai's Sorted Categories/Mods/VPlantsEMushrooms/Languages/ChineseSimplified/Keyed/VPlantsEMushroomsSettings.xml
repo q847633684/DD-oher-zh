@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Change Mycothread category-->
+  <Davai_ChangeMycothreadCategory_Label>Change Mycothread category</Davai_ChangeMycothreadCategory_Label>
+  <!--EN: Mycothread is a plant product added by Vanilla Plants Expanded - Mushrooms mod that is both vegetarian food and textile.-->
+  <Davai_ChangeMycothreadCategory_Tooltip>Mycothread is a plant product added by Vanilla Plants Expanded - Mushrooms mod that is both vegetarian food and textile.</Davai_ChangeMycothreadCategory_Tooltip>
+  <!--EN: Keep only Textiles category-->
+  <Davai_MycothreadCategoryOnlyTextiles_Label>Keep only Textiles category</Davai_MycothreadCategoryOnlyTextiles_Label>
+  <!--EN: Keep only Vegetarian category-->
+  <Davai_MycothreadCategoryOnlyVegetarian_Label>Keep only Vegetarian category</Davai_MycothreadCategoryOnlyVegetarian_Label>
+</LanguageData>

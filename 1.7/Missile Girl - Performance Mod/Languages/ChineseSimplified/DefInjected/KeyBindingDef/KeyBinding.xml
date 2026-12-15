@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Toggle MissileGirl-->
+  <RocketKeyBindingDisable.label>Toggle MissileGirl</RocketKeyBindingDisable.label>
+  <!--EN: Toggle all alerts-->
+  <RocketKeyToggleAlerts.label>Toggle all alerts</RocketKeyToggleAlerts.label>
+  <!--EN: Toggle MissileGirl debugging mode-->
+  <RocketKeyToggleDebugging.label>Toggle MissileGirl debugging mode</RocketKeyToggleDebugging.label>
+  <!--EN: Toggle global forced slowdowns-->
+  <RocketKeyToggleForcedSlowdowns.label>Toggle global forced slowdowns</RocketKeyToggleForcedSlowdowns.label>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A grotesque mass of writhing tentacles, mouths and eyes, quivering in violent spasms as it strives to breathe. This poor creature knows only pain and suffering, and will be glad to inflict it upon others. Created by infusing an animal with the strange energies from an extradimensional corruption.-->
+  <AA_EngorgedTentacularAberration.description>A grotesque mass of writhing tentacles, mouths and eyes, quivering in violent spasms as it strives to breathe. This poor creature knows only pain and suffering, and will be glad to inflict it upon others. Created by infusing an animal with the strange energies from an extradimensional corruption.</AA_EngorgedTentacularAberration.description>
+  <!--EN: engorged tentacular aberration-->
+  <AA_EngorgedTentacularAberration.label>engorged tentacular aberration</AA_EngorgedTentacularAberration.label>
+  <!--EN: tentacles-->
+  <AA_EngorgedTentacularAberration.tools.1.label>tentacles</AA_EngorgedTentacularAberration.tools.1.label>
+</LanguageData>

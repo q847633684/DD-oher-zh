@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A gestating, insectoid spawn. Starting from a small egg, it will quickly absorb nutrients and grow, slowly causing more pain to the host. It will quickly take control of the nervous system, grow, and extend throughout the host's body until it is ready to emerge through the rib cage, ultimately killing the host. During its growth, the spawn absorbs memories of the host, which will make the insectoid friendly to your colony.-->
+  <VFEI2_BlackEmpressSpawn.description>A gestating, insectoid spawn. Starting from a small egg, it will quickly absorb nutrients and grow, slowly causing more pain to the host. It will quickly take control of the nervous system, grow, and extend throughout the host's body until it is ready to emerge through the rib cage, ultimately killing the host. During its growth, the spawn absorbs memories of the host, which will make the insectoid friendly to your colony.</VFEI2_BlackEmpressSpawn.description>
+  <!--EN: black empress spawn-->
+  <VFEI2_BlackEmpressSpawn.label>black empress spawn</VFEI2_BlackEmpressSpawn.label>
+  <!--EN: egg-->
+  <VFEI2_BlackEmpressSpawn.stages.0.label>egg</VFEI2_BlackEmpressSpawn.stages.0.label>
+  <!--EN: larva-->
+  <VFEI2_BlackEmpressSpawn.stages.1.label>larva</VFEI2_BlackEmpressSpawn.stages.1.label>
+  <!--EN: pupa-->
+  <VFEI2_BlackEmpressSpawn.stages.2.label>pupa</VFEI2_BlackEmpressSpawn.stages.2.label>
+  <!--EN: juvenile-->
+  <VFEI2_BlackEmpressSpawn.stages.3.label>juvenile</VFEI2_BlackEmpressSpawn.stages.3.label>
+</LanguageData>

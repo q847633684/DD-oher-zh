@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A large crate that can hold up to 24 stacks of various items.-->
+  <sbz_Crate.description>A large crate that can hold up to 24 stacks of various items.</sbz_Crate.description>
+  <!--EN: large crate-->
+  <sbz_Crate.label>large crate</sbz_Crate.label>
+  <!--EN: A half pallet that can hold up to 12 stacks of various items.-->
+  <sbz_HalfPallet.description>A half pallet that can hold up to 12 stacks of various items.</sbz_HalfPallet.description>
+  <!--EN: half pallet-->
+  <sbz_HalfPallet.label>half pallet</sbz_HalfPallet.label>
+  <!--EN: A crate that can hold up to 12 stacks of various items.-->
+  <sbz_MidCrate.description>A crate that can hold up to 12 stacks of various items.</sbz_MidCrate.description>
+  <!--EN: crate-->
+  <sbz_MidCrate.label>crate</sbz_MidCrate.label>
+  <!--EN: A mini pallet that can hold up to 6 stacks of various items.-->
+  <sbz_MiniPallet.description>A mini pallet that can hold up to 6 stacks of various items.</sbz_MiniPallet.description>
+  <!--EN: mini pallet-->
+  <sbz_MiniPallet.label>mini pallet</sbz_MiniPallet.label>
+  <!--EN: A pallet that can hold up to 24 stacks of various items.-->
+  <sbz_Pallet.description>A pallet that can hold up to 24 stacks of various items.</sbz_Pallet.description>
+  <!--EN: pallet-->
+  <sbz_Pallet.label>pallet</sbz_Pallet.label>
+  <!--EN: A small crate that can hold up to 6 stacks of various items.-->
+  <sbz_SmallCrate.description>A small crate that can hold up to 6 stacks of various items.</sbz_SmallCrate.description>
+  <!--EN: small crate-->
+  <sbz_SmallCrate.label>small crate</sbz_SmallCrate.label>
+  <!--EN: A tall crate that can hold up to 24 stacks of various items.-->
+  <sbz_TallCrate.description>A tall crate that can hold up to 24 stacks of various items.</sbz_TallCrate.description>
+  <!--EN: tall crate-->
+  <sbz_TallCrate.label>tall crate</sbz_TallCrate.label>
+</LanguageData>

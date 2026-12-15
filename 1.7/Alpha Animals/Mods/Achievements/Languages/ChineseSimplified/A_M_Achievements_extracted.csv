@@ -1,0 +1,85 @@
+key,text,tag,file,type
+AA_Achievements.label,Alpha Animals,label,AchievementsExpanded.AchievementTabDef/Achievements.xml,def
+AA_AchievementGallatross.label,Thrumbos Schmrumbos,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGallatross.description,Tame the Legendary Gallatross,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBlackChitin.label,Black is the New Black,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBlackChitin.description,Craft a Black Insect Chitin duster. Stylish.,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementAerofleet.label,Framerate? What Framerate?,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementAerofleet.description,"Tame an Aerofleet, let it reproduce till you have 100. Then detonate them. OK, that is optional, but come on.",description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementPsionicLove.label,Psionic Love,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementPsionicLove.description,Get psionically nuzzled by an Animus Vox.,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementStalker.label,Hide and Seek,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementStalker.description,Have an Arctic Lion stalk your colonists,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementAtispec.label,The Longest Wait,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementAtispec.description,Nurture an Atispec Larva into a mighty Atispec,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementArachnophobia.label,Arachnophobia,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementArachnophobia.description,"Kill any ""Lisk"" Clutchmother",description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBlackHive.label,Not the Mechanoids You Are Looking For,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBlackHive.description,Kill 50 Black Hive Insectoids,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBlackHiveExterminator.label,Calling Pest Control,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBlackHiveExterminator.description,Kill 150 Black Hive Insectoids. That will teach them.,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBlackHiveJelly.label,It's My Food Now,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBlackHiveJelly.description,Get at least 250 Black Insect Jelly from Black Hive invasions,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementSkySteel.label,It Came From Outer Space,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementSkySteel.description,Mine or trade at least 200 Sky Steel,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementAcid.label,This is the Vat of Acid Episode,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementAcid.description,Have a colonist or animal be affected by an acid burn,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementToxic.label,The Toxicity of My Colony,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementToxic.description,Have a colonist or animal be affected by a toxic buildup that won't rot their body,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementNocturnal.label,By a Moonlight Shadow,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementNocturnal.description,Have a nocturnal or crepuscular animal,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementNoChocobo.label,Not a Chocobo,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementNoChocobo.description,Acquire any kind of Ave and install Giddy-Up 2 if you haven't,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementMinerBoys.label,Miner Boys,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementMinerBoys.description,Tame a troupe of 4 Groundrunners to mine for you,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementMuffaloPlus.label,Muffalo++,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementMuffaloPlus.description,Acquire a Gigantelope with Legendary carry capacity,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementMutantHand.label,Did It Blink at Me?,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementMutantHand.description,"Install a mutant arm, acquired from a Teratogenic Originator",description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGreg.label,"I Will Call It ""Greg""",label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGreg.description,Tame a Slurrypede,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementDiscoInferno.label,Disco Inferno,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementDiscoInferno.description,"Attack any of the ""Pod"" variants with enough fire to cause him permanent burn damage",description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGreenestEnergy.label,Greenest Energy,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGreenestEnergy.description,Have a friendly creature (like a tame Tetra slug) recharge your batteries,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementNoSherpaNeeded.label,No Sherpa Needed,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementNoSherpaNeeded.description,Kill a gargantuan Summit Crab before it pulverizes your whole colony,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBuzzingArmy.label,Buzzing Army,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBuzzingArmy.description,Tame a Bumbledrone Queen and make her create 20 Bumbledrones.,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGourmelette.label,Gourmelette,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGourmelette.description,Use an expensive Nightling Egg to create a Lavish Meal,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementJellyfishSalad.label,Jellyfish salad,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementJellyfishSalad.description,Make a Simple meal out of Aerofleet meat,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementDealWithTheDevil.label,Deal With the Devil,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementDealWithTheDevil.description,Have a colonist develop a bond with a Devilsheep. Don't expect it to be mutual.,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGoodestBoys.label,The Goodest Boys,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGoodestBoys.description,"Assemble a strike team of a Ray Hound, a Razorjack and a Ripper Hound",description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGoingVegan.label,Going Vegan... More or Less,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementGoingVegan.description,Acquire 200 pieces of Plant Meat,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementExtremeHauteCouture.label,Extreme Haute Couture,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementExtremeHauteCouture.description,Craft any item out of Gallatross Leather.,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementResourceful.label,Resourceful,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementResourceful.description,Harvest any exotic animal product that doesn't count as Milking or Shearing,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementOmNomNom.label,Om Nom Nom,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementOmNomNom.description,Tame a Helixien slug and make it feed on human corpses,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBetterNotWaitForIt.label,Better Not Wait For It,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementBetterNotWaitForIt.description,Tame an Angel Moth and feed it some legendary quality clothing,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementADifferentKindOfFarming.label,A Different Kind of Farming,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementADifferentKindOfFarming.description,Tame a Sand Squid and make it fertilize some sand,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementNoLight.label,Wanting for the Sun,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_AchievementNoLight.description,Witness a plant creature dying due to lack of sunlight,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_NightWyrm.label,The Night Wyrm,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_NightWyrm.description,Tame a fearsome Behemoth,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_NightsEnd.label,Night's End,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_NightsEnd.description,Kill a fearsome Behemoth,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_NightVision.label,Night Vision,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_NightVision.description,"Tame any Murkling, Thunderox, Dark Vandal, Shadow Charger or Dusk Prowler",description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_NightCollection.label,The Night Collector,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_NightCollection.description,"Tame a Murkling, Thunderox, Dark Vandal, Shadow Charger and Dusk Prowler",description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_IShallWearMidnight.label,I Shall Wear Midnight,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_IShallWearMidnight.description,Craft any item out of Behemoth Scales.,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_TastesLikeTheVoid.label,Tastes Like the Void,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_TastesLikeTheVoid.description,Get at least 100 Night Milk from Thunderox or Shadow Chargers,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_TheDiamondOfTheKitchen.label,The Diamond of the Kitchen,label,AchievementsExpanded.AchievementDef/Achievements.xml,def
+FF_TheDiamondOfTheKitchen.description,Eat a meal containing Black Truffles dug by a Dark Vandal.,description,AchievementsExpanded.AchievementDef/Achievements.xml,def
+AA_ResourcePodCrash.label,Spawn Alpha Animal Cargo Pods,label,AchievementsExpanded.Reward_MapIncident/Achievements.xml,def

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: The Sand Lion is a variant of the genetically modified arctic lion, specifically engineered as ambush units by the navy for extreme high temperature environments. Instead of a light reflecting pelt, the sand lion has the unique ability of constantly digging into sand, producing dense clouds of particulate matter that obscures line of sight of its prey, making it easier for the lion to attack them.\n\nDue to this ability, attacking a sand lion with guns is not really advisable, unless they are VERY big guns.-->
+  <AA_SandLion.description>The Sand Lion is a variant of the genetically modified arctic lion, specifically engineered as ambush units by the navy for extreme high temperature environments. Instead of a light reflecting pelt, the sand lion has the unique ability of constantly digging into sand, producing dense clouds of particulate matter that obscures line of sight of its prey, making it easier for the lion to attack them.\n\nDue to this ability, attacking a sand lion with guns is not really advisable, unless they are VERY big guns.</AA_SandLion.description>
+  <!--EN: sand lion-->
+  <AA_SandLion.label>sand lion</AA_SandLion.label>
+  <!--EN: left claw-->
+  <AA_SandLion.tools.0.label>left claw</AA_SandLion.tools.0.label>
+  <!--EN: right claw-->
+  <AA_SandLion.tools.1.label>right claw</AA_SandLion.tools.1.label>
+  <!--EN: head-->
+  <AA_SandLion.tools.3.label>head</AA_SandLion.tools.3.label>
+</LanguageData>

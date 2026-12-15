@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: These large descendants of the now almost extinct lion were specifically engineered as ambush units by the navy for extreme low temp environments. Its fur is prized throughout the black market for its unique light reflecting ability and its tough leather provides surprisingly high thermal insulation.\n\nEven though its danger and capabilities are common knowledge; many still attempt to bag its head. Those who try usually end up losing theirs.\n\nConcept and art by A_Friend (aka SentientLine), the original Alpha Animals artist.-->
+  <AA_ArcticLion.description>These large descendants of the now almost extinct lion were specifically engineered as ambush units by the navy for extreme low temp environments. Its fur is prized throughout the black market for its unique light reflecting ability and its tough leather provides surprisingly high thermal insulation.\n\nEven though its danger and capabilities are common knowledge; many still attempt to bag its head. Those who try usually end up losing theirs.\n\nConcept and art by A_Friend (aka SentientLine), the original Alpha Animals artist.</AA_ArcticLion.description>
+  <!--EN: arctic lion-->
+  <AA_ArcticLion.label>arctic lion</AA_ArcticLion.label>
+  <!--EN: left claw-->
+  <AA_ArcticLion.tools.0.label>left claw</AA_ArcticLion.tools.0.label>
+  <!--EN: right claw-->
+  <AA_ArcticLion.tools.1.label>right claw</AA_ArcticLion.tools.1.label>
+  <!--EN: head-->
+  <AA_ArcticLion.tools.3.label>head</AA_ArcticLion.tools.3.label>
+</LanguageData>

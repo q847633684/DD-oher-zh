@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Move Chickenbear feathers to Manufactured category-->
+  <Davai_MoveChickenbearFeathersToManufacturedCategory_Label>Move Chickenbear feathers to Manufactured category</Davai_MoveChickenbearFeathersToManufacturedCategory_Label>
+  <!--EN: Chickenbear feathers is a resource added by Vanilla Genetics Expanded mod. It is in Raw resources category.-->
+  <Davai_MoveChickenbearFeathersToManufacturedCategory_Tooltip>Chickenbear feathers is a resource added by Vanilla Genetics Expanded mod. It is in Raw resources category.</Davai_MoveChickenbearFeathersToManufacturedCategory_Tooltip>
+  <!--EN: Move Eldritch insect jelly to Sweets category-->
+  <Davai_MoveEldritchInsectJellyToSweetsCategory_Label>Move Eldritch insect jelly to Sweets category</Davai_MoveEldritchInsectJellyToSweetsCategory_Label>
+  <!--EN: Move Mechanoid egg to Sweets category-->
+  <Davai_MoveMechanoidEggToSweetsCategory_Label>Move Mechanoid egg to Sweets category</Davai_MoveMechanoidEggToSweetsCategory_Label>
+  <!--EN: Move Pelts to Misc category-->
+  <Davai_MovePeltsToMiscCategory_Label>Move Pelts to Misc category</Davai_MovePeltsToMiscCategory_Label>
+  <!--EN: Pelts are trade goods added by Vanilla Genetics Expanded mod. They are in Raw resources category.-->
+  <Davai_MovePeltsToMiscCategory_Tooltip>Pelts are trade goods added by Vanilla Genetics Expanded mod. They are in Raw resources category.</Davai_MovePeltsToMiscCategory_Tooltip>
+</LanguageData>

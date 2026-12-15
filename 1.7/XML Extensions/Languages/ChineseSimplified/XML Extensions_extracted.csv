@@ -1,0 +1,29 @@
+key,text,tag,file,type
+XmlExtensions_Label,XML Extensions,XmlExtensions_Label,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_Confirmation,Are you sure?,XmlExtensions_Confirmation,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_ResetSettings,Reset Settings,XmlExtensions_ResetSettings,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_ShowSettingsButton,"Add ""+"" button to open the XML Extensions mod settings menu?",XmlExtensions_ShowSettingsButton,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_ShowSettingsButtonTip,"If enabled, a small ""+"" button will appear next to the vanilla Mod options button which will quickly open this alternate mod settings menu",XmlExtensions_ShowSettingsButtonTip,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_ViewUnusedSettings,View unused settings,XmlExtensions_ViewUnusedSettings,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_InactiveMods,Currently inactive mods:,XmlExtensions_InactiveMods,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_NoExtraSettings,No extra settings at the moment,XmlExtensions_NoExtraSettings,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_SelectedModUnusedKeys,Selected mod's unused keys:,XmlExtensions_SelectedModUnusedKeys,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_Delete,Delete,XmlExtensions_Delete,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_DeleteKeys,Delete {0} keys,XmlExtensions_DeleteKeys,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_ConfirmationResetMod,Are you sure you want to delete every unused key of the current mod?,XmlExtensions_ConfirmationResetMod,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_DeleteAllUnusedKeys,Delete all {0} unused keys,XmlExtensions_DeleteAllUnusedKeys,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_ConfirmResetAll,Are you sure you want to delete all unused keys from every mod?,XmlExtensions_ConfirmResetAll,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_Open,Open,XmlExtensions_Open,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_Apply,Apply,XmlExtensions_Apply,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_ModSettingsFor,Mod settings for,XmlExtensions_ModSettingsFor,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_Unpin,Unpin mod,XmlExtensions_Unpin,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_Pin,Pin mod,XmlExtensions_Pin,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_HowToPin,Right-click a mod to pin it,XmlExtensions_HowToPin,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_AddMainButton,Add a main button for opening the XML Extensions mod settings menu?,XmlExtensions_AddMainButton,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_AddMainButtonTip,Adds a main button that opens this alternate mod settings menu,XmlExtensions_AddMainButtonTip,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_R,R,XmlExtensions_R,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_G,G,XmlExtensions_G,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_B,B,XmlExtensions_B,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_SearchResults,{0} Result(s),XmlExtensions_SearchResults,XMLExtensions_Keyed_EN.xml,keyed
+XmlExtensions_MainButton_ModSettings.label,Mod Settings,label,MainButtonDef/MainButtonDefs.xml,def
+XmlExtensions_MainButton_ModSettings.description,Edit Mod Settings.,description,MainButtonDef/MainButtonDefs.xml,def

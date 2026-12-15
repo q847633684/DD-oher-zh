@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: crystalline caracal-->
+  <AA_CrystallineCaracal.label>crystalline caracal</AA_CrystallineCaracal.label>
+  <!--EN: crystalline caracal cub-->
+  <AA_CrystallineCaracal.lifeStages.0.label>crystalline caracal cub</AA_CrystallineCaracal.lifeStages.0.label>
+  <!--EN: crystalline caracal juvenile-->
+  <AA_CrystallineCaracal.lifeStages.1.label>crystalline caracal juvenile</AA_CrystallineCaracal.lifeStages.1.label>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: A giant, genetically-engineered insectoid responsible for creating new spawn. A mother to the insects of the black hive, the black queen is incredibly aggressive and doesn't shy away from brutal combat. As massive as an adult thrumbo, the queen instils fear in most opponents. Her thick chitinous armour makes her hard to kill, whilst long, deadly blades can tear through plasteel shielding in seconds and cause grievous, infected wounds.\n\n<color=#E5E54C>Gameplay effect:</color> The Black Queen regenerates health and her physical attacks have a 95% chance to cause infections.-->
+  <AAVPE_BlackQueen.description>A giant, genetically-engineered insectoid responsible for creating new spawn. A mother to the insects of the black hive, the black queen is incredibly aggressive and doesn't shy away from brutal combat. As massive as an adult thrumbo, the queen instils fear in most opponents. Her thick chitinous armour makes her hard to kill, whilst long, deadly blades can tear through plasteel shielding in seconds and cause grievous, infected wounds.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; The Black Queen regenerates health and her physical attacks have a 95% chance to cause infections.</AAVPE_BlackQueen.description>
+  <!--EN: summoned black queen-->
+  <AAVPE_BlackQueen.label>summoned black queen</AAVPE_BlackQueen.label>
+  <!--EN: infected mandibles-->
+  <AAVPE_BlackQueen.tools.0.label>infected mandibles</AAVPE_BlackQueen.tools.0.label>
+  <!--EN: head-->
+  <AAVPE_BlackQueen.tools.1.label>head</AAVPE_BlackQueen.tools.1.label>
+</LanguageData>

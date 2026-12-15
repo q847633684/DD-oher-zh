@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Capacity of vehicle for flight.  If value reaches 0, the vehicle will be forced to crash land.-->
+  <FlightControl.description>Capacity of vehicle for flight.  If value reaches 0, the vehicle will be forced to crash land.</FlightControl.description>
+  <!--EN: Flight Control-->
+  <FlightControl.label>Flight Control</FlightControl.label>
+  <!--EN: Speed of movement on the world map while flying.-->
+  <FlightSpeed.description>Speed of movement on the world map while flying.</FlightSpeed.description>
+  <!--EN: Flight Speed-->
+  <FlightSpeed.label>Flight Speed</FlightSpeed.label>
+</LanguageData>

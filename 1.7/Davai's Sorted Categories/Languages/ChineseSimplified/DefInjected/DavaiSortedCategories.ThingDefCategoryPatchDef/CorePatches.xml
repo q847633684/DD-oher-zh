@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Move Hay, Kibble to Animal feed category-->
+  <DSC_Core_CreateAnimalFeedCategory_Hay.description>Move Hay, Kibble to Animal feed category</DSC_Core_CreateAnimalFeedCategory_Hay.description>
+  <!--EN: Move Packaged survival meal to Caravan food category-->
+  <DSC_Core_CreateCaravanFoodCategory_MealSurvivalPack.description>Move Packaged survival meal to Caravan food category</DSC_Core_CreateCaravanFoodCategory_MealSurvivalPack.description>
+  <!--EN: Move Pemmican to Caravan food category-->
+  <DSC_Core_CreateCaravanFoodCategory_Pemmican.description>Move Pemmican to Caravan food category</DSC_Core_CreateCaravanFoodCategory_Pemmican.description>
+  <!--EN: Move Components to Components category-->
+  <DSC_Core_CreateComponentsCategory.description>Move Components to Components category</DSC_Core_CreateComponentsCategory.description>
+  <!--EN: Move Meals to Basic meals category-->
+  <DSC_Core_CreateMealsSubcategories_DavaiBasicMeals.description>Move Meals to Basic meals category</DSC_Core_CreateMealsSubcategories_DavaiBasicMeals.description>
+  <!--EN: Move Wort to Semi-manufactures category-->
+  <DSC_Core_CreateSemiManufacturesCategory_Wort.description>Move Wort to Semi-manufactures category</DSC_Core_CreateSemiManufacturesCategory_Wort.description>
+  <!--EN: Add Ambrosia to Sweets category-->
+  <DSC_Core_MoveAmbrosiaToSweetsCategory.description>Add Ambrosia to Sweets category</DSC_Core_MoveAmbrosiaToSweetsCategory.description>
+  <!--EN: Move Chocolate to Sweets category-->
+  <DSC_Core_MoveChocolateToSweetsCategory.description>Move Chocolate to Sweets category</DSC_Core_MoveChocolateToSweetsCategory.description>
+  <!--EN: Move Dye to Manufactured category-->
+  <DSC_Core_MoveDyeToManufacturedCategory.description>Move Dye to Manufactured category</DSC_Core_MoveDyeToManufacturedCategory.description>
+  <!--EN: Move Insect jelly to Sweets category-->
+  <DSC_Core_MoveInsectJellyToSweetsCategory.description>Move Insect jelly to Sweets category</DSC_Core_MoveInsectJellyToSweetsCategory.description>
+  <!--EN: Move RawTasty ingestibles to Raw tasty category-->
+  <DSC_Core_RawTasty.description>Move RawTasty ingestibles to Raw tasty category</DSC_Core_RawTasty.description>
+</LanguageData>

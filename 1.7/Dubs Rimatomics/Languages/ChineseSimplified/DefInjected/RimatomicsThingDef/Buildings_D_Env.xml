@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Very strong wall that is reinforced with depleted uranium, providing full shielding against radiation-->
+  <RadiationShielding.description>用贫铀加固的非常坚固的墙，可屏蔽辐射。</RadiationShielding.description>
+  <!--EN: Reinforced DU Wall-->
+  <RadiationShielding.label>加固贫铀墙</RadiationShielding.label>
+  <!--EN: Sarcophagus Type A-->
+  <ReactorSacrophagus.label>封闭式反应炉「轻水反应堆」</ReactorSacrophagus.label>
+  <!--EN: Sarcophagus Type X-->
+  <ReactorSacrophagusB.label>封闭式反应炉「快中子增殖反应堆」</ReactorSacrophagusB.label>
+  <!--EN: Sarcophagus Type V-->
+  <ReactorSacrophagusC.label>封闭式反应炉「大型快中子增殖反应堆」</ReactorSacrophagusC.label>
+</LanguageData>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: front left claw-->
+  <AA_ExtraClawedQuadruped.corePart.parts.10.customLabel>front left claw</AA_ExtraClawedQuadruped.corePart.parts.10.customLabel>
+  <!--EN: front right claw-->
+  <AA_ExtraClawedQuadruped.corePart.parts.11.customLabel>front right claw</AA_ExtraClawedQuadruped.corePart.parts.11.customLabel>
+  <!--EN: front left leg-->
+  <AA_ExtraClawedQuadruped.corePart.parts.12.customLabel>front left leg</AA_ExtraClawedQuadruped.corePart.parts.12.customLabel>
+  <!--EN: front left paw-->
+  <AA_ExtraClawedQuadruped.corePart.parts.12.parts.0.customLabel>front left paw</AA_ExtraClawedQuadruped.corePart.parts.12.parts.0.customLabel>
+  <!--EN: front right leg-->
+  <AA_ExtraClawedQuadruped.corePart.parts.13.customLabel>front right leg</AA_ExtraClawedQuadruped.corePart.parts.13.customLabel>
+  <!--EN: front right paw-->
+  <AA_ExtraClawedQuadruped.corePart.parts.13.parts.0.customLabel>front right paw</AA_ExtraClawedQuadruped.corePart.parts.13.parts.0.customLabel>
+  <!--EN: rear left leg-->
+  <AA_ExtraClawedQuadruped.corePart.parts.14.customLabel>rear left leg</AA_ExtraClawedQuadruped.corePart.parts.14.customLabel>
+  <!--EN: rear left paw-->
+  <AA_ExtraClawedQuadruped.corePart.parts.14.parts.0.customLabel>rear left paw</AA_ExtraClawedQuadruped.corePart.parts.14.parts.0.customLabel>
+  <!--EN: rear right leg-->
+  <AA_ExtraClawedQuadruped.corePart.parts.15.customLabel>rear right leg</AA_ExtraClawedQuadruped.corePart.parts.15.customLabel>
+  <!--EN: rear right paw-->
+  <AA_ExtraClawedQuadruped.corePart.parts.15.parts.0.customLabel>rear right paw</AA_ExtraClawedQuadruped.corePart.parts.15.parts.0.customLabel>
+  <!--EN: left lung-->
+  <AA_ExtraClawedQuadruped.corePart.parts.4.customLabel>left lung</AA_ExtraClawedQuadruped.corePart.parts.4.customLabel>
+  <!--EN: right lung-->
+  <AA_ExtraClawedQuadruped.corePart.parts.5.customLabel>right lung</AA_ExtraClawedQuadruped.corePart.parts.5.customLabel>
+  <!--EN: left kidney-->
+  <AA_ExtraClawedQuadruped.corePart.parts.6.customLabel>left kidney</AA_ExtraClawedQuadruped.corePart.parts.6.customLabel>
+  <!--EN: right kidney-->
+  <AA_ExtraClawedQuadruped.corePart.parts.7.customLabel>right kidney</AA_ExtraClawedQuadruped.corePart.parts.7.customLabel>
+  <!--EN: left ear-->
+  <AA_ExtraClawedQuadruped.corePart.parts.9.parts.0.parts.2.customLabel>left ear</AA_ExtraClawedQuadruped.corePart.parts.9.parts.0.parts.2.customLabel>
+  <!--EN: right ear-->
+  <AA_ExtraClawedQuadruped.corePart.parts.9.parts.0.parts.3.customLabel>right ear</AA_ExtraClawedQuadruped.corePart.parts.9.parts.0.parts.3.customLabel>
+  <!--EN: extra clawed quadruped animal-->
+  <AA_ExtraClawedQuadruped.label>extra clawed quadruped animal</AA_ExtraClawedQuadruped.label>
+</LanguageData>

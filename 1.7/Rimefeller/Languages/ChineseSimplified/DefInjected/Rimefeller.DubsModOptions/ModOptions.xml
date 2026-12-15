@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Crude To Fuel Ratio-->
+  <CrudeToFuelRatio.label>Crude To Fuel Ratio</CrudeToFuelRatio.label>
+  <!--EN: Cheat-->
+  <CrudeToFuelRatio.options.0.label>Cheat</CrudeToFuelRatio.options.0.label>
+  <!--EN: 0.5:1-->
+  <CrudeToFuelRatio.options.1.label>0.5:1</CrudeToFuelRatio.options.1.label>
+  <!--EN: 1:1-->
+  <CrudeToFuelRatio.options.2.label>1:1</CrudeToFuelRatio.options.2.label>
+  <!--EN: 1.5:1-->
+  <CrudeToFuelRatio.options.3.label>1.5:1</CrudeToFuelRatio.options.3.label>
+  <!--EN: 2:1-->
+  <CrudeToFuelRatio.options.4.label>2:1</CrudeToFuelRatio.options.4.label>
+  <!--EN: 2.5:1-->
+  <CrudeToFuelRatio.options.5.label>2.5:1</CrudeToFuelRatio.options.5.label>
+  <!--EN: 3:1-->
+  <CrudeToFuelRatio.options.6.label>3:1</CrudeToFuelRatio.options.6.label>
+  <!--EN: 4:1-->
+  <CrudeToFuelRatio.options.7.label>4:1</CrudeToFuelRatio.options.7.label>
+  <!--EN: 5:1-->
+  <CrudeToFuelRatio.options.8.label>5:1</CrudeToFuelRatio.options.8.label>
+  <!--EN: Oil spill limit per cell-->
+  <OilGridCapacity.label>Oil spill limit per cell</OilGridCapacity.label>
+  <!--EN: Cheat-->
+  <OilGridCapacity.options.0.label>Cheat</OilGridCapacity.options.0.label>
+  <!--EN: Baby-->
+  <OilGridCapacity.options.1.label>Baby</OilGridCapacity.options.1.label>
+  <!--EN: Easy-->
+  <OilGridCapacity.options.2.label>Easy</OilGridCapacity.options.2.label>
+  <!--EN: Normal-->
+  <OilGridCapacity.options.3.label>Normal</OilGridCapacity.options.3.label>
+  <!--EN: Challenge-->
+  <OilGridCapacity.options.4.label>Challenge</OilGridCapacity.options.4.label>
+  <!--EN: Nasty-->
+  <OilGridCapacity.options.5.label>Nasty</OilGridCapacity.options.5.label>
+  <!--EN: Extreme-->
+  <OilGridCapacity.options.6.label>Extreme</OilGridCapacity.options.6.label>
+  <!--EN: Oil well capacity-->
+  <OilPumpCapacity.label>Oil well capacity</OilPumpCapacity.label>
+  <!--EN: Cheat-->
+  <OilPumpCapacity.options.0.label>Cheat</OilPumpCapacity.options.0.label>
+  <!--EN: 250%-->
+  <OilPumpCapacity.options.1.label>250%</OilPumpCapacity.options.1.label>
+  <!--EN: 200%-->
+  <OilPumpCapacity.options.2.label>200%</OilPumpCapacity.options.2.label>
+  <!--EN: 150%-->
+  <OilPumpCapacity.options.3.label>150%</OilPumpCapacity.options.3.label>
+  <!--EN: 100%-->
+  <OilPumpCapacity.options.4.label>100%</OilPumpCapacity.options.4.label>
+  <!--EN: 75%-->
+  <OilPumpCapacity.options.5.label>75%</OilPumpCapacity.options.5.label>
+  <!--EN: 50%-->
+  <OilPumpCapacity.options.6.label>50%</OilPumpCapacity.options.6.label>
+  <!--EN: 25%-->
+  <OilPumpCapacity.options.7.label>25%</OilPumpCapacity.options.7.label>
+  <!--EN: 10%-->
+  <OilPumpCapacity.options.8.label>10%</OilPumpCapacity.options.8.label>
+  <!--EN: Oil reservoir regen rate-->
+  <OilRegenRate.label>Oil reservoir regen rate</OilRegenRate.label>
+  <!--EN: Cheat-->
+  <OilRegenRate.options.0.label>Cheat</OilRegenRate.options.0.label>
+  <!--EN: 250%-->
+  <OilRegenRate.options.1.label>250%</OilRegenRate.options.1.label>
+  <!--EN: 200%-->
+  <OilRegenRate.options.2.label>200%</OilRegenRate.options.2.label>
+  <!--EN: 150%-->
+  <OilRegenRate.options.3.label>150%</OilRegenRate.options.3.label>
+  <!--EN: 100%-->
+  <OilRegenRate.options.4.label>100%</OilRegenRate.options.4.label>
+  <!--EN: 75%-->
+  <OilRegenRate.options.5.label>75%</OilRegenRate.options.5.label>
+  <!--EN: 50%-->
+  <OilRegenRate.options.6.label>50%</OilRegenRate.options.6.label>
+  <!--EN: 25%-->
+  <OilRegenRate.options.7.label>25%</OilRegenRate.options.7.label>
+  <!--EN: 0%-->
+  <OilRegenRate.options.8.label>0%</OilRegenRate.options.8.label>
+</LanguageData>

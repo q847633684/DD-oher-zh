@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: nucleus-->
+  <AA_GooWithTeethBody.corePart.parts.0.customLabel>nucleus</AA_GooWithTeethBody.corePart.parts.0.customLabel>
+  <!--EN: membrane-->
+  <AA_GooWithTeethBody.corePart.parts.1.customLabel>membrane</AA_GooWithTeethBody.corePart.parts.1.customLabel>
+  <!--EN: first tentacle-->
+  <AA_GooWithTeethBody.corePart.parts.3.customLabel>first tentacle</AA_GooWithTeethBody.corePart.parts.3.customLabel>
+  <!--EN: second tentacle-->
+  <AA_GooWithTeethBody.corePart.parts.4.customLabel>second tentacle</AA_GooWithTeethBody.corePart.parts.4.customLabel>
+  <!--EN: third tentacle-->
+  <AA_GooWithTeethBody.corePart.parts.5.customLabel>third tentacle</AA_GooWithTeethBody.corePart.parts.5.customLabel>
+  <!--EN: fourth tentacle-->
+  <AA_GooWithTeethBody.corePart.parts.6.customLabel>fourth tentacle</AA_GooWithTeethBody.corePart.parts.6.customLabel>
+  <!--EN: green goo-->
+  <AA_GooWithTeethBody.label>green goo</AA_GooWithTeethBody.label>
+</LanguageData>

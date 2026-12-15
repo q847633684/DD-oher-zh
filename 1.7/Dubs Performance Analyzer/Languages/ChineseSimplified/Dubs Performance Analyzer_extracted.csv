@@ -1,0 +1,116 @@
+key,text,tag,file,type
+logs.av.desc,按方法达到的平均值 (MS) 对行进行排序,logs.av.desc,English.xml,keyed
+logs.avpc,按每次通话,logs.avpc,English.xml,keyed
+logs.avpc.desc,按每次调用的平均值 (MS) 对行进行排序,logs.avpc.desc,English.xml,keyed
+logs.avpu,平均 每 {0},logs.avpu,English.xml,keyed
+logs.calls,通话,logs.calls,English.xml,keyed
+logs.calls.desc,按调用总数对行进行排序,logs.calls.desc,English.xml,keyed
+logs.callspu,按 {0} 调用,logs.callspu,English.xml,keyed
+logs.callspu.desc,按每个 {0} 的平均调用次数对行进行排序,logs.callspu.desc,English.xml,keyed
+logs.max.desc,按方法已达到的最大 (MS) 峰值对行进行排序,logs.max.desc,English.xml,keyed
+logs.maxpu,最大值 {0},logs.maxpu,English.xml,keyed
+logs.name.desc,按字母顺序对行进行排序,logs.name.desc,English.xml,keyed
+logs.percent.desc,按类别中的相对百分比对行进行排序,logs.percent.desc,English.xml,keyed
+logs.total.desc,按总 (MS) 影响对行进行排序,logs.total.desc,English.xml,keyed
+frameprofiler.button,Frame Profiler,frameprofiler.button,English.xml,keyed
+frameprofiler.open,Open the Frame Profiler,frameprofiler.open,English.xml,keyed
+frameprofiler.button.tip,"Open the game's built-in Frame Profiler. Turn on ""Mirror timings to the vanilla Frame Profiler"" in Settings to see Analyzer's timings in it too.",frameprofiler.button.tip,English.xml,keyed
+tab.patches,Patches,tab.patches,English.xml,keyed
+tab.patches.desc,"Harmony patches from every mod. They can run anywhere, so each row says whether it ran in ticks, frame updates or the interface, and the percentages are of the whole frame",tab.patches.desc,English.xml,keyed
+logs.spikes,Spikes,logs.spikes,English.xml,keyed
+logs.spikes.desc,"How many runs in the samples shown at the top were spikes: over 1 ms and over 5 times the method's usual run. Hover a row's count for the details, including methods that run on a steady interval.",logs.spikes.desc,English.xml,keyed
+logs.header.percenttotal,"Rows shown use {0} of the root, counting each row's own time once.",logs.header.percenttotal,English.xml,keyed
+logs.header.mstotal,Rows shown add up to {0} ms.,logs.header.mstotal,English.xml,keyed
+logs.header.maxtotal,Rows shown add up to {0} ms at their highest.,logs.header.maxtotal,English.xml,keyed
+logs.header.sorted,Sorted by this column. Click again for the default order.,logs.header.sorted,English.xml,keyed
+logs.header.clicktosort,Click to sort by this column.,logs.header.clicktosort,English.xml,keyed
+logs.rowbar.tip,"Solid: {0} ms of its own time ({1} of the root). Faded: {2} ms including the profiled methods it calls ({3}). Averages over {4} samples, on the same scale as the bar at the top.",logs.rowbar.tip,English.xml,keyed
+phase.tick,tick,phase.tick,English.xml,keyed
+phase.update,update,phase.update,English.xml,keyed
+phase.interface,interface,phase.interface,English.xml,keyed
+phase.threads,other threads,phase.threads,English.xml,keyed
+phase.none,outside the game loop,phase.none,English.xml,keyed
+unit.tick,tick,unit.tick,English.xml,keyed
+unit.ticks,ticks,unit.ticks,English.xml,keyed
+unit.frame,frame,unit.frame,English.xml,keyed
+unit.frames,frames,unit.frames,English.xml,keyed
+root.frame.title,Whole frame,root.frame.title,English.xml,keyed
+root.frame.noun,frame,root.frame.noun,English.xml,keyed
+root.tick.title,Game tick (TickManager.DoSingleTick),root.tick.title,English.xml,keyed
+root.tick.noun,game tick,root.tick.noun,English.xml,keyed
+root.update.title,Frame update (Root_Play.Update),root.update.title,English.xml,keyed
+root.update.noun,frame update,root.update.noun,English.xml,keyed
+root.heading,"{0}: {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6})",root.heading,English.xml,keyed
+root.heading.tip,"Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once.",root.heading.tip,English.xml,keyed
+root.segment.tip,"{0}\n{1} ms per {2} of its own time, {3} of the {4}",root.segment.tip,English.xml,keyed
+root.otherrows,{0} other rows,root.otherrows,English.xml,keyed
+root.rest.tip,"The whole bar is the {0}. Each coloured part is one row's own time, not counting other rows inside it, so nested rows are only counted once. The bar under each row uses the same colour and scale. This dark part is time this list doesn't cover.",root.rest.tip,English.xml,keyed
+frame.tip.poll,"PollEvents: the engine reading window, mouse and keyboard events.",frame.tip.poll,English.xml,keyed
+frame.tip.update,GameUpdate: the game's update. Root_Play.Update and every game tick run in here.,frame.tip.update,English.xml,keyed
+frame.tip.capture,"CaptureFrame: building the frame to draw, including the map, the world and the interface (OnGUI).",frame.tip.capture,English.xml,keyed
+frame.tip.other,"Other engine work: everything else the engine does each frame, such as GPU memory and render queue work.",frame.tip.other,English.xml,keyed
+frame.tip.waiting,"Waiting for the next frame: the main thread is idle, held back by vsync or the frame rate cap. This is not a cost; it is the headroom left before the game would drop below that rate.",frame.tip.waiting,English.xml,keyed
+frame.waiting,waiting for next frame,frame.waiting,English.xml,keyed
+frame.segment.tip,"{0}\n{1} ms per frame, {2} of the frame",frame.segment.tip,English.xml,keyed
+frame.ticksperframe,x {0} ticks per frame,frame.ticksperframe,English.xml,keyed
+frame.heading,"Frame map: where the work in this tab happens inside one average frame of {0} ms ({1} fps, last {2} frames)",frame.heading,English.xml,keyed
+frame.heading.tip,"A flame graph of one average frame, all on the same scale. The top bar is the engine's own breakdown: PollEvents, GameUpdate, CaptureFrame, other engine work, and waiting for the next frame. Under the part where this tab's root runs is the root itself, and under that the rows of this list, each by its own time. So the widths show how much of the whole frame what you are looking at really costs.",frame.heading.tip,English.xml,keyed
+frame.label.whole,Whole frame,frame.label.whole,English.xml,keyed
+frame.label.ticks,Game ticks,frame.label.ticks,English.xml,keyed
+frame.label.update,Frame update,frame.label.update,English.xml,keyed
+frame.label.tab,This tab,frame.label.tab,English.xml,keyed
+frame.root.tip,"{0}: {1} ms per {2}{3} = {4} ms per frame, {5} of the frame. It runs inside GameUpdate.",frame.root.tip,English.xml,keyed
+frame.row.tip,"{0}\n{1} ms per {2} of its own time{3} = {4} ms per frame.\n{5} of the {6}, {7} of the whole frame.",frame.row.tip,English.xml,keyed
+frame.tab.heading,"This tab: {0}, {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6})",frame.tab.heading,English.xml,keyed
+frame.tab.heading.tip,"Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once. The bar under each row uses the same colour as its part of the flame graph above.",frame.tab.heading.tip,English.xml,keyed
+spike.every,Runs every {0} {1}.,spike.every,English.xml,keyed
+spike.one,"1 spike in the last {0} {1}: worst {2} ms, usual run {3} ms.",spike.one,English.xml,keyed
+spike.many,"{0} spikes in the last {1} {2}: worst {3} ms, usual run {4} ms.",spike.many,English.xml,keyed
+spike.notinterval,"These are well above its usual run, so the interval doesn't explain them.",spike.notinterval,English.xml,keyed
+spike.heavy,"Each run takes about {0} ms. That's normal for this method, but it causes a regular hitch.",spike.heavy,English.xml,keyed
+spike.light,"Each run takes about {0} ms, so its time comes in bursts. That's expected.",spike.light,English.xml,keyed
+stack.trace,Trace callers,stack.trace,English.xml,keyed
+stack.trace.tip,"Record which code paths call this method, sample by sample, so you can click a point below and see who made the calls in it. Ticking it again starts a fresh recording.",stack.trace.tip,English.xml,keyed
+stack.status.tracing,"Tracing {0}: {1} stacks captured, {2} different paths. Pause the analyzer to hold the samples still.",stack.status.tracing,English.xml,keyed
+stack.status.stopped,"Stopped: {0} stacks captured, {1} different paths.",stack.status.stopped,English.xml,keyed
+stack.status.idle,Tick 'Trace callers' to start recording.,stack.status.idle,English.xml,keyed
+stack.splitter.tip,Drag to resize the samples and the stacks below them.,stack.splitter.tip,English.xml,keyed
+stack.samples.hint,"Click a sample to see its stacks, scroll to zoom at the mouse, drag to pan",stack.samples.hint,English.xml,keyed
+stack.samples.selected,Selected: {0} ago (click it again to show all),stack.samples.selected,English.xml,keyed
+stack.sample.tip,"{0} {1} ago: {2} ms, {3} calls",stack.sample.tip,English.xml,keyed
+stack.sample.none,No stacks recorded for this sample.,stack.sample.none,English.xml,keyed
+stack.sample.click,Click to see who made these calls.,stack.sample.click,English.xml,keyed
+stack.title.sample,Sample {0} {1} ago: {2} calls,stack.title.sample,English.xml,keyed
+stack.title.ontype,on {0},stack.title.ontype,English.xml,keyed
+stack.title.sampled,split by caller from sampled stacks,stack.title.sampled,English.xml,keyed
+stack.title.all,All recorded samples,stack.title.all,English.xml,keyed
+stack.title.alltype,"All recorded samples, calls on {0}",stack.title.alltype,English.xml,keyed
+stack.title.none,No stacks were recorded for the selected sample,stack.title.none,English.xml,keyed
+stack.col.calls,Calls,stack.col.calls,English.xml,keyed
+stack.col.patches,Patches,stack.col.patches,English.xml,keyed
+stack.col.calledfrom,Called from,stack.col.calledfrom,English.xml,keyed
+stack.col.method,Method,stack.col.method,English.xml,keyed
+stack.col.mod,Mod,stack.col.mod,English.xml,keyed
+stack.table.tip,"Each row is one distinct call path into this method. Every call is counted. When a sample has many calls, stacks are captured for the first 128 and then for every 2nd, 4th, 8th... call, and each captured stack counts for the calls it stands for, so the split between callers is then an estimate that adds up to the real total. When the row you selected is one type of a shared method (such as Pawn under Tick Things), only calls on that type are recorded. Called from is the method that made the call. Patches counts the Harmony patches on every method along the path. Click a row to see its full call stack.",stack.table.tip,English.xml,keyed
+stack.select,Select a row to see its full call stack,stack.select,English.xml,keyed
+stack.full,"Full call stack, nearest caller first. Click a method to profile it",stack.full,English.xml,keyed
+stack.menu.profile,Profile {0} (Custom {1}),stack.menu.profile,English.xml,keyed
+stack.menu.internal,Profile the methods {0} calls (Custom {1}),stack.menu.internal,English.xml,keyed
+stack.menu.patches,Profile the Harmony patches on {0} (Custom {1}),stack.menu.patches,English.xml,keyed
+stack.menu.copy,Copy,stack.menu.copy,English.xml,keyed
+stack.menu.dnspy,Open in dnSpy,stack.menu.dnspy,English.xml,keyed
+group.unknown,Unknown mod,group.unknown,English.xml,keyed
+group.heading,{0}  ({1}),group.heading,English.xml,keyed
+group.tip,"All of this mod's rows. The values are the totals of its rows, and the groups follow the column you sort by. Click to collapse or expand.",group.tip,English.xml,keyed
+DubsOptimizer.label,Dubs 性能分析器,label,KeyBindingCategoryDef/MainButton.xml,def
+DubsOptimizer.description,Dubs 性能分析器的按键绑定。,description,KeyBindingCategoryDef/MainButton.xml,def
+DubsOptimizerKey.label,Dubs 性能分析器,label,KeyBindingDef/MainButton.xml,def
+DubsOptimizerRestartKey.label,重新开始游戏,label,KeyBindingDef/MainButton.xml,def
+dpa_ToggleAlertBlock.label,切换警报,label,KeyBindingDef/MainButton.xml,def
+DubsOptimizer.label,Dubs Performance Analyzer,label,MainButtonDef/MainButton.xml,def
+DubsOptimizer.description,Open Analyzer.,description,MainButtonDef/MainButton.xml,def
+DubsOptimizer.description,Dubs 性能分析器的按键绑定。,DubsOptimizer.description,KeyBindingCategoryDef/KeyBindingCategoryDef.xml,def
+DubsOptimizer.label,Dubs 性能分析器,DubsOptimizer.label,KeyBindingCategoryDef/KeyBindingCategoryDef.xml,def
+DubsOptimizerKey.label,Dubs 性能分析器,DubsOptimizerKey.label,KeyBindingDef/KeyBindingDef.xml,def
+DubsOptimizerRestartKey.label,重新开始游戏,DubsOptimizerRestartKey.label,KeyBindingDef/KeyBindingDef.xml,def
+dpa_ToggleAlertBlock.label,切换警报,dpa_ToggleAlertBlock.label,KeyBindingDef/KeyBindingDef.xml,def

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Add Jerky to Caravan food category-->
+  <DSC_VFactionsEClassical_CreateCaravanFoodCategory_VFEC_Jerky.description>Add Jerky to Caravan food category</DSC_VFactionsEClassical_CreateCaravanFoodCategory_VFEC_Jerky.description>
+  <!--EN: Remove Jerky from Raw meat category-->
+  <DSC_VFactionsEClassical_RemoveJerkyFromRawMeatCategory.description>Remove Jerky from Raw meat category</DSC_VFactionsEClassical_RemoveJerkyFromRawMeatCategory.description>
+</LanguageData>

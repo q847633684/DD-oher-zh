@@ -1,0 +1,661 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: react - childhood discussion-->
+  <ChildhoodDiscussions.label>反应-童年讨论</ChildhoodDiscussions.label>
+  <ChildhoodDiscussions.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_childhood==TribeChild40)-&gt;[tribe_child]-->
+    <li>r_logentry(INITIATOR_childhood==TribeChild40)-&gt;[tribe_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==AbandonedChild23)-&gt;[abandoned_child]-->
+    <li>r_logentry(INITIATOR_childhood==AbandonedChild23)-&gt;[abandoned_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ReclusiveChild81)-&gt;[reclusive_child]-->
+    <li>r_logentry(INITIATOR_childhood==ReclusiveChild81)-&gt;[reclusive_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Herder19)-&gt;[herder]-->
+    <li>r_logentry(INITIATOR_childhood==Herder19)-&gt;[herder]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Scavenger22)-&gt;[scavenger]-->
+    <li>r_logentry(INITIATOR_childhood==Scavenger22)-&gt;[scavenger]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==CaveChild30)-&gt;[cave_child]-->
+    <li>r_logentry(INITIATOR_childhood==CaveChild30)-&gt;[cave_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==SoleSurvivor21)-&gt;[sole_survivor]-->
+    <li>r_logentry(INITIATOR_childhood==SoleSurvivor21)-&gt;[sole_survivor]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==VengefulChild43)-&gt;[vengeful_child]-->
+    <li>r_logentry(INITIATOR_childhood==VengefulChild43)-&gt;[vengeful_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==FireKepper44)-&gt;[fire_keeper]-->
+    <li>r_logentry(INITIATOR_childhood==FireKepper44)-&gt;[fire_keeper]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Hideaway7)-&gt;[hideaway]-->
+    <li>r_logentry(INITIATOR_childhood==Hideaway7)-&gt;[hideaway]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==CrashBaby32)-&gt;[crash_baby]-->
+    <li>r_logentry(INITIATOR_childhood==CrashBaby32)-&gt;[crash_baby]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==BuddingArtist44)-&gt;[budding_artist]-->
+    <li>r_logentry(INITIATOR_childhood==BuddingArtist44)-&gt;[budding_artist]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Bully70)-&gt;[bully]-->
+    <li>r_logentry(INITIATOR_childhood==Bully70)-&gt;[bully]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Bookworm19)-&gt;[bookworm]-->
+    <li>r_logentry(INITIATOR_childhood==Bookworm19)-&gt;[bookworm]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==IndustrialOrphan13)-&gt;[industrial_orphan]-->
+    <li>r_logentry(INITIATOR_childhood==IndustrialOrphan13)-&gt;[industrial_orphan]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==UrbworldUrchin61)-&gt;[urbworld_urchin]-->
+    <li>r_logentry(INITIATOR_childhood==UrbworldUrchin61)-&gt;[urbworld_urchin]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==TestSubject15)-&gt;[test_subject]-->
+    <li>r_logentry(INITIATOR_childhood==TestSubject15)-&gt;[test_subject]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==WreckageExplorer93)-&gt;[wreckage_explorer]-->
+    <li>r_logentry(INITIATOR_childhood==WreckageExplorer93)-&gt;[wreckage_explorer]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ApocalypseSurvivor23)-&gt;[apocalypse_survivor]-->
+    <li>r_logentry(INITIATOR_childhood==ApocalypseSurvivor23)-&gt;[apocalypse_survivor]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==CaveworldTender20)-&gt;[caveworld_tender]-->
+    <li>r_logentry(INITIATOR_childhood==CaveworldTender20)-&gt;[caveworld_tender]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==CaveworldTunneler48)-&gt;[caveworld_tunneler]-->
+    <li>r_logentry(INITIATOR_childhood==CaveworldTunneler48)-&gt;[caveworld_tunneler]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Scout44)-&gt;[scout]-->
+    <li>r_logentry(INITIATOR_childhood==Scout44)-&gt;[scout]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ShelterChild50)-&gt;[shelter_child]-->
+    <li>r_logentry(INITIATOR_childhood==ShelterChild50)-&gt;[shelter_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==VatgrownSoldier8)-&gt;[vatgrown_soldier]-->
+    <li>r_logentry(INITIATOR_childhood==VatgrownSoldier8)-&gt;[vatgrown_soldier]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==SicklyChild55)-&gt;[sickly_child]-->
+    <li>r_logentry(INITIATOR_childhood==SicklyChild55)-&gt;[sickly_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==FrightenedChild43)-&gt;[frightened_child]-->
+    <li>r_logentry(INITIATOR_childhood==FrightenedChild43)-&gt;[frightened_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ComaChild57)-&gt;[coma_child]-->
+    <li>r_logentry(INITIATOR_childhood==ComaChild57)-&gt;[coma_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Pyromaniac18)-&gt;[pyromaniac]-->
+    <li>r_logentry(INITIATOR_childhood==Pyromaniac18)-&gt;[pyromaniac]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Mute34)-&gt;[mute]-->
+    <li>r_logentry(INITIATOR_childhood==Mute34)-&gt;[mute]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==WarRefugee51)-&gt;[war_refugee]-->
+    <li>r_logentry(INITIATOR_childhood==WarRefugee51)-&gt;[war_refugee]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==MusicalKid86)-&gt;[musical_kid]-->
+    <li>r_logentry(INITIATOR_childhood==MusicalKid86)-&gt;[musical_kid]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ChildStar74)-&gt;[child_star]-->
+    <li>r_logentry(INITIATOR_childhood==ChildStar74)-&gt;[child_star]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ChildSpy47)-&gt;[child_spy]-->
+    <li>r_logentry(INITIATOR_childhood==ChildSpy47)-&gt;[child_spy]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ShopKid36)-&gt;[shop_kid]-->
+    <li>r_logentry(INITIATOR_childhood==ShopKid36)-&gt;[shop_kid]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==OrganFarm67)-&gt;[organ_farm]-->
+    <li>r_logentry(INITIATOR_childhood==OrganFarm67)-&gt;[organ_farm]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==MedicalAssistant12)-&gt;[medical_assistant]-->
+    <li>r_logentry(INITIATOR_childhood==MedicalAssistant12)-&gt;[medical_assistant]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==CultChild3)-&gt;[cult_child]-->
+    <li>r_logentry(INITIATOR_childhood==CultChild3)-&gt;[cult_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==StoryWriter67)-&gt;[story_writer]-->
+    <li>r_logentry(INITIATOR_childhood==StoryWriter67)-&gt;[story_writer]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==MedievalSlave49)-&gt;[medieval_slave]-->
+    <li>r_logentry(INITIATOR_childhood==MedievalSlave49)-&gt;[medieval_slave]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==MedievalLordling19)-&gt;[medieval_lord]-->
+    <li>r_logentry(INITIATOR_childhood==MedievalLordling19)-&gt;[medieval_lord]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ConventChild16)-&gt;[convent_child]-->
+    <li>r_logentry(INITIATOR_childhood==ConventChild16)-&gt;[convent_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==CountryLordling92)-&gt;[country_person]-->
+    <li>r_logentry(INITIATOR_childhood==CountryLordling92)-&gt;[country_person]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==UrbanLordling82)-&gt;[urban_person]-->
+    <li>r_logentry(INITIATOR_childhood==UrbanLordling82)-&gt;[urban_person]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ShipboundLordling12)-&gt;[shipbound_person]-->
+    <li>r_logentry(INITIATOR_childhood==ShipboundLordling12)-&gt;[shipbound_person]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==PamperedLordling37)-&gt;[pampered_person]-->
+    <li>r_logentry(INITIATOR_childhood==PamperedLordling37)-&gt;[pampered_person]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==UnwantedSurvivor67)-&gt;[unwanted_survivor]-->
+    <li>r_logentry(INITIATOR_childhood==UnwantedSurvivor67)-&gt;[unwanted_survivor]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ShipBoy89)-&gt;[ship_child]-->
+    <li>r_logentry(INITIATOR_childhood==ShipBoy89)-&gt;[ship_child]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==MilitaryCadet46)-&gt;[military_cadet]-->
+    <li>r_logentry(INITIATOR_childhood==MilitaryCadet46)-&gt;[军装_cadet]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==PoliticalCaptive7)-&gt;[political_captive]-->
+    <li>r_logentry(INITIATOR_childhood==PoliticalCaptive7)-&gt;[political_captive]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Delinquent13)-&gt;[delinquent]-->
+    <li>r_logentry(INITIATOR_childhood==Delinquent13)-&gt;[delinquent]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==RichKid61)-&gt;[rich_kid]-->
+    <li>r_logentry(INITIATOR_childhood==RichKid61)-&gt;[rich_kid]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==StreetRat81)-&gt;[street_rat]-->
+    <li>r_logentry(INITIATOR_childhood==StreetRat81)-&gt;[street_rat]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==SoldiersKid55)-&gt;[soldier_kid]-->
+    <li>r_logentry(INITIATOR_childhood==SoldiersKid55)-&gt;[soldier_kid]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==Machinist56)-&gt;[machinist]-->
+    <li>r_logentry(INITIATOR_childhood==Machinist56)-&gt;[machinist]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==ServingBoy97)-&gt;[servant]-->
+    <li>r_logentry(INITIATOR_childhood==ServingBoy97)-&gt;[servant]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==RoyalBastard3)-&gt;[royal_bastard]-->
+    <li>r_logentry(INITIATOR_childhood==RoyalBastard3)-&gt;[royal_bastard]</li>
+    <!--EN: r_logentry(INITIATOR_childhood==WarBastard60)-&gt;[war_bastard]-->
+    <li>r_logentry(INITIATOR_childhood==WarBastard60)-&gt;[war_bastard]</li>
+    <!--EN: r_logentry(priority=-1)-&gt;I wouldn't like to speak about it...-->
+    <li>r_logentry(priority=-1)-&gt; 我不想谈论它.</li>
+    <!--EN: tribe_child-&gt;I had no technology during my childhood. We survived on the land and moved with the Muffalo, [recipient].-->
+    <li>tribe_child-&gt;我小时候没有技术。我们在陆地上生存并且随着雪牛一起移动,[RECIPIENT_nameDef]。</li>
+    <!--EN: tribe_child-&gt;I lived a nomadic lifestyle — living off the land and moving alongside muffalos.-->
+    <li>tribe_child-&gt;我过着游牧民族的生活 -- 离开土地生活，和雪牛一起移动。</li>
+    <!--EN: tribe_child-&gt;I miss being able to roam free with the Muffalo and playing sticks and stones.-->
+    <li>tribe_child-&gt;我想念能够和雪牛一起自由迁徙，玩木棍和石头。</li>
+    <!--EN: tribe_child-&gt;My childhood was full of nature. These new technologies are both confusing and scary.-->
+    <li>tribe_child-&gt;我的童年充满了自然。这些新技术既令人困惑又吓人。</li>
+    <!--EN: tribe_child-&gt;I grew up learning how to survive off the land and animals around us.-->
+    <li>tribe_child-&gt;我在学习如何离开我们周围的土地和动物的生存中长大。</li>
+    <!--EN: abandoned_child-&gt;When my parents had me, I was as sick as a dog and left me for dead. Through the powers that be, I managed to make it here today.-->
+    <li>abandoned_child-&gt;当我的父母有我的时候，我病得像条狗，让我等死。借着现有的力量，我今天终于来到了这里。</li>
+    <!--EN: abandoned_child-&gt;It's a miracle I made it into adulthood. I was abandoned as a baby and, only through sheer luck, I lived.-->
+    <li>abandoned_child-&gt;我成功成年真是个奇迹。我还是婴儿时就被抛弃了，仅仅因为运气，我还是活了下来。</li>
+    <!--EN: abandoned_child-&gt;Well, [recipient]... Due to being abandoned by my parents, I really didn't have a childhood...-->
+    <li>abandoned_child-&gt;嗯,[RECIPIENT_nameDef]。由于被父母遗弃，我真的没有了童年...</li>
+    <!--EN: reclusive_child-&gt;I spent a majority of my childhood to myself, contemplating great wonders and whether or not the nearest berry would kill me!-->
+    <li>reclusive_child-&gt;我童年的大部分时间都独自度过，沉思着巨大的奇迹，以及最近的浆果是否会杀了我!</li>
+    <!--EN: reclusive_child-&gt;During my childhood, [recipient], I basically always stuck to myself.-->
+    <li>reclusive_child-&gt;在我的童年时期,[RECIPIENT_nameDef],我基本上一直坚持自己。</li>
+    <!--EN: reclusive_child-&gt;I often roamed around the woods for weeks at a time, much to my caretakers' dismay.-->
+    <li>reclusive_child-&gt;我经常在森林里四处游荡数周，这让我的饲养员非常沮丧。</li>
+    <!--EN: reclusive_child-&gt;I wasn't a very social child, [recipient]. I preferred to keep to myself.-->
+    <li>reclusive_child-&gt;我不是一个很有社交能力的孩子,[RECIPIENT_nameDef]。我宁愿独来独往。</li>
+    <!--EN: herder-&gt;I spent most of my childhood tending to the Muffalo and the sick animals — quiet but honest work.-->
+    <li>herder-&gt;我童年的大部分时间都在照顾雪牛和生病的动物 -- 安静但诚实的工作。</li>
+    <!--EN: herder-&gt;I protected the Muffalo from both predators and nature itself — I had no time for childish games.-->
+    <li>herder-&gt;我保护了雪牛免受捕食者和自然本身的影响 -- 我没有时间玩幼稚的游戏。</li>
+    <!--EN: herder-&gt;The Tribe relied on me to keep the Muffalo safe from both sickness and predation.-->
+    <li>herder-&gt;部落依靠我来保护雪牛免受疾病和捕食。</li>
+    <!--EN: herder-&gt;I disliked being around other people, [recipient] — but the Muffalo made great company.-->
+    <li>herder-&gt;我不喜欢和别人在一起,[RECIPIENT_nameDef]-但是雪牛有很好的伙伴。</li>
+    <!--EN: scavenger-&gt;I was a brave adventurer into the unknown, scavenging for treasure and trash alike!-->
+    <li>scavenger-&gt;我是一个前往未知世界的勇敢的冒险家，为了宝藏和垃圾而寻找!</li>
+    <!--EN: scavenger-&gt;I avoided a lot of the grunt work — instead, I explored wrecks and ruins.-->
+    <li>scavenger-&gt;我逃避了很多繁重的工作 -- 相反，我探索了残骸和残骸。</li>
+    <!--EN: scavenger-&gt;During my childhood, I got into a lot of troublesome scavengings — but sometimes it paid off!-->
+    <li>scavenger-&gt;在我的童年时代，我经历了很多麻烦的拾荒者 -- 但有时会有回报!</li>
+    <!--EN: cave_child-&gt;I spent a lot of time in an elaborate cave system, helping develop it into a thriving Tribe!-->
+    <li>cave_child-&gt;我花了很多时间在一个精心设计的洞穴系统中，帮助它发展成为一个欣欣向荣的部落!</li>
+    <!--EN: cave_child-&gt;Well, [recipient] — I grew up in a mountain full of caves. It wasn't as cold and wet as it sounds.-->
+    <li>cave_child-&gt;嗯,[RECIPIENT_nameDef]-我在一座到处都是洞穴的大山里长大.天气没有听起来那么寒冷潮湿。</li>
+    <!--EN: cave_child-&gt;Growing mushrooms and cleaning mold out of caves was a normality for me. You wouldn't believe how fast those grow!-->
+    <li>cave_child-&gt;种植蘑菇和清理洞穴中的霉菌对我来说是正常的。你不会相信这些植物生长的如此之快!</li>
+    <!--EN: sole_survivor-&gt;After my original Tribe was wiped out, I was adopted by a new Tribe where I mostly farmed and cooked.-->
+    <li>sole_survivor-&gt;在我原来的部落被毁灭后，我被一个新的部落收养了，我大部分时间都在那里务农和做饭。</li>
+    <!--EN: sole_survivor-&gt;I was nearly killed, [recipient] — and ever since then I spent most of my time tending the crops and helping cooking.-->
+    <li>sole_survivor-&gt;我差点被杀,[RECIPIENT_nameDef]-从那以后，我大部分时间都在照料庄稼和帮忙做饭。</li>
+    <!--EN: sole_survivor-&gt;I was the sole survivor of a horrific raid on my Tribe — it was tough, until I found a new Tribe...-->
+    <li>sole_survivor-&gt;我是一场针对我的部落的恐怖袭击的唯一幸存者 -- 这很艰难，直到我找到一个新的部落……</li>
+    <!--EN: vengeful_child-&gt;I swear I will eliminate every last one of those bandits that razed my village.-->
+    <li>vengeful_child-&gt;我发誓我会消灭最后一个把我的村庄夷为平地的强盗。</li>
+    <!--EN: vengeful_child-&gt;If you ever meet one of those filthy bandits that razed my village, [recipient], I would love for you to tell me.-->
+    <li>vengeful_child-&gt;如果你遇到那些把我的村庄夷为平地的肮脏强盗,[RECIPIENT_nameDef],我希望你能告诉我。</li>
+    <!--EN: vengeful_child-&gt;I grew up in a lovely village [recipient] — at least it was beautiful until it was sacked and burned by bandits...-->
+    <li>vengeful_child-&gt;我在一个可爱的村庄长大[RECIPIENT_nameDef]-至少它是美丽的，直到它被强盗解雇和烧毁.</li>
+    <!--EN: fire_keeper-&gt;I had the most important job one could have in a Tribe — firekeeping. Without me, we would have all died.-->
+    <li>fire_keeper-&gt;我在部落有最重要的工作 -- 火种。没有我，我们早就都死了。</li>
+    <!--EN: fire_keeper-&gt;Do you know what a fire keeper is, [recipient]? That was my childhood.-->
+    <li>fire_keeper-&gt;你知道火种保管人是什么吗,[RECIPIENT_nameDef]？那是我的童年。</li>
+    <!--EN: fire_keeper-&gt;Being a fire keeper meant I had to mature quickly and forgo regular childhood activities.-->
+    <li>fire_keeper-&gt;作为一名火种保管人意味着我必须这么做成熟的迅速放弃童年的常规活动。</li>
+    <!--EN: hideaway-&gt;My parents kept me at home all the time, so I focused on skills like crafting and my hobbies!-->
+    <li>hideaway-&gt;我的父母一直把我留在家里，所以我专注于手工和我的爱好!</li>
+    <!--EN: hideaway-&gt;I didn't really hang out with other children, [recipient] — instead I stayed home with my parents.-->
+    <li>hideaway-&gt;我没有和其他孩子出去玩,[RECIPIENT_nameDef]-我和父母待在家里。</li>
+    <!--EN: hideaway-&gt;As a child I mostly stayed at home, sheltered from the dangerous world we lived in.-->
+    <li>hideaway-&gt;小时候，我大部分时间都呆在家里，远离我们生活的危险世界。</li>
+    <!--EN: crash_baby-&gt;I crash landed from the stars as a baby. I was extremely lucky to have been found by my Tribe shortly after!-->
+    <li>crash_baby-&gt;我还是婴儿时就从天上掉下来了。我非常幸运，不久后被我的部落发现了!</li>
+    <!--EN: crash_baby-&gt;I was the only survivor of a horrific spacecraft crash as a baby, and luckily a local Tribe took me in.-->
+    <li>crash_baby-&gt;当我还是婴儿时，我是一场可怕的飞船坠毁的唯一幸存者，幸运的是，一个当地的部落接纳了我。</li>
+    <!--EN: crash_baby-&gt;I was adopted by a Tribe as a baby, [recipient]. Surviving the crash of the ship was pure luck.-->
+    <li>crash_baby-&gt;我还是婴儿时就被一个部落收养了,[RECIPIENT_nameDef]。在坠毁的飞船上活下来纯粹是运气。</li>
+    <!--EN: budding_artist-&gt;My childhood was full of art exhibits and selling art to societies from all over the galaxy.-->
+    <li>budding_artist-&gt;我的童年充满了艺术展览，向来自星系各地的社会出售艺术。</li>
+    <!--EN: budding_artist-&gt;Perhaps you have heard of me, [recipient] — I was a rather popular artist in my youth and now!-->
+    <li>budding_artist-&gt;也许你听过我,[RECIPIENT_nameDef]-我年轻的时候和现在是一个相当受欢迎的艺术家!</li>
+    <!--EN: budding_artist-&gt;I spent most of my time creating art and talking to socialites about my art.-->
+    <li>budding_artist-&gt;我大部分时间都在创作艺术，和社会名流谈论我的艺术。</li>
+    <!--EN: bully-&gt;I was forced to join a hunting party as a kid... I think this was because of how I acted around other children.-->
+    <li>bully-&gt;我曾是强迫小时候参加狩猎聚会.我想这是因为我在其他孩子身上的行为。</li>
+    <!--EN: bully-&gt;I don't know why [recipient], but for some reason the elders put me on a hunting party at a young age.-->
+    <li>bully-&gt;我也不知道为什么[RECIPIENT_nameDef],但出于某种原因，长老们在我年轻的时候就让我参加了一个狩猎团。</li>
+    <!--EN: bully-&gt;I spent a majority of my time hunting animals, and when I wasn't hunting animals I was roughing up other kids. *chuckles*-->
+    <li>bully-&gt;我大部分时间都在猎杀动物，当我不猎杀动物的时候，我就是在殴打其他的孩子。* 咯咯笑 *</li>
+    <!--EN: bookworm-&gt;I always had my face buried in a book, they are far more interesting than people.-->
+    <li>bookworm-&gt;我总是把脸埋在一本书里，它们比人有趣得多。</li>
+    <!--EN: bookworm-&gt;Most of my childhood was spent reading. While we are on the topic, do you have any books [recipient]?-->
+    <li>bookworm-&gt;我童年的大部分时间都在阅读。当我们谈到这个话题时，你有什么书吗[RECIPIENT_nameDef]？</li>
+    <!--EN: bookworm-&gt;I stayed away from most other kids, preferring the wondrous lands and adventures only a book can supply.-->
+    <li>bookworm-&gt;我远离大多数其他孩子，更喜欢只有书籍才能提供的奇迹般的土地和冒险。</li>
+    <!--EN: industrial_orphan-&gt;My oldest memories are of the drudgery in mines and workhouses. I don't even remember my parents.-->
+    <li>industrial_orphan-&gt;我最老的记忆是矿山和救济室的苦差事。我甚至不记得我的父母了。</li>
+    <!--EN: industrial_orphan-&gt;I was adopted into the workforce of the industrial world. I never went to school, all I learned was what was needed for the job.-->
+    <li>industrial_orphan-&gt;我被工业世界的劳动力所收养。我从未上过学，我只知道这份工作需要什么。</li>
+    <!--EN: industrial_orphan-&gt;I worked in the mines for as long as I remember [recipient], leaving little time for me to be a kid.-->
+    <li>industrial_orphan-&gt;从我记事起，我就在矿山里工作了很久。[RECIPIENT_nameDef],留给我的童年时间不多了。</li>
+    <!--EN: urbworld_urchin-&gt;I am from an Urbworld, [recipient]. We don't speak about the things I had to do as a kid.-->
+    <li>urbworld_urchin-&gt;我来自都市世界,[RECIPIENT_nameDef]。我们不谈论我小时候必须做的事情。</li>
+    <!--EN: urbworld_urchin-&gt;I grew up in a true hellscape, fighting for food and survival. Survival of the fittest is a lie; it is all luck.-->
+    <li>urbworld_urchin-&gt;我在一个真正的地狱景象中长大,战斗中的为了食物和生存。适者生存是一个谎言，这完全是运气。</li>
+    <!--EN: urbworld_urchin-&gt;My childhood planet was neglected and avoided by others, used solely for profit and exploitation of our people. There wasn't a single thing I never had to fight for.-->
+    <li>urbworld_urchin-&gt;我童年的星球被其他人忽视和回避，仅仅是为了我们的人民得到利益和利益。没有一件事是我永远不需要为之奋斗的。</li>
+    <!--EN: test_subject-&gt;I was the test subject of a scientist on an urbworld — the experiments were torturous, cruel and unspeakable.-->
+    <li>test_subject-&gt;我是一个都市世界的科学家的测试对象 -- 这些实验是残酷的，难以形容。</li>
+    <!--EN: test_subject-&gt;My entire youth was spent participating in experiments by a dreaded urbworld scientist.-->
+    <li>test_subject-&gt;我整个青少年时代都在参与一位可怕的都市世界科学家的实验。</li>
+    <!--EN: test_subject-&gt;[recipient], you do not want to know the horrors I faced as a child. Not even the scientist who experimented on me spoke of them after.-->
+    <li>test_subject-&gt;[RECIPIENT_nameDef],你不会想知道我小时候面临的恐怖吧。之后，连在我身上做实验的科学家都没有提到它们。</li>
+    <!--EN: test_subject-&gt;Torture. There is no other word for what I grew up in, [recipient]. You would not understand.-->
+    <li>test_subject-&gt;拷问没有。我的成长没有别的词,[RECIPIENT_nameDef]。你不会明白的。</li>
+    <!--EN: test_subject-&gt;The horrors... You wouldn't believe me even if I had proof, [recipient].-->
+    <li>test_subject-&gt;那些骇人的...即使我有证据你也不会相信我,[RECIPIENT_nameDef]。</li>
+    <!--EN: wreckage_explorer-&gt;Instead of watching my family's herds, I spent a majority of my time exploring crashed warships.-->
+    <li>wreckage_explorer-&gt;我没有看家里的牧群，而是花了大部分时间探索坠毁的战舰。</li>
+    <!--EN: wreckage_explorer-&gt;Have you ever explored a crashed warship, [recipient]? That's what I spent a majority of my childhood doing!-->
+    <li>wreckage_explorer-&gt;你探索过坠毁的战舰吗,[RECIPIENT_nameDef]？我童年的大部分时间都在做这件事!</li>
+    <!--EN: wreckage_explorer-&gt;Once, one of the animals I was herding ran away — eventually, it led me to a large crashed starship. That's when I found out I just loved wreckages!-->
+    <li>wreckage_explorer-&gt;有一次，我放牧的一只动物逃跑了 -- 最终，它把我带到了一艘坠毁的大型星际飞船上。那时我发现我只是喜欢残骸!</li>
+    <!--EN: apocalypse_survivor-&gt;The planet I grew up on was destroyed by the very people that called it home. My parents and I had to go to extremes just to make it.-->
+    <li>apocalypse_survivor-&gt;我长大的星球被称之为家园的人摧毁了。我和父母为了成功不得不走极端。</li>
+    <!--EN: apocalypse_survivor-&gt;I watched my planet slowly starve due to the unrest in its society. It took everything we had to survive.-->
+    <li>apocalypse_survivor-&gt;我眼睁睁地看着我的星球因其社会的动荡而慢慢挨饿。我们不惜一切代价活下去。</li>
+    <!--EN: apocalypse_survivor-&gt;Our planet flooded and billions died, and it was a miracle my parents were able to support me.-->
+    <li>apocalypse_survivor-&gt;我们的星球被洪水淹没，数十亿人死亡，我的父母能支持我真是个奇迹。</li>
+    <!--EN: caveworld_tender-&gt;The planet I grew up on was inhospitable, so we lived in a cave complex beneath the surface.-->
+    <li>caveworld_tender-&gt;我长大的星球不友好，所以我们住在地表下的洞穴建筑群中。</li>
+    <!--EN: caveworld_tender-&gt;I spent most of my time tending the fungus farms with the other children, it was quiet but honest work.-->
+    <li>caveworld_tender-&gt;我大部分时间都在和其他孩子一起照料真菌农场，这是一份安静但诚实的工作。</li>
+    <!--EN: caveworld_tender-&gt;I was always around people my age, often playing and farming with them.-->
+    <li>caveworld_tender-&gt;我总是和和同龄人在一起，经常和他们一起玩耍和务农。</li>
+    <!--EN: caveworld_tunneler-&gt;My entire childhood consisted of working as a cave digger. If there's a cave, I can navigate it.-->
+    <li>caveworld_tunneler-&gt;我的整个童年都在做一名洞穴挖掘者。如果有洞穴，我可以在其中导航。</li>
+    <!--EN: caveworld_tunneler-&gt;I know rocks better than I know myself. I spent most of my time as a kid exploring and digging caves in a Caveworld.-->
+    <li>caveworld_tunneler-&gt;我对石头的了解胜过我对自己的了解。我小时候的大部分时间都在洞穴世界探索和挖掘洞穴。</li>
+    <!--EN: caveworld_tunneler-&gt;I spent my entire childhood in caves so I am not used to the sun [recipient].-->
+    <li>caveworld_tunneler-&gt;我的整个童年都在洞穴中度过，所以我不习惯阳光充足。[RECIPIENT_nameDef]。</li>
+    <!--EN: scout-&gt;I was born to the administration of a rimworld colony. At a young age I was enrolled in a military scouting program.-->
+    <li>scout-&gt;我出生在一个边缘世界的殖民地上。在我很小的时候，我就加入了一个军装侦察计划。</li>
+    <!--EN: scout-&gt;[recipient], I was raised to not ask questions and to follow orders.-->
+    <li>scout-&gt;[RECIPIENT_nameDef],我从小就被培养成不发问和服从命令的人。</li>
+    <!--EN: scout-&gt;My childhood consisted of scouting for the military. Survival and obeying orders are the core of my education.-->
+    <li>scout-&gt;我的童年是为军装没有。生存和服从命令是我教育的核心。</li>
+    <!--EN: shelter_child-&gt;I grew up in a large shelter deep under the surface, which provided me with great education opportunities.-->
+    <li>shelter_child-&gt;我在一个地表深处的大型庇护所中长大，这个庇护所给了我很好的教育机会。</li>
+    <!--EN: shelter_child-&gt;I never got the chance to do any manual labor as a kid [recipient]. It may sound great but given our current situation it kinda sucks.-->
+    <li>shelter_child-&gt;我小时候从来没有机会做任何体力劳动[RECIPIENT_nameDef]。这听起来可能很棒，但鉴于我们目前的处境，这有点糟糕。</li>
+    <!--EN: shelter_child-&gt;The planet I grew up on was a toxic wasteland, forcing us to live deep underground in a shelter.-->
+    <li>shelter_child-&gt;我长大的星球是一片有毒的废土，迫使我们住在地下深处的庇护所里。</li>
+    <!--EN: vatgrown_soldier-&gt;I had a very short childhood that consisted of mostly combat training in a bioweapons facility.-->
+    <li>vatgrown_soldier-&gt;我的童年非常短暂，主要是在生物武器设施中进行战斗训练。</li>
+    <!--EN: vatgrown_soldier-&gt;From birth I was trained with the intent to become an instrument of destruction with very little human contact.-->
+    <li>vatgrown_soldier-&gt;从出生起，我就被训练，意图成为一个只有很少的人类接触的毁灭工具。</li>
+    <!--EN: vatgrown_soldier-&gt;[recipient], I didn't have a childhood — I was born and raised as a weapon, and nothing else.-->
+    <li>vatgrown_soldier-&gt;[RECIPIENT_nameDef],我没有童年 -- 我作为一件武器出生和长大，没有别的。</li>
+    <!--EN: vatgrown_soldier-&gt;I was created to be the ultimate weapon of destruction — [vatgrown_soldier_comment1]-->
+    <li>vatgrown_soldier-&gt;我被创造出来是为了毁灭-[vatgrown_soldier_comment1]</li>
+    <!--EN: vatgrown_soldier_comment1(INITIATOR_trait==bloodlust,priority=1)-&gt;then I honed myself to become that ultimate weapon.-->
+    <li>vatgrown_soldier_comment1(INITIATOR_trait==bloodlust,priority=1)-&gt; 然后我磨练了自己，使自己成为了那个终极武器。</li>
+    <!--EN: vatgrown_soldier_comment1(INITIATOR_trait==kind,priority=1)-&gt;then I was forced into vicious military drills. It was terrible...-->
+    <li>vatgrown_soldier_comment1(INITIATOR_trait==kind,priority=1)-&gt; 然后我是强迫变成恶毒的军装演习。太可怕了...</li>
+    <!--EN: vatgrown_soldier_comment1(INITIATOR_trait==brawler,priority=1)-&gt;then I honed my close combat skills until I became that ultimate weapon.-->
+    <li>vatgrown_soldier_comment1(INITIATOR_trait==brawler,priority=1)-&gt; 然后我磨练了我的近身格斗技能，直到我成为了那件最终的武器。</li>
+    <!--EN: vatgrown_soldier_comment1-&gt;then I was heavily trained to be one.-->
+    <li>vatgrown_soldier_comment1-&gt;然后我被严格训练成为其中一员。</li>
+    <!--EN: sickly_child-&gt;I was born with a rare disease that left me hospital ridden. I didn't have a big social life but I did learn a lot about science and medicine!-->
+    <li>sickly_child-&gt;我生来就有一种罕见的疾病，这让我饱受医院的折磨。我没有很好的社交生活，但是我确实学到了很多关于科学和医学的知识!</li>
+    <!--EN: sickly_child-&gt;I had little contact with others throughout my childhood, [recipient]. This led me to be a bit of a recluse...-->
+    <li>sickly_child-&gt;我的童年很少接触过任何人,[RECIPIENT_nameDef]。这让我有点隐居者...</li>
+    <!--EN: sickly_child-&gt;As a child I suffered from a rare disease, leaving me bed-ridden and unable to exercise.-->
+    <li>sickly_child-&gt;小时候我患了一种罕见的疾病，卧床不起，无法锻炼。</li>
+    <!--EN: frightened_child-&gt;I am scared of telling you about my childhood [recipient]...-->
+    <li>frightened_child-&gt;我害怕告诉你我的童年[RECIPIENT_nameDef]...</li>
+    <!--EN: frightened_child-&gt;I never trusted doctors or food prepared by others, so I taught myself to cook and doctor myself from a young age.-->
+    <li>frightened_child-&gt;我从来不信任医生或别人烹饪的食物，所以我从小就自学了烹饪和医生。</li>
+    <!--EN: frightened_child-&gt;My many fears and phobias from childhood still plague me today...-->
+    <li>frightened_child-&gt;我童年时的许多恐惧和恐惧症至今仍在折磨着我……</li>
+    <!--EN: coma_child-&gt;I was in a coma for most of my childhood [recipient], thanks for asking.-->
+    <li>coma_child-&gt;我童年的大部分时间都处于昏迷状态[RECIPIENT_nameDef],非常感谢。</li>
+    <!--EN: coma_child-&gt;My body is still weak from my many years in a coma. It sucks, but that is the hand I was dealt.-->
+    <li>coma_child-&gt;我多年昏迷，身体还是很虚弱。糟透了，但这是我得到的牌。</li>
+    <!--EN: coma_child-&gt;A terrible accident put me into a coma until my late teens. Enjoy what memories you have, not everyone has some.-->
+    <li>coma_child-&gt;一场可怕的事故让我在十几岁前一直陷入昏迷。享受你的记忆，并不是每个人都有一些。</li>
+    <!--EN: pyromaniac-&gt;I've always liked fire [recipient]. Like, I REALLY like fire...-->
+    <li>pyromaniac-&gt;我一直喜欢火[RECIPIENT_nameDef]。就像，我真的很喜欢火...</li>
+    <!--EN: pyromaniac-&gt;Fire was an integral part of my upbringing, I even burned down my house once!-->
+    <li>pyromaniac-&gt;火是我成长过程中不可或缺的一部分，我甚至曾经烧毁过我的房子!</li>
+    <!--EN: pyromaniac-&gt;I used to set fire to the garbage piles, they are so mesmerizing. Wouldn't you agree [recipient]?-->
+    <li>pyromaniac-&gt;我过去常常放火焚烧垃圾堆，它们真是迷人。你不同意吗[RECIPIENT_nameDef]？</li>
+    <!--EN: pyromaniac-&gt;I was born in fire, I used to live near fire, and I can't keep away from fire.-->
+    <li>pyromaniac-&gt;我在火中出生，我过去住在火附近，我无法远离火。</li>
+    <!--EN: mute-&gt;Animals have always been better companions than humans to me [recipient], especially when I was young.-->
+    <li>mute-&gt;对我来说，动物一直是比人类更好的伴侣[RECIPIENT_nameDef],尤其是我年轻的时候。</li>
+    <!--EN: mute-&gt;After what happened to me, I stuck to myself and didn't really speak to anyone.-->
+    <li>mute-&gt;在发生在我身上之后，我坚持自己，没有真正和任何人说话。</li>
+    <!--EN: mute-&gt;Aside from the incident that left me scarred for life, I had a relatively normal childhood.-->
+    <li>mute-&gt;除了给我留下终身伤痕的事件之外，我的童年也相对正常。</li>
+    <!--EN: war_refugee-&gt;After my homeworld became stricken with war, my parents took me and hid wherever they could, teaching me defense as we moved from area to area.-->
+    <li>war_refugee-&gt;在我的家乡发生了战争之后，我的父母把我带到了任何他们能躲到的地方，在我们从一个地区迁移到另一个地区的时候教我如何防御。</li>
+    <!--EN: war_refugee-&gt;Most of my childhood was spent running from danger. I witnessed many great atrocities, and my conclusion is that violence is never the answer.-->
+    <li>war_refugee-&gt;我童年的大部分时间都在逃避危险。我目睹了许多巨大的暴行，而我的结论是，暴力从来不是答案。</li>
+    <!--EN: war_refugee-&gt;Well, [recipient], it was stricken with war and destruction.-->
+    <li>war_refugee-&gt;嗯,[RECIPIENT_nameDef],它遭受了战争和毁灭。</li>
+    <!--EN: musical_kid-&gt;I always had a talent for instruments, and I spent a lot of time training and performing with lavish praise!-->
+    <li>musical_kid-&gt;我在乐器方面一直有天赋，我花了很多时间训练和表演，得到了丰厚的赞誉!</li>
+    <!--EN: musical_kid-&gt;You may have heard of me, [recipient]. I was a very well known musician even as a child!-->
+    <li>musical_kid-&gt;你可能听说过我,[RECIPIENT_nameDef]。我小时候就是一位非常著名的音乐家!</li>
+    <!--EN: musical_kid-&gt;You don't know that I was a renowned musician even as a child [recipient]? You really missed out.-->
+    <li>musical_kid-&gt;你不知道我小时候就享有盛誉[RECIPIENT_nameDef]？你真的错过了。</li>
+    <!--EN: musical_kid-&gt;Being a musician was always my focus. I trained and performed until I became famous!-->
+    <li>musical_kid-&gt;成为一名音乐家一直是我的焦点。我训练和表演，直到我出名为止!</li>
+    <!--EN: child_star-&gt;I was a famous actor as a kid! It was fabulous, I met all sorts of people and ate all sorts of lavish foods.-->
+    <li>child_star-&gt;我小时候是个著名的演员!太棒了，我遇到了各种各样的人，吃了各种奢侈的食物。</li>
+    <!--EN: child_star-&gt;You haven't heard of me, [recipient]? I was an extremely famous child actor!-->
+    <li>child_star-&gt;你没听说过我,[RECIPIENT_nameDef]？我曾是一名非常著名的儿童演员!</li>
+    <!--EN: child_star-&gt;Most of my time was spent in front of a camera, acting or being interviewed. I hadn't a large need for education.-->
+    <li>child_star-&gt;我的大部分时间都花在了镜头前、表演或者接受采访上。我不太需要教育。</li>
+    <!--EN: child_spy-&gt;I was taught at a very young age the art of espionage. I was then put undercover for many years of my childhood.-->
+    <li>child_spy-&gt;我很小的时候就被教导了间谍的艺术。然后，我在童年的许多年里被安排秘密行动。</li>
+    <!--EN: child_spy-&gt;I was a spy, trained in the arts of lying and infiltration, so I really didn't get to have much of a childhood.-->
+    <li>child_spy-&gt;我是一名间谍，受过撒谎和渗透艺术的训练，所以我真的没有多少童年。</li>
+    <!--EN: child_spy-&gt;I spent all my time infiltrating and spying for my superiors, [recipient]. If you need to discreetly obtain information, let me know.-->
+    <li>child_spy-&gt;我把所有的时间都花在了为我的上司渗透和间谍工作上,[RECIPIENT_nameDef]。如果你需要谨慎地获取信息，请告诉我。</li>
+    <!--EN: shop_kid-&gt;I mostly ran the shop for my mom when she would get sick, we sold some interesting artifacts, but I learned far more about trade than the items themselves.-->
+    <li>shop_kid-&gt;当我妈妈生病时，我主要为她经营商店，我们出售了一些有趣的神器，但我对贸易的了解远远超过物品本身。</li>
+    <!--EN: shop_kid-&gt;My mother was almost always sick, so even as a kid the responsibility of running the family store fell on me.-->
+    <li>shop_kid-&gt;我的母亲我几乎总是生病，所以即使还是个孩子，经营家庭商店的责任也落在了我身上。</li>
+    <!--EN: shop_kid-&gt;[recipient], I ran my mother's shop most of the time, which let me learn a great deal about a wide variety of exotic artifacts.-->
+    <li>shop_kid-&gt;[RECIPIENT_nameDef],我跑了我的母亲商店的大部分时间，这让我了解了很多关于各种各样的奇异神器。</li>
+    <!--EN: organ_farm-&gt;I was raised in an organ farm where my body was used to grow implants for wounded mercenaries, and although it is quite gruesome I learned a lot about medicine during it all.-->
+    <li>organ_farm-&gt;我在一个器官农场中长大，在那里我的身体被用来为受伤的雇佣兵种植植入物，虽然这很可怕，但我在这期间学到了很多关于医学的知识。</li>
+    <!--EN: organ_farm-&gt;Well [recipient], I was raised and used to grow body parts for wounded mercenaries. Did you really want to know?-->
+    <li>organ_farm-&gt;良好的[RECIPIENT_nameDef],我长大了，习惯为受伤的雇佣兵种植身体部件。你真的想知道吗？</li>
+    <!--EN: organ_farm-&gt;Violence is what led to me being used as a body part farm, so really we should avoid it at all costs.-->
+    <li>organ_farm-&gt;暴力是导致我被用作身体部件农场的原因，所以我们真的应该不惜一切代价避免它。</li>
+    <!--EN: medical_assistant-&gt;Growing up I saw what horrors and terrible things fire does to people. I will never be able to face fire, [recipient] — not after what I saw...-->
+    <li>medical_assistant-&gt;长大后，我看到了火对人的恐怖和可怕。我将永远无法面对火焰,[RECIPIENT_nameDef]-不是在我所看到的之后.</li>
+    <!--EN: medical_assistant-&gt;I was born during a horrible war full of incendiary weapons, and during my youth I helped tend to the patients in the infirmary.-->
+    <li>medical_assistant-&gt;我出生在一场充满燃烧武器的可怕战争中，年轻时我在医院帮助治疗病人。</li>
+    <!--EN: medical_assistant-&gt;Have you ever tended to the severely burned [recipient]? It leaves you scarred, it really changes something in you.-->
+    <li>medical_assistant-&gt;你治疗过被严重烧伤的病人吗[RECIPIENT_nameDef]？它给你留下疤痕，它真的改变了你的某些东西。</li>
+    <!--EN: cult_child-&gt;I was raised to hate technology by my cult, but when I was able to see the real world I left it immediately.-->
+    <li>cult_child-&gt;我被我的邪教徒培养为憎恨技术，但当我能够看到现实世界时，我立即离开了它。</li>
+    <!--EN: cult_child-&gt;Have you ever been part of a cult, [recipient]? You probably wouldn't understand.-->
+    <li>cult_child-&gt;你曾经是邪教的一员吗,[RECIPIENT_nameDef]？你可能不会明白。</li>
+    <!--EN: cult_child-&gt;I was always told that any illness was solvable through soul-cleansing rituals.-->
+    <li>cult_child-&gt;我总是被告知任何疾病都可以通过净化灵魂的仪式来解决。</li>
+    <!--EN: story_writer-&gt;I used to spend all my time at the local library until it closed down. Once that happened, I began writing my own books.-->
+    <li>story_writer-&gt;我过去总是在当地度过图书馆直到它关闭。一旦这种情况发生，我就开始写自己的书。</li>
+    <!--EN: story_writer-&gt;Books have always been my addiction, so one day I decided to start making my own!-->
+    <li>story_writer-&gt;书籍一直是我的成瘾品，所以有一天我决定开始自己动手!</li>
+    <!--EN: story_writer-&gt;I have always loved books, and when I couldn't find more to read I started to create my own.-->
+    <li>story_writer-&gt;我一直喜欢书，当我找不到更多的书读时，我开始自己创作。</li>
+    <!--EN: medieval_slave-&gt;I was born and raised into slavery, I have the scars and the work ethic to prove it.-->
+    <li>medieval_slave-&gt;我出生并成长为奴隶，我有伤疤和职业道德来证明这一点。</li>
+    <!--EN: medieval_slave-&gt;Have you heard of the worlds stuck in the medieval ages [recipient]? I was a slave on one of those.-->
+    <li>medieval_slave-&gt;你听说过中世纪世界吗[RECIPIENT_nameDef]？我曾是一个奴隶就其中一件。</li>
+    <!--EN: medieval_slave-&gt;I grew up digging holes and pushing carts for my slave owners.-->
+    <li>medieval_slave-&gt;我从小就喜欢挖洞和推手推车奴隶所属人。</li>
+    <!--EN: medieval_lord-&gt;On my planet I was a noble, being pampered from my youth to adulthood with fine food and entertainment by my servants.-->
+    <li>medieval_lord-&gt;在我的星球上，我是一个贵族，从年轻到成年，我的仆人一直在娇惯着美食和娱乐。</li>
+    <!--EN: medieval_lord-&gt;I've never really been a fan of manual labor [recipient], my servants always did it for me.-->
+    <li>medieval_lord-&gt;我从来都不喜欢体力劳动[RECIPIENT_nameDef],我的仆从总是为我这么做。</li>
+    <!--EN: medieval_lord-&gt;Can you believe we aren't waited on hand and foot? It's quite offensive!-->
+    <li>medieval_lord-&gt;你能相信我们没在等什么东西吗？非常冒犯!</li>
+    <!--EN: convent_child-&gt;I cannot believe we are using any sort of technology! It's all heresy, just ask the nuns that raised me!-->
+    <li>convent_child-&gt;我不敢相信我们在使用任何类型的技术!全都是异端，你去问问抚养我长大的修女吧!</li>
+    <!--EN: convent_child-&gt;I was born under an affair and sent off to be raised at a convent. Hard work and submission are the most important qualities one can have.-->
+    <li>convent_child-&gt;我出生在一个外遇的地方，被送到修道院抚养长大。努力工作和服从是一个人能拥有的最重要的品质。</li>
+    <!--EN: convent_child-&gt;Well [recipient], I was raised by nuns in a convent. What more can I say?-->
+    <li>convent_child-&gt;良好的[RECIPIENT_nameDef],我是修女在修道院中长大的。我还能说什么？</li>
+    <!--EN: country_person-&gt;I was part of a noble family, being taught horseback riding, politics, and religion.-->
+    <li>country_person-&gt;我是一个贵族家庭的一员，被教导骑马、政治和宗教。</li>
+    <!--EN: country_person-&gt;Even though I was part of a royal house, I spent more time breaking the rules and running through the fields with friends than anything else.-->
+    <li>country_person-&gt;尽管我是皇室家族的一员，但我和朋友打破规则、在田野里奔跑的时间比任何事情都多。</li>
+    <!--EN: country_person-&gt;I was part of a strict royal house. Although they tried hard to properly educate me for rulership, I still broke many rules.-->
+    <li>country_person-&gt;我是一个严格的皇室的一部分。虽然他们努力教育我统治，但我还是打破了很多规则。</li>
+    <!--EN: urban_person-&gt;I was born in a massive city, to a royal house with a grand manor. You would not believe the riches we had!-->
+    <li>urban_person-&gt;我出生在一个巨大的城市里，在一个拥有宏伟庄园的皇室家族中。你不会相信我们拥有的财富!</li>
+    <!--EN: urban_person-&gt;Part of my youth was spent learning politics, the other part I spent exploring the half-built buildings in the strolling metropolis.-->
+    <li>urban_person-&gt;我年轻的时候有部分时间花在了学习政治上，另一部分时间花在了漫步的都市里，探索那些半熟的建筑上。</li>
+    <!--EN: urban_person-&gt;I miss the city I grew up in. my family owned a rather nice manor there.-->
+    <li>urban_person-&gt;我想念我长大的城市。我们家在那里拥有一个相当不错的庄园。</li>
+    <!--EN: shipbound_person-&gt;I grew up on a powerful ship [recipient]. It was a grand starship, of the likes you have probably never seen!-->
+    <li>shipbound_person-&gt;我在一艘强大的飞船上长大[RECIPIENT_nameDef]。这是一艘宏伟的星际飞船，你可能从未见过这类飞船!</li>
+    <!--EN: shipbound_person-&gt;I was taught politics, shipboard life, and interstellar battle and orbital invasions tactics in my youth.-->
+    <li>shipbound_person-&gt;我年轻的时候学到了政治、飞船生活、星际战斗和轨道入侵战术。</li>
+    <!--EN: shipbound_person-&gt;I was raised on a starship and I spent my entire childhood there. I miss the sound of atmosphere regulators in the evening...-->
+    <li>shipbound_person-&gt;我在一艘星际飞船上长大，在那里度过了我的童年。我想念晚上大气调节器的声音.</li>
+    <!--EN: pampered_person-&gt;As a child I never had to do anything and all I could ever want was at my finger-tips. Look at how things are now!-->
+    <li>pampered_person-&gt;当我还是个孩子的时候，我从来不需要做任何事情，我所能做的就是用指尖。看看现在的情况如何!</li>
+    <!--EN: pampered_person-&gt;I was what most would call a spoiled brat, but I did learn a thing or two about manipulation from the royal staff.-->
+    <li>pampered_person-&gt;我是大多数人所说的被宠坏的顽童，但我确实从皇室工作人员那里学到了一两件关于操作的事情。</li>
+    <!--EN: pampered_person-&gt;My brother was my parents favorite, he was set to be their heir. Truly, I came out on top as I got all the royal benefits without the politics!-->
+    <li>pampered_person-&gt;我的兄弟是我父母的最爱，他被设定为他们的继承人。说真的，我在没有政治的情况下获得了所有的荣誉福利，从而达到了巅峰!</li>
+    <!--EN: unwanted_survivor-&gt;My noble family did their best to try and kill me by giving me tasks without proper preparation, but honestly all they did was make me stronger.-->
+    <li>unwanted_survivor-&gt;我的贵族家人尽了最大努力，在没有做好准备的情况下给我任务，并试图杀了我，但老实说，他们所做的只是让我变得更强大。</li>
+    <!--EN: unwanted_survivor-&gt;From a very young age I was in jousting competitions [recipient], even as a kid!-->
+    <li>unwanted_survivor-&gt;从很小的时候起，我就参加了比武比赛。[RECIPIENT_nameDef],小时候也是!</li>
+    <!--EN: unwanted_survivor-&gt;I was often sent into dangerous warzones to deal with political matters by my family. Sometimes I think they wanted to get rid of me...-->
+    <li>unwanted_survivor-&gt;我经常被家人送到危险的战区处理政治事务。有时候我觉得他们想摆脱我...</li>
+    <!--EN: unwanted_survivor-&gt;Have you ever participated in a riverrun [recipient]? I almost died in four different ones!-->
+    <li>unwanted_survivor-&gt;你参加过奔流吗[RECIPIENT_nameDef]？我差点死在四个不同的地方!</li>
+    <!--EN: ship_child-&gt;Growing up I had never even seen a plant or animal, and to this day they still creep me out!-->
+    <li>ship_child-&gt;在我的成长过程中，我从未见过植物和动物，直到今天，它们仍然让我毛骨悚然!</li>
+    <!--EN: ship_child-&gt;I was born to servants on a starship [recipient]. Believe it or not, those machine personas can be quite the parental figure.-->
+    <li>ship_child-&gt;我在一艘星际飞船上生成了仆从[RECIPIENT_nameDef]。信不信由你，那些机器角色可能是父母的象征。</li>
+    <!--EN: ship_child-&gt;Growing up with the starships crafting crew was like having another family.-->
+    <li>ship_child-&gt;在星舰制作人员的陪同下长大，就像拥有了另一个家庭一样。</li>
+    <!--EN: military_cadet-&gt;As a child I was enlisted to become a soldier with my peers. While it sounds bad, sometimes they let us escape and roam the wider world.-->
+    <li>军装_cadet-&gt;小时候，我和同龄人一起被招募成为一名士兵。虽然听起来很糟糕，但有时他们会让我们逃跑，在更广阔的世界游荡。</li>
+    <!--EN: military_cadet-&gt;I was a military cadet [recipient]. That is all.-->
+    <li>军装_cadet-&gt;我曾是一个军装候补生[RECIPIENT_nameDef]。仅此而已。</li>
+    <!--EN: military_cadet-&gt;Starting at a young age I was taught the intricacies of being a soldier. Duty, weapons, pain, and victory were drilled into our personalities.-->
+    <li>军装_cadet-&gt;从年轻的时候开始，我就被教导了作为一名士兵的复杂性。职责，武器,疼痛,我们的性格中体会了胜利。</li>
+    <!--EN: political_captive-&gt;A rival family held me for ransom for a large part of my childhood. It was quite lonely.-->
+    <li>political_captive-&gt;一个敌对的家庭在我童年的很大一部分时间里抱着我索取赎金。那感觉很孤独。</li>
+    <!--EN: political_captive-&gt;During my time being held for ransom by a rival family, I studied martial arts and any other book I could get my hands on.-->
+    <li>political_captive-&gt;在我被一个敌对的家庭勒索赎金期间，我学习了武术和任何其他我能拿到的书。</li>
+    <!--EN: political_captive-&gt;Have you ever been a political pawn [recipient]? They treat you surprisingly well until they don't need you anymore...-->
+    <li>political_captive-&gt;你当过政治家吗pawn[RECIPIENT_nameDef]？他们对你出奇的好，直到不再需要你...</li>
+    <!--EN: delinquent-&gt;I was always a rule breaker, [recipient]. I spent more time in jail than out.-->
+    <li>delinquent-&gt;我一直是个破坏规则的人,[RECIPIENT_nameDef]。我在监狱里度过的时间比在外面的时间还多。</li>
+    <!--EN: delinquent-&gt;I failed an attempt to escape prison just once, after that they forced me into military service.-->
+    <li>delinquent-&gt;我一次越狱的尝试失败了，之后他们强迫我喜欢军装服务。</li>
+    <!--EN: delinquent-&gt;I'd much rather have spent more of my childhood breaking laws than serving in the military.-->
+    <li>delinquent-&gt;我宁愿在童年时违法的时间比在军装没有。</li>
+    <!--EN: delinquent-&gt;I was nearly always in prison, where [delinquent_comment1]-->
+    <li>delinquent-&gt;我几乎总是在监狱里，在[delinquent_comment1]</li>
+    <!--EN: delinquent_comment1(INITIATOR_trait==masochist,INITIATOR_opinion&gt;=25,priority=1)-&gt;I was physically abused so much, I eventually grew to love it!-->
+    <li>delinquent_comment1(INITIATOR_trait==masochist,INITIATOR_opinion&gt;=25,priority=1)-&gt; 我被虐待了这么多，我终于爱上了它!</li>
+    <!--EN: delinquent_comment1-&gt;I learnt the hard way how much being in jail really sucks.-->
+    <li>delinquent_comment1-&gt;我艰难地体会到坐在监狱里的经历真是糟糕。</li>
+    <!--EN: rich_kid-&gt;I was born into extreme wealth and influence. If only that carried over to this planet...-->
+    <li>rich_kid-&gt;我生来就富有且极具影响力。如果能把它带到这个星球上就更好了</li>
+    <!--EN: rich_kid-&gt;Unfortunately [recipient], I did not carry any of my wealth over from my youth to this planet.-->
+    <li>rich_kid-&gt;不幸的是[RECIPIENT_nameDef],我没有把我年轻时的任何财富带到这个星球上。</li>
+    <!--EN: rich_kid-&gt;Thanks to my wealthy family bloodline, I had the finest education in dueling, leadership, and military strategy.-->
+    <li>rich_kid-&gt;感谢我富有的家族血统，我在决斗、领导能力和军装战略。</li>
+    <!--EN: street_rat-&gt;I spent a lot of my youth stealing and getting high on any drug I could find. Hopefully we have some drugs here...-->
+    <li>street_rat-&gt;我年轻的时候花了很多时间偷窃任何我能找到的成瘾品并使其亢奋。希望我们有一些药物给你</li>
+    <!--EN: street_rat-&gt;Well [recipient], I was born to a street gang. Violence and theft are my middle name.-->
+    <li>street_rat-&gt;良好的[RECIPIENT_nameDef],我出生在一个街头帮派。暴力和偷窃是我的中间名。</li>
+    <!--EN: street_rat-&gt;We can talk about my time in the gang after a good smokeleaf!-->
+    <li>street_rat-&gt;一大口大麻后，我们可以谈谈我在黑帮的日子!</li>
+    <!--EN: soldier_kid-&gt;I lived on a starship with my parents, both of whom were in the military. We followed a strict routine.-->
+    <li>soldier_kid-&gt;我和父母住在一艘星际飞船上，他们都在军装没有。我们遵循了严格的常规。</li>
+    <!--EN: soldier_kid-&gt;As a child I learned quickly not to misbehave [recipient], my parents would often resort to strict discipline.-->
+    <li>soldier_kid-&gt;小时候，我很快就学会了不要乱来[RECIPIENT_nameDef]我的父母经常要求我遵守严格的纪律。</li>
+    <!--EN: soldier_kid-&gt;I learned gun operations and maintenance from the soldiers on the starship my parents lived on, perhaps it was not the best place to raise a child.-->
+    <li>soldier_kid-&gt;我从我父母住的星际飞船上的士兵那里学到了枪支操作和维护，也许这不是抚养孩子的最佳地方。</li>
+    <!--EN: machinist-&gt;I showed particularly good skill for machinery and I used that to help my family make money.-->
+    <li>machinist-&gt;我对机械表现出了特别好的技能，我用它来帮助我的家人赚钱。</li>
+    <!--EN: machinist-&gt;I repaired and modified black market weapons as a child, these skills will come in handy here.-->
+    <li>machinist-&gt;我小时候修理和改装过的黑市武器，这些技能会派上用场。</li>
+    <!--EN: machinist-&gt;I grew up around gun parts and machinery, thus I am no stranger to making weapons.-->
+    <li>machinist-&gt;我在枪械和机械部件周围长大，因此我对制造武器并不陌生。</li>
+    <!--EN: servant-&gt;I was born into a family of servants, so my childhood was full of serving the royal family we worked for.-->
+    <li>servant-&gt;我出生在一个仆人家庭，所以我的童年充满了为我们工作的皇室服务。</li>
+    <!--EN: servant-&gt;I spent a lot of time polishing silverware and carrying miscellaneous things for the lords, [recipient].-->
+    <li>servant-&gt;我花了很多时间为领主抛光银器和搬运杂项,[RECIPIENT_nameDef]。</li>
+    <!--EN: servant-&gt;I was born a servant, raised a servant, and worked a servant's life.-->
+    <li>servant-&gt;我生来就是仆人，抚养长大，为仆人工作一辈子。</li>
+    <!--EN: royal_bastard-&gt;I was born a bastard, working for the brothel where my mother worked.-->
+    <li>royal_bastard-&gt;我生来就是个私生子，在妓院工作母亲正在工作。</li>
+    <!--EN: royal_bastard-&gt;I always felt like I was destined for more, but even if my father's line was strong, I could never ask for a title.-->
+    <li>royal_bastard-&gt;我总觉得我注定要有更多，但即使我父亲的头衔很强，我也永远不会要求头衔。</li>
+    <!--EN: royal_bastard-&gt;What do you think of prostitutes, [recipient]? I hope you don't judge them — my mother was one.-->
+    <li>royal_bastard-&gt;你觉得妓女怎么样,[RECIPIENT_nameDef]？我希望你不要评判他们-我的母亲是其中之一。</li>
+    <!--EN: war_bastard-&gt;My father was a soldier who conquered our town. That is all I know of him.-->
+    <li>war_bastard-&gt;我父亲是一名征服了我们城镇的士兵。我只知道这些。</li>
+    <!--EN: war_bastard-&gt;I was born into a war ravaged town, and during my childhood there wasn't a single person who treated me well.-->
+    <li>war_bastard-&gt;我出生在一个被战争蹂躏的城镇，在我的童年里，没有一个人对我好。</li>
+    <!--EN: war_bastard(INITIATOR_animals_passion!=None,priority=1)-&gt;My pet rabbit was my best friend. I miss them.-->
+    <li>war_bastard(INITIATOR_animals_passion!=None,priority=1)-&gt; 我的宠物兔🐇是我最好的朋友。我想念他们。</li>
+    <!--EN: war_bastard-&gt;War, men... My early years taught me [war_bastard_comment1]-->
+    <li>war_bastard-&gt;战争，男人们...我小时候教过我[war_bastard_comment1]</li>
+    <!--EN: war_bastard_comment1(INITIATOR_trait==bloodlust,priority=1)-&gt;to love war and despise men!-->
+    <li>war_bastard_comment1(INITIATOR_trait==bloodlust,priority=1)-&gt; 热爱战争和鄙视男人!</li>
+    <!--EN: war_bastard_comment1-&gt;they're both disgusting!-->
+    <li>war_bastard_comment1-&gt;太恶心了!</li>
+    <!--EN: war_bastard-&gt;My mother taught me that men are the vile of this earth, and so is war. [war_bastard_comment2]-->
+    <li>war_bastard-&gt;我的母亲教会了我，人是这个地球上最邪恶的存在，战争也是如此。[war_bastard_comment2]</li>
+    <!--EN: war_bastard_comment2(INITIATOR_trait==bloodlust,priority=1)-&gt;She was wrong — about war.-->
+    <li>war_bastard_comment2(INITIATOR_trait==bloodlust,priority=1)-&gt; 她误解了-关于战争。</li>
+    <!--EN: war_bastard_comment2-&gt;She was totally right.-->
+    <li>war_bastard_comment2-&gt;她完全正确。</li>
+  </ChildhoodDiscussions.logRulesInitiator.rulesStrings>
+  <!--EN: random deeptalk topic-->
+  <DeepTalkConvo.label>随机深入讨论</DeepTalkConvo.label>
+  <DeepTalkConvo.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;Hmph...-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0,RECIPIENT_intellectual_level&lt;=3)-&gt;I don't want to discuss that with a pea-brain like you, [RECIPIENT_nameDef].-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt; 嗯...</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0,INITIATOR_trait==kind,priority=1)-&gt;Not right now, [recipient].-->
+    <li>r_logentry(INITIATOR_opinion&lt;0,RECIPIENT_intellectual_level&lt;=3)-&gt; 我不想和豌豆讨论这个-脑像你一样,[RECIPIENT_nameDef]。</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0,INITIATOR_trait==kind,priority=1)-&gt;...-->
+    <li>r_logentry(INITIATOR_opinion&lt;0,INITIATOR_trait==kind,priority=1)-&gt; 现在不行,[RECIPIENT_nameDef]。</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0,tag=DeepTalkConvoResponse)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0,INITIATOR_trait==kind,priority=1)-&gt;…</li>
+    <!--EN: good_opinion-&gt;Interesting, [recipient]... I think it's very complicated.-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0,tag=DeepTalkConvoResponse)-&gt;[good_opinion]</li>
+    <!--EN: good_opinion-&gt;Hmm... I haven't thought about that lately, [recipient]!-->
+    <li>good_opinion-&gt;有趣的是,[RECIPIENT_nameDef]。我认为这非常复杂。</li>
+    <!--EN: good_opinion-&gt;To be honest, [recipient], that always reminds me of [TalkTopicLight][deepTalkSoftenSentenceEnd]-->
+    <li>good_opinion-&gt;嗯...我最近没那么想,[RECIPIENT_nameDef]！</li>
+    <!--EN: good_opinion-&gt;I think that you could compare it to [TalkTopicLight][deepTalkSoftenSentenceEnd]-->
+    <li>good_opinion-&gt;老实说,[RECIPIENT_nameDef],总是让我想起这些[deepTalkSoftenSentenceEnd]</li>
+    <!--EN: good_opinion-&gt;I don't know, [recipient], I really prefer to focus on [TalkTopicHeavy][deepTalkSoftenSentenceEnd]-->
+    <li>good_opinion-&gt;我想你可以把它比作这类话题[deepTalkSoftenSentenceEnd]</li>
+    <!--EN: deepTalkSoftenSentenceEnd(p=2)-&gt;.-->
+    <li>good_opinion-&gt;我不知道,[RECIPIENT_nameDef],我真的更喜欢专注在更深的话题上[deepTalkSoftenSentenceEnd]</li>
+    <!--EN: deepTalkSoftenSentenceEnd-&gt;, you know?-->
+    <li>deepTalkSoftenSentenceEnd(p=2)-&gt;。</li>
+    <!--EN: deepTalkSoftenSentenceEnd-&gt;. Is that weird?-->
+    <li>deepTalkSoftenSentenceEnd-&gt;,你知道吗？</li>
+    <!--EN: deepTalkSoftenSentenceEnd-&gt;. But that's just what I think.-->
+    <li>deepTalkSoftenSentenceEnd-&gt;没有。什么事？</li>
+    <!--EN: deepTalkSoftenSentenceEnd-&gt;. Is that just me?-->
+    <li>deepTalkSoftenSentenceEnd-&gt;没有。但我就是这么想的。</li>
+    <!--EN: deepTalkSoftenSentenceEnd-&gt;. Do you know what I mean?-->
+    <li>deepTalkSoftenSentenceEnd-&gt;没有。只有我一个人吗？</li>
+    <!--EN: deepTalkSoftenSentenceEnd-&gt;. I just like thinking about it.-->
+    <li>deepTalkSoftenSentenceEnd-&gt;没有。你知道我的意思吗？</li>
+    <!--EN: deepTalkSoftenSentenceEnd-&gt;. Don't you think so?-->
+    <li>deepTalkSoftenSentenceEnd-&gt;没有。我只是喜欢考虑它。</li>
+    <!--EN: deepTalkSoftenSentenceEnd(INITIATOR_trait==abrasive,priority=2)-&gt;.-->
+    <li>deepTalkSoftenSentenceEnd-&gt;没有。你不这么认为吗？</li>
+  </DeepTalkConvo.logRulesInitiator.rulesStrings>
+  <!--EN: random deeptalk topic response-->
+  <DeepTalkConvoResponse.label>随机深入讨论</DeepTalkConvoResponse.label>
+  <DeepTalkConvoResponse.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;Hmph...-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0,INITIATOR_trait==kind,priority=1)-&gt;[deepTalkConclusion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt; 嗯...</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[deepTalkConclusion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0,INITIATOR_trait==kind,priority=1)-&gt;[deepTalkConclusion]</li>
+    <!--EN: deepTalkConclusion-&gt;I [wanna] learn more about that.-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[deepTalkConclusion]</li>
+    <!--EN: deepTalkConclusion-&gt;This is [intensifer]thought-provoking!-->
+    <li>deepTalkConclusion-&gt;我想了解更多。</li>
+    <!--EN: deepTalkConclusion-&gt;I wonder if we can find a book about that?-->
+    <li>deepTalkConclusion-&gt;这真是耐人寻味!</li>
+    <!--EN: deepTalkConclusion-&gt;At least we can all agree on [TalkTopicLight]!-->
+    <li>deepTalkConclusion-&gt;我想知道我们是否能找到一本关于那个的书？</li>
+    <!--EN: deepTalkConclusion(INITIATOR_intellectual_level&gt;=5)-&gt;I wonder if we can write a book about that?-->
+    <li>deepTalkConclusion-&gt;至少我们在这点上能达成一致！</li>
+    <!--EN: deepTalkConclusion(INITIATOR_opinion&gt;=50)-&gt;I love talking to you about things, [recipient]!-->
+    <li>deepTalkConclusion(INITIATOR_intellectual_level&gt;=5)-&gt; 我想知道我们是否能就此写一本书？</li>
+  </DeepTalkConvoResponse.logRulesInitiator.rulesStrings>
+  <!--EN: react — meaning of life-->
+  <MeaningOfLife.label>反应-生命的意义</MeaningOfLife.label>
+  <MeaningOfLife.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_intellectual_level&gt;=10)-&gt;42.-->
+    <li>r_logentry(INITIATOR_intellectual_level&gt;=10)-&gt; 42 岁。</li>
+    <!--EN: r_logentry(INITIATOR_trait==pessimist)-&gt;Everything we do is meaningless. So, why care answering that?-->
+    <li>r_logentry(INITIATOR_trait==pessimist)-&gt; 我们所做的一切都毫无意义。那么，为什么要在乎回答这个问题？</li>
+    <!--EN: r_logentry(INITIATOR_trait==depressive)-&gt;Nothing we do will be remembered, eventually. So, why care answering that?-->
+    <li>r_logentry(INITIATOR_trait==depressive)-&gt; 我们所做的一切最终都不会被铭记。那么，为什么要在乎回答这个问题？</li>
+    <!--EN: r_logentry(INITIATOR_trait==optimist)-&gt;Life is what you make of it — so make it good, today!-->
+    <li>r_logentry(INITIATOR_trait==optimist)-&gt; 生活是你利用它创造的 -- 所以今天就让它变得美好吧!</li>
+    <!--EN: r_logentry(INITIATOR_trait==teetotaler)-&gt;I don't know its meaning — but I know it should be free of drugs.-->
+    <li>r_logentry(INITIATOR_trait==teetotaler)-&gt; 我不知道它的含义-但我知道它应该是免费的药物没有。</li>
+    <!--EN: r_logentry(INITIATOR_trait==chemical interest)-&gt;A nice beer and smokeleaf!-->
+    <li>r_logentry(INITIATOR_trait==chemical interest)-&gt; 不错的啤酒和大麻!</li>
+    <!--EN: r_logentry(INITIATOR_trait==chemical fascination)-&gt;A line of yayo and some psychite tea!-->
+    <li>r_logentry(INITIATOR_trait==chemical fascination)-&gt; 一排呀呦粉和一些精神茶!</li>
+    <!--EN: r_logentry(INITIATOR_trait==industrious)-&gt;Working hard to achieve all our goals!-->
+    <li>r_logentry(INITIATOR_trait==industrious)-&gt; 努力工作，以实现我们的所有目标!</li>
+    <!--EN: r_logentry(INITIATOR_trait==slothful)-&gt;I don't know its meaning — but I know it should be on a comfy couch.-->
+    <li>r_logentry(INITIATOR_trait==slothful)-&gt; 我不知道它的意思 -- 但我知道它应该在舒适的沙发上。</li>
+    <!--EN: r_logentry(INITIATOR_trait==bloodlust)-&gt;Meaning?! I live for the kill — that's meaning enough!-->
+    <li>r_logentry(INITIATOR_trait==bloodlust)-&gt; 意思是？!我为杀戮而活 -- 这就足够了!</li>
+    <!--EN: r_logentry(INITIATOR_trait==psychopath)-&gt;*Cackles maniacally*-->
+    <li>r_logentry(INITIATOR_trait==psychopath)-&gt; * 疯狂地咯咯叫 *</li>
+    <!--EN: r_logentry(INITIATOR_trait==psychopath)-&gt;*Stares in silence*-->
+    <li>r_logentry(INITIATOR_trait==psychopath)-&gt; * 凝视在寂静中 *</li>
+    <!--EN: r_logentry(INITIATOR_trait==abrasive)-&gt;Wouldn't you like to know!-->
+    <li>r_logentry(INITIATOR_trait==abrasive)-&gt; 你不想知道!</li>
+    <!--EN: r_logentry(INITIATOR_trait==brawler)-&gt;I don't know its meaning — but a good fistfight gives meaning to my life!-->
+    <li>r_logentry(INITIATOR_trait==brawler)-&gt; 我不知道它的意思 -- 但是一场精彩的斗拳让我的生活有意义!</li>
+    <!--EN: r_logentry(INITIATOR_trait==masochist)-&gt;I don't know its meaning — but a little bit of pain always makes my life worth living.-->
+    <li>r_logentry(INITIATOR_trait==masochist)-&gt; 我不知道它的意思-但有点疼痛总是让我的生活值得活下去。</li>
+    <!--EN: r_logentry(INITIATOR_trait==body modder)-&gt;We must surpass our biological bodies and become the ultimate being!-->
+    <li>r_logentry(INITIATOR_trait==body modder)-&gt; 我们必须超越我们的生物躯体，成为终极存在!</li>
+    <!--EN: r_logentry(INITIATOR_trait==body purist)-&gt;Life is about making sure we maximize our natural capabilities.-->
+    <li>r_logentry(INITIATOR_trait==body purist)-&gt; 生命是关于确保我们最大化我们的自然能力。</li>
+    <!--EN: r_logentry(INITIATOR_trait==greedy)-&gt;Money, power, sex — these are what give meaning to our lives!-->
+    <li>r_logentry(INITIATOR_trait==greedy)-&gt; 金钱，权力,性交-这就是赋予我们生命意义的东西!</li>
+    <!--EN: r_logentry(INITIATOR_trait==ascetic)-&gt;We live to revere the Cosmos — and the Cosmos lives to give meaning to our existence.-->
+    <li>r_logentry(INITIATOR_trait==ascetic)-&gt; 我们活着是为了敬畏宇宙，宇宙活着是为了赋予我们的存在以意义。</li>
+    <!--EN: r_logentry(INITIATOR_trait==ascetic)-&gt;Freedom from suffering and having clear judgement — this is our ultimate goal.-->
+    <li>r_logentry(INITIATOR_trait==ascetic)-&gt; 摆脱苦难和拥有明确判断的自由 -- 这是我们的最终目标。</li>
+    <!--EN: r_logentry(INITIATOR_trait==gourmand)-&gt;I don't know its meaning — but I know food and drink are the purest forms of joy!-->
+    <li>r_logentry(INITIATOR_trait==gourmand)-&gt; 我不知道它的意思 -- 但我知道食物和饮料是最纯粹的快乐形式!</li>
+    <!--EN: r_logentry(INITIATOR_trait==pyromaniac)-&gt;Life is about hungrily exploiting all that's around us, like a spreading wild fire!-->
+    <li>r_logentry(INITIATOR_trait==pyromaniac)-&gt; 生命就是饥渴地利用我们周围的一切，就像一堆正在蔓延的野火!</li>
+    <!--EN: r_logentry(INITIATOR_trait==tortured artist)-&gt;Does any of us really have a meaning to life?-->
+    <li>r_logentry(INITIATOR_trait==tortured artist)-&gt; 我们真的有生命的意义吗？</li>
+    <!--EN: r_logentry(INITIATOR_trait==kind)-&gt;Making other people's life happy and fulfilled — so that they can make us happy too.-->
+    <li>r_logentry(INITIATOR_trait==kind)-&gt; 让别人的生活快乐和充实-这样他们也可以让我们快乐。</li>
+    <!--EN: r_logentry(DAYPERIOD==night)-&gt;Isn't it a bit too late for a question like that?!-->
+    <li>r_logentry(DAYPERIOD==night)-&gt; 问这样的问题是不是有点太晚了？!</li>
+    <!--EN: r_logentry(INITIATOR_artistic_passion!=None)-&gt;Art and the true expression of oneself give full meaning to our lives.-->
+    <li>r_logentry(INITIATOR_artistic_passion!=None)-&gt; 艺术和真实的自我表达使我们的生活充满意义。</li>
+    <!--EN: r_logentry(INITIATOR_social_passion!=None)-&gt;I don't know its meaning — but I know a long conversation and a good soft drink make it much better!-->
+    <li>r_logentry(INITIATOR_social_passion!=None)-&gt; 我不知道它的意思 -- 但我知道长时间的交谈和一杯好的软饮料会使它变得更好!</li>
+    <!--EN: r_logentry(INITIATOR_construction_passion!=None)-&gt;Creating lasting works to improve our surroundings and inspire future generations.-->
+    <li>r_logentry(INITIATOR_construction_passion!=None)-&gt; 创造持久的作品来改善我们的周围环境并激励后代。</li>
+    <!--EN: r_logentry(priority=-1)-&gt;Why ask me? I have no idea.-->
+    <li>r_logentry(priority=-1)-&gt; 为什么问我？你好吗？</li>
+    <!--EN: r_logentry(priority=-1)-&gt;I haven't the slightest idea.-->
+    <li>r_logentry(priority=-1)-&gt; 我一点也不知道。</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;Figure it out yourself, [recipient]!-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt; 你自己想出来,[RECIPIENT_nameDef]！</li>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;Why do you wonder that, if your life is obviously a meaningless sequence of failed efforts?-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt; 你为什么会怀疑，如果你的生活显然是一个毫无意义的序列失败的努力？</li>
+  </MeaningOfLife.logRulesInitiator.rulesStrings>
+  <!--EN: what dream-->
+  <WhatDream.label>什么梦</WhatDream.label>
+  <WhatDream.logRulesInitiator.rulesStrings>
+    <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
+    <li>r_logentry-&gt;…</li>
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
+    <!--EN: good_opinion(tag=Dream_nice)-&gt;Oh... And what was this dream about, [recipient]?-->
+    <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
+    <!--EN: good_opinion(tag=Dream_nice)-&gt;What was your dream about, [recipient]?-->
+    <li>good_opinion(tag=Dream_nice)-&gt; 哦…这个梦是关于什么的,[RECIPIENT_nameDef]？</li>
+    <!--EN: good_opinion(tag=Dream_nice)-&gt;Really, [recipient]? What was your dream about?-->
+    <li>good_opinion(tag=Dream_nice)-&gt; 你的梦想是关于什么的,[RECIPIENT_nameDef]？</li>
+  </WhatDream.logRulesInitiator.rulesStrings>
+</LanguageData>

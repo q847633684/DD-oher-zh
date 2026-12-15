@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: Channels a wave of psychic power to rip the flesh of the target and connect it to an extradimensional realm of pure madness. Bloated, malevolent looking eyes will tear through the skin in random places, causing an extreme amount of pain and suffering.\nThese eyes will however provide the afflicted with extra sight, making using this psycast on a friendly target a risky, but potentially very useful strategy, assuming they can be treated and removed afterwards.-->
+  <AAVPE_EyeEruption.description>Channels a wave of psychic power to rip the flesh of the target and connect it to an extradimensional realm of pure madness. Bloated, malevolent looking eyes will tear through the skin in random places, causing an extreme amount of pain and suffering.\nThese eyes will however provide the afflicted with extra sight, making using this psycast on a friendly target a risky, but potentially very useful strategy, assuming they can be treated and removed afterwards.</AAVPE_EyeEruption.description>
+  <!--EN: ocular eruption-->
+  <AAVPE_EyeEruption.label>ocular eruption</AAVPE_EyeEruption.label>
+  <!--EN: Creates a wound in reality to skip an elder ocular tree from a trans-dimensional realm of pure madness. This tree will convert the land into an ocular nightmare (if Alpha Biomes is installed, it will convert terrain, as well as flora, and 30% each day it will cause red fog weather).\n\n<color=#b51509>Warning:</color> This is a cool but laggy thing, as much as defoliator ship parts in the base game.-->
+  <AAVPE_GreaterOcularSprout.description>Creates a wound in reality to skip an elder ocular tree from a trans-dimensional realm of pure madness. This tree will convert the land into an ocular nightmare (if Alpha Biomes is installed, it will convert terrain, as well as flora, and 30% each day it will cause red fog weather).\n\n&lt;color=#b51509&gt;Warning:&lt;/color&gt; This is a cool but laggy thing, as much as defoliator ship parts in the base game.</AAVPE_GreaterOcularSprout.description>
+  <!--EN: greater ocular sprout-->
+  <AAVPE_GreaterOcularSprout.label>greater ocular sprout</AAVPE_GreaterOcularSprout.label>
+  <!--EN: Creates a wound in reality to skip several trees from a trans-dimensional realm of pure madness.-->
+  <AAVPE_OcularSprout.description>Creates a wound in reality to skip several trees from a trans-dimensional realm of pure madness.</AAVPE_OcularSprout.description>
+  <!--EN: ocular sprout-->
+  <AAVPE_OcularSprout.label>ocular sprout</AAVPE_OcularSprout.label>
+  <!--EN: Psychically causes the vitreous humour inside the target's eyes to heat to a boiling point, destroying them and leaving the poor victim forever blind.-->
+  <AAVPE_StrikeEyes.description>Psychically causes the vitreous humour inside the target's eyes to heat to a boiling point, destroying them and leaving the poor victim forever blind.</AAVPE_StrikeEyes.description>
+  <!--EN: destroy eyes-->
+  <AAVPE_StrikeEyes.label>destroy eyes</AAVPE_StrikeEyes.label>
+  <!--EN: Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping one of its inhabitants into our universe. This eyeling will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
+  <AAVPE_SummonEyeling.description>Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping one of its inhabitants into our universe. This eyeling will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonEyeling.description>
+  <!--EN: summon eyeling-->
+  <AAVPE_SummonEyeling.label>summon eyeling</AAVPE_SummonEyeling.label>
+  <!--EN: Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping several of its inhabitants into our universe. These eyelings will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
+  <AAVPE_SummonEyelingHorde.description>Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping several of its inhabitants into our universe. These eyelings will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonEyelingHorde.description>
+  <!--EN: summon eyeling horde-->
+  <AAVPE_SummonEyelingHorde.label>summon eyeling horde</AAVPE_SummonEyelingHorde.label>
+  <!--EN: Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping a terrifying ocular originator into our universe. The originator is not hostile, and will need to be penned by the colonists. Only one ocular originator can be on a single map. It will produce helpful eye implants every 40 days.-->
+  <AAVPE_SummonOcularOriginator.description>Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping a terrifying ocular originator into our universe. The originator is not hostile, and will need to be penned by the colonists. Only one ocular originator can be on a single map. It will produce helpful eye implants every 40 days.</AAVPE_SummonOcularOriginator.description>
+  <!--EN: summon ocular originator-->
+  <AAVPE_SummonOcularOriginator.label>summon ocular originator</AAVPE_SummonOcularOriginator.label>
+</LanguageData>

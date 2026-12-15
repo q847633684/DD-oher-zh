@@ -1,0 +1,7 @@
+key,text,tag,file,type
+Davai_MoveBabyFoodToMealsCategory_Label,Move Baby food to Meals category,Davai_MoveBabyFoodToMealsCategory_Label,BiotechSettings.xml,keyed
+Davai_CreateTrashCategory_Label,Add Trash category,Davai_CreateTrashCategory_Label,BiotechSettings.xml,keyed
+Davai_CreateTrashCategory_Tooltip,"New category for trash like Toxic wastepack, etc.",Davai_CreateTrashCategory_Tooltip,BiotechSettings.xml,keyed
+DSC_Biotech_CreateHemogenCategory_HemogenPack.description,Move Hemogen to Hemogen category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/BiotechPatches.xml,def
+DSC_Biotech_MoveBabyFoodToMealsCategory.description,Move Baby food to Meals category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/BiotechPatches.xml,def
+DSC_Biotech_CreateTrashCategory_Wastepack.description,Move Toxic wastepack to Trash category,description,DavaiSortedCategories.ThingDefCategoryPatchDef/BiotechPatches.xml,def

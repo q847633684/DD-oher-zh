@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <!--EN: MOPP mask(Desert)-->
+  <Apparel_MoppMaskDesert.label>军用防辐射面罩(沙漠)</Apparel_MoppMaskDesert.label>
+  <!--EN: MOPP mask(Snow)-->
+  <Apparel_MoppMaskSnow.label>军用防辐射面罩(雪地)</Apparel_MoppMaskSnow.label>
+  <!--EN: MOPP mask(Woodland)-->
+  <Apparel_MoppMaskWoodland.label>军用防辐射面罩(树林)</Apparel_MoppMaskWoodland.label>
+  <!--EN: MOPP suit(Desert)-->
+  <Apparel_MoppSuitDesert.label>军用防辐射服(沙漠)</Apparel_MoppSuitDesert.label>
+  <!--EN: MOPP suit(Snow)-->
+  <Apparel_MoppSuitSnow.label>军用防辐射服(雪地)</Apparel_MoppSuitSnow.label>
+  <!--EN: MOPP suit(Woodland)-->
+  <Apparel_MoppSuitWoodland.label>军用防辐射服(树林)</Apparel_MoppSuitWoodland.label>
+  <!--EN: Protect against radiation through shielding in the lining, but more importantly by preventing direct contact with or inhalation of radioactive particles or gas.-->
+  <Apparel_RadiationMask.description>通过辐射屏蔽衬里保护使用者免于暴露于核辐射，并且能够防止使用者直接接触或吸入辐射尘埃或气体。</Apparel_RadiationMask.description>
+  <!--EN: radiation mask-->
+  <Apparel_RadiationMask.label>防辐射面罩</Apparel_RadiationMask.label>
+  <!--EN: A suit that protects against radiation through shielding in the lining.-->
+  <Apparel_RadiationSuit.description>通过辐射屏蔽衬里保护使用者免于暴露于核辐射。</Apparel_RadiationSuit.description>
+  <!--EN: radiation suit-->
+  <Apparel_RadiationSuit.label>防辐射服</Apparel_RadiationSuit.label>
+</LanguageData>
