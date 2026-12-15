@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Explosive-->
-  <VF_Explosive.label>Explosive</VF_Explosive.label>
+  <VF_Explosive.label>易爆</VF_Explosive.label>
   <!--EN: Leaks Fuel-->
-  <VF_Leaker.label>Leaks Fuel</VF_Leaker.label>
+  <VF_Leaker.label>燃料泄漏</VF_Leaker.label>
 </LanguageData>

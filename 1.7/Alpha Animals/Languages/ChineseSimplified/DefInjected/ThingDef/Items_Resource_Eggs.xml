@@ -1,207 +1,207 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Fertilized agaripawn spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into an agaripawn.-->
-  <AA_AgaripawnSpores.description>Fertilized agaripawn spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into an agaripawn.</AA_AgaripawnSpores.description>
+  <AA_AgaripawnSpores.description>受精的伞菌幼菌孢子。我……我可不会吃这东西，真恶心。如果一切顺利，它会孵化出一只伞菌幼菌。</AA_AgaripawnSpores.description>
   <!--EN: agaripawn spore clump (fert.)-->
-  <AA_AgaripawnSpores.label>agaripawn spore clump (fert.)</AA_AgaripawnSpores.label>
+  <AA_AgaripawnSpores.label>伞菌幼菌孢子团（受精）</AA_AgaripawnSpores.label>
   <!--EN: Fertilized agaripod spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into an agaripod.-->
-  <AA_AgaripodSpores.description>Fertilized agaripod spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into an agaripod.</AA_AgaripodSpores.description>
+  <AA_AgaripodSpores.description>受精的伞菌巨体孢子。我……我可不会吃这东西，真恶心。如果一切顺利，它会孵化出一只伞菌巨体。</AA_AgaripodSpores.description>
   <!--EN: agaripod spore clump (fert.)-->
-  <AA_AgaripodSpores.label>agaripod spore clump (fert.)</AA_AgaripodSpores.label>
+  <AA_AgaripodSpores.label>伞菌巨体孢子团（受精）</AA_AgaripodSpores.label>
   <!--EN: Fertilized angel moth egg. If all goes well, it should hatch into an angel moth larva. It can be eaten raw, but it's much better cooked.-->
-  <AA_AngelMothEggFertilized.description>Fertilized angel moth egg. If all goes well, it should hatch into an angel moth larva. It can be eaten raw, but it's much better cooked.</AA_AngelMothEggFertilized.description>
+  <AA_AngelMothEggFertilized.description>受精的天使蛾卵。如果一切顺利，它会孵化出一只天使蛾幼虫。可以生吃，但煮熟后味道好得多。</AA_AngelMothEggFertilized.description>
   <!--EN: angel moth egg (fert.)-->
-  <AA_AngelMothEggFertilized.label>angel moth egg (fert.)</AA_AngelMothEggFertilized.label>
+  <AA_AngelMothEggFertilized.label>天使蛾卵（受精）</AA_AngelMothEggFertilized.label>
   <!--EN: Fertilized animalisk egg. If all goes well, it should hatch into an animalisk. It can be eaten raw, but it's much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way...-->
-  <AA_AnimaliskEggFertilized.description>Fertilized animalisk egg. If all goes well, it should hatch into an animalisk. It can be eaten raw, but it's much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way...</AA_AnimaliskEggFertilized.description>
+  <AA_AnimaliskEggFertilized.description>受精的仙树蛛卵。如果一切顺利，它会孵化出一只仙树蛛。可以生吃，但煮熟后味道好得多。说实话，这可是拟蛛卵，怎么吃都恶心……</AA_AnimaliskEggFertilized.description>
   <!--EN: animalisk egg (fert.)-->
-  <AA_AnimaliskEggFertilized.label>animalisk egg (fert.)</AA_AnimaliskEggFertilized.label>
+  <AA_AnimaliskEggFertilized.label>仙树蛛卵（受精）</AA_AnimaliskEggFertilized.label>
   <!--EN: Fertilized atispec egg. If all goes well, it should hatch into a larval atispec. It can be eaten raw, but it's much better cooked.-->
-  <AA_AtispecEggFertilized.description>Fertilized atispec egg. If all goes well, it should hatch into a larval atispec. It can be eaten raw, but it's much better cooked.</AA_AtispecEggFertilized.description>
+  <AA_AtispecEggFertilized.description>受精的噬肉异蝶卵。如果一切顺利，它会孵化出一只噬肉异蝶幼虫。可以生吃，但煮熟后味道好得多。</AA_AtispecEggFertilized.description>
   <!--EN: atispec egg (fert.)-->
-  <AA_AtispecEggFertilized.label>atispec egg (fert.)</AA_AtispecEggFertilized.label>
+  <AA_AtispecEggFertilized.label>噬肉异蝶卵（受精）</AA_AtispecEggFertilized.label>
   <!--EN: Unfertilized atispec egg. It can be eaten raw, but it's much better cooked.-->
-  <AA_AtispecEggUnfertilized.description>Unfertilized atispec egg. It can be eaten raw, but it's much better cooked.</AA_AtispecEggUnfertilized.description>
+  <AA_AtispecEggUnfertilized.description>未受精的噬肉异蝶卵。可以生吃，但煮熟后味道好得多。</AA_AtispecEggUnfertilized.description>
   <!--EN: atispec egg (unfert.)-->
-  <AA_AtispecEggUnfertilized.label>atispec egg (unfert.)</AA_AtispecEggUnfertilized.label>
+  <AA_AtispecEggUnfertilized.label>噬肉异蝶卵（未受精）</AA_AtispecEggUnfertilized.label>
   <!--EN: Fertilized bedbug egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into a bedbug.-->
-  <AA_BedBugEggFertilized.description>Fertilized bedbug egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into a bedbug.</AA_BedBugEggFertilized.description>
+  <AA_BedBugEggFertilized.description>受精的巨型臭虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是甲虫卵，怎么吃都恶心……如果一切顺利，它会孵化出一只巨型臭虫。</AA_BedBugEggFertilized.description>
   <!--EN: bedbug egg (fert.)-->
-  <AA_BedBugEggFertilized.label>bedbug egg (fert.)</AA_BedBugEggFertilized.label>
+  <AA_BedBugEggFertilized.label>巨型臭虫卵（受精）</AA_BedBugEggFertilized.label>
   <!--EN: Unfertilized bedbug egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...-->
-  <AA_BedBugEggUnfertilized.description>Unfertilized bedbug egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...</AA_BedBugEggUnfertilized.description>
+  <AA_BedBugEggUnfertilized.description>未受精的巨型臭虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是甲虫卵，怎么吃都恶心……</AA_BedBugEggUnfertilized.description>
   <!--EN: bedbug egg (unfert.)-->
-  <AA_BedBugEggUnfertilized.label>bedbug egg (unfert.)</AA_BedBugEggUnfertilized.label>
+  <AA_BedBugEggUnfertilized.label>巨型臭虫卵（未受精）</AA_BedBugEggUnfertilized.label>
   <!--EN: Fertilized blizzarisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a blizzarisk.-->
-  <AA_BlizzariskEggFertilized.description>Fertilized blizzarisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a blizzarisk.</AA_BlizzariskEggFertilized.description>
+  <AA_BlizzariskEggFertilized.description>受精的暴雪蛛卵。可以生吃，但煮熟后味道好得多。说实话，这可是拟蛛卵，怎么吃都恶心……如果一切顺利，它会孵化出一只暴雪蛛。</AA_BlizzariskEggFertilized.description>
   <!--EN: blizzarisk egg (fert.)-->
-  <AA_BlizzariskEggFertilized.label>blizzarisk egg (fert.)</AA_BlizzariskEggFertilized.label>
+  <AA_BlizzariskEggFertilized.label>暴雪蛛卵（受精）</AA_BlizzariskEggFertilized.label>
   <!--EN: Fertilized blizzarisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a blizzarisk. This egg seems to be developing at an alarmingly accelerated rate!-->
-  <AA_BlizzariskSuperEggFertilized.description>Fertilized blizzarisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a blizzarisk. This egg seems to be developing at an alarmingly accelerated rate!</AA_BlizzariskSuperEggFertilized.description>
+  <AA_BlizzariskSuperEggFertilized.description>受精的暴雪蛛卵。可以生吃，但煮熟后味道好得多。说实话，这可是拟蛛卵，怎么吃都恶心……如果一切顺利，它会孵化出一只暴雪蛛。这枚卵正以惊人的速度加速发育！</AA_BlizzariskSuperEggFertilized.description>
   <!--EN: charged blizzarisk egg (fert.)-->
-  <AA_BlizzariskSuperEggFertilized.label>charged blizzarisk egg (fert.)</AA_BlizzariskSuperEggFertilized.label>
+  <AA_BlizzariskSuperEggFertilized.label>充能暴雪蛛卵（受精）</AA_BlizzariskSuperEggFertilized.label>
   <!--EN: Fertilized bumbledrone eggs. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a bumbledrone.-->
-  <AA_BumbledroneQueenEggFertilized.description>Fertilized bumbledrone eggs. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a bumbledrone.</AA_BumbledroneQueenEggFertilized.description>
+  <AA_BumbledroneQueenEggFertilized.description>受精的巨蜂卵。我……我可不会吃这东西，真恶心。如果一切顺利，它会孵化出一只巨蜂。</AA_BumbledroneQueenEggFertilized.description>
   <!--EN: bumbledrone egg (fert.)-->
-  <AA_BumbledroneQueenEggFertilized.label>bumbledrone egg (fert.)</AA_BumbledroneQueenEggFertilized.label>
+  <AA_BumbledroneQueenEggFertilized.label>巨蜂卵（受精）</AA_BumbledroneQueenEggFertilized.label>
   <!--EN: Unfertilized butterfly egg. It can be eaten raw, but it's much better cooked.-->
-  <AA_ButterflyEggUnfertilized.description>Unfertilized butterfly egg. It can be eaten raw, but it's much better cooked.</AA_ButterflyEggUnfertilized.description>
+  <AA_ButterflyEggUnfertilized.description>未受精的蝴蝶卵。可以生吃，但煮熟后味道好得多。</AA_ButterflyEggUnfertilized.description>
   <!--EN: butterfly egg (unfert.)-->
-  <AA_ButterflyEggUnfertilized.label>butterfly egg (unfert.)</AA_ButterflyEggUnfertilized.label>
+  <AA_ButterflyEggUnfertilized.label>蝴蝶卵（未受精）</AA_ButterflyEggUnfertilized.label>
   <!--EN: Fertilized cinderlisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a cinderlisk.-->
-  <AA_CinderliskEggFertilized.description>Fertilized cinderlisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a cinderlisk.</AA_CinderliskEggFertilized.description>
+  <AA_CinderliskEggFertilized.description>受精的余烬蛛卵。可以生吃，但煮熟后味道好得多。说实话，这可是拟蛛卵，怎么吃都恶心……如果一切顺利，它会孵化出一只余烬蛛。</AA_CinderliskEggFertilized.description>
   <!--EN: cinderlisk egg (fert.)-->
-  <AA_CinderliskEggFertilized.label>cinderlisk egg (fert.)</AA_CinderliskEggFertilized.label>
+  <AA_CinderliskEggFertilized.label>余烬蛛卵（受精）</AA_CinderliskEggFertilized.label>
   <!--EN: Fertilized crepuscular beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into a crepuscular beetle.-->
-  <AA_CrepuscularBeetleEggFertilized.description>Fertilized crepuscular beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into a crepuscular beetle.</AA_CrepuscularBeetleEggFertilized.description>
+  <AA_CrepuscularBeetleEggFertilized.description>受精的暮光甲虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是甲虫卵，怎么吃都恶心……如果一切顺利，它会孵化出一只暮光甲虫。</AA_CrepuscularBeetleEggFertilized.description>
   <!--EN: crepuscular beetle egg (fert.)-->
-  <AA_CrepuscularBeetleEggFertilized.label>crepuscular beetle egg (fert.)</AA_CrepuscularBeetleEggFertilized.label>
+  <AA_CrepuscularBeetleEggFertilized.label>暮光甲虫卵（受精）</AA_CrepuscularBeetleEggFertilized.label>
   <!--EN: Unfertilized crepuscular beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...-->
-  <AA_CrepuscularBeetleEggUnfertilized.description>Unfertilized crepuscular beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...</AA_CrepuscularBeetleEggUnfertilized.description>
+  <AA_CrepuscularBeetleEggUnfertilized.description>未受精的暮光甲虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是甲虫卵，怎么吃都恶心……</AA_CrepuscularBeetleEggUnfertilized.description>
   <!--EN: crepuscular beetle egg (unfert.)-->
-  <AA_CrepuscularBeetleEggUnfertilized.label>crepuscular beetle egg (unfert.)</AA_CrepuscularBeetleEggUnfertilized.label>
+  <AA_CrepuscularBeetleEggUnfertilized.label>暮光甲虫卵（未受精）</AA_CrepuscularBeetleEggUnfertilized.label>
   <!--EN: Fertilized drainer egg. If all goes well, it should hatch into a drainer larva. It can be eaten raw, but it's much better cooked.-->
-  <AA_DrainerEggFertilized.description>Fertilized drainer egg. If all goes well, it should hatch into a drainer larva. It can be eaten raw, but it's much better cooked.</AA_DrainerEggFertilized.description>
+  <AA_DrainerEggFertilized.description>受精的噬电蝶卵。如果一切顺利，它会孵化出一只噬电蝶幼虫。可以生吃，但煮熟后味道好得多。</AA_DrainerEggFertilized.description>
   <!--EN: drainer egg (fert.)-->
-  <AA_DrainerEggFertilized.label>drainer egg (fert.)</AA_DrainerEggFertilized.label>
+  <AA_DrainerEggFertilized.label>噬电蝶卵（受精）</AA_DrainerEggFertilized.label>
   <!--EN: Fertilized dunealisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a dunealisk.-->
-  <AA_DunealiskEggFertilized.description>Fertilized dunealisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a dunealisk.</AA_DunealiskEggFertilized.description>
+  <AA_DunealiskEggFertilized.description>受精的沙丘蛛卵。可以生吃，但煮熟后味道好得多。说实话，这可是拟蛛卵，怎么吃都恶心……如果一切顺利，它会孵化出一只沙丘蛛。</AA_DunealiskEggFertilized.description>
   <!--EN: dunealisk egg (fert.)-->
-  <AA_DunealiskEggFertilized.label>dunealisk egg (fert.)</AA_DunealiskEggFertilized.label>
+  <AA_DunealiskEggFertilized.label>沙丘蛛卵（受精）</AA_DunealiskEggFertilized.label>
   <!--EN: Fertilized dunealisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a dunealisk. This egg seems to be developing at an alarmingly accelerated rate!-->
-  <AA_DunealiskSuperEggFertilized.description>Fertilized dunealisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a dunealisk. This egg seems to be developing at an alarmingly accelerated rate!</AA_DunealiskSuperEggFertilized.description>
+  <AA_DunealiskSuperEggFertilized.description>受精的沙丘蛛卵。可以生吃，但煮熟后味道好得多。说实话，这可是拟蛛卵，怎么吃都恶心……如果一切顺利，它会孵化出一只沙丘蛛。这枚卵正以惊人的速度加速发育！</AA_DunealiskSuperEggFertilized.description>
   <!--EN: charged dunealisk egg (fert.)-->
-  <AA_DunealiskSuperEggFertilized.label>charged dunealisk egg (fert.)</AA_DunealiskSuperEggFertilized.label>
+  <AA_DunealiskSuperEggFertilized.label>充能沙丘蛛卵（受精）</AA_DunealiskSuperEggFertilized.label>
   <!--EN: Fertilized crescendo anole egg. If all goes well, it should hatch into a crescendo anole. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggCrescendoAnoleFertilized.description>Fertilized crescendo anole egg. If all goes well, it should hatch into a crescendo anole. It can be eaten raw, but it's much better cooked.</AA_EggCrescendoAnoleFertilized.description>
+  <AA_EggCrescendoAnoleFertilized.description>受精的暴涨安乐蜥蛋。如果一切顺利，它会孵化出一只暴涨安乐蜥。可以生吃，但煮熟后味道好得多。</AA_EggCrescendoAnoleFertilized.description>
   <!--EN: crescendo anole egg (fert.)-->
-  <AA_EggCrescendoAnoleFertilized.label>crescendo anole egg (fert.)</AA_EggCrescendoAnoleFertilized.label>
+  <AA_EggCrescendoAnoleFertilized.label>暴涨安乐蜥蛋（受精）</AA_EggCrescendoAnoleFertilized.label>
   <!--EN: Unfertilized crescendo anole egg. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggCrescendoAnoleUnfertilized.description>Unfertilized crescendo anole egg. It can be eaten raw, but it's much better cooked.</AA_EggCrescendoAnoleUnfertilized.description>
+  <AA_EggCrescendoAnoleUnfertilized.description>未受精的暴涨安乐蜥蛋。可以生吃，但煮熟后味道好得多。</AA_EggCrescendoAnoleUnfertilized.description>
   <!--EN: crescendo anole egg (unfert.)-->
-  <AA_EggCrescendoAnoleUnfertilized.label>crescendo anole egg (unfert.)</AA_EggCrescendoAnoleUnfertilized.label>
+  <AA_EggCrescendoAnoleUnfertilized.label>暴涨安乐蜥蛋（未受精）</AA_EggCrescendoAnoleUnfertilized.label>
   <!--EN: Fertilized desert ave egg. If all goes well, it should hatch into a baby desert ave. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggDesertAveFertilized.description>Fertilized desert ave egg. If all goes well, it should hatch into a baby desert ave. It can be eaten raw, but it's much better cooked.</AA_EggDesertAveFertilized.description>
+  <AA_EggDesertAveFertilized.description>受精的沙漠巨鸟蛋。如果一切顺利，它会孵化出一只沙漠巨鸟雏鸟。可以生吃，但煮熟后味道好得多。</AA_EggDesertAveFertilized.description>
   <!--EN: desert ave egg (fert.)-->
-  <AA_EggDesertAveFertilized.label>desert ave egg (fert.)</AA_EggDesertAveFertilized.label>
+  <AA_EggDesertAveFertilized.label>沙漠巨鸟蛋（受精）</AA_EggDesertAveFertilized.label>
   <!--EN: Fertilized flamingo phoenix egg. If all goes well, it should hatch into a flamingo phoenix chick. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggFlamingoPhoenixFertilized.description>Fertilized flamingo phoenix egg. If all goes well, it should hatch into a flamingo phoenix chick. It can be eaten raw, but it's much better cooked.</AA_EggFlamingoPhoenixFertilized.description>
+  <AA_EggFlamingoPhoenixFertilized.description>受精的火烈凤凰蛋。如果一切顺利，它会孵化出一只火烈凤凰雏鸟。可以生吃，但煮熟后味道好得多。</AA_EggFlamingoPhoenixFertilized.description>
   <!--EN: flamingo phoenix egg (fert.)-->
-  <AA_EggFlamingoPhoenixFertilized.label>flamingo phoenix egg (fert.)</AA_EggFlamingoPhoenixFertilized.label>
+  <AA_EggFlamingoPhoenixFertilized.label>火烈凤凰蛋（受精）</AA_EggFlamingoPhoenixFertilized.label>
   <!--EN: A fertilized giant crowned silkie egg. If all goes well, it should hatch into a giant crowned silkie. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggGiantCrownedSilkieFertilized.description>A fertilized giant crowned silkie egg. If all goes well, it should hatch into a giant crowned silkie. It can be eaten raw, but it's much better cooked.</AA_EggGiantCrownedSilkieFertilized.description>
+  <AA_EggGiantCrownedSilkieFertilized.description>一枚受精的巨型冠丝鸡蛋。如果一切顺利，它会孵化出一只巨型冠丝鸡。可以生吃，但煮熟后味道好得多。</AA_EggGiantCrownedSilkieFertilized.description>
   <!--EN: giant crowned silkie egg (fert.)-->
-  <AA_EggGiantCrownedSilkieFertilized.label>giant crowned silkie egg (fert.)</AA_EggGiantCrownedSilkieFertilized.label>
+  <AA_EggGiantCrownedSilkieFertilized.label>巨型冠丝鸡蛋（受精）</AA_EggGiantCrownedSilkieFertilized.label>
   <!--EN: An unfertilized giant crowned silkie egg. It can be eaten raw, but it's much, much better cooked.-->
-  <AA_EggGiantCrownedSilkieUnfertilized.description>An unfertilized giant crowned silkie egg. It can be eaten raw, but it's much, much better cooked.</AA_EggGiantCrownedSilkieUnfertilized.description>
+  <AA_EggGiantCrownedSilkieUnfertilized.description>一枚未受精的巨型冠丝鸡蛋。可以生吃，但煮熟后味道好得多。</AA_EggGiantCrownedSilkieUnfertilized.description>
   <!--EN: giant crowned silkie egg (unfert.)-->
-  <AA_EggGiantCrownedSilkieUnfertilized.label>giant crowned silkie egg (unfert.)</AA_EggGiantCrownedSilkieUnfertilized.label>
+  <AA_EggGiantCrownedSilkieUnfertilized.label>巨型冠丝鸡蛋（未受精）</AA_EggGiantCrownedSilkieUnfertilized.label>
   <!--EN: Fertilized meadow ave egg. If all goes well, it should hatch into a baby meadow ave. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggMeadowAveFertilized.description>Fertilized meadow ave egg. If all goes well, it should hatch into a baby meadow ave. It can be eaten raw, but it's much better cooked.</AA_EggMeadowAveFertilized.description>
+  <AA_EggMeadowAveFertilized.description>受精的草原巨鸟蛋。如果一切顺利，它会孵化出一只草原巨鸟雏鸟。可以生吃，但煮熟后味道好得多。</AA_EggMeadowAveFertilized.description>
   <!--EN: meadow ave egg (fert.)-->
-  <AA_EggMeadowAveFertilized.label>meadow ave egg (fert.)</AA_EggMeadowAveFertilized.label>
+  <AA_EggMeadowAveFertilized.label>草原巨鸟蛋（受精）</AA_EggMeadowAveFertilized.label>
   <!--EN: Unfertilized ave egg. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggMeadowAveUnfertilized.description>Unfertilized ave egg. It can be eaten raw, but it's much better cooked.</AA_EggMeadowAveUnfertilized.description>
+  <AA_EggMeadowAveUnfertilized.description>未受精的巨鸟蛋。可以生吃，但煮熟后味道好得多。</AA_EggMeadowAveUnfertilized.description>
   <!--EN: meadow ave egg (unfert.)-->
-  <AA_EggMeadowAveUnfertilized.label>meadow ave egg (unfert.)</AA_EggMeadowAveUnfertilized.label>
+  <AA_EggMeadowAveUnfertilized.label>草原巨鸟蛋（未受精）</AA_EggMeadowAveUnfertilized.label>
   <!--EN: Fertilized night ave egg. If all goes well, it should hatch into a baby night ave. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggNightAveFertilized.description>Fertilized night ave egg. If all goes well, it should hatch into a baby night ave. It can be eaten raw, but it's much better cooked.</AA_EggNightAveFertilized.description>
+  <AA_EggNightAveFertilized.description>受精的夜行巨鸟蛋。如果一切顺利，它会孵化出一只夜行巨鸟雏鸟。可以生吃，但煮熟后味道好得多。</AA_EggNightAveFertilized.description>
   <!--EN: night ave egg (fert.)-->
-  <AA_EggNightAveFertilized.label>night ave egg (fert.)</AA_EggNightAveFertilized.label>
+  <AA_EggNightAveFertilized.label>夜行巨鸟蛋（受精）</AA_EggNightAveFertilized.label>
   <!--EN: Fertilized nightling egg. If all goes well, it should hatch into a baby nightling. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggNightlingFertilized.description>Fertilized nightling egg. If all goes well, it should hatch into a baby nightling. It can be eaten raw, but it's much better cooked.</AA_EggNightlingFertilized.description>
+  <AA_EggNightlingFertilized.description>受精的夜行兽蛋。如果一切顺利，它会孵化出一只夜行兽幼崽。可以生吃，但煮熟后味道好得多。</AA_EggNightlingFertilized.description>
   <!--EN: nightling egg (fert.)-->
-  <AA_EggNightlingFertilized.label>nightling egg (fert.)</AA_EggNightlingFertilized.label>
+  <AA_EggNightlingFertilized.label>夜行兽蛋（受精）</AA_EggNightlingFertilized.label>
   <!--EN: Unfertilized nightling egg. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggNightlingUnfertilized.description>Unfertilized nightling egg. It can be eaten raw, but it's much better cooked.</AA_EggNightlingUnfertilized.description>
+  <AA_EggNightlingUnfertilized.description>未受精的夜行兽蛋。可以生吃，但煮熟后味道好得多。</AA_EggNightlingUnfertilized.description>
   <!--EN: nightling egg (unfert.)-->
-  <AA_EggNightlingUnfertilized.label>nightling egg (unfert.)</AA_EggNightlingUnfertilized.label>
+  <AA_EggNightlingUnfertilized.label>夜行兽蛋（未受精）</AA_EggNightlingUnfertilized.label>
   <!--EN: Fertilized pedigreed raptor egg. If all goes well, it should hatch into a pedigreed raptor. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggPedigreedRaptorFertilized.description>Fertilized pedigreed raptor egg. If all goes well, it should hatch into a pedigreed raptor. It can be eaten raw, but it's much better cooked.</AA_EggPedigreedRaptorFertilized.description>
+  <AA_EggPedigreedRaptorFertilized.description>受精的纯种迅猛龙蛋。如果一切顺利，它会孵化出一只纯种迅猛龙。可以生吃，但煮熟后味道好得多。</AA_EggPedigreedRaptorFertilized.description>
   <!--EN: pedigreed raptor egg (fert.)-->
-  <AA_EggPedigreedRaptorFertilized.label>pedigreed raptor egg (fert.)</AA_EggPedigreedRaptorFertilized.label>
+  <AA_EggPedigreedRaptorFertilized.label>纯种迅猛龙蛋（受精）</AA_EggPedigreedRaptorFertilized.label>
   <!--EN: Unfertilized pedigreed raptor egg. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggPedigreedRaptorUnfertilized.description>Unfertilized pedigreed raptor egg. It can be eaten raw, but it's much better cooked.</AA_EggPedigreedRaptorUnfertilized.description>
+  <AA_EggPedigreedRaptorUnfertilized.description>未受精的纯种迅猛龙蛋。可以生吃，但煮熟后味道好得多。</AA_EggPedigreedRaptorUnfertilized.description>
   <!--EN: pedigreed raptor egg (unfert.)-->
-  <AA_EggPedigreedRaptorUnfertilized.label>pedigreed raptor egg (unfert.)</AA_EggPedigreedRaptorUnfertilized.label>
+  <AA_EggPedigreedRaptorUnfertilized.label>纯种迅猛龙蛋（未受精）</AA_EggPedigreedRaptorUnfertilized.label>
   <!--EN: Fertilized rough-plated monitor egg. If all goes well, it should hatch into a baby rough-plated monitor. It can be eaten raw, but it's much better cooked. BE WARNED: Rough-plated Monitor eggs are violently unstable, and they explode when they hatch!-->
-  <AA_EggRoughPlatedMonitorFertilized.description>Fertilized rough-plated monitor egg. If all goes well, it should hatch into a baby rough-plated monitor. It can be eaten raw, but it's much better cooked. BE WARNED: Rough-plated Monitor eggs are violently unstable, and they explode when they hatch!</AA_EggRoughPlatedMonitorFertilized.description>
+  <AA_EggRoughPlatedMonitorFertilized.description>受精的粗甲巨蜥蛋。如果一切顺利，它会孵化出一只粗甲巨蜥幼崽。可以生吃，但煮熟后味道好得多。警告：粗甲巨蜥蛋极度不稳定，孵化时会发生爆炸！</AA_EggRoughPlatedMonitorFertilized.description>
   <!--EN: rough-plated monitor egg (fert.)-->
-  <AA_EggRoughPlatedMonitorFertilized.label>rough-plated monitor egg (fert.)</AA_EggRoughPlatedMonitorFertilized.label>
+  <AA_EggRoughPlatedMonitorFertilized.label>粗甲巨蜥蛋（受精）</AA_EggRoughPlatedMonitorFertilized.label>
   <!--EN: Fertilized royal ave egg. If all goes well, it should hatch into a baby royal ave. It can be eaten raw, but it's much better cooked.-->
-  <AA_EggRoyalAveFertilized.description>Fertilized royal ave egg. If all goes well, it should hatch into a baby royal ave. It can be eaten raw, but it's much better cooked.</AA_EggRoyalAveFertilized.description>
+  <AA_EggRoyalAveFertilized.description>受精的皇家巨鸟蛋。如果一切顺利，它会孵化出一只皇家巨鸟雏鸟。可以生吃，但煮熟后味道好得多。</AA_EggRoyalAveFertilized.description>
   <!--EN: royal ave egg (fert.)-->
-  <AA_EggRoyalAveFertilized.label>royal ave egg (fert.)</AA_EggRoyalAveFertilized.label>
+  <AA_EggRoyalAveFertilized.label>皇家巨鸟蛋（受精）</AA_EggRoyalAveFertilized.label>
   <!--EN: Fertilized empress butterfly egg. If all goes well, it should hatch into an empress butterfly larva. It can be eaten raw, but it's much better cooked.-->
-  <AA_EmpressButterflyEggFertilized.description>Fertilized empress butterfly egg. If all goes well, it should hatch into an empress butterfly larva. It can be eaten raw, but it's much better cooked.</AA_EmpressButterflyEggFertilized.description>
+  <AA_EmpressButterflyEggFertilized.description>受精的女皇蝶卵。如果一切顺利，它会孵化出一只女皇蝶幼虫。可以生吃，但煮熟后味道好得多。</AA_EmpressButterflyEggFertilized.description>
   <!--EN: empress butterfly egg (fert.)-->
-  <AA_EmpressButterflyEggFertilized.label>empress butterfly egg (fert.)</AA_EmpressButterflyEggFertilized.label>
+  <AA_EmpressButterflyEggFertilized.label>女皇蝶卵（受精）</AA_EmpressButterflyEggFertilized.label>
   <!--EN: Fertilized feralisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a feralisk.-->
-  <AA_FeraliskEggFertilized.description>Fertilized feralisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a feralisk.</AA_FeraliskEggFertilized.description>
+  <AA_FeraliskEggFertilized.description>受精的狂野蛛卵。可以生吃，但煮熟后味道好得多。说实话，这可是拟蛛卵，怎么吃都恶心……如果一切顺利，它会孵化出一只狂野蛛。</AA_FeraliskEggFertilized.description>
   <!--EN: feralisk egg (fert.)-->
-  <AA_FeraliskEggFertilized.label>feralisk egg (fert.)</AA_FeraliskEggFertilized.label>
+  <AA_FeraliskEggFertilized.label>狂野蛛卵（受精）</AA_FeraliskEggFertilized.label>
   <!--EN: Unfertilized 'lisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way...-->
-  <AA_FeraliskEggUnfertilized.description>Unfertilized 'lisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way...</AA_FeraliskEggUnfertilized.description>
+  <AA_FeraliskEggUnfertilized.description>未受精的拟蛛卵。可以生吃，但煮熟后味道好得多。说实话，这可是拟蛛卵，怎么吃都恶心……</AA_FeraliskEggUnfertilized.description>
   <!--EN: 'lisk egg (unfert.)-->
-  <AA_FeraliskEggUnfertilized.label>'lisk egg (unfert.)</AA_FeraliskEggUnfertilized.label>
+  <AA_FeraliskEggUnfertilized.label>拟蛛卵（未受精）</AA_FeraliskEggUnfertilized.label>
   <!--EN: Fertilized feralisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a feralisk. This egg seems to be developing at an alarmingly accelerated rate!-->
-  <AA_FeraliskSuperEggFertilized.description>Fertilized feralisk egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a pseudo-spider egg, it is disgusting either way... If all goes well, it should hatch into a feralisk. This egg seems to be developing at an alarmingly accelerated rate!</AA_FeraliskSuperEggFertilized.description>
+  <AA_FeraliskSuperEggFertilized.description>受精的狂野蛛卵。可以生吃，但煮熟后味道好得多。说实话，这可是拟蛛卵，怎么吃都恶心……如果一切顺利，它会孵化出一只狂野蛛。这枚卵正以惊人的速度加速发育！</AA_FeraliskSuperEggFertilized.description>
   <!--EN: charged feralisk egg (fert.)-->
-  <AA_FeraliskSuperEggFertilized.label>charged feralisk egg (fert.)</AA_FeraliskSuperEggFertilized.label>
+  <AA_FeraliskSuperEggFertilized.label>充能狂野蛛卵（受精）</AA_FeraliskSuperEggFertilized.label>
   <!--EN: Fertilized fire wasp egg. If all goes well, it should hatch into a fire wasp. Fire Wasp Eggs radiate an incredible amount of heat, and they can be dangerous if left unchecked, and extremely uncomfortable to eat.-->
-  <AA_FireWaspEggFertilized.description>Fertilized fire wasp egg. If all goes well, it should hatch into a fire wasp. Fire Wasp Eggs radiate an incredible amount of heat, and they can be dangerous if left unchecked, and extremely uncomfortable to eat.</AA_FireWaspEggFertilized.description>
+  <AA_FireWaspEggFertilized.description>受精的烈焰黄蜂卵。如果一切顺利，它会孵化出一只烈焰黄蜂。烈焰黄蜂卵会散发惊人的高温，若不加管束十分危险，而且吃起来极其难受。</AA_FireWaspEggFertilized.description>
   <!--EN: fire wasp egg (fert.)-->
-  <AA_FireWaspEggFertilized.label>fire wasp egg (fert.)</AA_FireWaspEggFertilized.label>
+  <AA_FireWaspEggFertilized.label>烈焰黄蜂卵（受精）</AA_FireWaspEggFertilized.label>
   <!--EN: Unfertilized fire wasp egg. Fire Wasp Eggs radiate an incredible amount of heat, and they can be dangerous if left unchecked, and extremely uncomfortable to eat.-->
-  <AA_FireWaspEggUnfertilized.description>Unfertilized fire wasp egg. Fire Wasp Eggs radiate an incredible amount of heat, and they can be dangerous if left unchecked, and extremely uncomfortable to eat.</AA_FireWaspEggUnfertilized.description>
+  <AA_FireWaspEggUnfertilized.description>未受精的烈焰黄蜂卵。烈焰黄蜂卵会散发惊人的高温，若不加管束十分危险，而且吃起来极其难受。</AA_FireWaspEggUnfertilized.description>
   <!--EN: fire wasp egg (unfert.)-->
-  <AA_FireWaspEggUnfertilized.label>fire wasp egg (unfert.)</AA_FireWaspEggUnfertilized.label>
+  <AA_FireWaspEggUnfertilized.label>烈焰黄蜂卵（未受精）</AA_FireWaspEggUnfertilized.label>
   <!--EN: Fertilized great devourer egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way... If all goes well, it should hatch into a great devourer.-->
-  <AA_GreatDevourerEggFertilized.description>Fertilized great devourer egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way... If all goes well, it should hatch into a great devourer.</AA_GreatDevourerEggFertilized.description>
+  <AA_GreatDevourerEggFertilized.description>受精的大吞噬者卵。可以生吃，但煮熟后味道好得多。说实话，这可是蠕虫卵，怎么吃都恶心……如果一切顺利，它会孵化出一只大吞噬者。</AA_GreatDevourerEggFertilized.description>
   <!--EN: great devourer egg (fert.)-->
-  <AA_GreatDevourerEggFertilized.label>great devourer egg (fert.)</AA_GreatDevourerEggFertilized.label>
+  <AA_GreatDevourerEggFertilized.label>大吞噬者卵（受精）</AA_GreatDevourerEggFertilized.label>
   <!--EN: Unfertilized great devourer egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way...-->
-  <AA_GreatDevourerEggUnfertilized.description>Unfertilized great devourer egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way...</AA_GreatDevourerEggUnfertilized.description>
+  <AA_GreatDevourerEggUnfertilized.description>未受精的大吞噬者卵。可以生吃，但煮熟后味道好得多。说实话，这可是蠕虫卵，怎么吃都恶心……</AA_GreatDevourerEggUnfertilized.description>
   <!--EN: great devourer egg (unfert.)-->
-  <AA_GreatDevourerEggUnfertilized.label>great devourer egg (unfert.)</AA_GreatDevourerEggUnfertilized.label>
+  <AA_GreatDevourerEggUnfertilized.label>大吞噬者卵（未受精）</AA_GreatDevourerEggUnfertilized.label>
   <!--EN: Fertilized ironhusk beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into an ironhusk beetle.-->
-  <AA_IronhuskEggFertilized.description>Fertilized ironhusk beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way... If all goes well, it should hatch into an ironhusk beetle.</AA_IronhuskEggFertilized.description>
+  <AA_IronhuskEggFertilized.description>受精的铁壳甲虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是甲虫卵，怎么吃都恶心……如果一切顺利，它会孵化出一只铁壳甲虫。</AA_IronhuskEggFertilized.description>
   <!--EN: ironhusk beetle egg (fert.)-->
-  <AA_IronhuskEggFertilized.label>ironhusk beetle egg (fert.)</AA_IronhuskEggFertilized.label>
+  <AA_IronhuskEggFertilized.label>铁壳甲虫卵（受精）</AA_IronhuskEggFertilized.label>
   <!--EN: Unfertilized ironhusk beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...-->
-  <AA_IronhuskEggUnfertilized.description>Unfertilized ironhusk beetle egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a beetle egg, it is disgusting either way...</AA_IronhuskEggUnfertilized.description>
+  <AA_IronhuskEggUnfertilized.description>未受精的铁壳甲虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是甲虫卵，怎么吃都恶心……</AA_IronhuskEggUnfertilized.description>
   <!--EN: ironhusk beetle egg (unfert.)-->
-  <AA_IronhuskEggUnfertilized.label>ironhusk beetle egg (unfert.)</AA_IronhuskEggUnfertilized.label>
+  <AA_IronhuskEggUnfertilized.label>铁壳甲虫卵（未受精）</AA_IronhuskEggUnfertilized.label>
   <!--EN: Fertilized junglelisk egg. Non-edible. If all goes well, it should hatch into a junglelisk.-->
-  <AA_JungleliskEggFertilized.description>Fertilized junglelisk egg. Non-edible. If all goes well, it should hatch into a junglelisk.</AA_JungleliskEggFertilized.description>
+  <AA_JungleliskEggFertilized.description>受精的丛林蛛卵。不可食用。如果一切顺利，它会孵化出一只丛林蛛。</AA_JungleliskEggFertilized.description>
   <!--EN: junglelisk egg (fert.)-->
-  <AA_JungleliskEggFertilized.label>junglelisk egg (fert.)</AA_JungleliskEggFertilized.label>
+  <AA_JungleliskEggFertilized.label>丛林蛛卵（受精）</AA_JungleliskEggFertilized.label>
   <!--EN: Fertilized mammoth worm egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way... If all goes well, it should hatch into a mammoth worm.-->
-  <AA_MammothWormEggFertilized.description>Fertilized mammoth worm egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way... If all goes well, it should hatch into a mammoth worm.</AA_MammothWormEggFertilized.description>
+  <AA_MammothWormEggFertilized.description>受精的猛犸蠕虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是蠕虫卵，怎么吃都恶心……如果一切顺利，它会孵化出一只猛犸蠕虫。</AA_MammothWormEggFertilized.description>
   <!--EN: mammoth worm egg (fert.)-->
-  <AA_MammothWormEggFertilized.label>mammoth worm egg (fert.)</AA_MammothWormEggFertilized.label>
+  <AA_MammothWormEggFertilized.label>猛犸蠕虫卵（受精）</AA_MammothWormEggFertilized.label>
   <!--EN: Unfertilized mammoth worm egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way...-->
-  <AA_MammothWormEggUnfertilized.description>Unfertilized mammoth worm egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a worm egg, it is disgusting either way...</AA_MammothWormEggUnfertilized.description>
+  <AA_MammothWormEggUnfertilized.description>未受精的猛犸蠕虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是蠕虫卵，怎么吃都恶心……</AA_MammothWormEggUnfertilized.description>
   <!--EN: mammoth worm egg (unfert.)-->
-  <AA_MammothWormEggUnfertilized.label>mammoth worm egg (unfert.)</AA_MammothWormEggUnfertilized.label>
+  <AA_MammothWormEggUnfertilized.label>猛犸蠕虫卵（未受精）</AA_MammothWormEggUnfertilized.label>
   <!--EN: Fertilized megalouse egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a louse egg, it is disgusting either way... If all goes well, it should hatch into a megalouse.-->
-  <AA_MegalouseEggFertilized.description>Fertilized megalouse egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a louse egg, it is disgusting either way... If all goes well, it should hatch into a megalouse.</AA_MegalouseEggFertilized.description>
+  <AA_MegalouseEggFertilized.description>受精的巨型潮虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是潮虫卵，怎么吃都恶心……如果一切顺利，它会孵化出一只巨型潮虫。</AA_MegalouseEggFertilized.description>
   <!--EN: megalouse egg (fert.)-->
-  <AA_MegalouseEggFertilized.label>megalouse egg (fert.)</AA_MegalouseEggFertilized.label>
+  <AA_MegalouseEggFertilized.label>巨型潮虫卵（受精）</AA_MegalouseEggFertilized.label>
   <!--EN: Unfertilized megalouse egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a louse egg, it is disgusting either way...-->
-  <AA_MegalouseEggUnfertilized.description>Unfertilized megalouse egg. It can be eaten raw, but it's much, much better cooked. Actually, it's a louse egg, it is disgusting either way...</AA_MegalouseEggUnfertilized.description>
+  <AA_MegalouseEggUnfertilized.description>未受精的巨型潮虫卵。可以生吃，但煮熟后味道好得多。说实话，这可是潮虫卵，怎么吃都恶心……</AA_MegalouseEggUnfertilized.description>
   <!--EN: megalouse egg (unfert.)-->
-  <AA_MegalouseEggUnfertilized.label>megalouse egg (unfert.)</AA_MegalouseEggUnfertilized.label>
+  <AA_MegalouseEggUnfertilized.label>巨型潮虫卵（未受精）</AA_MegalouseEggUnfertilized.label>
   <!--EN: Fertilized mycoid colossus spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a mycoid colossus.-->
-  <AA_MycoidColossusSpores.description>Fertilized mycoid colossus spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a mycoid colossus.</AA_MycoidColossusSpores.description>
+  <AA_MycoidColossusSpores.description>受精的真菌巨像孢子。我……我可不会吃这东西，真恶心。如果一切顺利，它会孵化出一只真菌巨像。</AA_MycoidColossusSpores.description>
   <!--EN: mycoid colossus spore clump (fert.)-->
-  <AA_MycoidColossusSpores.label>mycoid colossus spore clump (fert.)</AA_MycoidColossusSpores.label>
+  <AA_MycoidColossusSpores.label>真菌巨像孢子团（受精）</AA_MycoidColossusSpores.label>
   <!--EN: Fertilized wildpawn spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a wildpawn.-->
-  <AA_WildpawnSpores.description>Fertilized wildpawn spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a wildpawn.</AA_WildpawnSpores.description>
+  <AA_WildpawnSpores.description>受精的狂野幼菌孢子。我……我可不会吃这东西，真恶心。如果一切顺利，它会孵化出一只狂野幼菌。</AA_WildpawnSpores.description>
   <!--EN: wildpawn spore clump (fert.)-->
-  <AA_WildpawnSpores.label>wildpawn spore clump (fert.)</AA_WildpawnSpores.label>
+  <AA_WildpawnSpores.label>狂野幼菌孢子团（受精）</AA_WildpawnSpores.label>
   <!--EN: Fertilized wildpod spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a wildpod.-->
-  <AA_WildpodSpores.description>Fertilized wildpod spores. I... I wouldn't eat this. Yuck. If all goes well, it should hatch into a wildpod.</AA_WildpodSpores.description>
+  <AA_WildpodSpores.description>受精的狂野菌体孢子。我……我可不会吃这东西，真恶心。如果一切顺利，它会孵化出一只狂野菌体。</AA_WildpodSpores.description>
   <!--EN: wildpod spore clump (fert.)-->
-  <AA_WildpodSpores.label>wildpod spore clump (fert.)</AA_WildpodSpores.label>
+  <AA_WildpodSpores.label>狂野菌体孢子团（受精）</AA_WildpodSpores.label>
 </LanguageData>

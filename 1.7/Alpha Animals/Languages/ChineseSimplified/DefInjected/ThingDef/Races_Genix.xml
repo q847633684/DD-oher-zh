@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A genetically altered hybrid of a lynx and a snow leopard, the Genix shares its genetic template with the Frost lynx, both having diverged due to environmental pressure after their creation.\n\nWhereas the Frost lynx is perfectly adapted to cold temperatures, the Genix is usually found on milder climates, as it has a complex biological refrigeration system that allows it to decrease ambient temperature wherever it goes. If domesticated, this strange ability could perhaps be used to refrigerate an enclosed space. However, the Genix has a tendency to explode if it receives too much damage, making it a quite fragile creature.-->
-  <AA_Genix.description>A genetically altered hybrid of a lynx and a snow leopard, the Genix shares its genetic template with the Frost lynx, both having diverged due to environmental pressure after their creation.\n\nWhereas the Frost lynx is perfectly adapted to cold temperatures, the Genix is usually found on milder climates, as it has a complex biological refrigeration system that allows it to decrease ambient temperature wherever it goes. If domesticated, this strange ability could perhaps be used to refrigerate an enclosed space. However, the Genix has a tendency to explode if it receives too much damage, making it a quite fragile creature.</AA_Genix.description>
+  <AA_Genix.description>吉尼克斯是经过基因改造的猞猁与雪豹混血种，与霜寒猞猁共享同一基因模板，两者在诞生后因环境压力而分化演化。\n\n霜寒猞猁完美适应了寒冷气温，而吉尼克斯则多见于温和气候，因为它体内有一套复杂的生物制冷系统，所到之处皆能降低环境温度。若加以驯化，或许可以利用这种奇特能力为密闭空间制冷。然而，吉尼克斯在承受过多伤害时容易发生爆炸，是一种相当脆弱的生物。</AA_Genix.description>
   <!--EN: genix-->
-  <AA_Genix.label>genix</AA_Genix.label>
+  <AA_Genix.label>吉尼克斯</AA_Genix.label>
   <!--EN: left claw-->
-  <AA_Genix.tools.0.label>left claw</AA_Genix.tools.0.label>
+  <AA_Genix.tools.0.label>左爪</AA_Genix.tools.0.label>
   <!--EN: right claw-->
-  <AA_Genix.tools.1.label>right claw</AA_Genix.tools.1.label>
+  <AA_Genix.tools.1.label>右爪</AA_Genix.tools.1.label>
   <!--EN: head-->
-  <AA_Genix.tools.3.label>head</AA_Genix.tools.3.label>
+  <AA_Genix.tools.3.label>头部</AA_Genix.tools.3.label>
 </LanguageData>

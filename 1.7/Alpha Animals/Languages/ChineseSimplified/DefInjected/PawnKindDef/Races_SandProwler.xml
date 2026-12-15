@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: sand prowler-->
-  <AA_SandProwler.label>sand prowler</AA_SandProwler.label>
+  <AA_SandProwler.label>沙地潜行者</AA_SandProwler.label>
   <!--EN: sand prowler cub-->
-  <AA_SandProwler.lifeStages.0.label>sand prowler cub</AA_SandProwler.lifeStages.0.label>
+  <AA_SandProwler.lifeStages.0.label>沙地潜行者幼崽</AA_SandProwler.lifeStages.0.label>
   <!--EN: sand prowler juvenile-->
-  <AA_SandProwler.lifeStages.1.label>sand prowler juvenile</AA_SandProwler.lifeStages.1.label>
+  <AA_SandProwler.lifeStages.1.label>亚成年沙地潜行者</AA_SandProwler.lifeStages.1.label>
 </LanguageData>

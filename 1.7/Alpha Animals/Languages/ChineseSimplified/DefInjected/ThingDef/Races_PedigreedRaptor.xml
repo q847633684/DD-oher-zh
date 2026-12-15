@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A genetically reconstructed dromaeosaurid, the pedigreed raptor is a perfect example of the decadence present in a lot of Glitterworlds. Commissioned by bored Glitterworld elites as a symbol of status and wealth, these beasts are made to compete in judged events where the owners win titles depending on how well their animals conform to their breed's standards.\n\nSet loose in the Rim, the raptors are usually short-lived, since they depend on their human owners for survival, their violent instincts having been bred out of them long ago. They are however excellent companions, and they are quite pretty (mechanics-wise, a pedigreed raptor will increase by 15% the beauty of any room it is present at).-->
-  <AA_PedigreedRaptor.description>A genetically reconstructed dromaeosaurid, the pedigreed raptor is a perfect example of the decadence present in a lot of Glitterworlds. Commissioned by bored Glitterworld elites as a symbol of status and wealth, these beasts are made to compete in judged events where the owners win titles depending on how well their animals conform to their breed's standards.\n\nSet loose in the Rim, the raptors are usually short-lived, since they depend on their human owners for survival, their violent instincts having been bred out of them long ago. They are however excellent companions, and they are quite pretty (mechanics-wise, a pedigreed raptor will increase by 15% the beauty of any room it is present at).</AA_PedigreedRaptor.description>
+  <AA_PedigreedRaptor.description>纯种迅猛龙是经基因复原的驰龙科生物，堪称许多闪耀世界奢靡堕落的绝佳写照。这些野兽受无聊的闪耀世界权贵委托培育，作为身份与财富的象征，专门用来参加选美评比赛事——主人会根据爱宠与品种标准的契合度赢得头衔。\n\n一旦流落边缘星域，纯种迅猛龙通常寿命不长，因为它们的凶猛本能早已在漫长繁育中被剔除，只能依赖人类主人存活。不过它们是极佳的伴侣动物，而且颜值颇高（机制上，纯种迅猛龙会使所在房间的美观度提升 15%）。</AA_PedigreedRaptor.description>
   <!--EN: pedigreed raptor-->
-  <AA_PedigreedRaptor.label>pedigreed raptor</AA_PedigreedRaptor.label>
+  <AA_PedigreedRaptor.label>纯种迅猛龙</AA_PedigreedRaptor.label>
   <!--EN: claws-->
-  <AA_PedigreedRaptor.tools.0.label>claws</AA_PedigreedRaptor.tools.0.label>
+  <AA_PedigreedRaptor.tools.0.label>利爪</AA_PedigreedRaptor.tools.0.label>
   <!--EN: head-->
-  <AA_PedigreedRaptor.tools.2.label>head</AA_PedigreedRaptor.tools.2.label>
+  <AA_PedigreedRaptor.tools.2.label>头部</AA_PedigreedRaptor.tools.2.label>
 </LanguageData>

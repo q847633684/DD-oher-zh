@@ -1,51 +1,51 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This colonist or animal had its blood charged with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change is permanent, and quite traumatic.-->
-  <AAVPE_Electrified.description>This colonist or animal had its blood charged with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change is permanent, and quite traumatic.</AAVPE_Electrified.description>
+  <AAVPE_Electrified.description>这名殖民者或动物的血液被充入了逆熵势能，仅需靠近蓄电池即可为其充电。这种变化是永久性的，且相当具有创伤性。</AAVPE_Electrified.description>
   <!--EN: electrified-->
-  <AAVPE_Electrified.label>electrified</AAVPE_Electrified.label>
+  <AAVPE_Electrified.label>带电体</AAVPE_Electrified.label>
   <!--EN: Psychically implanted nodules of chemfuel will cause this person or animal to blow up when killed.-->
-  <AAVPE_Exploder.description>Psychically implanted nodules of chemfuel will cause this person or animal to blow up when killed.</AAVPE_Exploder.description>
+  <AAVPE_Exploder.description>通过灵能植入的化合燃料结节会使此人或动物在死亡时发生爆炸。</AAVPE_Exploder.description>
   <!--EN: chemfuel nodules-->
-  <AAVPE_Exploder.label>chemfuel nodules</AAVPE_Exploder.label>
+  <AAVPE_Exploder.label>化合燃料结节</AAVPE_Exploder.label>
   <!--EN: Several giant fungi are sprouting from this person or animal's skin. These fungi cause them no pain and provide a considerable amount of natural armor, at the cost of making them VERY vulnerable to fire.-->
-  <AAVPE_FungalSkin.description>Several giant fungi are sprouting from this person or animal's skin. These fungi cause them no pain and provide a considerable amount of natural armor, at the cost of making them VERY vulnerable to fire.</AAVPE_FungalSkin.description>
+  <AAVPE_FungalSkin.description>此人或动物的皮肤上长出了数朵巨型真菌。这些真菌不会带来疼痛，并提供可观的天然护甲，但代价是使其极度畏火。</AAVPE_FungalSkin.description>
   <!--EN: fungal skin-->
-  <AAVPE_FungalSkin.label>fungal skin</AAVPE_FungalSkin.label>
+  <AAVPE_FungalSkin.label>真菌皮肤</AAVPE_FungalSkin.label>
   <!--EN: Limited psychic flight that allows this colonist or animal to hop and glide small distances over terrain. They will ignore terrain movement costs for the duration of the ability.-->
-  <AAVPE_Hover.description>Limited psychic flight that allows this colonist or animal to hop and glide small distances over terrain. They will ignore terrain movement costs for the duration of the ability.</AAVPE_Hover.description>
+  <AAVPE_Hover.description>有限的灵能飞行能力，使这名殖民者或动物能够在地形上短距离跳跃滑行。在能力持续期间将无视地形移动消耗。</AAVPE_Hover.description>
   <!--EN: hover-->
-  <AAVPE_Hover.label>hover</AAVPE_Hover.label>
+  <AAVPE_Hover.label>悬浮</AAVPE_Hover.label>
   <!--EN: This person was struck by such psychic energy that they are unable to move.-->
-  <AAVPE_KO.description>This person was struck by such psychic energy that they are unable to move.</AAVPE_KO.description>
+  <AAVPE_KO.description>此人遭受了猛烈的灵能冲击，无法动弹。</AAVPE_KO.description>
   <!--EN: knocked out-->
-  <AAVPE_KO.label>knocked out</AAVPE_KO.label>
+  <AAVPE_KO.label>击晕</AAVPE_KO.label>
   <!--EN: knocked out-->
-  <AAVPE_KO.labelNoun>knocked out</AAVPE_KO.labelNoun>
+  <AAVPE_KO.labelNoun>击晕</AAVPE_KO.labelNoun>
   <!--EN: This colonist or animal has had part of its skin replaced with plant material, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change is permanent, and quite traumatic.-->
-  <AAVPE_LightSustenance.description>This colonist or animal has had part of its skin replaced with plant material, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change is permanent, and quite traumatic.</AAVPE_LightSustenance.description>
+  <AAVPE_LightSustenance.description>这名殖民者或动物的部分皮肤已被植物组织替代，几乎完全消除了进食需求，但需要持续暴露在光照下才能维持生存。这种变化是永久性的，且相当具有创伤性。</AAVPE_LightSustenance.description>
   <!--EN: reduced need to eat-->
-  <AAVPE_LightSustenance.label>reduced need to eat</AAVPE_LightSustenance.label>
+  <AAVPE_LightSustenance.label>光合维生</AAVPE_LightSustenance.label>
   <!--EN: This colonist or animal has a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.-->
-  <AAVPE_Regeneration.description>This colonist or animal has a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.</AAVPE_Regeneration.description>
+  <AAVPE_Regeneration.description>这名殖民者或动物身处活跃的灵能再生力场中，使其伤口愈合速度远快于常人。</AAVPE_Regeneration.description>
   <!--EN: regeneration-->
-  <AAVPE_Regeneration.label>regeneration</AAVPE_Regeneration.label>
+  <AAVPE_Regeneration.label>再生</AAVPE_Regeneration.label>
   <!--EN: This Black Hive insect has been strengthened and will be more proficient in combat.-->
-  <AAVPE_StrengthenBlackHive.description>This Black Hive insect has been strengthened and will be more proficient in combat.</AAVPE_StrengthenBlackHive.description>
+  <AAVPE_StrengthenBlackHive.description>这只黑巢虫族得到了强化，在战斗中将更加勇猛。</AAVPE_StrengthenBlackHive.description>
   <!--EN: insectoid strengthened-->
-  <AAVPE_StrengthenBlackHive.label>insectoid strengthened</AAVPE_StrengthenBlackHive.label>
+  <AAVPE_StrengthenBlackHive.label>虫族强化</AAVPE_StrengthenBlackHive.label>
   <!--EN: A malevolent looking, bloodshot eye is emerging from this wound, blinking and peering wildly around it. Without treatment, it will cause rotting of the local tissue, eventually causing blood poisoning and death. They will however allow the afflicted to see through them.-->
-  <AA_MalevolentEye.description>A malevolent looking, bloodshot eye is emerging from this wound, blinking and peering wildly around it. Without treatment, it will cause rotting of the local tissue, eventually causing blood poisoning and death. They will however allow the afflicted to see through them.</AA_MalevolentEye.description>
+  <AA_MalevolentEye.description>一只充满恶意、布满血丝的眼睛正从这道伤口中钻出，疯狂地眨动并四处窥视。如果不加治疗，它会导致局部组织腐烂，最终引发败血症并致死。不过，它也能让患者透过这些眼睛视物。</AA_MalevolentEye.description>
   <!--EN: malevolent eye-->
-  <AA_MalevolentEye.label>malevolent eye</AA_MalevolentEye.label>
+  <AA_MalevolentEye.label>恶意之眼</AA_MalevolentEye.label>
   <!--EN: a malevolent eye-->
-  <AA_MalevolentEye.labelNoun>a malevolent eye</AA_MalevolentEye.labelNoun>
+  <AA_MalevolentEye.labelNoun>一只恶意之眼</AA_MalevolentEye.labelNoun>
   <!--EN: minor-->
-  <AA_MalevolentEye.stages.0.label>minor</AA_MalevolentEye.stages.0.label>
+  <AA_MalevolentEye.stages.0.label>轻微</AA_MalevolentEye.stages.0.label>
   <!--EN: major-->
-  <AA_MalevolentEye.stages.1.label>major</AA_MalevolentEye.stages.1.label>
+  <AA_MalevolentEye.stages.1.label>严重</AA_MalevolentEye.stages.1.label>
   <!--EN: extreme-->
-  <AA_MalevolentEye.stages.2.label>extreme</AA_MalevolentEye.stages.2.label>
+  <AA_MalevolentEye.stages.2.label>极重</AA_MalevolentEye.stages.2.label>
   <!--EN: extreme-->
-  <AA_MalevolentEye.stages.3.label>extreme</AA_MalevolentEye.stages.3.label>
+  <AA_MalevolentEye.stages.3.label>极重</AA_MalevolentEye.stages.3.label>
 </LanguageData>

@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: boarding air vehicle-->
-  <VF_BoardAirVehicle.label>boarding air vehicle</VF_BoardAirVehicle.label>
+  <VF_BoardAirVehicle.label>登乘飞行载具</VF_BoardAirVehicle.label>
   <!--EN: boarding land vehicle-->
-  <VF_BoardLandVehicle.label>boarding land vehicle</VF_BoardLandVehicle.label>
+  <VF_BoardLandVehicle.label>登乘陆地载具</VF_BoardLandVehicle.label>
   <!--EN: boarding sea vehicle-->
-  <VF_BoardSeaVehicle.label>boarding sea vehicle</VF_BoardSeaVehicle.label>
+  <VF_BoardSeaVehicle.label>登乘水上载具</VF_BoardSeaVehicle.label>
   <!--EN: boarding universal vehicle-->
-  <VF_BoardUniversalVehicle.label>boarding universal vehicle</VF_BoardUniversalVehicle.label>
+  <VF_BoardUniversalVehicle.label>登乘通用载具</VF_BoardUniversalVehicle.label>
   <!--EN: boarded air vehicle-->
-  <VF_BoardedAirVehicle.label>boarded air vehicle</VF_BoardedAirVehicle.label>
+  <VF_BoardedAirVehicle.label>已登乘飞行载具</VF_BoardedAirVehicle.label>
   <!--EN: boarded land vehicle-->
-  <VF_BoardedLandVehicle.label>boarded land vehicle</VF_BoardedLandVehicle.label>
+  <VF_BoardedLandVehicle.label>已登乘陆地载具</VF_BoardedLandVehicle.label>
   <!--EN: boarded sea vehicle-->
-  <VF_BoardedSeaVehicle.label>boarded sea vehicle</VF_BoardedSeaVehicle.label>
+  <VF_BoardedSeaVehicle.label>已登乘水上载具</VF_BoardedSeaVehicle.label>
   <!--EN: boarded universal vehicle-->
-  <VF_BoardedUniversalVehicle.label>boarded universal vehicle</VF_BoardedUniversalVehicle.label>
+  <VF_BoardedUniversalVehicle.label>已登乘通用载具</VF_BoardedUniversalVehicle.label>
 </LanguageData>

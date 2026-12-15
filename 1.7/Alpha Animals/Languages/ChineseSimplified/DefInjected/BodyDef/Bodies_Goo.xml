@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: nucleus-->
-  <AA_GooBody.corePart.parts.0.customLabel>nucleus</AA_GooBody.corePart.parts.0.customLabel>
+  <AA_GooBody.corePart.parts.0.customLabel>细胞核</AA_GooBody.corePart.parts.0.customLabel>
   <!--EN: membrane-->
-  <AA_GooBody.corePart.parts.1.customLabel>membrane</AA_GooBody.corePart.parts.1.customLabel>
+  <AA_GooBody.corePart.parts.1.customLabel>膜</AA_GooBody.corePart.parts.1.customLabel>
   <!--EN: first tentacle-->
-  <AA_GooBody.corePart.parts.2.customLabel>first tentacle</AA_GooBody.corePart.parts.2.customLabel>
+  <AA_GooBody.corePart.parts.2.customLabel>第一触手</AA_GooBody.corePart.parts.2.customLabel>
   <!--EN: second tentacle-->
-  <AA_GooBody.corePart.parts.3.customLabel>second tentacle</AA_GooBody.corePart.parts.3.customLabel>
+  <AA_GooBody.corePart.parts.3.customLabel>第二触手</AA_GooBody.corePart.parts.3.customLabel>
   <!--EN: green goo-->
-  <AA_GooBody.label>green goo</AA_GooBody.label>
+  <AA_GooBody.label>绿色黏液</AA_GooBody.label>
 </LanguageData>

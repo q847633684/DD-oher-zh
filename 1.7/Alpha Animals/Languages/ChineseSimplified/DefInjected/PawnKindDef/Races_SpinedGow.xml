@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: spined gow-->
-  <AA_SpinedGow.label>spined gow</AA_SpinedGow.label>
+  <AA_SpinedGow.label>脊刺牛羊</AA_SpinedGow.label>
   <!--EN: spined gow calf-->
-  <AA_SpinedGow.lifeStages.0.label>spined gow calf</AA_SpinedGow.lifeStages.0.label>
+  <AA_SpinedGow.lifeStages.0.label>脊刺牛羊幼崽</AA_SpinedGow.lifeStages.0.label>
   <!--EN: spined gow calves-->
-  <AA_SpinedGow.lifeStages.0.labelPlural>spined gow calves</AA_SpinedGow.lifeStages.0.labelPlural>
+  <AA_SpinedGow.lifeStages.0.labelPlural>脊刺牛羊幼崽</AA_SpinedGow.lifeStages.0.labelPlural>
 </LanguageData>

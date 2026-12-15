@@ -13,7 +13,7 @@
   <!--EN: air-con pipe-->
   <airPipe.label>空调管</airPipe.label>
   <!--EN: Pipe for connecting air-conditioning units. (hidden)-->
-  <airPipeHidden.description>连接空调机组的管道。 （隐）</airPipeHidden.description>
+  <airPipeHidden.description>连接空调机组的管道（隐藏）。</airPipeHidden.description>
   <!--EN: air-con pipe (hidden)-->
   <airPipeHidden.label>空调管（隐藏式）</airPipeHidden.label>
 </LanguageData>

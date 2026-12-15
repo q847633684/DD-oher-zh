@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Eject a flow of vile noxious spit that poisons fleshy targets, while acting as a powerful acid against mechanoids, dissolving their plasteels carapaces.-->
-  <AA_GreaterVileSpit.description>Eject a flow of vile noxious spit that poisons fleshy targets, while acting as a powerful acid against mechanoids, dissolving their plasteels carapaces.</AA_GreaterVileSpit.description>
+  <AA_GreaterVileSpit.description>喷射一股剧毒恶臭的毒液流，使血肉目标中毒，同时对机械族起到强效酸液的作用，溶解它们的玻璃钢甲壳。</AA_GreaterVileSpit.description>
   <!--EN: greater vile spit-->
-  <AA_GreaterVileSpit.label>greater vile spit</AA_GreaterVileSpit.label>
+  <AA_GreaterVileSpit.label>强效剧毒喷吐</AA_GreaterVileSpit.label>
 </LanguageData>

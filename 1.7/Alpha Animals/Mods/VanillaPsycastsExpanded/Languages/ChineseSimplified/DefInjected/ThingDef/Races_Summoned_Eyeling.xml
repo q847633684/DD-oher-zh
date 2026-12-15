@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A grotesquely enlarged eye, crawling around with the help of a few fleshy tentacles. Not very useful at all. Created by infusing an animal with the strange energies from an extradimensional corruption.-->
-  <AA_Summoned_Eyeling.description>A grotesquely enlarged eye, crawling around with the help of a few fleshy tentacles. Not very useful at all. Created by infusing an animal with the strange energies from an extradimensional corruption.</AA_Summoned_Eyeling.description>
+  <AA_Summoned_Eyeling.description>一只怪诞肿大的眼球，靠几条肉质触手四处爬行。几乎没什么用处。是将动物灌注来自异次元腐化的奇异能量后造就的产物。</AA_Summoned_Eyeling.description>
   <!--EN: summoned eyeling-->
-  <AA_Summoned_Eyeling.label>summoned eyeling</AA_Summoned_Eyeling.label>
+  <AA_Summoned_Eyeling.label>召唤的眼球幼体</AA_Summoned_Eyeling.label>
   <!--EN: eye-->
-  <AA_Summoned_Eyeling.tools.0.label>eye</AA_Summoned_Eyeling.tools.0.label>
+  <AA_Summoned_Eyeling.tools.0.label>眼球</AA_Summoned_Eyeling.tools.0.label>
 </LanguageData>

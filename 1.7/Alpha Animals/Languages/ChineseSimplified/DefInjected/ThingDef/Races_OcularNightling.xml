@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A mutated nightling, created by infusing an animal with the strange energies from an extra-dimensional corruption. Sturdier, more docile than normal Nightlings.-->
-  <AA_OcularNightling.description>A mutated nightling, created by infusing an animal with the strange energies from an extra-dimensional corruption. Sturdier, more docile than normal Nightlings.</AA_OcularNightling.description>
+  <AA_OcularNightling.description>一只变异的夜行兽，由异维度腐化的奇异能量注入动物体内而诞生。比普通夜行兽更结实、更温顺。</AA_OcularNightling.description>
   <!--EN: ocular nightling-->
-  <AA_OcularNightling.label>ocular nightling</AA_OcularNightling.label>
+  <AA_OcularNightling.label>眼球夜行兽</AA_OcularNightling.label>
   <!--EN: left claw-->
-  <AA_OcularNightling.tools.0.label>left claw</AA_OcularNightling.tools.0.label>
+  <AA_OcularNightling.tools.0.label>左爪</AA_OcularNightling.tools.0.label>
   <!--EN: right claw-->
-  <AA_OcularNightling.tools.1.label>right claw</AA_OcularNightling.tools.1.label>
+  <AA_OcularNightling.tools.1.label>右爪</AA_OcularNightling.tools.1.label>
   <!--EN: head-->
-  <AA_OcularNightling.tools.3.label>head</AA_OcularNightling.tools.3.label>
+  <AA_OcularNightling.tools.3.label>头部</AA_OcularNightling.tools.3.label>
 </LanguageData>

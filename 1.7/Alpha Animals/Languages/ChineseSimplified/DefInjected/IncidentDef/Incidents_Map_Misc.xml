@@ -1,39 +1,39 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: behemoth wanders-->
-  <AA_BehemothPasses.label>behemoth wanders</AA_BehemothPasses.label>
+  <AA_BehemothPasses.label>巨兽路过</AA_BehemothPasses.label>
   <!--EN: strange drop pod-->
-  <AA_CactipineDropPod.label>strange drop pod</AA_CactipineDropPod.label>
+  <AA_CactipineDropPod.label>奇怪的运输仓</AA_CactipineDropPod.label>
   <!--EN: mechanite eclipse-->
-  <AA_Eclipse.label>mechanite eclipse</AA_Eclipse.label>
+  <AA_Eclipse.label>机械微粒日食</AA_Eclipse.label>
   <!--EN: Mechanite Eclipse-->
-  <AA_Eclipse.letterLabel>Mechanite Eclipse</AA_Eclipse.letterLabel>
+  <AA_Eclipse.letterLabel>机械微粒日食</AA_Eclipse.letterLabel>
   <!--EN: animalisk spotted-->
-  <AA_IncidentAnimaliskEnters.label>animalisk spotted</AA_IncidentAnimaliskEnters.label>
+  <AA_IncidentAnimaliskEnters.label>发现异形蛛</AA_IncidentAnimaliskEnters.label>
   <!--EN: blizzarisk clutch mother-->
-  <AA_IncidentBlizzariskClutchMother.label>blizzarisk clutch mother</AA_IncidentBlizzariskClutchMother.label>
+  <AA_IncidentBlizzariskClutchMother.label>暴雪蛛母</AA_IncidentBlizzariskClutchMother.label>
   <!--EN: dunealisk clutch mother-->
-  <AA_IncidentDunealiskClutchMother.label>dunealisk clutch mother</AA_IncidentDunealiskClutchMother.label>
+  <AA_IncidentDunealiskClutchMother.label>沙丘蛛母</AA_IncidentDunealiskClutchMother.label>
   <!--EN: feralisk clutch mother-->
-  <AA_IncidentFeraliskClutchMother.label>feralisk clutch mother</AA_IncidentFeraliskClutchMother.label>
+  <AA_IncidentFeraliskClutchMother.label>狂野蛛母</AA_IncidentFeraliskClutchMother.label>
   <!--EN: fungal husks-->
-  <AA_IncidentFungalHusk.label>fungal husks</AA_IncidentFungalHusk.label>
+  <AA_IncidentFungalHusk.label>真菌空壳</AA_IncidentFungalHusk.label>
   <!--EN: stalking arctic lion-->
-  <AA_IncidentStalkingArcticLion.label>stalking arctic lion</AA_IncidentStalkingArcticLion.label>
+  <AA_IncidentStalkingArcticLion.label>潜行的极地狮</AA_IncidentStalkingArcticLion.label>
   <!--EN: summit crab-->
-  <AA_IncidentSummitCrab.label>summit crab</AA_IncidentSummitCrab.label>
+  <AA_IncidentSummitCrab.label>山峰蟹</AA_IncidentSummitCrab.label>
   <!--EN: colossal Aerofleet-->
-  <AA_Incident_Aerofleets.label>colossal Aerofleet</AA_Incident_Aerofleets.label>
+  <AA_Incident_Aerofleets.label>巨型浮空水母</AA_Incident_Aerofleets.label>
   <!--EN: black hive attack-->
-  <AA_Incident_BlackHive.label>black hive attack</AA_Incident_BlackHive.label>
+  <AA_Incident_BlackHive.label>黑巢袭击</AA_Incident_BlackHive.label>
   <!--EN: bumbledrone migration-->
-  <AA_Incident_Bumbledrones.label>bumbledrone migration</AA_Incident_Bumbledrones.label>
+  <AA_Incident_Bumbledrones.label>蜂群迁徙</AA_Incident_Bumbledrones.label>
   <!--EN: gallatross wanders-->
-  <AA_Incident_Gallatross.label>gallatross wanders</AA_Incident_Gallatross.label>
+  <AA_Incident_Gallatross.label>盖拉特罗斯路过</AA_Incident_Gallatross.label>
   <!--EN: sky meteorite-->
-  <AA_Incident_SkyMeteorite.label>sky meteorite</AA_Incident_SkyMeteorite.label>
+  <AA_Incident_SkyMeteorite.label>天空陨石</AA_Incident_SkyMeteorite.label>
   <!--EN: wanderer join-->
-  <AA_MimeWandererJoinQuest.label>wanderer join</AA_MimeWandererJoinQuest.label>
+  <AA_MimeWandererJoinQuest.label>流浪者加入</AA_MimeWandererJoinQuest.label>
   <!--EN: alpha animal resource pod crash-->
-  <AA_ResourcePodCrash.label>alpha animal resource pod crash</AA_ResourcePodCrash.label>
+  <AA_ResourcePodCrash.label>阿尔法动物资源舱坠落</AA_ResourcePodCrash.label>
 </LanguageData>

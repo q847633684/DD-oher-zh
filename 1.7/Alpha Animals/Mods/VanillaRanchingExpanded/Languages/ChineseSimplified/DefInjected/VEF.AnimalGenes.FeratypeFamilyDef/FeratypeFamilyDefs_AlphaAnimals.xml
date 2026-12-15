@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Large arthropods adapted to extreme low temperatures.-->
-  <AA_FrostboundBehemoth.description>Large arthropods adapted to extreme low temperatures.</AA_FrostboundBehemoth.description>
+  <AA_FrostboundBehemoth.description>适应极端低温的大型节肢动物。</AA_FrostboundBehemoth.description>
   <!--EN: behemoth-->
-  <AA_FrostboundBehemoth.label>behemoth</AA_FrostboundBehemoth.label>
+  <AA_FrostboundBehemoth.label>巨兽</AA_FrostboundBehemoth.label>
   <!--EN: Large flightless birds, genetically modified to produce both edible eggs and a valuable silk-like textile.-->
-  <AA_GiantCrownedSilkie.description>Large flightless birds, genetically modified to produce both edible eggs and a valuable silk-like textile.</AA_GiantCrownedSilkie.description>
+  <AA_GiantCrownedSilkie.description>经基因改造可同时产出可食用蛋类与珍贵丝绸状纺织品的大型不会飞鸟类。</AA_GiantCrownedSilkie.description>
   <!--EN: silkies-->
-  <AA_GiantCrownedSilkie.label>silkies</AA_GiantCrownedSilkie.label>
+  <AA_GiantCrownedSilkie.label>丝羽鸡</AA_GiantCrownedSilkie.label>
   <!--EN: Small insectoids, genetically modified to produce small batches of Luciferium extract every few days.-->
-  <AA_LuciferBug.description>Small insectoids, genetically modified to produce small batches of Luciferium extract every few days.</AA_LuciferBug.description>
+  <AA_LuciferBug.description>经基因改造可每隔几天产出少量魔鬼素提取物的小型虫族。</AA_LuciferBug.description>
   <!--EN: lucifer bugs-->
-  <AA_LuciferBug.label>lucifer bugs</AA_LuciferBug.label>
+  <AA_LuciferBug.label>魔鬼虫</AA_LuciferBug.label>
   <!--EN: A hardy pack beasts, used for transporting loads or doing other heavy work, they originate from a RimWorld orbiting a very faint star and thus they have adapted to environments with low sunlight.-->
-  <AA_NightMule.description>A hardy pack beasts, used for transporting loads or doing other heavy work, they originate from a RimWorld orbiting a very faint star and thus they have adapted to environments with low sunlight.</AA_NightMule.description>
+  <AA_NightMule.description>强壮耐劳的驮兽，用于运输货物或从事其他重体力劳动。它们起源于环绕微弱恒星的边缘世界，因此适应了低光照环境。</AA_NightMule.description>
   <!--EN: night mule-->
-  <AA_NightMule.label>night mule</AA_NightMule.label>
+  <AA_NightMule.label>夜骡</AA_NightMule.label>
   <!--EN: Hardy arthropods prized for their resilience and diverse adaptations, selectively bred into livestock suited to a variety of environments and purposes.-->
-  <VRE_Beetle.description>Hardy arthropods prized for their resilience and diverse adaptations, selectively bred into livestock suited to a variety of environments and purposes.</VRE_Beetle.description>
+  <VRE_Beetle.description>强韧的节肢动物，以其顽强生命力和多样化适应性闻名，经选育成为适合各种环境与用途的家畜。</VRE_Beetle.description>
   <!--EN: beetle-->
-  <VRE_Beetle.label>beetle</VRE_Beetle.label>
+  <VRE_Beetle.label>甲虫</VRE_Beetle.label>
   <!--EN: Ant-derived creatures bred into diverse forms of livestock, retaining aspects of their ancestral biology beneath their oversized forms.-->
-  <VRE_Myrmidon.description>Ant-derived creatures bred into diverse forms of livestock, retaining aspects of their ancestral biology beneath their oversized forms.</VRE_Myrmidon.description>
+  <VRE_Myrmidon.description>由蚂蚁演化而来的生物，被培育成多种形态的家畜，在庞大的身躯下仍保留着祖先的部分生物学特征。</VRE_Myrmidon.description>
   <!--EN: myrmidon-->
-  <VRE_Myrmidon.label>myrmidon</VRE_Myrmidon.label>
+  <VRE_Myrmidon.label>蚁兽</VRE_Myrmidon.label>
 </LanguageData>

@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A distant relative of the nightling, murklings are -in fact- quite their opposite. They are not as fierce nor are they proficient hunters, often scavenging in packs for scraps left behind by the more apt predators.  Their most distinctive features are the abnormally elongated structures on their snouts, which are theorized to produce specific vibrational sequences that allow for discrete communication between pack members. Their physical weakness is compensated for with above average intellect, allowing them to outsmart organisms as intelligent as the Forsaken. Their reputation for stealthily stealing supplies across the Rim has earned them the nickname 'thief of the night'.\n\nSpecial abilities: A Murkling's bite can inflict the bubonic plague. The delicate tendrils on their snouts can dissolve nearby corpses and turn them into semi-liquid carrion that can feed the Murkling.-->
-  <AA_Murkling.description>A distant relative of the nightling, murklings are -in fact- quite their opposite. They are not as fierce nor are they proficient hunters, often scavenging in packs for scraps left behind by the more apt predators.  Their most distinctive features are the abnormally elongated structures on their snouts, which are theorized to produce specific vibrational sequences that allow for discrete communication between pack members. Their physical weakness is compensated for with above average intellect, allowing them to outsmart organisms as intelligent as the Forsaken. Their reputation for stealthily stealing supplies across the Rim has earned them the nickname 'thief of the night'.\n\nSpecial abilities: A Murkling's bite can inflict the bubonic plague. The delicate tendrils on their snouts can dissolve nearby corpses and turn them into semi-liquid carrion that can feed the Murkling.</AA_Murkling.description>
+  <AA_Murkling.description>作为夜行兽的远亲，幽暗兽的习性其实恰恰相反。它们既不凶猛也不擅长捕猎，常成群结队捡食更强掠食者留下的残羹剩饭。它们最显著的特征是吻部异常修长的结构，据推测能发出特定振动序列，供群体成员之间隐秘交流。高于常兽的智慧弥补了它们体格上的弱势，甚至足以智胜像遗弃者一样聪慧的生物。因在边缘星域频频潜行盗窃物资，它们赢得了“暗夜窃贼”的绰号。\n\n特殊能力：幽暗兽的啃咬可能传染鼠疫。它们吻部纤细的触须能够溶解附近的尸体，将其化作半液态腐肉供自身食用。</AA_Murkling.description>
   <!--EN: murkling-->
-  <AA_Murkling.label>murkling</AA_Murkling.label>
+  <AA_Murkling.label>幽暗兽</AA_Murkling.label>
   <!--EN: left claw-->
-  <AA_Murkling.tools.0.label>left claw</AA_Murkling.tools.0.label>
+  <AA_Murkling.tools.0.label>左爪</AA_Murkling.tools.0.label>
   <!--EN: right claw-->
-  <AA_Murkling.tools.1.label>right claw</AA_Murkling.tools.1.label>
+  <AA_Murkling.tools.1.label>右爪</AA_Murkling.tools.1.label>
   <!--EN: plague carrier-->
-  <AA_Murkling.tools.2.label>plague carrier</AA_Murkling.tools.2.label>
+  <AA_Murkling.tools.2.label>鼠疫携带者</AA_Murkling.tools.2.label>
   <!--EN: poisonous bite-->
-  <AA_Murkling.tools.3.label>poisonous bite</AA_Murkling.tools.3.label>
+  <AA_Murkling.tools.3.label>剧毒撕咬</AA_Murkling.tools.3.label>
   <!--EN: head-->
-  <AA_Murkling.tools.4.label>head</AA_Murkling.tools.4.label>
+  <AA_Murkling.tools.4.label>头部</AA_Murkling.tools.4.label>
 </LanguageData>

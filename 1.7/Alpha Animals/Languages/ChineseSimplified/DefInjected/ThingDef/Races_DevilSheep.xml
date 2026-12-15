@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A genetically engineered sheep capable of producing extremely strong and valuable red wool. Some see a simple livestock; others, a demonic entity of corruption. Don’t listen to its whispers. Like devilstrand mushrooms, these sheep take some time to grow the fabric, but they can be easily bred to increase production as needed.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_DevilSheep.description>A genetically engineered sheep capable of producing extremely strong and valuable red wool. Some see a simple livestock; others, a demonic entity of corruption. Don’t listen to its whispers. Like devilstrand mushrooms, these sheep take some time to grow the fabric, but they can be easily bred to increase production as needed.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_DevilSheep.description>
+  <AA_DevilSheep.description>一种经过基因工程改造的绵羊，能够产出极其坚韧且珍贵的红色羊毛。有人将其视为普通牲畜，也有人视之为腐化堕落的恶魔实体。千万别听信它的低语。就像魔鬼菇一样，这些羊需要较长时间才能长出织物，但可以轻松繁育以按需扩大产量。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_DevilSheep.description>
   <!--EN: devil sheep-->
-  <AA_DevilSheep.label>devil sheep</AA_DevilSheep.label>
+  <AA_DevilSheep.label>魔鬼羊</AA_DevilSheep.label>
   <!--EN: left hoof-->
-  <AA_DevilSheep.tools.0.label>left hoof</AA_DevilSheep.tools.0.label>
+  <AA_DevilSheep.tools.0.label>左蹄</AA_DevilSheep.tools.0.label>
   <!--EN: right hoof-->
-  <AA_DevilSheep.tools.1.label>right hoof</AA_DevilSheep.tools.1.label>
+  <AA_DevilSheep.tools.1.label>右蹄</AA_DevilSheep.tools.1.label>
   <!--EN: head-->
-  <AA_DevilSheep.tools.3.label>head</AA_DevilSheep.tools.3.label>
+  <AA_DevilSheep.tools.3.label>头部</AA_DevilSheep.tools.3.label>
 </LanguageData>

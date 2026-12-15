@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Manage rhydonium.-->
-  <Ferny_RhydoniumNetwork.description>Manage rhydonium.</Ferny_RhydoniumNetwork.description>
+  <Ferny_RhydoniumNetwork.description>管理赖多尼亚。</Ferny_RhydoniumNetwork.description>
   <!--EN: Rhydonium-->
-  <Ferny_RhydoniumNetwork.label>Rhydonium</Ferny_RhydoniumNetwork.label>
+  <Ferny_RhydoniumNetwork.label>赖多尼亚</Ferny_RhydoniumNetwork.label>
   <!--EN: Manage tibanna.-->
-  <Ferny_TibannaNetwork.description>Manage tibanna.</Ferny_TibannaNetwork.description>
+  <Ferny_TibannaNetwork.description>管理提班纳。</Ferny_TibannaNetwork.description>
   <!--EN: Tibanna-->
-  <Ferny_TibannaNetwork.label>Tibanna</Ferny_TibannaNetwork.label>
+  <Ferny_TibannaNetwork.label>提班纳</Ferny_TibannaNetwork.label>
 </LanguageData>

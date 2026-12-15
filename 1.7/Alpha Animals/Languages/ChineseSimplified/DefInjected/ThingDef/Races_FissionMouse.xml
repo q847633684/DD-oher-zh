@@ -1,33 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Even though this creature is usually called a mouse, it has more traits in common with the banner-tailed kangaroo rat, such as a jumping bipedal locomotion.\n\nThe fission mouse is yet another example of human genetic engineering gone terribly wrong. Presumably, the objective was to make the mice more useful as laboratory animals by increasing their resistance and longevity. The unexpected result is a sterile creature with neither attribute, but a really strange side effect: when the animal dies, three duplicates are created, sharing all memories of its parent.\n\nRapid successive fission events are also harmful to the creature itself. If less than a few years pass between events, the mouse eventually perishes, unable to sustain its life cycle.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_FissionMouse.description>Even though this creature is usually called a mouse, it has more traits in common with the banner-tailed kangaroo rat, such as a jumping bipedal locomotion.\n\nThe fission mouse is yet another example of human genetic engineering gone terribly wrong. Presumably, the objective was to make the mice more useful as laboratory animals by increasing their resistance and longevity. The unexpected result is a sterile creature with neither attribute, but a really strange side effect: when the animal dies, three duplicates are created, sharing all memories of its parent.\n\nRapid successive fission events are also harmful to the creature itself. If less than a few years pass between events, the mouse eventually perishes, unable to sustain its life cycle.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_FissionMouse.description>
+  <AA_FissionMouse.description>尽管这种生物通常被称为老鼠，但它其实更接近旗尾更格卢鼠，拥有双足跳跃的行动方式。\n\n裂变鼠是人类基因工程彻底失控的又一例证。最初的目的大概是提高抗性与寿命，使其成为更实用的实验动物。然而意想不到的结果是诞生了一种既无抗性也无长寿的不育生物，还伴随一个极其离奇的副作用：当它死亡时，会分裂出三个共享亲代全部记忆的复制体。\n\n短时间内连续分裂对该生物本身也有害。若两次分裂间隔不足数年，裂变鼠最终会因无法维持生命周期而彻底死亡。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_FissionMouse.description>
   <!--EN: fission mouse-->
-  <AA_FissionMouse.label>fission mouse</AA_FissionMouse.label>
+  <AA_FissionMouse.label>裂变鼠</AA_FissionMouse.label>
   <!--EN: left claw-->
-  <AA_FissionMouse.tools.0.label>left claw</AA_FissionMouse.tools.0.label>
+  <AA_FissionMouse.tools.0.label>左爪</AA_FissionMouse.tools.0.label>
   <!--EN: right claw-->
-  <AA_FissionMouse.tools.1.label>right claw</AA_FissionMouse.tools.1.label>
+  <AA_FissionMouse.tools.1.label>右爪</AA_FissionMouse.tools.1.label>
   <!--EN: head-->
-  <AA_FissionMouse.tools.3.label>head</AA_FissionMouse.tools.3.label>
+  <AA_FissionMouse.tools.3.label>头部</AA_FissionMouse.tools.3.label>
   <!--EN: Even though this creature is usually called a mouse, it has more traits in common with the banner-tailed kangaroo rat, such as a jumping bipedal locomotion.\n\nThe fission mouse is yet another example of human genetic engineering gone terribly wrong. Presumably, the objective was to make the mice more useful as laboratory animals by increasing their resistance and longevity. The unexpected result is a sterile creature with neither attribute, but a really unexpected side effect: when the animal dies, three duplicates are created, sharing all memories of its parent.\n\nRapid successive fission events are also harmful to the creature itself. If less than a few years pass between events, the mouse eventually perishes, unable to sustain its life cycle.\n\nThis fission mouse is of second generation, indicating the fission process has happened once recently, making it weaker.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_FissionMouseSecond.description>Even though this creature is usually called a mouse, it has more traits in common with the banner-tailed kangaroo rat, such as a jumping bipedal locomotion.\n\nThe fission mouse is yet another example of human genetic engineering gone terribly wrong. Presumably, the objective was to make the mice more useful as laboratory animals by increasing their resistance and longevity. The unexpected result is a sterile creature with neither attribute, but a really unexpected side effect: when the animal dies, three duplicates are created, sharing all memories of its parent.\n\nRapid successive fission events are also harmful to the creature itself. If less than a few years pass between events, the mouse eventually perishes, unable to sustain its life cycle.\n\nThis fission mouse is of second generation, indicating the fission process has happened once recently, making it weaker.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_FissionMouseSecond.description>
+  <AA_FissionMouseSecond.description>尽管这种生物通常被称为老鼠，但它其实更接近旗尾更格卢鼠，拥有双足跳跃的行动方式。\n\n裂变鼠是人类基因工程彻底失控的又一例证。最初的目的大概是提高抗性与寿命，使其成为更实用的实验动物。然而意想不到的结果是诞生了一种既无抗性也无长寿的不育生物，还伴随一个极其意想不到的副作用：当它死亡时，会分裂出三个共享亲代全部记忆的复制体。\n\n短时间内连续分裂对该生物本身也有害。若两次分裂间隔不足数年，裂变鼠最终会因无法维持生命周期而彻底死亡。\n\n这只裂变鼠属于第二代，表明近期已经历过一次分裂，因而更加虚弱。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_FissionMouseSecond.description>
   <!--EN: fission mouse, second generation-->
-  <AA_FissionMouseSecond.label>fission mouse, second generation</AA_FissionMouseSecond.label>
+  <AA_FissionMouseSecond.label>二代裂变鼠</AA_FissionMouseSecond.label>
   <!--EN: left claw-->
-  <AA_FissionMouseSecond.tools.0.label>left claw</AA_FissionMouseSecond.tools.0.label>
+  <AA_FissionMouseSecond.tools.0.label>左爪</AA_FissionMouseSecond.tools.0.label>
   <!--EN: right claw-->
-  <AA_FissionMouseSecond.tools.1.label>right claw</AA_FissionMouseSecond.tools.1.label>
+  <AA_FissionMouseSecond.tools.1.label>右爪</AA_FissionMouseSecond.tools.1.label>
   <!--EN: head-->
-  <AA_FissionMouseSecond.tools.3.label>head</AA_FissionMouseSecond.tools.3.label>
+  <AA_FissionMouseSecond.tools.3.label>头部</AA_FissionMouseSecond.tools.3.label>
   <!--EN: Even though this creature is usually called a mouse, it has more traits in common with the banner-tailed kangaroo rat, such as a jumping bipedal locomotion.\n\nThe fission mouse is yet another example of human genetic engineering gone terribly wrong. Presumably, the objective was to make the mice more useful as laboratory animals by increasing their resistance and longevity. The unexpected result is a sterile creature with neither attribute, but a really unexpected side effect: when the animal dies, three duplicates are created, sharing all memories of its parent.\n\nRapid successive fission events are also harmful to the creature itself. If less than a few years pass between events, the mouse eventually perishes, unable to sustain its life cycle.\n\nThis fission mouse is of third generation, indicating the fission process has happened twice recently, making it weaker. A third fission event will probably kill the creature for good.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_FissionMouseThird.description>Even though this creature is usually called a mouse, it has more traits in common with the banner-tailed kangaroo rat, such as a jumping bipedal locomotion.\n\nThe fission mouse is yet another example of human genetic engineering gone terribly wrong. Presumably, the objective was to make the mice more useful as laboratory animals by increasing their resistance and longevity. The unexpected result is a sterile creature with neither attribute, but a really unexpected side effect: when the animal dies, three duplicates are created, sharing all memories of its parent.\n\nRapid successive fission events are also harmful to the creature itself. If less than a few years pass between events, the mouse eventually perishes, unable to sustain its life cycle.\n\nThis fission mouse is of third generation, indicating the fission process has happened twice recently, making it weaker. A third fission event will probably kill the creature for good.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_FissionMouseThird.description>
+  <AA_FissionMouseThird.description>尽管这种生物通常被称为老鼠，但它其实更接近旗尾更格卢鼠，拥有双足跳跃的行动方式。\n\n裂变鼠是人类基因工程彻底失控的又一例证。最初的目的大概是提高抗性与寿命，使其成为更实用的实验动物。然而意想不到的结果是诞生了一种既无抗性也无长寿的不育生物，还伴随一个极其意想不到的副作用：当它死亡时，会分裂出三个共享亲代全部记忆的复制体。\n\n短时间内连续分裂对该生物本身也有害。若两次分裂间隔不足数年，裂变鼠最终会因无法维持生命周期而彻底死亡。\n\n这只裂变鼠属于第三代，表明近期已经历过两次分裂，因而更加虚弱。第三次分裂很可能会让它彻底死绝。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_FissionMouseThird.description>
   <!--EN: fission mouse, third generation-->
-  <AA_FissionMouseThird.label>fission mouse, third generation</AA_FissionMouseThird.label>
+  <AA_FissionMouseThird.label>三代裂变鼠</AA_FissionMouseThird.label>
   <!--EN: left claw-->
-  <AA_FissionMouseThird.tools.0.label>left claw</AA_FissionMouseThird.tools.0.label>
+  <AA_FissionMouseThird.tools.0.label>左爪</AA_FissionMouseThird.tools.0.label>
   <!--EN: right claw-->
-  <AA_FissionMouseThird.tools.1.label>right claw</AA_FissionMouseThird.tools.1.label>
+  <AA_FissionMouseThird.tools.1.label>右爪</AA_FissionMouseThird.tools.1.label>
   <!--EN: head-->
-  <AA_FissionMouseThird.tools.3.label>head</AA_FissionMouseThird.tools.3.label>
+  <AA_FissionMouseThird.tools.3.label>头部</AA_FissionMouseThird.tools.3.label>
 </LanguageData>

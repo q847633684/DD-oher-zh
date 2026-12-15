@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: bobeene-->
-  <AA_Bobeene.label>bobeene</AA_Bobeene.label>
+  <AA_Bobeene.label>蜂牛</AA_Bobeene.label>
   <!--EN: bobeene calf-->
-  <AA_Bobeene.lifeStages.0.label>bobeene calf</AA_Bobeene.lifeStages.0.label>
+  <AA_Bobeene.lifeStages.0.label>蜂牛幼崽</AA_Bobeene.lifeStages.0.label>
   <!--EN: bobeene calves-->
-  <AA_Bobeene.lifeStages.0.labelPlural>bobeene calves</AA_Bobeene.lifeStages.0.labelPlural>
+  <AA_Bobeene.lifeStages.0.labelPlural>蜂牛幼崽</AA_Bobeene.lifeStages.0.labelPlural>
 </LanguageData>

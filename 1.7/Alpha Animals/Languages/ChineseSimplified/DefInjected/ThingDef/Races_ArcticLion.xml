@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: These large descendants of the now almost extinct lion were specifically engineered as ambush units by the navy for extreme low temp environments. Its fur is prized throughout the black market for its unique light reflecting ability and its tough leather provides surprisingly high thermal insulation.\n\nEven though its danger and capabilities are common knowledge; many still attempt to bag its head. Those who try usually end up losing theirs.\n\nConcept and art by A_Friend (aka SentientLine), the original Alpha Animals artist.-->
-  <AA_ArcticLion.description>These large descendants of the now almost extinct lion were specifically engineered as ambush units by the navy for extreme low temp environments. Its fur is prized throughout the black market for its unique light reflecting ability and its tough leather provides surprisingly high thermal insulation.\n\nEven though its danger and capabilities are common knowledge; many still attempt to bag its head. Those who try usually end up losing theirs.\n\nConcept and art by A_Friend (aka SentientLine), the original Alpha Animals artist.</AA_ArcticLion.description>
+  <AA_ArcticLion.description>这些如今几近灭绝的狮子的庞大后裔，曾被海军专门改造为极寒环境下的伏击单位。它的毛皮因独特的光反射能力而在黑市备受追捧，坚韧的皮革也拥有惊人的保暖性能。\n\n尽管它的危险性与实力人尽皆知，仍有不少人企图猎取它的头颅。但尝试这么做的人，通常最终丢掉的是自己的脑袋。\n\n概念与美术：A_Friend（又名 SentientLine），Alpha Animals 原画师。</AA_ArcticLion.description>
   <!--EN: arctic lion-->
-  <AA_ArcticLion.label>arctic lion</AA_ArcticLion.label>
+  <AA_ArcticLion.label>极地狮</AA_ArcticLion.label>
   <!--EN: left claw-->
-  <AA_ArcticLion.tools.0.label>left claw</AA_ArcticLion.tools.0.label>
+  <AA_ArcticLion.tools.0.label>左爪</AA_ArcticLion.tools.0.label>
   <!--EN: right claw-->
-  <AA_ArcticLion.tools.1.label>right claw</AA_ArcticLion.tools.1.label>
+  <AA_ArcticLion.tools.1.label>右爪</AA_ArcticLion.tools.1.label>
   <!--EN: head-->
-  <AA_ArcticLion.tools.3.label>head</AA_ArcticLion.tools.3.label>
+  <AA_ArcticLion.tools.3.label>头部</AA_ArcticLion.tools.3.label>
 </LanguageData>

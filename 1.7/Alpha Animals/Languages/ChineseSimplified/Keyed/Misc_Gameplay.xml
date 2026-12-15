@@ -1,439 +1,495 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Alpha Animals spawn commonality multiplier-->
-  <AA_AlphaAnimalSpawnMultiplier>Alpha Animals spawn commonality multiplier</AA_AlphaAnimalSpawnMultiplier>
+  <AA_AlphaAnimalSpawnMultiplier>阿尔法动物生成权重倍率</AA_AlphaAnimalSpawnMultiplier>
   <!--EN: This multiplier will affect the spawn changes (commonalities) of ALL animals in this mod. For example, if set to 0.5 animals from the mod will spawn half as much as default (which is 1). If set to 2, you'll get twice as many as default, and so on. This only affects wild spawns.-->
-  <AA_AlphaAnimalSpawnMultiplierTooltip>This multiplier will affect the spawn changes (commonalities) of ALL animals in this mod. For example, if set to 0.5 animals from the mod will spawn half as much as default (which is 1). If set to 2, you'll get twice as many as default, and so on. This only affects wild spawns.</AA_AlphaAnimalSpawnMultiplierTooltip>
+  <AA_AlphaAnimalSpawnMultiplierTooltip>此倍率将影响本模组中所有动物的生成概率（常见度）。例如，设为 0.5 时，本模组动物的生成数量为默认值（1）的一半；设为 2 时，则为默认值的两倍，以此类推。此设置仅影响野生动物生成。</AA_AlphaAnimalSpawnMultiplierTooltip>
   <!--EN: You have detected a cargo pod crashing nearby. Captive exotic animals seem to be inside.\n\nWho knows, but perhaps you'll find something useful in the wreckage.-->
-  <AA_AlphaCargoPodCrash>You have detected a cargo pod crashing nearby. Captive exotic animals seem to be inside.\n\nWho knows, but perhaps you'll find something useful in the wreckage.</AA_AlphaCargoPodCrash>
+  <AA_AlphaCargoPodCrash>你侦测到一个运输仓在附近坠毁。里面似乎关着奇异的动物。
+
+谁知道呢，也许你能在残骸中找到有用的东西。</AA_AlphaCargoPodCrash>
   <!--EN: Animal is busy doing a job.-->
-  <AA_AnimalDoingWeirdJob>Animal is busy doing a job.</AA_AnimalDoingWeirdJob>
+  <AA_AnimalDoingWeirdJob>动物正忙于某项工作。</AA_AnimalDoingWeirdJob>
   <!--EN: Anti-Insectoid Shock Troop-->
-  <AA_AntiInsectoidShockTroop>Anti-Insectoid Shock Troop</AA_AntiInsectoidShockTroop>
+  <AA_AntiInsectoidShockTroop>反虫族突击型</AA_AntiInsectoidShockTroop>
   <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has rending attacks that produce extra damage against insectoids.-->
-  <AA_AntiInsectoidShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has rending attacks that produce extra damage against insectoids.</AA_AntiInsectoidShockTroopDesc>
+  <AA_AntiInsectoidShockTroopDesc>“突击型”动物擅长高速移动，并拥有能为近战提供战术价值的特殊能力。它们可能防御不高、生命值偏低，但如果运用得当，能发挥毁灭性的效果。
+
+这种动物还拥有撕裂攻击，能对虫族造成额外伤害。</AA_AntiInsectoidShockTroopDesc>
   <!--EN: "Tank" animals are specialized in melee combat. These animals have high attack damage, good resistance, high health, or other abilities that allow them to survive in the front lines.-->
-  <AA_ArmouredTankDesc>"Tank" animals are specialized in melee combat. These animals have high attack damage, good resistance, high health, or other abilities that allow them to survive in the front lines.</AA_ArmouredTankDesc>
+  <AA_ArmouredTankDesc>“坦克型”动物擅长近战。它们拥有高额攻击伤害、良好的抗性、高生命值或其他能力，使其能够在前线持久作战。</AA_ArmouredTankDesc>
   <!--EN: Artillery-->
-  <AA_Artillery>Artillery</AA_Artillery>
+  <AA_Artillery>炮兵型</AA_Artillery>
   <!--EN: This animal will attack with very dangerous explosive ranged attacks.-->
-  <AA_ArtilleryDesc>This animal will attack with very dangerous explosive ranged attacks.</AA_ArtilleryDesc>
+  <AA_ArtilleryDesc>这种动物会使用极其危险的爆炸性远程攻击。</AA_ArtilleryDesc>
   <!--EN: {0} has cloned itself.-->
-  <AA_AsexualCloning>{0} has cloned itself.</AA_AsexualCloning>
+  <AA_AsexualCloning>{0}克隆了自身。</AA_AsexualCloning>
   <!--EN: {0} has reproduced asexually.-->
-  <AA_AsexualHatched>{0} has reproduced asexually.</AA_AsexualHatched>
+  <AA_AsexualHatched>{0}进行了无性繁殖。</AA_AsexualHatched>
   <!--EN: {0} has sporulated.-->
-  <AA_AsexualHatchedEgg>{0} has sporulated.</AA_AsexualHatchedEgg>
+  <AA_AsexualHatchedEgg>{0}进行了孢子繁殖。</AA_AsexualHatchedEgg>
   <!--EN: Blue Gel production-->
-  <AA_BlueGel>Blue Gel production</AA_BlueGel>
+  <AA_BlueGel>蓝色凝胶产出</AA_BlueGel>
   <!--EN: Boomer-->
-  <AA_Boomer>Boomer</AA_Boomer>
+  <AA_Boomer>自爆型</AA_Boomer>
   <!--EN: This animal explodes on death.-->
-  <AA_BoomerDesc>This animal explodes on death.</AA_BoomerDesc>
+  <AA_BoomerDesc>这种动物在死亡时会发生爆炸。</AA_BoomerDesc>
   <!--EN: Cancel a work order to smash this egg as soon as possible-->
-  <AA_CancelDestroyFlamingoEggsDesc>Cancel a work order to smash this egg as soon as possible</AA_CancelDestroyFlamingoEggsDesc>
+  <AA_CancelDestroyFlamingoEggsDesc>取消尽快砸碎此蛋的工作指令</AA_CancelDestroyFlamingoEggsDesc>
   <!--EN: Cancel Smashing Egg-->
-  <AA_CancelDestroyFlamingoEggsLabel>Cancel Smashing Egg</AA_CancelDestroyFlamingoEggsLabel>
+  <AA_CancelDestroyFlamingoEggsLabel>取消砸蛋</AA_CancelDestroyFlamingoEggsLabel>
   <!--EN: Charge!-->
-  <AA_Charge>Charge!</AA_Charge>
+  <AA_Charge>冲锋！</AA_Charge>
   <!--EN: Charge and skewer!-->
-  <AA_ChargeAndSkewer>Charge and skewer!</AA_ChargeAndSkewer>
+  <AA_ChargeAndSkewer>冲锋穿刺！</AA_ChargeAndSkewer>
   <!--EN: Failed charge and skewer-->
-  <AA_ChargeAndSkewerFailed>Failed charge and skewer</AA_ChargeAndSkewerFailed>
+  <AA_ChargeAndSkewerFailed>冲锋穿刺失败</AA_ChargeAndSkewerFailed>
   <!--EN: Failed charge-->
-  <AA_ChargeFailed>Failed charge</AA_ChargeFailed>
+  <AA_ChargeFailed>冲锋失败</AA_ChargeFailed>
   <!--EN: Cindersilk production-->
-  <AA_CinderSilkDesc>Cindersilk production</AA_CinderSilkDesc>
+  <AA_CinderSilkDesc>余烬丝产出</AA_CinderSilkDesc>
   <!--EN: Claw frenzy!-->
-  <AA_ClawFrenzy>Claw frenzy!</AA_ClawFrenzy>
+  <AA_ClawFrenzy>狂乱爪击！</AA_ClawFrenzy>
   <!--EN: Failed claw frenzy-->
-  <AA_ClawFrenzyFailed>Failed claw frenzy</AA_ClawFrenzyFailed>
+  <AA_ClawFrenzyFailed>狂乱爪击失败</AA_ClawFrenzyFailed>
   <!--EN: The clutchmother is too wild to be kept tamed!-->
-  <AA_ClutchmotherNotTameable>The clutchmother is too wild to be kept tamed!</AA_ClutchmotherNotTameable>
+  <AA_ClutchmotherNotTameable>蛛母野性难驯，无法保持驯服状态！</AA_ClutchmotherNotTameable>
   <!--EN: Insect emerging in: {0}-->
-  <AA_CocoonInsectSpawnIn>Insect emerging in: {0}</AA_CocoonInsectSpawnIn>
+  <AA_CocoonInsectSpawnIn>虫族破茧倒计时：{0}</AA_CocoonInsectSpawnIn>
   <!--EN: DOT Shock Troop-->
-  <AA_DOTShockTroop>DOT Shock Troop</AA_DOTShockTroop>
+  <AA_DOTShockTroop>持续伤害突击型</AA_DOTShockTroop>
   <!--EN: Ranged Attacker-->
-  <AA_DamageRanged>Ranged Attacker</AA_DamageRanged>
+  <AA_DamageRanged>远程攻击型</AA_DamageRanged>
   <!--EN: DOT Ranged Attacker-->
-  <AA_DamageRangedDOT>DOT Ranged Attacker</AA_DamageRangedDOT>
+  <AA_DamageRangedDOT>持续伤害远程型</AA_DamageRangedDOT>
   <!--EN: This animal uses ranged attacks to damage attackers. These attacks cause damage over time. Having them in melee might not be the best use for them.-->
-  <AA_DamageRangedDOTDesc>This animal uses ranged attacks to damage attackers. These attacks cause damage over time. Having them in melee might not be the best use for them.</AA_DamageRangedDOTDesc>
+  <AA_DamageRangedDOTDesc>这种动物使用远程攻击杀伤敌人，且攻击会造成持续伤害。让它们参与近战或许不是最佳选择。</AA_DamageRangedDOTDesc>
   <!--EN: This animal uses ranged attacks to damage attackers. Having them in melee might not be the best use for them.-->
-  <AA_DamageRangedDesc>This animal uses ranged attacks to damage attackers. Having them in melee might not be the best use for them.</AA_DamageRangedDesc>
+  <AA_DamageRangedDesc>这种动物使用远程攻击杀伤敌人。让它们参与近战或许不是最佳选择。</AA_DamageRangedDesc>
   <!--EN: Electric Ranged Attacker-->
-  <AA_DamageRangedElectric>Electric Ranged Attacker</AA_DamageRangedElectric>
+  <AA_DamageRangedElectric>电击远程型</AA_DamageRangedElectric>
   <!--EN: This animal uses ranged attacks to damage attackers. These attacks cause electric damage, which can cause heart attacks. Having them in melee might not be the best use for them.-->
-  <AA_DamageRangedElectricDesc>This animal uses ranged attacks to damage attackers. These attacks cause electric damage, which can cause heart attacks. Having them in melee might not be the best use for them.</AA_DamageRangedElectricDesc>
+  <AA_DamageRangedElectricDesc>这种动物使用远程攻击杀伤敌人，其攻击会造成电击伤害并可能诱发心脏病。让它们参与近战或许不是最佳选择。</AA_DamageRangedElectricDesc>
   <!--EN: Firey Ranged Attacker-->
-  <AA_DamageRangedFire>Firey Ranged Attacker</AA_DamageRangedFire>
+  <AA_DamageRangedFire>火焰远程型</AA_DamageRangedFire>
   <!--EN: This animal uses ranged attacks to damage attackers. These attacks set enemies on fire. Having them in melee might not be the best use for them.-->
-  <AA_DamageRangedFireDesc>This animal uses ranged attacks to damage attackers. These attacks set enemies on fire. Having them in melee might not be the best use for them.</AA_DamageRangedFireDesc>
+  <AA_DamageRangedFireDesc>这种动物使用远程攻击杀伤敌人，其攻击会点燃敌人。让它们参与近战或许不是最佳选择。</AA_DamageRangedFireDesc>
   <!--EN: Poison Ranged Attacker-->
-  <AA_DamageRangedPoison>Poison Ranged Attacker</AA_DamageRangedPoison>
+  <AA_DamageRangedPoison>剧毒远程型</AA_DamageRangedPoison>
   <!--EN: This animal uses ranged attacks to damage attackers. These attacks cause toxic damage. Having them in melee might not be the best use for them.-->
-  <AA_DamageRangedPoisonDesc>This animal uses ranged attacks to damage attackers. These attacks cause toxic damage. Having them in melee might not be the best use for them.</AA_DamageRangedPoisonDesc>
+  <AA_DamageRangedPoisonDesc>这种动物使用远程攻击杀伤敌人，其攻击会造成毒素伤害。让它们参与近战或许不是最佳选择。</AA_DamageRangedPoisonDesc>
   <!--EN: Queue a work order to smash this egg as soon as possible-->
-  <AA_DestroyFlamingoEggsDesc>Queue a work order to smash this egg as soon as possible</AA_DestroyFlamingoEggsDesc>
+  <AA_DestroyFlamingoEggsDesc>安排尽快砸碎此蛋的工作指令</AA_DestroyFlamingoEggsDesc>
   <!--EN: Smash Egg-->
-  <AA_DestroyFlamingoEggsLabel>Smash Egg</AA_DestroyFlamingoEggsLabel>
+  <AA_DestroyFlamingoEggsLabel>砸碎蛋</AA_DestroyFlamingoEggsLabel>
   <!--EN: Detonate-->
-  <AA_Detonate>Detonate</AA_Detonate>
+  <AA_Detonate>引爆</AA_Detonate>
   <!--EN: Force this animal to detonate. This will kill the animal and cause an explosion.-->
-  <AA_DetonateDesc>Force this animal to detonate. This will kill the animal and cause an explosion.</AA_DetonateDesc>
+  <AA_DetonateDesc>强制令该动物自爆。这会杀死该动物并引发爆炸。</AA_DetonateDesc>
   <!--EN: Will be consumed in {0}-->
-  <AA_DigestionTime>Will be consumed in {0}</AA_DigestionTime>
+  <AA_DigestionTime>将在 {0} 后被消化</AA_DigestionTime>
   <!--EN: Disable {0}-->
-  <AA_DisableAnimal>Disable {0}</AA_DisableAnimal>
+  <AA_DisableAnimal>禁用 {0}</AA_DisableAnimal>
   <!--EN: Disabling strike!-->
-  <AA_DisablingStrike>Disabling strike!</AA_DisablingStrike>
+  <AA_DisablingStrike>致残打击！</AA_DisablingStrike>
   <!--EN: Failed disabling strike-->
-  <AA_DisablingStrikeFailed>Failed disabling strike</AA_DisablingStrikeFailed>
+  <AA_DisablingStrikeFailed>致残打击失败</AA_DisablingStrikeFailed>
   <!--EN: EMP blow!-->
-  <AA_EMPBlow>EMP blow!</AA_EMPBlow>
+  <AA_EMPBlow>电磁重击！</AA_EMPBlow>
   <!--EN: EMP blow failed-->
-  <AA_EMPBlowFailed>EMP blow failed</AA_EMPBlowFailed>
+  <AA_EMPBlowFailed>电磁重击失败</AA_EMPBlowFailed>
   <!--EN: EMP Shock Troop-->
-  <AA_EMPShockTroop>EMP Shock Troop</AA_EMPShockTroop>
+  <AA_EMPShockTroop>电磁突击型</AA_EMPShockTroop>
   <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has an EMP attack that causes additional damage against mechanoids.-->
-  <AA_EMPShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has an EMP attack that causes additional damage against mechanoids.</AA_EMPShockTroopDesc>
+  <AA_EMPShockTroopDesc>“突击型”动物擅长高速移动，并拥有能为近战提供战术价值的特殊能力。它们可能防御不高、生命值偏低，但如果运用得当，能发挥毁灭性的效果。
+
+这种动物拥有电磁脉冲攻击，能对机械族造成额外伤害。</AA_EMPShockTroopDesc>
   <!--EN: The catatonic state was caused by an echolocative feedback. The sudden overwhelming sound proved too much to endure.-->
-  <AA_EcholocativeFeedbackReason>The catatonic state was caused by an echolocative feedback. The sudden overwhelming sound proved too much to endure.</AA_EcholocativeFeedbackReason>
+  <AA_EcholocativeFeedbackReason>紧张性木僵是由回声定位反馈引起的。突如其来的震耳声波令人不堪承受。</AA_EcholocativeFeedbackReason>
   <!--EN: Farm Animal-->
-  <AA_Farm>Farm Animal</AA_Farm>
+  <AA_Farm>农场动物</AA_Farm>
   <!--EN: This is a farm animal that produces hemogen packs.-->
-  <AA_FarmBloodDesc>This is a farm animal that produces hemogen packs.</AA_FarmBloodDesc>
+  <AA_FarmBloodDesc>这是一种产出血液包的农场动物。</AA_FarmBloodDesc>
   <!--EN: This is a farm animal that produces building materials and milk.-->
-  <AA_FarmBuildingAndMilkDesc>This is a farm animal that produces building materials and milk.</AA_FarmBuildingAndMilkDesc>
+  <AA_FarmBuildingAndMilkDesc>这是一种产出建筑材料和奶类的农场动物。</AA_FarmBuildingAndMilkDesc>
   <!--EN: This is a farm animal that produces building materials.-->
-  <AA_FarmBuildingDesc>This is a farm animal that produces building materials.</AA_FarmBuildingDesc>
+  <AA_FarmBuildingDesc>这是一种产出建筑材料的农场动物。</AA_FarmBuildingDesc>
   <!--EN: This is a farm animal that produces chemfuel.-->
-  <AA_FarmChemfuelDesc>This is a farm animal that produces chemfuel.</AA_FarmChemfuelDesc>
+  <AA_FarmChemfuelDesc>这是一种产出化合燃料的农场动物。</AA_FarmChemfuelDesc>
   <!--EN: This is a farm animal that produces drugs.-->
-  <AA_FarmDrugsDesc>This is a farm animal that produces drugs.</AA_FarmDrugsDesc>
+  <AA_FarmDrugsDesc>这是一种产出药物的农场动物。</AA_FarmDrugsDesc>
   <!--EN: This is a farm animal that produces food items.-->
-  <AA_FarmFoodDesc>This is a farm animal that produces food items.</AA_FarmFoodDesc>
+  <AA_FarmFoodDesc>这是一种产出食物的农场动物。</AA_FarmFoodDesc>
   <!--EN: This is a farm animal that produces implants.-->
-  <AA_FarmImplantsDesc>This is a farm animal that produces implants.</AA_FarmImplantsDesc>
+  <AA_FarmImplantsDesc>这是一种产出植入物的农场动物。</AA_FarmImplantsDesc>
   <!--EN: This is a farm animal that produces medicines.-->
-  <AA_FarmMedicineDesc>This is a farm animal that produces medicines.</AA_FarmMedicineDesc>
+  <AA_FarmMedicineDesc>这是一种产出医药的农场动物。</AA_FarmMedicineDesc>
   <!--EN: This is a farm animal that produces milk.-->
-  <AA_FarmMilkDesc>This is a farm animal that produces milk.</AA_FarmMilkDesc>
+  <AA_FarmMilkDesc>这是一种产出奶类的农场动物。</AA_FarmMilkDesc>
   <!--EN: This is a farm animal that produces random things.-->
-  <AA_FarmRandomDesc>This is a farm animal that produces random things.</AA_FarmRandomDesc>
+  <AA_FarmRandomDesc>这是一种产出随机物品的农场动物。</AA_FarmRandomDesc>
   <!--EN: This is a farm animal that produces wool / textiles and eggs.-->
-  <AA_FarmWoolAndEggsDesc>This is a farm animal that produces wool / textiles and eggs.</AA_FarmWoolAndEggsDesc>
+  <AA_FarmWoolAndEggsDesc>这是一种产出毛织品和蛋类的农场动物。</AA_FarmWoolAndEggsDesc>
   <!--EN: This is a farm animal that produces wool / textiles and milk.-->
-  <AA_FarmWoolAndMilkDesc>This is a farm animal that produces wool / textiles and milk.</AA_FarmWoolAndMilkDesc>
+  <AA_FarmWoolAndMilkDesc>这是一种产出毛织品和奶类的农场动物。</AA_FarmWoolAndMilkDesc>
   <!--EN: This is a farm animal that produces wool / textiles.-->
-  <AA_FarmWoolDesc>This is a farm animal that produces wool / textiles.</AA_FarmWoolDesc>
+  <AA_FarmWoolDesc>这是一种产出毛织品的农场动物。</AA_FarmWoolDesc>
   <!--EN: Firey Shock Troop-->
-  <AA_FireyShockTroop>Firey Shock Troop</AA_FireyShockTroop>
+  <AA_FireyShockTroop>火焰突击型</AA_FireyShockTroop>
   <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that set enemies on fire.-->
-  <AA_FireyShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that set enemies on fire.</AA_FireyShockTroopDesc>
+  <AA_FireyShockTroopDesc>“突击型”动物擅长高速移动，并拥有能为近战提供战术价值的特殊能力。它们可能防御不高、生命值偏低，但如果运用得当，能发挥毁灭性的效果。
+
+这种动物还拥有能点燃敌人的攻击。</AA_FireyShockTroopDesc>
   <!--EN: The Moribund Gallatross is untameable and quickly returns into the wild, awaiting to die-->
-  <AA_GallatrossNotTameable>The Moribund Gallatross is untameable and quickly returns into the wild, awaiting to die</AA_GallatrossNotTameable>
+  <AA_GallatrossNotTameable>垂死的盖拉特罗斯无法驯服，很快便回归荒野等待死亡</AA_GallatrossNotTameable>
   <!--EN: Hemogen pack in-->
-  <AA_HemogenPackDesc>Hemogen pack in</AA_HemogenPackDesc>
+  <AA_HemogenPackDesc>血液包产出倒计时</AA_HemogenPackDesc>
   <!--EN: A hive entrance can't be built here-->
-  <AA_HiveInvalidPosition>A hive entrance can't be built here</AA_HiveInvalidPosition>
+  <AA_HiveInvalidPosition>无法在此处建造虫巢入口</AA_HiveInvalidPosition>
   <!--EN: The Fungal Husk only exists to spread its fungal infection, it can't be tamed-->
-  <AA_HuskNotTameable>The Fungal Husk only exists to spread its fungal infection, it can't be tamed</AA_HuskNotTameable>
+  <AA_HuskNotTameable>真菌空壳只为传播真菌感染而存在，无法被驯服</AA_HuskNotTameable>
   <!--EN: Infectious Shock Troop-->
-  <AA_InfectiousShockTroop>Infectious Shock Troop</AA_InfectiousShockTroop>
+  <AA_InfectiousShockTroop>感染突击型</AA_InfectiousShockTroop>
   <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that get infected at a much higher rate than usual.-->
-  <AA_InfectiousShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that get infected at a much higher rate than usual.</AA_InfectiousShockTroopDesc>
+  <AA_InfectiousShockTroopDesc>“突击型”动物擅长高速移动，并拥有能为近战提供战术价值的特殊能力。它们可能防御不高、生命值偏低，但如果运用得当，能发挥毁灭性的效果。
+
+这种动物的攻击还极易引发伤口感染。</AA_InfectiousShockTroopDesc>
   <!--EN: KO!-->
-  <AA_KO>KO!</AA_KO>
+  <AA_KO>击倒！</AA_KO>
   <!--EN: KO failed-->
-  <AA_KOFailed>KO failed</AA_KOFailed>
+  <AA_KOFailed>击倒失败</AA_KOFailed>
   <!--EN: Larva-->
-  <AA_Larva>Larva</AA_Larva>
+  <AA_Larva>幼虫</AA_Larva>
   <!--EN: This animal is a larval form, not suited for combat. You should keep it well defended if you want it to transform into its adult form.-->
-  <AA_LarvaDesc>This animal is a larval form, not suited for combat. You should keep it well defended if you want it to transform into its adult form.</AA_LarvaDesc>
+  <AA_LarvaDesc>这种动物尚处于幼虫形态，不适合战斗。如果你想让它蜕变为成虫形态，请务必好好保护它。</AA_LarvaDesc>
   <!--EN: Time to spawn new black larvae: {0}-->
-  <AA_LarvaeTimeSpawn>Time to spawn new black larvae: {0}</AA_LarvaeTimeSpawn>
+  <AA_LarvaeTimeSpawn>生成新黑巢幼虫倒计时：{0}</AA_LarvaeTimeSpawn>
   <!--EN: Leg skip!-->
-  <AA_LegSkip>Leg skip!</AA_LegSkip>
+  <AA_LegSkip>斩腿折跃！</AA_LegSkip>
   <!--EN: Leg skip failed-->
-  <AA_LegSkipFailed>Leg skip failed</AA_LegSkipFailed>
+  <AA_LegSkipFailed>斩腿折跃失败</AA_LegSkipFailed>
   <!--EN: A huge spider like creature with arcane runes carved on its exoskeleton wanders through this territory.\n\nThis creature is an Animalisk, a gigantic herbivorous insect that devours Anima grass and trees.-->
-  <AA_LetterAnimaliskEnters>A huge spider like creature with arcane runes carved on its exoskeleton wanders through this territory.\n\nThis creature is an Animalisk, a gigantic herbivorous insect that devours Anima grass and trees.</AA_LetterAnimaliskEnters>
+  <AA_LetterAnimaliskEnters>一只外骨骼上刻着奥术符文的巨型蛛形生物正在这片区域游荡。
+
+这种生物是异形蛛，一种吞食圣草与圣树的巨型草食虫族。</AA_LetterAnimaliskEnters>
   <!--EN: A small herd of behemoth have wandered into the area.\n\nThese gargantuan creatures have a voracious appetite, and a very dangerous fire breath that could probably set a whole forest on fire.\n\nThey are commonly used as beasts of burden by a fearsome race known as Forsaken.-->
-  <AA_LetterBehemothPasses>A small herd of behemoth have wandered into the area.\n\nThese gargantuan creatures have a voracious appetite, and a very dangerous fire breath that could probably set a whole forest on fire.\n\nThey are commonly used as beasts of burden by a fearsome race known as Forsaken.</AA_LetterBehemothPasses>
+  <AA_LetterBehemothPasses>一小群巨兽游荡进入了这片区域。
+
+这些庞大的生物胃口惊人，并且能喷出极其危险的烈焰吐息，足以点燃整片森林。
+
+它们通常被一个名为“遗弃者”的可怕种族用作驮兽。</AA_LetterBehemothPasses>
   <!--EN: Bloating, shambling corpses animated by a terrible weaponized fungus have entered this territory!\n\nDon't let them attack your colonists, or they will be afflicted by a fast acting fungal infection that can kill quickly if untreated.-->
-  <AA_LetterFungalHusk>Bloating, shambling corpses animated by a terrible weaponized fungus have entered this territory!\n\nDon't let them attack your colonists, or they will be afflicted by a fast acting fungal infection that can kill quickly if untreated.</AA_LetterFungalHusk>
+  <AA_LetterFungalHusk>被可怕的武器化真菌操控、肿胀蹒跚的尸体闯入了这片区域！
+
+千万别让它们攻击你的殖民者，否则殖民者会染上一种急速恶化的真菌感染，若不及时治疗很快就会致命。</AA_LetterFungalHusk>
   <!--EN: Alpha Animals Cargo Pod-->
-  <AA_LetterLabelAlphaCargoPodCrash>Alpha Animals Cargo Pod</AA_LetterLabelAlphaCargoPodCrash>
+  <AA_LetterLabelAlphaCargoPodCrash>阿尔法动物运输仓</AA_LetterLabelAlphaCargoPodCrash>
   <!--EN: Animalisk spotted-->
-  <AA_LetterLabelAnimaliskEnters>Animalisk spotted</AA_LetterLabelAnimaliskEnters>
+  <AA_LetterLabelAnimaliskEnters>发现异形蛛</AA_LetterLabelAnimaliskEnters>
   <!--EN: Rare behemoth-->
-  <AA_LetterLabelBehemothPasses>Rare behemoth</AA_LetterLabelBehemothPasses>
+  <AA_LetterLabelBehemothPasses>稀有巨兽</AA_LetterLabelBehemothPasses>
   <!--EN: Fungal Husks-->
-  <AA_LetterLabelFungalHusk>Fungal Husks</AA_LetterLabelFungalHusk>
+  <AA_LetterLabelFungalHusk>真菌空壳</AA_LetterLabelFungalHusk>
   <!--EN: Devoured whole-->
-  <AA_LetterLabelMatureFleshbeast>Devoured whole</AA_LetterLabelMatureFleshbeast>
+  <AA_LetterLabelMatureFleshbeast>被整吞</AA_LetterLabelMatureFleshbeast>
   <!--EN: Mechanoid Sappers-->
-  <AA_LetterLabelMechanoidSappers>Mechanoid Sappers</AA_LetterLabelMechanoidSappers>
+  <AA_LetterLabelMechanoidSappers>机械族工兵</AA_LetterLabelMechanoidSappers>
   <!--EN: Mime revealed-->
-  <AA_LetterLabelMime>Mime revealed</AA_LetterLabelMime>
+  <AA_LetterLabelMime>拟态者现形</AA_LetterLabelMime>
   <!--EN: A grotesque creature has swallowed {0} whole! If you act quickly, perhaps you can still save {0_objective}.-->
-  <AA_LetterMatureFleshbeast>A grotesque creature has swallowed {0} whole! If you act quickly, perhaps you can still save {0_objective}.</AA_LetterMatureFleshbeast>
+  <AA_LetterMatureFleshbeast>一只怪异的生物把{0}整吞了！如果你动作够快，也许还能救出{0_objective}。</AA_LetterMatureFleshbeast>
   <!--EN: A previously cloaked ancient mechanoid assembler has mysteriously appeared nearby.\n\nA swarm of mechanoids spews forth, quickly readying for an attack.\n\nOne of these mechanoids is a dangerous Demolisher, so they'll probably go straight for the walls!-->
-  <AA_LetterMechanoidSappers>A previously cloaked ancient mechanoid assembler has mysteriously appeared nearby.\n\nA swarm of mechanoids spews forth, quickly readying for an attack.\n\nOne of these mechanoids is a dangerous Demolisher, so they'll probably go straight for the walls!</AA_LetterMechanoidSappers>
+  <AA_LetterMechanoidSappers>一台此前处于隐形状态的古代机械族组装机神秘地出现在附近。
+
+一群机械族蜂拥而出，迅速准备发起进攻。
+
+其中包含一台危险的拆解者，它们很可能会直接朝你的城墙杀过来！</AA_LetterMechanoidSappers>
   <!--EN: {0} was a Mime all along! {0_possessive} extreme hunger was too much for {0_objective}, and {0_pronoun} will attack the rest of the colonists to try to satiate it.-->
-  <AA_LetterMime>{0} was a Mime all along! {0_possessive} extreme hunger was too much for {0_objective}, and {0_pronoun} will attack the rest of the colonists to try to satiate it.</AA_LetterMime>
+  <AA_LetterMime>{0}从一开始就是一只拟态者！{0_possessive}极度饥饿已经让{0_objective}无法忍耐，{0_pronoun}现在将攻击其他殖民者以填饱肚子。</AA_LetterMime>
   <!--EN: Luciferium production-->
-  <AA_Luciferium>Luciferium production</AA_Luciferium>
+  <AA_Luciferium>魔鬼素产出</AA_Luciferium>
   <!--EN: Nutrient paste production-->
-  <AA_MealNutrientPaste>Nutrient paste production</AA_MealNutrientPaste>
+  <AA_MealNutrientPaste>营养膏产出</AA_MealNutrientPaste>
   <!--EN: Caster requires a melee weapon-->
-  <AA_MeleeWeaponNeeded>Caster requires a melee weapon</AA_MeleeWeaponNeeded>
+  <AA_MeleeWeaponNeeded>施放者需要装备近战武器</AA_MeleeWeaponNeeded>
   <!--EN: The Mime refuses to be tamed-->
-  <AA_MimeNotTameable>The Mime refuses to be tamed</AA_MimeNotTameable>
+  <AA_MimeNotTameable>拟态者拒绝被驯服</AA_MimeNotTameable>
   <!--EN: Moth silk production-->
-  <AA_MothSilkDesc>Moth silk production</AA_MothSilkDesc>
+  <AA_MothSilkDesc>蛾丝产出</AA_MothSilkDesc>
   <!--EN: Armoured Mount-->
-  <AA_MountArmoured>Armoured Mount</AA_MountArmoured>
+  <AA_MountArmoured>装甲坐骑</AA_MountArmoured>
   <!--EN: This animal can be mounted by colonists, providing a considerable defense boost due to extra armour, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?-->
-  <AA_MountArmouredDesc>This animal can be mounted by colonists, providing a considerable defense boost due to extra armour, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?</AA_MountArmouredDesc>
+  <AA_MountArmouredDesc>这种动物可供殖民者骑乘，凭借额外护甲提供可观的防御加成，并能与骑手一同进行近战攻击。请注意，此项互动仅在安装了 Giddy Up! 模组时可用。如果还没安装，你还在等什么呢？</AA_MountArmouredDesc>
   <!--EN: Fast Mount-->
-  <AA_MountFast>Fast Mount</AA_MountFast>
+  <AA_MountFast>高速坐骑</AA_MountFast>
   <!--EN: Armoured and Fast Mount-->
-  <AA_MountFastArmoured>Armoured and Fast Mount</AA_MountFastArmoured>
+  <AA_MountFastArmoured>高速装甲坐骑</AA_MountFastArmoured>
   <!--EN: This animal can be mounted by colonists, providing a considerable speed boost, a defense boost due to extra armour, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?-->
-  <AA_MountFastArmouredDesc>This animal can be mounted by colonists, providing a considerable speed boost, a defense boost due to extra armour, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?</AA_MountFastArmouredDesc>
+  <AA_MountFastArmouredDesc>这种动物可供殖民者骑乘，提供可观的速度加成和额外护甲防御加成，并能与骑手一同进行近战攻击。请注意，此项互动仅在安装了 Giddy Up! 模组时可用。如果还没安装，你还在等什么呢？</AA_MountFastArmouredDesc>
   <!--EN: This animal can be mounted by colonists, providing a considerable speed boost, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?-->
-  <AA_MountFastDesc>This animal can be mounted by colonists, providing a considerable speed boost, as well as being able to attack in melee along with its rider. Bear in mind that this whole interaction is only available if you have the Giddy Up! mod installed. And if you don't, what are you waiting for?</AA_MountFastDesc>
+  <AA_MountFastDesc>这种动物可供殖民者骑乘，提供可观的速度加成，并能与骑手一同进行近战攻击。请注意，此项互动仅在安装了 Giddy Up! 模组时可用。如果还没安装，你还在等什么呢？</AA_MountFastDesc>
   <!--EN: Time to excise implant-->
-  <AA_MutantImplantsDesc>Time to excise implant</AA_MutantImplantsDesc>
+  <AA_MutantImplantsDesc>可切除植入物倒计时</AA_MutantImplantsDesc>
   <!--EN: No-->
-  <AA_No>No</AA_No>
+  <AA_No>否</AA_No>
   <!--EN: No more larvae can spawn, as the colony already has 4 Black Hive insectoids or more-->
-  <AA_NoMoreLarvaeAllowed>No more larvae can spawn, as the colony already has 4 Black Hive insectoids or more</AA_NoMoreLarvaeAllowed>
+  <AA_NoMoreLarvaeAllowed>无法生成更多幼虫，殖民地已拥有 4 只或更多黑巢虫族</AA_NoMoreLarvaeAllowed>
   <!--EN: This animal doesn't have ranged attacks. To order it to attack, it needs to be trained in Guard and Attack, then it needs to be assigned to follow a master when drafted and/or working. The "release" button on the master's commands bar will make the animal attack in melee.-->
-  <AA_NoRanged>This animal doesn't have ranged attacks. To order it to attack, it needs to be trained in Guard and Attack, then it needs to be assigned to follow a master when drafted and/or working. The "release" button on the master's commands bar will make the animal attack in melee.</AA_NoRanged>
+  <AA_NoRanged>这种动物没有远程攻击。若要命令它攻击，需先完成“护卫”和“攻击”训练，并指派它在征召和/或工作时跟随主人。点击主人命令栏中的“释放”按钮即可让它冲上前进行近战攻击。</AA_NoRanged>
   <!--EN: This creature is untameable-->
-  <AA_NotTameable>This creature is untameable</AA_NotTameable>
+  <AA_NotTameable>这种生物无法被驯服</AA_NotTameable>
   <!--EN: This ability must target a Black Hive insect-->
-  <AA_OnlyBlackHive>This ability must target a Black Hive insect</AA_OnlyBlackHive>
+  <AA_OnlyBlackHive>此能力必须以黑巢虫族为目标</AA_OnlyBlackHive>
   <!--EN: Only {0} allowed per map-->
-  <AA_OnlyNumberAllowed>Only {0} allowed per map</AA_OnlyNumberAllowed>
+  <AA_OnlyNumberAllowed>每张地图最多只允许存在 {0} 个</AA_OnlyNumberAllowed>
   <!--EN: Only one hive entrance can be built-->
-  <AA_OnlyOneHivePerMap>Only one hive entrance can be built</AA_OnlyOneHivePerMap>
+  <AA_OnlyOneHivePerMap>只能建造一个虫巢入口</AA_OnlyOneHivePerMap>
   <!--EN: Pack Animal-->
-  <AA_PackAnimal>Pack Animal</AA_PackAnimal>
+  <AA_PackAnimal>驮兽</AA_PackAnimal>
   <!--EN: This is a pack animal, and can carry more weight in caravans than usual.-->
-  <AA_PackAnimalDesc>This is a pack animal, and can carry more weight in caravans than usual.</AA_PackAnimalDesc>
+  <AA_PackAnimalDesc>这是一种驮兽，在远行队中能比普通动物携带更多重量。</AA_PackAnimalDesc>
   <!--EN: Paralyzing Ranged-->
-  <AA_ParalizingRanged>Paralyzing Ranged</AA_ParalizingRanged>
+  <AA_ParalizingRanged>麻痹远程型</AA_ParalizingRanged>
   <!--EN: "Paralyzing Ranged" animals use ranged attacks to immobilize attackers. Having them in melee might not be the best use for them.-->
-  <AA_ParalyzingRangedDesc>"Paralyzing Ranged" animals use ranged attacks to immobilize attackers. Having them in melee might not be the best use for them.</AA_ParalyzingRangedDesc>
+  <AA_ParalyzingRangedDesc>“麻痹远程型”动物使用远程攻击使敌人动弹不得。让它们参与近战或许不是最佳选择。</AA_ParalyzingRangedDesc>
   <!--EN: Paralyzing Shock Troop-->
-  <AA_ParalyzingShockTroop>Paralyzing Shock Troop</AA_ParalyzingShockTroop>
+  <AA_ParalyzingShockTroop>麻痹突击型</AA_ParalyzingShockTroop>
   <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that can be used to immobilize attackers.-->
-  <AA_ParalyzingShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal also has attacks that can be used to immobilize attackers.</AA_ParalyzingShockTroopDesc>
+  <AA_ParalyzingShockTroopDesc>“突击型”动物擅长高速移动，并拥有能为近战提供战术价值的特殊能力。它们可能防御不高、生命值偏低，但如果运用得当，能发挥毁灭性的效果。
+
+这种动物还拥有能使敌人动弹不得的攻击。</AA_ParalyzingShockTroopDesc>
   <!--EN: Pest-->
-  <AA_Pest>Pest</AA_Pest>
+  <AA_Pest>害兽</AA_Pest>
   <!--EN: This animal is generally considered a pest, and not useful at all to have around the colony. It either has effects that are purely detrimental, or needs that outweigh its usefulness. You may find a niche use for them, though!-->
-  <AA_PestDesc>This animal is generally considered a pest, and not useful at all to have around the colony. It either has effects that are purely detrimental, or needs that outweigh its usefulness. You may find a niche use for them, though!</AA_PestDesc>
+  <AA_PestDesc>这种动物通常被视为害兽，留在殖民地毫无用处。它们要么只会带来纯负面效果，要么消耗远大于产出。不过，你也许能为它们找到某些冷门用途！</AA_PestDesc>
   <!--EN: Pet-->
-  <AA_Pet>Pet</AA_Pet>
+  <AA_Pet>宠物</AA_Pet>
   <!--EN: This animal is a pet. Isn't he cute?-->
-  <AA_PetDesc>This animal is a pet. Isn't he cute?</AA_PetDesc>
+  <AA_PetDesc>这是一只宠物。它不可爱吗？</AA_PetDesc>
   <!--EN: Plant conversion radius-->
-  <AA_PlantConversionRadius>Plant conversion radius</AA_PlantConversionRadius>
+  <AA_PlantConversionRadius>植物转化半径</AA_PlantConversionRadius>
   <!--EN: Poison Shock Troop-->
-  <AA_PoisonShockTroop>Poison Shock Troop</AA_PoisonShockTroop>
+  <AA_PoisonShockTroop>剧毒突击型</AA_PoisonShockTroop>
   <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has a melee attack that causes toxic buildup.-->
-  <AA_PoisonShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has a melee attack that causes toxic buildup.</AA_PoisonShockTroopDesc>
+  <AA_PoisonShockTroopDesc>“突击型”动物擅长高速移动，并拥有能为近战提供战术价值的特殊能力。它们可能防御不高、生命值偏低，但如果运用得当，能发挥毁灭性的效果。
+
+这种动物拥有会造成毒素积累的近战攻击。</AA_PoisonShockTroopDesc>
   <!--EN: Primary Role-->
-  <AA_PrimaryRole>Primary Role</AA_PrimaryRole>
+  <AA_PrimaryRole>主要定位</AA_PrimaryRole>
   <!--EN: Psychic slice!-->
-  <AA_PsychicSlice>Psychic slice!</AA_PsychicSlice>
+  <AA_PsychicSlice>灵能斩击！</AA_PsychicSlice>
   <!--EN: Failed psychic slice-->
-  <AA_PsychicSliceFailed>Failed psychic slice</AA_PsychicSliceFailed>
+  <AA_PsychicSliceFailed>灵能斩击失败</AA_PsychicSliceFailed>
   <!--EN: Expansion rate-->
-  <AA_RadiusExpandRate>Expansion rate</AA_RadiusExpandRate>
+  <AA_RadiusExpandRate>扩张速率</AA_RadiusExpandRate>
   <!--EN: Resource assembly in-->
-  <AA_RandomItems>Resource assembly in</AA_RandomItems>
+  <AA_RandomItems>资源合成倒计时</AA_RandomItems>
   <!--EN: This animal uses ranged attacks, and will only use melee attacks if the enemy gets into melee range. To order it to attack, it needs to be trained in Guard and Attack, then it needs to be assigned to follow a master when drafted and/or working. The "release" button on the master's commands bar will make the animal search for appropriate cover and use its ranged attack.-->
-  <AA_Ranged>This animal uses ranged attacks, and will only use melee attacks if the enemy gets into melee range. To order it to attack, it needs to be trained in Guard and Attack, then it needs to be assigned to follow a master when drafted and/or working. The "release" button on the master's commands bar will make the animal search for appropriate cover and use its ranged attack.</AA_Ranged>
+  <AA_Ranged>这种动物使用远程攻击，仅在敌人进入近战范围时才会使用近战。若要命令它攻击，需先完成“护卫”和“攻击”训练，并指派它在征召和/或工作时跟随主人。点击主人命令栏中的“释放”按钮即可让它寻找合适掩体并使用远程攻击。</AA_Ranged>
   <!--EN: Uses Ranged Attacks-->
-  <AA_RangedAttacks>Uses Ranged Attacks</AA_RangedAttacks>
+  <AA_RangedAttacks>使用远程攻击</AA_RangedAttacks>
   <!--EN: Regenerating Shock Troop-->
-  <AA_RegeneratingShockTroop>Regenerating Shock Troop</AA_RegeneratingShockTroop>
+  <AA_RegeneratingShockTroop>再生突击型</AA_RegeneratingShockTroop>
   <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal regenerates its health, making it more durable.-->
-  <AA_RegeneratingShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal regenerates its health, making it more durable.</AA_RegeneratingShockTroopDesc>
+  <AA_RegeneratingShockTroopDesc>“突击型”动物擅长高速移动，并拥有能为近战提供战术价值的特殊能力。它们可能防御不高、生命值偏低，但如果运用得当，能发挥毁灭性的效果。
+
+这种动物可以再生生命值，使其更加耐打。</AA_RegeneratingShockTroopDesc>
   <!--EN: Reset multiplier-->
-  <AA_Reset>Reset multiplier</AA_Reset>
+  <AA_Reset>重置倍率</AA_Reset>
   <!--EN: Chameleon wool production-->
-  <AA_SeasonalWoolDesc>Chameleon wool production</AA_SeasonalWoolDesc>
+  <AA_SeasonalWoolDesc>变色羊毛产出</AA_SeasonalWoolDesc>
   <!--EN: Secondary Role-->
-  <AA_SecondaryRole>Secondary Role</AA_SecondaryRole>
+  <AA_SecondaryRole>次要定位</AA_SecondaryRole>
   <!--EN: Shock Troop-->
-  <AA_ShockTroop>Shock Troop</AA_ShockTroop>
+  <AA_ShockTroop>突击型</AA_ShockTroop>
   <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has a melee attack that causes damage over time.-->
-  <AA_ShockTroopDOTDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.\n\nThis animal has a melee attack that causes damage over time.</AA_ShockTroopDOTDesc>
+  <AA_ShockTroopDOTDesc>“突击型”动物擅长高速移动，并拥有能为近战提供战术价值的特殊能力。它们可能防御不高、生命值偏低，但如果运用得当，能发挥毁灭性的效果。
+
+这种动物拥有会造成持续伤害的近战攻击。</AA_ShockTroopDOTDesc>
   <!--EN: "Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.-->
-  <AA_ShockTroopDesc>"Shock Troop" animals are specialized in high speed, and some ability that adds utility to melee combat. They may not be very resistant, or have high health, but if properly used they can have devastating effects.</AA_ShockTroopDesc>
+  <AA_ShockTroopDesc>“突击型”动物擅长高速移动，并拥有能为近战提供战术价值的特殊能力。它们可能防御不高、生命值偏低，但如果运用得当，能发挥毁灭性的效果。</AA_ShockTroopDesc>
   <!--EN: Skewer!-->
-  <AA_Skewer>Skewer!</AA_Skewer>
+  <AA_Skewer>穿刺！</AA_Skewer>
   <!--EN: Failed skewer-->
-  <AA_SkewerFailed>Failed skewer</AA_SkewerFailed>
+  <AA_SkewerFailed>穿刺失败</AA_SkewerFailed>
   <!--EN: Spin cut!-->
-  <AA_SpinCut>Spin cut!</AA_SpinCut>
+  <AA_SpinCut>回旋斩！</AA_SpinCut>
   <!--EN: Spin cut failed-->
-  <AA_SpinCutFailed>Spin cut failed</AA_SpinCutFailed>
+  <AA_SpinCutFailed>回旋斩失败</AA_SpinCutFailed>
   <!--EN: {0} creatures swallowed whole.-->
-  <AA_StomachContents>{0} creatures swallowed whole.</AA_StomachContents>
+  <AA_StomachContents>已整吞 {0} 只生物。</AA_StomachContents>
   <!--EN: Tank-->
-  <AA_Tank>Tank</AA_Tank>
+  <AA_Tank>坦克型</AA_Tank>
   <!--EN: Time to metamorphosis: {0}-->
-  <AA_TimeToMetamorphosis>Time to metamorphosis: {0}</AA_TimeToMetamorphosis>
+  <AA_TimeToMetamorphosis>距离蜕变：{0}</AA_TimeToMetamorphosis>
   <!--EN: Uranium crystal loosening-->
-  <AA_UraniumCrystalsDesc>Uranium crystal loosening</AA_UraniumCrystalsDesc>
+  <AA_UraniumCrystalsDesc>铀矿晶体松动</AA_UraniumCrystalsDesc>
   <!--EN: Utility-->
-  <AA_Utility>Utility</AA_Utility>
+  <AA_Utility>功能型</AA_Utility>
   <!--EN: This animal is not suited for combat, being quite physically weak. It will however increase the beauty of your colony.-->
-  <AA_UtilityBeautyDesc>This animal is not suited for combat, being quite physically weak. It will however increase the beauty of your colony.</AA_UtilityBeautyDesc>
+  <AA_UtilityBeautyDesc>这种动物体格较弱，不适合战斗。不过它能提升你殖民地的美观度。</AA_UtilityBeautyDesc>
   <!--EN: This animal is not suited for combat, being quite physically weak. It will however help your colonists' health, either by healing wounds or somehow strengthening them.-->
-  <AA_UtilityHealthDesc>This animal is not suited for combat, being quite physically weak. It will however help your colonists' health, either by healing wounds or somehow strengthening them.</AA_UtilityHealthDesc>
+  <AA_UtilityHealthDesc>这种动物体格较弱，不适合战斗。不过它能通过治疗伤口或以某种方式强化殖民者来增进他们的健康。</AA_UtilityHealthDesc>
   <!--EN: This animal is not suited for combat, being quite physically weak. It will however increase the mood of your colonists, either through nuzzling or other alternative abilities.-->
-  <AA_UtilityMoodDesc>This animal is not suited for combat, being quite physically weak. It will however increase the mood of your colonists, either through nuzzling or other alternative abilities.</AA_UtilityMoodDesc>
+  <AA_UtilityMoodDesc>这种动物体格较弱，不适合战斗。不过它能通过亲昵依偎或其他特殊能力提升殖民者的心情。</AA_UtilityMoodDesc>
   <!--EN: This animal is not suited for combat, being quite physically weak. It will however produce items that can be used to build power generators.-->
-  <AA_UtilityPowerDesc>This animal is not suited for combat, being quite physically weak. It will however produce items that can be used to build power generators.</AA_UtilityPowerDesc>
+  <AA_UtilityPowerDesc>这种动物体格较弱，不适合战斗。不过它能产出可用于建造发电机的物品。</AA_UtilityPowerDesc>
   <!--EN: This animal is not suited for combat, being quite physically weak. It will periodically recharge nearby batteries.-->
-  <AA_UtilityRechargerDesc>This animal is not suited for combat, being quite physically weak. It will periodically recharge nearby batteries.</AA_UtilityRechargerDesc>
+  <AA_UtilityRechargerDesc>这种动物体格较弱，不适合战斗。不过它会定期为附近的蓄电池充电。</AA_UtilityRechargerDesc>
   <!--EN: This animal is not suited for combat, being quite physically weak. It will eat textiles, getting rid of unwanted items to regulate your colony's wealth.-->
-  <AA_UtilityRecycling>This animal is not suited for combat, being quite physically weak. It will eat textiles, getting rid of unwanted items to regulate your colony's wealth.</AA_UtilityRecycling>
+  <AA_UtilityRecycling>这种动物体格较弱，不适合战斗。它会吃掉纺织品，帮你清理不需要的物品以控制殖民地财富。</AA_UtilityRecycling>
   <!--EN: This animal is not suited for combat, being quite physically weak. It will however help you control your colony's heat.-->
-  <AA_UtilityTemperatureDesc>This animal is not suited for combat, being quite physically weak. It will however help you control your colony's heat.</AA_UtilityTemperatureDesc>
+  <AA_UtilityTemperatureDesc>这种动物体格较弱，不适合战斗。不过它能帮你调节殖民地的温度。</AA_UtilityTemperatureDesc>
   <!--EN: This animal is not suited for combat, being quite physically weak. It will however help your colonists with certain tasks (Mining, Harvesting, Cleaning, etc), reducing their work load considerably.-->
-  <AA_UtilityWorkerDesc>This animal is not suited for combat, being quite physically weak. It will however help your colonists with certain tasks (Mining, Harvesting, Cleaning, etc), reducing their work load considerably.</AA_UtilityWorkerDesc>
+  <AA_UtilityWorkerDesc>这种动物体格较弱，不适合战斗。不过它能协助殖民者完成某些工作（采矿、收获、清洁等），大幅减轻他们的工作负担。</AA_UtilityWorkerDesc>
   <!--EN: {0} to create cocoon-->
-  <AA_VFEI_CreatingCocoon>{0} to create cocoon</AA_VFEI_CreatingCocoon>
+  <AA_VFEI_CreatingCocoon>结茧倒计时：{0}</AA_VFEI_CreatingCocoon>
   <!--EN: "Tank" animals are specialized in melee combat. These animals have high attack damage, good resistance, high health, or other abilities that allow them to survive in the front lines.\n\nThis animal also has powerful venomous attacks.-->
-  <AA_VenomousTankDesc>"Tank" animals are specialized in melee combat. These animals have high attack damage, good resistance, high health, or other abilities that allow them to survive in the front lines.\n\nThis animal also has powerful venomous attacks.</AA_VenomousTankDesc>
+  <AA_VenomousTankDesc>“坦克型”动物擅长近战。它们拥有高额攻击伤害、良好的抗性、高生命值或其他能力，使其能够在前线持久作战。
+
+这种动物还拥有强力的剧毒攻击。</AA_VenomousTankDesc>
   <!--EN: Time to "trim" trees-->
-  <AA_Wood>Time to "trim" trees</AA_Wood>
+  <AA_Wood>距离“修剪”树木</AA_Wood>
   <!--EN: Yes-->
-  <AA_Yes>Yes</AA_Yes>
+  <AA_Yes>是</AA_Yes>
   <!--EN: A huge spider like creature called a Blizzarisk, adapted to cold climates, wanders through this territory.\n\nThis Blizzarisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.-->
-  <BlizzariskClutchMother>A huge spider like creature called a Blizzarisk, adapted to cold climates, wanders through this territory.\n\nThis Blizzarisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.</BlizzariskClutchMother>
+  <BlizzariskClutchMother>一只适应寒冷气候、名为暴雪蛛的巨型蛛形生物正在这片区域游荡。
+
+这只暴雪蛛的体型似乎比寻常大得多，背上还背着一窝卵。如果不尽快处理，恐怕会酿成大祸。</BlizzariskClutchMother>
   <!--EN: Boomthread production-->
-  <BoomthreadDesc>Boomthread production</BoomthreadDesc>
+  <BoomthreadDesc>爆裂丝产出</BoomthreadDesc>
   <!--EN: The air roars with the unmistakable sound of a drop pod during re-entry. Scanners detect life signs inside, but they are REALLY weird life signs, as if the scanner couldn't tell whether it is animal or plant life.-->
-  <CactipineDropPod>The air roars with the unmistakable sound of a drop pod during re-entry. Scanners detect life signs inside, but they are REALLY weird life signs, as if the scanner couldn't tell whether it is animal or plant life.</CactipineDropPod>
+  <CactipineDropPod>空气中回荡着运输仓重返大气层时极具辨识度的轰鸣声。扫描仪在里面侦测到了生命体征，但这些生命体征极其怪异，扫描仪似乎分不清它究竟是动物还是植物。</CactipineDropPod>
   <!--EN: Steel chunk loosening-->
-  <ChunkSlagSteelDesc>Steel chunk loosening</ChunkSlagSteelDesc>
+  <ChunkSlagSteelDesc>钢渣块松动</ChunkSlagSteelDesc>
   <!--EN: Devilstrand production-->
-  <DevilstrandDesc>Devilstrand production</DevilstrandDesc>
+  <DevilstrandDesc>魔鬼菇布产出</DevilstrandDesc>
   <!--EN: A huge spider like creature called a Dunealisk, adapted to hot climates, wanders through this territory.\n\nThis Dunealisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.-->
-  <DunealiskClutchMother>A huge spider like creature called a Dunealisk, adapted to hot climates, wanders through this territory.\n\nThis Dunealisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.</DunealiskClutchMother>
+  <DunealiskClutchMother>一只适应炎热气候、名为沙丘蛛的巨型蛛形生物正在这片区域游荡。
+
+这只沙丘蛛的体型似乎比寻常大得多，背上还背着一窝卵。如果不尽快处理，恐怕会酿成大祸。</DunealiskClutchMother>
   <!--EN: A huge spider like creature called a Feralisk wanders through this territory.\n\nThis Feralisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.-->
-  <FeraliskClutchMother>A huge spider like creature called a Feralisk wanders through this territory.\n\nThis Feralisk seems to be of much bigger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.</FeraliskClutchMother>
+  <FeraliskClutchMother>一只名为狂野蛛的巨型蛛形生物正在这片区域游荡。
+
+这只狂野蛛的体型似乎比寻常大得多，背上还背着一窝卵。如果不尽快处理，恐怕会酿成大祸。</FeraliskClutchMother>
   <!--EN: Hyperweave production-->
-  <HyperweaveDesc>Hyperweave production</HyperweaveDesc>
+  <HyperweaveDesc>超织物产出</HyperweaveDesc>
   <!--EN: Insectoids in the rim are genetically altered organisms designed to fight mechanoid invasions. The Black Hive was the best of the best, designed to be much more aggressive than usual, and capable of laying siege to impregnable mechanoid fortresses. Existing insectoid species were improved and several new species were created and added to the Hive to increase its lethality.\n\nA group of Black Hive insectoids has tunneled to this location, and will attack your base immediately.-->
-  <LetterBlackHiveAttack>Insectoids in the rim are genetically altered organisms designed to fight mechanoid invasions. The Black Hive was the best of the best, designed to be much more aggressive than usual, and capable of laying siege to impregnable mechanoid fortresses. Existing insectoid species were improved and several new species were created and added to the Hive to increase its lethality.\n\nA group of Black Hive insectoids has tunneled to this location, and will attack your base immediately.</LetterBlackHiveAttack>
+  <LetterBlackHiveAttack>边缘世界的虫族是专为对抗机械族入侵而基因改造的生物。黑巢曾是其中的佼佼者，它们被设计得比普通虫族更具攻击性，足以攻陷固若金汤的机械族堡垒。原有的虫族物种得到了强化，并新培育了多个物种加入虫巢以增强其杀伤力。
+
+一群黑巢虫族已经掘地抵达此处，即将立即袭击你的基地。</LetterBlackHiveAttack>
   <!--EN: A small group of bumbledrones, led by a bumbledrone queen, has entered this area.\n\nBumbledrones are generally not aggressive, unless threatened.\n\nThey will probably leave this area after a while in search of a quieter place, since the colony is too noisy for them.-->
-  <LetterBumbledroneMigration>A small group of bumbledrones, led by a bumbledrone queen, has entered this area.\n\nBumbledrones are generally not aggressive, unless threatened.\n\nThey will probably leave this area after a while in search of a quieter place, since the colony is too noisy for them.</LetterBumbledroneMigration>
+  <LetterBumbledroneMigration>一小群由蜂后率领的大黄蜂无人机进入了这片区域。
+
+除非受到威胁，否则大黄蜂无人机通常不具攻击性。
+
+由于殖民地对它们来说太过吵闹，它们大概过一会儿就会离开这里，去寻找更安静的地方。</LetterBumbledroneMigration>
   <!--EN: A strange floating creature bounces around in the distance, blundering around the landscape.\n\nA small horde of smaller specimens seem to be attracted to it, and follow it at a short distance.\n\nThey seem to be mostly harmless, and will probably leave the area when they have fed.-->
-  <LetterColossalAerofleetPasses>A strange floating creature bounces around in the distance, blundering around the landscape.\n\nA small horde of smaller specimens seem to be attracted to it, and follow it at a short distance.\n\nThey seem to be mostly harmless, and will probably leave the area when they have fed.</LetterColossalAerofleetPasses>
+  <LetterColossalAerofleetPasses>一只奇异的漂浮生物正在远处弹跳游荡，在荒野中跌跌撞撞地前行。
+
+一小群较小的同类似乎被它吸引，在不远处紧随其后。
+
+它们看起来基本无害，吃饱后大概就会离开这片区域。</LetterColossalAerofleetPasses>
   <!--EN: Legends tell of a creature so huge and powerful that entire tribes fled at the sight of it. Such legends were inspired by the Gallatross, an immense creature with a ravenous appetite. Perhaps it is somehow related to the elusive Thrumbo? Such questions are probably impossible to answer.-->
-  <LetterGallatrossPasses>Legends tell of a creature so huge and powerful that entire tribes fled at the sight of it. Such legends were inspired by the Gallatross, an immense creature with a ravenous appetite. Perhaps it is somehow related to the elusive Thrumbo? Such questions are probably impossible to answer.</LetterGallatrossPasses>
+  <LetterGallatrossPasses>传说中有一种如此庞大而强大的生物，整个部落一见到它便会闻风而逃。这些传说正源于盖拉特罗斯——一种胃口惊人的庞然大物。它或许与神秘的敲击兽有着某种血缘关系？这类问题恐怕永远无法得到解答。</LetterGallatrossPasses>
   <!--EN: Black hive attack-->
-  <LetterLabelBlackHiveAttack>Black hive attack</LetterLabelBlackHiveAttack>
+  <LetterLabelBlackHiveAttack>黑巢袭击</LetterLabelBlackHiveAttack>
   <!--EN: Blizzarisk clutch mother-->
-  <LetterLabelBlizzariskClutchMother>Blizzarisk clutch mother</LetterLabelBlizzariskClutchMother>
+  <LetterLabelBlizzariskClutchMother>暴雪蛛母</LetterLabelBlizzariskClutchMother>
   <!--EN: Bumbledrone migration-->
-  <LetterLabelBumbledroneMigration>Bumbledrone migration</LetterLabelBumbledroneMigration>
+  <LetterLabelBumbledroneMigration>蜂群迁徙</LetterLabelBumbledroneMigration>
   <!--EN: Strange drop pod-->
-  <LetterLabelCactipinePod>Strange drop pod</LetterLabelCactipinePod>
+  <LetterLabelCactipinePod>奇怪的运输仓</LetterLabelCactipinePod>
   <!--EN: Colossal Aerofleet-->
-  <LetterLabelColossalAerofleetPasses>Colossal Aerofleet</LetterLabelColossalAerofleetPasses>
+  <LetterLabelColossalAerofleetPasses>巨型浮空水母</LetterLabelColossalAerofleetPasses>
   <!--EN: Dunealisk clutch mother-->
-  <LetterLabelDunealiskClutchMother>Dunealisk clutch mother</LetterLabelDunealiskClutchMother>
+  <LetterLabelDunealiskClutchMother>沙丘蛛母</LetterLabelDunealiskClutchMother>
   <!--EN: Feralisk clutch mother-->
-  <LetterLabelFeraliskClutchMother>Feralisk clutch mother</LetterLabelFeraliskClutchMother>
+  <LetterLabelFeraliskClutchMother>狂野蛛母</LetterLabelFeraliskClutchMother>
   <!--EN: Gallatross wanders-->
-  <LetterLabelGallatrossPasses>Gallatross wanders</LetterLabelGallatrossPasses>
+  <LetterLabelGallatrossPasses>盖拉特罗斯路过</LetterLabelGallatrossPasses>
   <!--EN: Stalking Arctic Lion-->
-  <LetterLabelManhuntingArcticLion>Stalking Arctic Lion</LetterLabelManhuntingArcticLion>
+  <LetterLabelManhuntingArcticLion>潜行的极地狮</LetterLabelManhuntingArcticLion>
   <!--EN: Strange asteroid-->
-  <LetterLabelSkyAsteroid>Strange asteroid</LetterLabelSkyAsteroid>
+  <LetterLabelSkyAsteroid>奇异小行星</LetterLabelSkyAsteroid>
   <!--EN: Summit Crab-->
-  <LetterLabelSummitCrab>Summit Crab</LetterLabelSummitCrab>
+  <LetterLabelSummitCrab>山峰蟹</LetterLabelSummitCrab>
   <!--EN: A small, strange asteroid seems to have entered the atmosphere of this planet. Impact is imminent.-->
-  <LetterSkyAsteroid>A small, strange asteroid seems to have entered the atmosphere of this planet. Impact is imminent.</LetterSkyAsteroid>
+  <LetterSkyAsteroid>一颗奇异的小型小行星似乎已进入这颗星球的大气层，即将坠落撞击。</LetterSkyAsteroid>
   <!--EN: An arctic lion is stalking one of your colonists from the shadows.\n\nIt will be almost invisible until it decides to attack and is damaged by your colonists. Colonists that are drafted and alert and automatic defenses will be able to detect it, so you should prepare quickly! \n\nArctic lions are fearsome, genetically engineered creatures bred for combat in cold climates.-->
-  <ManhuntingArcticLion>An arctic lion is stalking one of your colonists from the shadows.\n\nIt will be almost invisible until it decides to attack and is damaged by your colonists. Colonists that are drafted and alert and automatic defenses will be able to detect it, so you should prepare quickly! \n\nArctic lions are fearsome, genetically engineered creatures bred for combat in cold climates.</ManhuntingArcticLion>
+  <ManhuntingArcticLion>一只极地狮正潜伏在暗处跟踪你的一名殖民者。
+
+在它决定发动攻击并受到殖民者伤害之前，它几乎完全隐形。处于征召警戒状态的殖民者和自动防御设施能够侦测到它，请尽快做好准备！
+
+极地狮是为寒冷气候战斗而培育的可怕基因工程生物。</ManhuntingArcticLion>
   <!--EN: Medicinal quill growth-->
-  <MedicinalQuillDesc>Medicinal quill growth</MedicinalQuillDesc>
+  <MedicinalQuillDesc>药用尖刺生长</MedicinalQuillDesc>
   <!--EN: Body clock-->
-  <NocturnalAnimals.BodyClock>Body clock</NocturnalAnimals.BodyClock>
+  <NocturnalAnimals.BodyClock>生物钟</NocturnalAnimals.BodyClock>
   <!--EN: Crepuscular-->
-  <NocturnalAnimals.BodyClock_Crepuscular>Crepuscular</NocturnalAnimals.BodyClock_Crepuscular>
+  <NocturnalAnimals.BodyClock_Crepuscular>晨昏性</NocturnalAnimals.BodyClock_Crepuscular>
   <!--EN: Determines when the animal sleeps and when it is awake.\n\nDiurnal animals sleep during the night and are awake during the day, while nocturnal animals sleep during the day and are awake during the night. Crepuscular animals are mainly active during dusk.-->
-  <NocturnalAnimals.BodyClock_Description>Determines when the animal sleeps and when it is awake.\n\nDiurnal animals sleep during the night and are awake during the day, while nocturnal animals sleep during the day and are awake during the night. Crepuscular animals are mainly active during dusk.</NocturnalAnimals.BodyClock_Description>
+  <NocturnalAnimals.BodyClock_Description>决定动物何时睡眠、何时清醒。
+
+昼行性动物在夜间睡眠、白天活动；夜行性动物在白天睡眠、夜间活动；晨昏性动物主要在黄昏时分活动。</NocturnalAnimals.BodyClock_Description>
   <!--EN: Diurnal-->
-  <NocturnalAnimals.BodyClock_Diurnal>Diurnal</NocturnalAnimals.BodyClock_Diurnal>
+  <NocturnalAnimals.BodyClock_Diurnal>昼行性</NocturnalAnimals.BodyClock_Diurnal>
   <!--EN: Nocturnal-->
-  <NocturnalAnimals.BodyClock_Nocturnal>Nocturnal</NocturnalAnimals.BodyClock_Nocturnal>
+  <NocturnalAnimals.BodyClock_Nocturnal>夜行性</NocturnalAnimals.BodyClock_Nocturnal>
   <!--EN: Raw mushrooms growth-->
-  <RawMushrooms>Raw mushrooms growth</RawMushrooms>
+  <RawMushrooms>生蘑菇生长</RawMushrooms>
   <!--EN: Random stone block loosening-->
-  <StoneBlockDesc>Random stone block loosening</StoneBlockDesc>
+  <StoneBlockDesc>随机石砖松动</StoneBlockDesc>
   <!--EN: Random stone chunk loosening-->
-  <StoneChunkDesc>Random stone chunk loosening</StoneChunkDesc>
+  <StoneChunkDesc>随机石块松动</StoneChunkDesc>
   <!--EN: The ground trembles as a massive hermit crab living inside a huge boulder drags itself across this region.\n\nThe gargantuan bouldermit isn't hostile, but it is almost impervious to gunfire and it will lay waste to anything in its path if not stopped.-->
-  <SummitCrab>The ground trembles as a massive hermit crab living inside a huge boulder drags itself across this region.\n\nThe gargantuan bouldermit isn't hostile, but it is almost impervious to gunfire and it will lay waste to anything in its path if not stopped.</SummitCrab>
+  <SummitCrab>大地剧烈震颤，一只栖身于巨岩之中的庞大寄居蟹正拖着身躯穿过这片区域。
+
+这只巨大的岩石蟹并无敌意，但它几乎无视枪火，如果不加以阻拦，它会把沿途的一切夷为平地。</SummitCrab>
   <!--EN: Synthread production-->
-  <SynthreadDesc>Synthread production</SynthreadDesc>
+  <SynthreadDesc>合成纤维产出</SynthreadDesc>
   <!--EN: Black insect jelly fullness:-->
-  <VFEI2_BlackInsectJelly>Black insect jelly fullness:</VFEI2_BlackInsectJelly>
+  <VFEI2_BlackInsectJelly>黑虫胶充盈度：</VFEI2_BlackInsectJelly>
   <!--EN: Allow colossal aerofleet migrations-->
-  <allowAerofleet>Allow colossal aerofleet migrations</allowAerofleet>
+  <allowAerofleet>允许巨型浮空水母迁徙事件</allowAerofleet>
   <!--EN: Allow Alpha mechanoids on raids, clusters, etc-->
-  <allowAlphaMechanoids>Allow Alpha mechanoids on raids, clusters, etc</allowAlphaMechanoids>
+  <allowAlphaMechanoids>允许阿尔法机械族出现在袭击、机械集群等事件中</allowAlphaMechanoids>
   <!--EN: Allow Animalisk (Royalty only in any case)-->
-  <allowAnimalisk>Allow Animalisk (Royalty only in any case)</allowAnimalisk>
+  <allowAnimalisk>允许异形蛛事件（无论如何仅限皇权DLC）</allowAnimalisk>
   <!--EN: Allow Arcturan Sky eel asteroids impacting-->
-  <allowAsteroids>Allow Arcturan Sky eel asteroids impacting</allowAsteroids>
+  <allowAsteroids>允许大角星天鳗小行星撞击事件</allowAsteroids>
   <!--EN: Allow Behemoth wandering event-->
-  <allowBehemoth>Allow Behemoth wandering event</allowBehemoth>
+  <allowBehemoth>允许巨兽路过事件</allowBehemoth>
   <!--EN: Allow Black Hive raids-->
-  <allowBlackHive>Allow Black Hive raids</allowBlackHive>
+  <allowBlackHive>允许黑巢袭击事件</allowBlackHive>
   <!--EN: Allow bumbledrone queen migrations-->
-  <allowBumbledrones>Allow bumbledrone queen migrations</allowBumbledrones>
+  <allowBumbledrones>允许大黄蜂后迁徙事件</allowBumbledrones>
   <!--EN: Allow Cactipine droppod event-->
-  <allowCactipineDroppods>Allow Cactipine droppod event</allowCactipineDroppods>
+  <allowCactipineDroppods>允许仙人掌刺猬运输仓事件</allowCactipineDroppods>
   <!--EN: Allow frostmites digging corpses on their own-->
-  <allowFrostmiteCorpses>Allow frostmites digging corpses on their own</allowFrostmiteCorpses>
+  <allowFrostmiteCorpses>允许霜螨自行挖掘尸体</allowFrostmiteCorpses>
   <!--EN: Allow Fungal Husk attack event-->
-  <allowFungalHusk>Allow Fungal Husk attack event</allowFungalHusk>
+  <allowFungalHusk>允许真菌空壳袭击事件</allowFungalHusk>
   <!--EN: Allow gallatross migrations-->
-  <allowGallatross>Allow gallatross migrations</allowGallatross>
+  <allowGallatross>允许盖拉特罗斯迁徙事件</allowGallatross>
   <!--EN: Allow Helixien effect (disable if getting errors due to other mods)-->
-  <allowHelixienCorpseEffect>Allow Helixien effect (disable if getting errors due to other mods)</allowHelixienCorpseEffect>
+  <allowHelixienCorpseEffect>允许螺旋蛞蝓尸体效果（若与其他模组冲突报错请禁用）</allowHelixienCorpseEffect>
   <!--EN: Allow Mechanoid sappers event-->
-  <allowMechanoidSappers>Allow Mechanoid sappers event</allowMechanoidSappers>
+  <allowMechanoidSappers>允许机械族工兵事件</allowMechanoidSappers>
   <!--EN: Allow Mime Wanderer Joins event-->
-  <allowMime>Allow Mime Wanderer Joins event</allowMime>
+  <allowMime>允许拟态者“流浪者加入”事件</allowMime>
   <!--EN: Allow spider clutch mothers event-->
-  <allowSpiderClutchMothers>Allow spider clutch mothers event</allowSpiderClutchMothers>
+  <allowSpiderClutchMothers>允许蛛母事件</allowSpiderClutchMothers>
   <!--EN: Allow Stalking Arctic Lion attacks-->
-  <allowStalkingLions>Allow Stalking Arctic Lion attacks</allowStalkingLions>
+  <allowStalkingLions>允许潜行极地狮袭击事件</allowStalkingLions>
   <!--EN: Allow summit crab event-->
-  <allowSummitCrab>Allow summit crab event</allowSummitCrab>
+  <allowSummitCrab>允许山峰蟹事件</allowSummitCrab>
   <!--EN: Allow base game animals (affects only wild spawns)-->
-  <allowVanillaAnimals>Allow base game animals (affects only wild spawns)</allowVanillaAnimals>
+  <allowVanillaAnimals>允许原版动物（仅影响野生生成）</allowVanillaAnimals>
   <!--EN: Use alternate "cute" graphics for select animals, by Roidgy-->
-  <alternatePokemonGraphics>Use alternate "cute" graphics for select animals, by Roidgy</alternatePokemonGraphics>
+  <alternatePokemonGraphics>为部分动物启用 Roidgy 绘制的“可爱”替换贴图</alternatePokemonGraphics>
   <!--EN: If this is active, select animals will use the cool retexture by Roidgy. The following animals have a retexture: Agaripawn, Agaripod, Arctic lion, Decay drake, Desert ave, Gallatross, Gigantelope, Ground runner, Mammoth worm, Megalouse, Mycoid colossus, Overgrown colossus, Radyak, Sand lion and Thermadon-->
-  <alternatePokemonGraphics_Desc>If this is active, select animals will use the cool retexture by Roidgy. The following animals have a retexture: Agaripawn, Agaripod, Arctic lion, Decay drake, Desert ave, Gallatross, Gigantelope, Ground runner, Mammoth worm, Megalouse, Mycoid colossus, Overgrown colossus, Radyak, Sand lion and Thermadon</alternatePokemonGraphics_Desc>
+  <alternatePokemonGraphics_Desc>启用后，部分动物将使用 Roidgy 制作的酷炫重绘贴图。包含重绘贴图的动物有：蘑菇卒、蘑菇荚、极地狮、腐朽龙兽、沙漠禽兽、盖拉特罗斯、巨羚、掘地兽、猛犸蠕虫、巨虱、菌类巨像、蔓生巨像、辐射牦牛、沙狮和热能兽。</alternatePokemonGraphics_Desc>
   <!--EN: Remove animal particles-->
-  <removeAnimalParticles>Remove animal particles</removeAnimalParticles>
+  <removeAnimalParticles>移除动物粒子特效</removeAnimalParticles>
 </LanguageData>

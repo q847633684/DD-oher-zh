@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: In an effort to make deserts more viable for colonization, scientists introduced a variety of genetically modified creatures that are made to survive the melting heat and provide food to those who wished to live in such harsh conditions. One such creature is the Cactipine. Despite its name, it is actually a giant rat infused with the DNA of a cactus. It resulted in the specimen gaining sharp medical quills, hardened green skin, and a funny tasting "meat" that confused vegetarians and carnivores alike.-->
-  <AA_Cactipine.description>In an effort to make deserts more viable for colonization, scientists introduced a variety of genetically modified creatures that are made to survive the melting heat and provide food to those who wished to live in such harsh conditions. One such creature is the Cactipine. Despite its name, it is actually a giant rat infused with the DNA of a cactus. It resulted in the specimen gaining sharp medical quills, hardened green skin, and a funny tasting "meat" that confused vegetarians and carnivores alike.</AA_Cactipine.description>
+  <AA_Cactipine.description>为了让沙漠更适合殖民，科学家引入了多种基因改造生物，使它们能在酷热中生存，并为愿在此恶劣环境下生活的人们提供食物。仙人掌豪猪便是其中之一。尽管名字如此，它实际上是一只注入了仙人掌DNA的巨鼠。结果这种生物长出了锋利的药用棘刺、坚硬的绿色皮肤，以及一种让素食者和肉食者都一头雾水的古怪“肉”。</AA_Cactipine.description>
   <!--EN: cactipine-->
-  <AA_Cactipine.label>cactipine</AA_Cactipine.label>
+  <AA_Cactipine.label>仙人掌豪猪</AA_Cactipine.label>
   <!--EN: left claw-->
-  <AA_Cactipine.tools.0.label>left claw</AA_Cactipine.tools.0.label>
+  <AA_Cactipine.tools.0.label>左爪</AA_Cactipine.tools.0.label>
   <!--EN: right claw-->
-  <AA_Cactipine.tools.1.label>right claw</AA_Cactipine.tools.1.label>
+  <AA_Cactipine.tools.1.label>右爪</AA_Cactipine.tools.1.label>
 </LanguageData>

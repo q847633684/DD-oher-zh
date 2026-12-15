@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The thunderbeast is a swine-like mammal capable of generating large electric currents by way of a highly specialized nervous system that has the capacity to synchronize the activity of disc-shaped, electricity-producing cells packed into a specialized electric organ.\n\nThough they were initially created to serve as a way to generate bio-electricity similarly to Tetra slugs, thunderbeasts have naturally evolved over the centuries making them extremely unstable. Thunderbeasts can release jolts of electricity at great distances, and they will negatively affect weather if they are slaughtered. Thankfully, predators usually give them a wide berth.-->
-  <AA_Thunderbeast.description>The thunderbeast is a swine-like mammal capable of generating large electric currents by way of a highly specialized nervous system that has the capacity to synchronize the activity of disc-shaped, electricity-producing cells packed into a specialized electric organ.\n\nThough they were initially created to serve as a way to generate bio-electricity similarly to Tetra slugs, thunderbeasts have naturally evolved over the centuries making them extremely unstable. Thunderbeasts can release jolts of electricity at great distances, and they will negatively affect weather if they are slaughtered. Thankfully, predators usually give them a wide berth.</AA_Thunderbeast.description>
+  <AA_Thunderbeast.description>雷霆兽是一种形似猪类的哺乳动物，能够通过高度特化的神经系统同步特化发电器官内盘状发电细胞的活动，从而产生强大电流。\n\n虽然最初它们被造出来是为了像四核蛞蝓一样生产生物电力，但历经数个世纪的自然演化，雷霆兽变得极度不稳定。雷霆兽能从远距离释放强力电击，一旦被宰杀还会对天气造成负面影响。幸好掠食者通常都会对它们敬而远之。</AA_Thunderbeast.description>
   <!--EN: thunderbeast-->
-  <AA_Thunderbeast.label>thunderbeast</AA_Thunderbeast.label>
+  <AA_Thunderbeast.label>雷霆兽</AA_Thunderbeast.label>
   <!--EN: horn-->
-  <AA_Thunderbeast.tools.0.label>horn</AA_Thunderbeast.tools.0.label>
+  <AA_Thunderbeast.tools.0.label>尖角</AA_Thunderbeast.tools.0.label>
   <!--EN: head-->
-  <AA_Thunderbeast.tools.2.label>head</AA_Thunderbeast.tools.2.label>
+  <AA_Thunderbeast.tools.2.label>头部</AA_Thunderbeast.tools.2.label>
 </LanguageData>

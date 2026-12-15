@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A large genetically-modified scorpion. No one really knows where they came from, but judging by its ability to rip apart living things within reach and shish kebab those outside of it, it’s a monster made for war.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_Barbslinger.description>A large genetically-modified scorpion. No one really knows where they came from, but judging by its ability to rip apart living things within reach and shish kebab those outside of it, it’s a monster made for war.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Barbslinger.description>
+  <AA_Barbslinger.description>一只经过基因改造的巨型蝎子。没人真正知道它们来自何方，但从它既能撕碎近身活物、又能将远处目标扎成肉串的能力来看，它就是为战争而生的怪物。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_Barbslinger.description>
   <!--EN: barbslinger-->
-  <AA_Barbslinger.label>barbslinger</AA_Barbslinger.label>
+  <AA_Barbslinger.label>毒刺蝎</AA_Barbslinger.label>
   <!--EN: left pincer-->
-  <AA_Barbslinger.tools.0.label>left pincer</AA_Barbslinger.tools.0.label>
+  <AA_Barbslinger.tools.0.label>左螯</AA_Barbslinger.tools.0.label>
   <!--EN: right pincer-->
-  <AA_Barbslinger.tools.1.label>right pincer</AA_Barbslinger.tools.1.label>
+  <AA_Barbslinger.tools.1.label>右螯</AA_Barbslinger.tools.1.label>
   <!--EN: head-->
-  <AA_Barbslinger.tools.3.label>head</AA_Barbslinger.tools.3.label>
+  <AA_Barbslinger.tools.3.label>头部</AA_Barbslinger.tools.3.label>
 </LanguageData>

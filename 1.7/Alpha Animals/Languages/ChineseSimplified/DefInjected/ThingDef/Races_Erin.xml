@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Erin (Hyaena Erinae), also commonly known as a Corpsemouth, is a disgusting genetically modified hyena with reptilian characteristics. Erins were created as a perfect scavenger, greatly preferring to feed on already dead animals than hunting them, although if no corpses are present they will resort to hunting their own prey or consuming butchered meat.\n\n.Erins will receive a considerable health boost if consuming fresh corpses that they didn't have to kill, making them both great at corpse disposal and as front line attackers if they are properly fed. Furthermore, they have the ability to regurgitate stomach acids as a dangerous ranged attack.-->
-  <AA_Erin.description>The Erin (Hyaena Erinae), also commonly known as a Corpsemouth, is a disgusting genetically modified hyena with reptilian characteristics. Erins were created as a perfect scavenger, greatly preferring to feed on already dead animals than hunting them, although if no corpses are present they will resort to hunting their own prey or consuming butchered meat.\n\n.Erins will receive a considerable health boost if consuming fresh corpses that they didn't have to kill, making them both great at corpse disposal and as front line attackers if they are properly fed. Furthermore, they have the ability to regurgitate stomach acids as a dangerous ranged attack.</AA_Erin.description>
+  <AA_Erin.description>艾琳兽（学名 Hyaena Erinae），也常被称为噬尸口，是一种令人作呕的基因改造鬣狗，带有爬行动物特征。艾琳兽被塑造成完美的食腐者，极度偏爱啃食已经死去的动物而非亲自捕猎，不过在没有尸体时它们也会转而捕杀猎物或食用屠宰好的肉类。\n\n如果艾琳兽食用了并非由自己击杀的新鲜尸体，便会获得可观的生命值加成，这让它们只要喂养得当，既能出色胜任尸体清理工作，也能充当前线猛攻手。此外，它们还能喷吐胃酸进行危险的远程攻击。</AA_Erin.description>
   <!--EN: erin-->
-  <AA_Erin.label>erin</AA_Erin.label>
+  <AA_Erin.label>艾琳兽</AA_Erin.label>
   <!--EN: left claw-->
-  <AA_Erin.tools.0.label>left claw</AA_Erin.tools.0.label>
+  <AA_Erin.tools.0.label>左爪</AA_Erin.tools.0.label>
   <!--EN: right claw-->
-  <AA_Erin.tools.1.label>right claw</AA_Erin.tools.1.label>
+  <AA_Erin.tools.1.label>右爪</AA_Erin.tools.1.label>
   <!--EN: fangs-->
-  <AA_Erin.tools.2.label>fangs</AA_Erin.tools.2.label>
+  <AA_Erin.tools.2.label>毒牙</AA_Erin.tools.2.label>
   <!--EN: head-->
-  <AA_Erin.tools.3.label>head</AA_Erin.tools.3.label>
+  <AA_Erin.tools.3.label>头部</AA_Erin.tools.3.label>
 </LanguageData>

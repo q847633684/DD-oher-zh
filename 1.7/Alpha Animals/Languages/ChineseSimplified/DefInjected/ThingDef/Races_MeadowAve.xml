@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A large flightless bird with colorful feathers. Mostly found in the plains eating fruits and berries, Meadow Aves naturally attract the eyes and hands of those who wander by. Many forget that underneath the majestic feathery coat is a wild animal with a razor sharp beak and claws to match.\n\nMeadow Aves are amazing mounts, much faster than horses, and if properly trained they can be ridden into battle at incredible speeds (this interaction needs the Giddy-Up, combat mounts mod, and it will make the Meadow Aves move 50% faster when used as mounts). They can also be found with wildly different colours.\n\nArt by Gon (check more at https://twitter.com/GON_again).-->
-  <AA_MeadowAve.description>A large flightless bird with colorful feathers. Mostly found in the plains eating fruits and berries, Meadow Aves naturally attract the eyes and hands of those who wander by. Many forget that underneath the majestic feathery coat is a wild animal with a razor sharp beak and claws to match.\n\nMeadow Aves are amazing mounts, much faster than horses, and if properly trained they can be ridden into battle at incredible speeds (this interaction needs the Giddy-Up, combat mounts mod, and it will make the Meadow Aves move 50% faster when used as mounts). They can also be found with wildly different colours.\n\nArt by Gon (check more at https://twitter.com/GON_again).</AA_MeadowAve.description>
+  <AA_MeadowAve.description>一种长着绚丽羽毛的大型不会飞的鸟类。它们多见于平原上啄食水果与浆果，自然会吸引路人的目光与抚摸。许多人却忘了，在那身华丽羽衣之下，潜藏着一头拥有剃刀般锐利鸟喙与利爪的野兽。\n\n草原巨鸟是极佳的坐骑，速度远胜马匹，若经过妥善训练还能以惊人速度骑乘冲阵（此交互需要 Giddy-Up 战斗坐骑模组，作为坐骑时草原巨鸟移速提升 50%）。它们的羽色也千变万化。\n\n美术：Gon（更多作品请访问 https://twitter.com/GON_again）。</AA_MeadowAve.description>
   <!--EN: meadow ave-->
-  <AA_MeadowAve.label>meadow ave</AA_MeadowAve.label>
+  <AA_MeadowAve.label>草原巨鸟</AA_MeadowAve.label>
   <!--EN: claws-->
-  <AA_MeadowAve.tools.0.label>claws</AA_MeadowAve.tools.0.label>
+  <AA_MeadowAve.tools.0.label>利爪</AA_MeadowAve.tools.0.label>
   <!--EN: head-->
-  <AA_MeadowAve.tools.2.label>head</AA_MeadowAve.tools.2.label>
+  <AA_MeadowAve.tools.2.label>头部</AA_MeadowAve.tools.2.label>
 </LanguageData>

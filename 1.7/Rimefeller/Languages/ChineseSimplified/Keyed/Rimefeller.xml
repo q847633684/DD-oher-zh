@@ -1,127 +1,127 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Allowed Crafting Skill {0}-->
-  <AllowedCraftingSkill>Allowed Crafting Skill {0}</AllowedCraftingSkill>
+  <AllowedCraftingSkill>允许的手工技能等级 {0}</AllowedCraftingSkill>
   <!--EN: Cannot change mode while curing-->
-  <CantModeAutoclave>Cannot change mode while curing</CantModeAutoclave>
+  <CantModeAutoclave>固化过程中无法切换模式</CantModeAutoclave>
   <!--EN: Clean Spill-->
-  <CleanOilSpill>Clean Spill</CleanOilSpill>
+  <CleanOilSpill>清理油污</CleanOilSpill>
   <!--EN: Cleanup Oil spills or Napalm trails-->
-  <CleanOilSpillDesc>Cleanup Oil spills or Napalm trails</CleanOilSpillDesc>
+  <CleanOilSpillDesc>清理原油泄漏或凝固汽油痕迹</CleanOilSpillDesc>
   <!--EN: Toggle between curing plasteel or composite at this autoclave-->
-  <CommandCompositeModeDesc>Toggle between curing plasteel or composite at this autoclave</CommandCompositeModeDesc>
+  <CommandCompositeModeDesc>在此高压釜中切换固化玻璃钢或复合材料模式</CommandCompositeModeDesc>
   <!--EN: Toggle the valve open or closed-->
-  <CommandDesignateOpenCloseValveDescRimefeller>Toggle the valve open or closed</CommandDesignateOpenCloseValveDescRimefeller>
+  <CommandDesignateOpenCloseValveDescRimefeller>开启或关闭阀门</CommandDesignateOpenCloseValveDescRimefeller>
   <!--EN: Toggle Valve-->
-  <CommandDesignateOpenCloseValveLabelRimefeller>Toggle Valve</CommandDesignateOpenCloseValveLabelRimefeller>
+  <CommandDesignateOpenCloseValveLabelRimefeller>切换阀门</CommandDesignateOpenCloseValveLabelRimefeller>
   <!--EN: Products-->
-  <ConsoleProducts>Products</ConsoleProducts>
+  <ConsoleProducts>产品</ConsoleProducts>
   <!--EN: Console Settings-->
-  <ConsoleSettings>Console Settings</ConsoleSettings>
+  <ConsoleSettings>控制台设置</ConsoleSettings>
   <!--EN: Not working-->
-  <CrackerNotWorking>Not working</CrackerNotWorking>
+  <CrackerNotWorking>未运行</CrackerNotWorking>
   <!--EN: Cure Composite-->
-  <CureComposite>Cure Composite</CureComposite>
+  <CureComposite>固化复合材料</CureComposite>
   <!--EN: Cure Plasteel-->
-  <CurePlasteel>Cure Plasteel</CurePlasteel>
+  <CurePlasteel>固化玻璃钢</CurePlasteel>
   <!--EN: Curing failed due to power loss-->
-  <CuringFailed>Curing failed due to power loss</CuringFailed>
+  <CuringFailed>因断电导致固化失败</CuringFailed>
   <!--EN: Curing Time: {0}-->
-  <CuringTime>Curing Time: {0}</CuringTime>
+  <CuringTime>固化时间：{0}</CuringTime>
   <!--EN: Deconstruct Pipeline-->
-  <DesignatorRemovePipeline>Deconstruct Pipeline</DesignatorRemovePipeline>
+  <DesignatorRemovePipeline>拆除管道</DesignatorRemovePipeline>
   <!--EN: Deconstruct oil pipeline-->
-  <DesignatorRemovePipelineDesc>Deconstruct oil pipeline</DesignatorRemovePipelineDesc>
+  <DesignatorRemovePipelineDesc>拆除输油管道</DesignatorRemovePipelineDesc>
   <!--EN: Discord-->
-  <DiscordButton>Discord</DiscordButton>
+  <DiscordButton>Discord社区</DiscordButton>
   <!--EN: Drain Tank-->
-  <DrainStorageTank>Drain Tank</DrainStorageTank>
+  <DrainStorageTank>排空储罐</DrainStorageTank>
   <!--EN: Drain the contents of this tank to other available tanks-->
-  <DrainStorageTankDesc>Drain the contents of this tank to other available tanks</DrainStorageTankDesc>
+  <DrainStorageTankDesc>将此储罐中的液体排入其他可用储罐</DrainStorageTankDesc>
   <!--EN: Drilling oil well-->
-  <DrillingPhase>Drilling oil well</DrillingPhase>
+  <DrillingPhase>正在钻探油井</DrillingPhase>
   <!--EN: The oil derrick has been constructed, but the well still needs to be drilled.\n\nA colonist with the mining skill must supervise the drilling operation until it is complete.\n\nUp to 3 colonists can supervise the drilling at the same time to speed up the process\n\nProgress: {0}-->
-  <DrillingPhaseDesc>The oil derrick has been constructed, but the well still needs to be drilled.\n\nA colonist with the mining skill must supervise the drilling operation until it is complete.\n\nUp to 3 colonists can supervise the drilling at the same time to speed up the process\n\nProgress: {0}</DrillingPhaseDesc>
+  <DrillingPhaseDesc>井架已建造完成，但油井仍需钻探。\n\n需要具备采矿技能的殖民者监督钻井作业直至完成。\n\n最多可有3名殖民者同时监督钻井以加快进度。\n\n进度：{0}</DrillingPhaseDesc>
   <!--EN: Drilling Progress: {0}-->
-  <DrillingProgress>Drilling Progress: {0}</DrillingProgress>
+  <DrillingProgress>钻井进度：{0}</DrillingProgress>
   <!--EN: Dubs Mods Discord-->
-  <DubsModsDiscord>Dubs Mods Discord</DubsModsDiscord>
+  <DubsModsDiscord>Dubs模组Discord社区</DubsModsDiscord>
   <!--EN: Fuel usage: {0} L/day-->
-  <FuelPowerplantUsage>Fuel usage: {0} L/day</FuelPowerplantUsage>
+  <FuelPowerplantUsage>燃料消耗：{0} 升/天</FuelPowerplantUsage>
   <!--EN: Fuel Pump Limit-->
-  <FuelPumpLimit>Fuel Pump Limit</FuelPumpLimit>
+  <FuelPumpLimit>燃料泵上限</FuelPumpLimit>
   <!--EN: Pump fuel until this amount is reached, Tick to enable-->
-  <FuelPumpLimitTip>Pump fuel until this amount is reached, Tick to enable</FuelPumpLimitTip>
+  <FuelPumpLimitTip>泵出燃料直至达到此数量，勾选以启用</FuelPumpLimitTip>
   <!--EN: Fuel Storage: {0} / {1}L-->
-  <FuelStorage>Fuel Storage: {0} / {1}L</FuelStorage>
+  <FuelStorage>燃料储量：{0} / {1}升</FuelStorage>
   <!--EN: Fuel Production Limit {0}-->
-  <FuelStorageLimit>Fuel Production Limit {0}</FuelStorageLimit>
+  <FuelStorageLimit>燃料生产上限 {0}</FuelStorageLimit>
   <!--EN: Crackers will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable-->
-  <FuelStoragelimitTip>Crackers will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable</FuelStoragelimitTip>
+  <FuelStoragelimitTip>达到上限时裂解装置将停止运行，低于下限时重新启动。\n\n勾选以启用</FuelStoragelimitTip>
   <!--EN: Generate floors-->
-  <GenerateFloors>Generate floors</GenerateFloors>
+  <GenerateFloors>生成地板</GenerateFloors>
   <!--EN: Generate synthylene floor styles from other flooring-->
-  <GenerateFloorsDesc>Generate synthylene floor styles from other flooring</GenerateFloorsDesc>
+  <GenerateFloorsDesc>基于其他地板样式生成合成烯地板</GenerateFloorsDesc>
   <!--EN: Global Settings-->
-  <GlobalSettings>Global Settings</GlobalSettings>
+  <GlobalSettings>全局设置</GlobalSettings>
   <!--EN: Kick over-->
-  <KickOver>Kick over</KickOver>
+  <KickOver>踢翻</KickOver>
   <!--EN: Kick the barrel over and spill the oil onto the ground-->
-  <KickOverDesc>Kick the barrel over and spill the oil onto the ground</KickOverDesc>
+  <KickOverDesc>踢翻油桶并将原油倾倒在地面上</KickOverDesc>
   <!--EN: Reduce Power-->
-  <LowerRefinerPower>Reduce Power</LowerRefinerPower>
+  <LowerRefinerPower>降低功率</LowerRefinerPower>
   <!--EN: Reduces the power used by the refiner to reduce the output-->
-  <LowerRefinerPowerDesc>Reduces the power used by the refiner to reduce the output</LowerRefinerPowerDesc>
+  <LowerRefinerPowerDesc>降低精炼机的耗电量以减少产量</LowerRefinerPowerDesc>
   <!--EN: No connected refineries or crackers ready for work-->
-  <NoRefinerNeedsWork>No connected refineries or crackers ready for work</NoRefinerNeedsWork>
+  <NoRefinerNeedsWork>没有已连接且需要运行的精炼机或裂解装置</NoRefinerNeedsWork>
   <!--EN: No uncured plasteel-->
-  <NoUncuredPlasteel>No uncured plasteel</NoUncuredPlasteel>
+  <NoUncuredPlasteel>没有未固化的玻璃钢</NoUncuredPlasteel>
   <!--EN: No uncured synthamide-->
-  <NoUncuredSynthamide>No uncured synthamide</NoUncuredSynthamide>
+  <NoUncuredSynthamide>没有未固化的合成酰胺</NoUncuredSynthamide>
   <!--EN: Oil Storage: {0} / {1}L-->
-  <OilStorage>Oil Storage: {0} / {1}L</OilStorage>
+  <OilStorage>原油储量：{0} / {1}升</OilStorage>
   <!--EN: Oil Production Limit {0}-->
-  <OilStorageLimit>Oil Production Limit {0}</OilStorageLimit>
+  <OilStorageLimit>原油生产上限 {0}</OilStorageLimit>
   <!--EN: Oil wells will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable-->
-  <OilStoragelimitTip>Oil wells will stop once they reach the maximum, then work again once it falls below the minimum.\n\nTick to enable</OilStoragelimitTip>
+  <OilStoragelimitTip>达到上限时油井将停止运行，低于下限时重新启动。\n\n勾选以启用</OilStoragelimitTip>
   <!--EN: Oil:{0}/h Fuel:{1}/h-->
-  <OilToFuelReadout>Oil:{0}/h Fuel:{1}/h</OilToFuelReadout>
+  <OilToFuelReadout>原油：{0}/小时 燃料：{1}/小时</OilToFuelReadout>
   <!--EN: Well Capacity: {0} L/day-->
-  <OilWellCapacity>Well Capacity: {0} L/day</OilWellCapacity>
+  <OilWellCapacity>油井产能：{0} 升/天</OilWellCapacity>
   <!--EN: Pick Synthylene Colour-->
-  <PickSynthyleneColour>Pick Synthylene Colour</PickSynthyleneColour>
+  <PickSynthyleneColour>选择合成烯颜色</PickSynthyleneColour>
   <!--EN: Pick the colour of synthylene this refiner produces-->
-  <PickSynthyleneColourDesc>Pick the colour of synthylene this refiner produces</PickSynthyleneColourDesc>
+  <PickSynthyleneColourDesc>选择此精炼机生产的合成烯颜色</PickSynthyleneColourDesc>
   <!--EN: Piped Capacity: {0} L/day-->
-  <PipedOilPumpCapacity>Piped Capacity: {0} L/day</PipedOilPumpCapacity>
+  <PipedOilPumpCapacity>管网总产能：{0} 升/天</PipedOilPumpCapacity>
   <!--EN: Too close to existing wellhead, Place directly over an unused well to access it again-->
-  <PlaceDirectlyOverWell>Too close to existing wellhead, Place directly over an unused well to access it again</PlaceDirectlyOverWell>
+  <PlaceDirectlyOverWell>距离现有井口过近，请直接放置在闲置井口正上方以重新启用</PlaceDirectlyOverWell>
   <!--EN: Production paused-->
-  <ProductionPaused>Production paused</ProductionPaused>
+  <ProductionPaused>生产已暂停</ProductionPaused>
   <!--EN: Increase Power-->
-  <RaiseRefinerPower>Increase Power</RaiseRefinerPower>
+  <RaiseRefinerPower>提高功率</RaiseRefinerPower>
   <!--EN: Increases the power used by the refiner to increase the output-->
-  <RaiseRefinerPowerDesc>Increases the power used by the refiner to increase the output</RaiseRefinerPowerDesc>
+  <RaiseRefinerPowerDesc>提高精炼机的耗电量以增加产量</RaiseRefinerPowerDesc>
   <!--EN: Buffer: {0}-->
-  <RefineryBuffer>Buffer: {0}</RefineryBuffer>
+  <RefineryBuffer>缓存：{0}</RefineryBuffer>
   <!--EN: A working Ground-penetrating scanner is needed to see deep oil reservoirs-->
-  <RequiresDeepScanner>A working Ground-penetrating scanner is needed to see deep oil reservoirs</RequiresDeepScanner>
+  <RequiresDeepScanner>需要正常运行的地质扫描仪才能探测深层油藏</RequiresDeepScanner>
   <!--EN: A working Resource console is needed to see oil reservoirs-->
-  <RequiresResourceConsole>A working Resource console is needed to see oil reservoirs</RequiresResourceConsole>
+  <RequiresResourceConsole>需要正常运行的资源控制台才能探测油藏</RequiresResourceConsole>
   <!--EN: Resource console-->
-  <ResourceConsoleAlert>Resource console</ResourceConsoleAlert>
+  <ResourceConsoleAlert>资源控制台</ResourceConsoleAlert>
   <!--EN: Open the bills tab on the resource console to change settings for oil and fuel production and add bills for refineries-->
-  <ResourceConsoleAlertDesc>Open the bills tab on the resource console to change settings for oil and fuel production and add bills for refineries</ResourceConsoleAlertDesc>
+  <ResourceConsoleAlertDesc>打开资源控制台的清单选项卡，以调整原油与燃料生产设置并为精炼机添加清单</ResourceConsoleAlertDesc>
   <!--EN: Rimefeller Wiki-->
-  <RimefellerWiki>Rimefeller Wiki</RimefellerWiki>
+  <RimefellerWiki>边缘石油百科</RimefellerWiki>
   <!--EN: Piped Fuel Storage: {0}L-->
-  <TotalFuelStorage>Piped Fuel Storage: {0}L</TotalFuelStorage>
+  <TotalFuelStorage>管网燃料总储量：{0}升</TotalFuelStorage>
   <!--EN: Piped Oil Storage: {0} L ({1})-->
-  <TotalOilStorage>Piped Oil Storage: {0} L ({1})</TotalOilStorage>
+  <TotalOilStorage>管网原油总储量：{0} 升（{1}）</TotalOilStorage>
   <!--EN: Valve Closed-->
-  <ValveClosedRimefeller>Valve Closed</ValveClosedRimefeller>
+  <ValveClosedRimefeller>阀门已关闭</ValveClosedRimefeller>
   <!--EN: Well Pressure: x{0}-->
-  <WellPressure>Well Pressure: x{0}</WellPressure>
+  <WellPressure>油井压力：x{0}</WellPressure>
   <!--EN: Wiki-->
-  <WikiButton>Wiki</WikiButton>
+  <WikiButton>百科</WikiButton>
 </LanguageData>

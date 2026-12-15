@@ -1,93 +1,93 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Add event-->
-  <ST_AddAnimationEvent>Add event</ST_AddAnimationEvent>
+  <ST_AddAnimationEvent>添加事件</ST_AddAnimationEvent>
   <!--EN: Add Key-->
-  <ST_AddKey>Add Key</ST_AddKey>
+  <ST_AddKey>添加键</ST_AddKey>
   <!--EN: Add keyframe-->
-  <ST_AddKeyFrame>Add keyframe</ST_AddKeyFrame>
+  <ST_AddKeyFrame>添加关键帧</ST_AddKeyFrame>
   <!--EN: Add Property-->
-  <ST_AddProperty>Add Property</ST_AddProperty>
+  <ST_AddProperty>添加属性</ST_AddProperty>
   <!--EN: Animator-->
-  <ST_AnimationWindow>Animator</ST_AnimationWindow>
+  <ST_AnimationWindow>动画器</ST_AnimationWindow>
   <!--EN: Conditions-->
-  <ST_Conditions>Conditions</ST_Conditions>
+  <ST_Conditions>条件</ST_Conditions>
   <!--EN: Controller-->
-  <ST_ControllerWindow>Controller</ST_ControllerWindow>
+  <ST_ControllerWindow>控制器</ST_ControllerWindow>
   <!--EN: Copy-->
-  <ST_Copy>Copy</ST_Copy>
+  <ST_Copy>复制</ST_Copy>
   <!--EN: Create new BlendTree in State-->
-  <ST_CreateBlendTree>Create new BlendTree in State</ST_CreateBlendTree>
+  <ST_CreateBlendTree>在状态中新建混合树</ST_CreateBlendTree>
   <!--EN: Create New Clip...-->
-  <ST_CreateNewClip>Create New Clip...</ST_CreateNewClip>
+  <ST_CreateNewClip>新建动画片段...</ST_CreateNewClip>
   <!--EN: Create State-->
-  <ST_CreateState>Create State</ST_CreateState>
+  <ST_CreateState>创建状态</ST_CreateState>
   <!--EN: Create Sub-State Machine-->
-  <ST_CreateSubState>Create Sub-State Machine</ST_CreateSubState>
+  <ST_CreateSubState>创建子状态机</ST_CreateSubState>
   <!--EN: Curves-->
-  <ST_CurvesTab>Curves</ST_CurvesTab>
+  <ST_CurvesTab>曲线</ST_CurvesTab>
   <!--EN: Cycle Offset-->
-  <ST_CycleOffset>Cycle Offset</ST_CycleOffset>
+  <ST_CycleOffset>循环偏移</ST_CycleOffset>
   <!--EN: Delete-->
-  <ST_Delete>Delete</ST_Delete>
+  <ST_Delete>删除</ST_Delete>
   <!--EN: Dopesheet-->
-  <ST_DopesheetTab>Dopesheet</ST_DopesheetTab>
+  <ST_DopesheetTab>摄影表</ST_DopesheetTab>
   <!--EN: Injected-->
-  <ST_Injected>Injected</ST_Injected>
+  <ST_Injected>已注入</ST_Injected>
   <!--EN: Layers-->
-  <ST_Layers>Layers</ST_Layers>
+  <ST_Layers>图层</ST_Layers>
   <!--EN: Loop-->
-  <ST_Loop>Loop</ST_Loop>
+  <ST_Loop>循环</ST_Loop>
   <!--EN: Make Transition-->
-  <ST_MakeTransition>Make Transition</ST_MakeTransition>
+  <ST_MakeTransition>创建过渡</ST_MakeTransition>
   <!--EN: Mirror-->
-  <ST_Mirror>Mirror</ST_Mirror>
+  <ST_Mirror>镜像</ST_Mirror>
   <!--EN: Motion-->
-  <ST_MotionFile>Motion</ST_MotionFile>
+  <ST_MotionFile>动作</ST_MotionFile>
   <!--EN: Speed-->
-  <ST_MotionSpeed>Speed</ST_MotionSpeed>
+  <ST_MotionSpeed>速度</ST_MotionSpeed>
   <!--EN: Multiplier-->
-  <ST_MotionSpeedMultiplier>Multiplier</ST_MotionSpeedMultiplier>
+  <ST_MotionSpeedMultiplier>倍率</ST_MotionSpeedMultiplier>
   <!--EN: Motion Time-->
-  <ST_MotionTime>Motion Time</ST_MotionTime>
+  <ST_MotionTime>动作时间</ST_MotionTime>
   <!--EN: No Controller Parameters-->
-  <ST_NoControllerParameters>No Controller Parameters</ST_NoControllerParameters>
+  <ST_NoControllerParameters>无控制器参数</ST_NoControllerParameters>
   <!--EN: No Function Selected-->
-  <ST_NoFunctionSelected>No Function Selected</ST_NoFunctionSelected>
+  <ST_NoFunctionSelected>未选择函数</ST_NoFunctionSelected>
   <!--EN: Parameters-->
-  <ST_Parameters>Parameters</ST_Parameters>
+  <ST_Parameters>参数</ST_Parameters>
   <!--EN: Paste-->
-  <ST_Paste>Paste</ST_Paste>
+  <ST_Paste>粘贴</ST_Paste>
   <!--EN: Pause the animation-->
-  <ST_PauseAnimationTooltip>Pause the animation</ST_PauseAnimationTooltip>
+  <ST_PauseAnimationTooltip>暂停动画</ST_PauseAnimationTooltip>
   <!--EN: Play the animation-->
-  <ST_PlayAnimationTooltip>Play the animation</ST_PlayAnimationTooltip>
+  <ST_PlayAnimationTooltip>播放动画</ST_PlayAnimationTooltip>
   <!--EN: Preview-->
-  <ST_PreviewAnimation>Preview</ST_PreviewAnimation>
+  <ST_PreviewAnimation>预览</ST_PreviewAnimation>
   <!--EN: Enable/disable preview mode of entity's animation in-game-->
-  <ST_PreviewAnimationTooltip>Enable/disable preview mode of entity's animation in-game</ST_PreviewAnimationTooltip>
+  <ST_PreviewAnimationTooltip>启用/禁用实体在游戏中的动画预览模式</ST_PreviewAnimationTooltip>
   <!--EN: Delete Key-->
-  <ST_RemoveKey>Delete Key</ST_RemoveKey>
+  <ST_RemoveKey>删除键</ST_RemoveKey>
   <!--EN: Remove Properties-->
-  <ST_RemoveProperties>Remove Properties</ST_RemoveProperties>
+  <ST_RemoveProperties>移除属性</ST_RemoveProperties>
   <!--EN: Set as Layer Default State-->
-  <ST_SetStateDefault>Set as Layer Default State</ST_SetStateDefault>
+  <ST_SetStateDefault>设为图层默认状态</ST_SetStateDefault>
   <!--EN: Go to the beginning of the animation-->
-  <ST_SkipFrameBeginningTooltip>Go to the beginning of the animation</ST_SkipFrameBeginningTooltip>
+  <ST_SkipFrameBeginningTooltip>跳转到动画开头</ST_SkipFrameBeginningTooltip>
   <!--EN: Go to the end of the animation-->
-  <ST_SkipFrameEndTooltip>Go to the end of the animation</ST_SkipFrameEndTooltip>
+  <ST_SkipFrameEndTooltip>跳转到动画末尾</ST_SkipFrameEndTooltip>
   <!--EN: Go to next keyframe-->
-  <ST_SkipFrameNextTooltip>Go to next keyframe</ST_SkipFrameNextTooltip>
+  <ST_SkipFrameNextTooltip>跳转到下一关键帧</ST_SkipFrameNextTooltip>
   <!--EN: Go to previous keyframe-->
-  <ST_SkipFramePreviousTooltip>Go to previous keyframe</ST_SkipFramePreviousTooltip>
+  <ST_SkipFramePreviousTooltip>跳转到上一关键帧</ST_SkipFramePreviousTooltip>
   <!--EN: Transitions-->
-  <ST_TransitionList>Transitions</ST_TransitionList>
+  <ST_TransitionList>过渡</ST_TransitionList>
   <!--EN: Mute-->
-  <ST_TransitionMute>Mute</ST_TransitionMute>
+  <ST_TransitionMute>禁用过渡</ST_TransitionMute>
   <!--EN: Solo-->
-  <ST_TransitionSolo>Solo</ST_TransitionSolo>
+  <ST_TransitionSolo>独奏过渡</ST_TransitionSolo>
   <!--EN: UnsupportedType-->
-  <ST_UnsupportedType>UnsupportedType</ST_UnsupportedType>
+  <ST_UnsupportedType>不支持的类型</ST_UnsupportedType>
   <!--EN: Write Defaults-->
-  <ST_WriteDefaults>Write Defaults</ST_WriteDefaults>
+  <ST_WriteDefaults>写入默认值</ST_WriteDefaults>
 </LanguageData>

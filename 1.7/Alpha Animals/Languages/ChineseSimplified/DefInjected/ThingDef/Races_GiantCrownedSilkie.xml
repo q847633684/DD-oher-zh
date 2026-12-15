@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A large flightless bird, genetically modified to produce both edible eggs and a valuable silk-like textile. The giant crowned silkie was designed from the ground up as a versatile farm animal, perfectly domesticated and -contrary to other ratites- showing very little aggression.\n\nIt is not uncommon to see flocks of silkies grazing in pastures all along the Rim. They are however not usually found in the wild, and when they are there is often a tale of violence behind their roaming around unprotected.-->
-  <AA_GiantCrownedSilkie.description>A large flightless bird, genetically modified to produce both edible eggs and a valuable silk-like textile. The giant crowned silkie was designed from the ground up as a versatile farm animal, perfectly domesticated and -contrary to other ratites- showing very little aggression.\n\nIt is not uncommon to see flocks of silkies grazing in pastures all along the Rim. They are however not usually found in the wild, and when they are there is often a tale of violence behind their roaming around unprotected.</AA_GiantCrownedSilkie.description>
+  <AA_GiantCrownedSilkie.description>一种大型不会飞的鸟类，经过基因改造以同时产出可食用蛋与珍贵的丝状织物。巨型冠丝鸡从零开始就被设计为全能农场牲畜，高度驯化，且与其他平胸鸟类相反，几乎毫无攻击性。\n\n在边缘星域各地的牧场上，成群的巨型冠丝鸡悠闲觅食并不罕见。不过野外通常看不到它们的身影，一旦在野外发现它们，背后往往隐藏着一段主人惨遭横祸的血腥往事。</AA_GiantCrownedSilkie.description>
   <!--EN: giant crowned silkie-->
-  <AA_GiantCrownedSilkie.label>giant crowned silkie</AA_GiantCrownedSilkie.label>
+  <AA_GiantCrownedSilkie.label>巨型冠丝鸡</AA_GiantCrownedSilkie.label>
   <!--EN: claws-->
-  <AA_GiantCrownedSilkie.tools.0.label>claws</AA_GiantCrownedSilkie.tools.0.label>
+  <AA_GiantCrownedSilkie.tools.0.label>利爪</AA_GiantCrownedSilkie.tools.0.label>
   <!--EN: head-->
-  <AA_GiantCrownedSilkie.tools.2.label>head</AA_GiantCrownedSilkie.tools.2.label>
+  <AA_GiantCrownedSilkie.tools.2.label>头部</AA_GiantCrownedSilkie.tools.2.label>
 </LanguageData>

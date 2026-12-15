@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Add Trash category-->
-  <Davai_CreateTrashCategory_Label>Add Trash category</Davai_CreateTrashCategory_Label>
+  <Davai_CreateTrashCategory_Label>添加“垃圾”分类</Davai_CreateTrashCategory_Label>
   <!--EN: New category for trash like Toxic wastepack, etc.-->
-  <Davai_CreateTrashCategory_Tooltip>New category for trash like Toxic wastepack, etc.</Davai_CreateTrashCategory_Tooltip>
+  <Davai_CreateTrashCategory_Tooltip>新增用于存放剧毒垃圾袋等垃圾的分类。</Davai_CreateTrashCategory_Tooltip>
   <!--EN: Move Baby food to Meals category-->
-  <Davai_MoveBabyFoodToMealsCategory_Label>Move Baby food to Meals category</Davai_MoveBabyFoodToMealsCategory_Label>
+  <Davai_MoveBabyFoodToMealsCategory_Label>将婴儿食品移动至“餐食”分类</Davai_MoveBabyFoodToMealsCategory_Label>
 </LanguageData>

@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A large crate that can hold up to 24 stacks of various items.-->
-  <sbz_Crate.description>A large crate that can hold up to 24 stacks of various items.</sbz_Crate.description>
+  <sbz_Crate.description>可容纳最多 24 组各类物品的大型木箱。</sbz_Crate.description>
   <!--EN: large crate-->
-  <sbz_Crate.label>large crate</sbz_Crate.label>
+  <sbz_Crate.label>大型木箱</sbz_Crate.label>
   <!--EN: A half pallet that can hold up to 12 stacks of various items.-->
-  <sbz_HalfPallet.description>A half pallet that can hold up to 12 stacks of various items.</sbz_HalfPallet.description>
+  <sbz_HalfPallet.description>可容纳最多 12 组各类物品的半幅货盘。</sbz_HalfPallet.description>
   <!--EN: half pallet-->
-  <sbz_HalfPallet.label>half pallet</sbz_HalfPallet.label>
+  <sbz_HalfPallet.label>半幅货盘</sbz_HalfPallet.label>
   <!--EN: A crate that can hold up to 12 stacks of various items.-->
-  <sbz_MidCrate.description>A crate that can hold up to 12 stacks of various items.</sbz_MidCrate.description>
+  <sbz_MidCrate.description>可容纳最多 12 组各类物品的木箱。</sbz_MidCrate.description>
   <!--EN: crate-->
-  <sbz_MidCrate.label>crate</sbz_MidCrate.label>
+  <sbz_MidCrate.label>木箱</sbz_MidCrate.label>
   <!--EN: A mini pallet that can hold up to 6 stacks of various items.-->
-  <sbz_MiniPallet.description>A mini pallet that can hold up to 6 stacks of various items.</sbz_MiniPallet.description>
+  <sbz_MiniPallet.description>可容纳最多 6 组各类物品的迷你货盘。</sbz_MiniPallet.description>
   <!--EN: mini pallet-->
-  <sbz_MiniPallet.label>mini pallet</sbz_MiniPallet.label>
+  <sbz_MiniPallet.label>迷你货盘</sbz_MiniPallet.label>
   <!--EN: A pallet that can hold up to 24 stacks of various items.-->
-  <sbz_Pallet.description>A pallet that can hold up to 24 stacks of various items.</sbz_Pallet.description>
+  <sbz_Pallet.description>可容纳最多 24 组各类物品的货盘。</sbz_Pallet.description>
   <!--EN: pallet-->
-  <sbz_Pallet.label>pallet</sbz_Pallet.label>
+  <sbz_Pallet.label>货盘</sbz_Pallet.label>
   <!--EN: A small crate that can hold up to 6 stacks of various items.-->
-  <sbz_SmallCrate.description>A small crate that can hold up to 6 stacks of various items.</sbz_SmallCrate.description>
+  <sbz_SmallCrate.description>可容纳最多 6 组各类物品的小型木箱。</sbz_SmallCrate.description>
   <!--EN: small crate-->
-  <sbz_SmallCrate.label>small crate</sbz_SmallCrate.label>
+  <sbz_SmallCrate.label>小型木箱</sbz_SmallCrate.label>
   <!--EN: A tall crate that can hold up to 24 stacks of various items.-->
-  <sbz_TallCrate.description>A tall crate that can hold up to 24 stacks of various items.</sbz_TallCrate.description>
+  <sbz_TallCrate.description>可容纳最多 24 组各类物品的高型木箱。</sbz_TallCrate.description>
   <!--EN: tall crate-->
-  <sbz_TallCrate.label>tall crate</sbz_TallCrate.label>
+  <sbz_TallCrate.label>高型木箱</sbz_TallCrate.label>
 </LanguageData>

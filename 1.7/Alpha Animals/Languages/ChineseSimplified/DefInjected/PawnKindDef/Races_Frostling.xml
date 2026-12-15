@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: frostling-->
-  <AA_Frostling.label>frostling</AA_Frostling.label>
+  <AA_Frostling.label>霜寒兽</AA_Frostling.label>
   <!--EN: frostling cub-->
-  <AA_Frostling.lifeStages.0.label>frostling cub</AA_Frostling.lifeStages.0.label>
+  <AA_Frostling.lifeStages.0.label>霜寒兽幼崽</AA_Frostling.lifeStages.0.label>
   <!--EN: frostling puppies-->
-  <AA_Frostling.lifeStages.0.labelPlural>frostling puppies</AA_Frostling.lifeStages.0.labelPlural>
+  <AA_Frostling.lifeStages.0.labelPlural>霜寒兽幼崽</AA_Frostling.lifeStages.0.labelPlural>
 </LanguageData>

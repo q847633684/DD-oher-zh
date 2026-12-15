@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Very large arthropods reminiscent of oversized Hercules beetles, they are peaceful herbivores that originate from a mysterious Rimworld orbiting a very faint star, perpetually covered in darkness.-->
-  <AA_CrepuscularBeetle.description>Very large arthropods reminiscent of oversized Hercules beetles, they are peaceful herbivores that originate from a mysterious Rimworld orbiting a very faint star, perpetually covered in darkness.</AA_CrepuscularBeetle.description>
+  <AA_CrepuscularBeetle.description>体型极为庞大的节肢动物，酷似超大号的长戟大兜虫。它们是温顺的草食动物，起源于一颗环绕微弱恒星、终年笼罩在黑暗中的神秘边缘世界。</AA_CrepuscularBeetle.description>
   <!--EN: crepuscular beetle-->
-  <AA_CrepuscularBeetle.label>crepuscular beetle</AA_CrepuscularBeetle.label>
+  <AA_CrepuscularBeetle.label>暮光甲虫</AA_CrepuscularBeetle.label>
   <!--EN: Peaceful farm animals that occasionally shed metallic husks that can be used as steel, thus negating the need for heavy machinery in mining operations.-->
-  <AA_IronhuskBeetle.description>Peaceful farm animals that occasionally shed metallic husks that can be used as steel, thus negating the need for heavy machinery in mining operations.</AA_IronhuskBeetle.description>
+  <AA_IronhuskBeetle.description>温顺的农场动物，偶尔会蜕下可用作钢铁的金属外壳，从而免去了采矿作业中对重型机械的需求。</AA_IronhuskBeetle.description>
   <!--EN: ironhusk beetle-->
-  <AA_IronhuskBeetle.label>ironhusk beetle</AA_IronhuskBeetle.label>
+  <AA_IronhuskBeetle.label>铁壳甲虫</AA_IronhuskBeetle.label>
 </LanguageData>

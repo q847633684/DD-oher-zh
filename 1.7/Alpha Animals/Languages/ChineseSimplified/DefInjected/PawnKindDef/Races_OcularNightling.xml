@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: ocular nightling-->
-  <AA_OcularNightling.label>ocular nightling</AA_OcularNightling.label>
+  <AA_OcularNightling.label>眼球夜行兽</AA_OcularNightling.label>
   <!--EN: ocular nightling cub-->
-  <AA_OcularNightling.lifeStages.0.label>ocular nightling cub</AA_OcularNightling.lifeStages.0.label>
+  <AA_OcularNightling.lifeStages.0.label>眼球夜行兽幼崽</AA_OcularNightling.lifeStages.0.label>
   <!--EN: ocular nightling puppies-->
-  <AA_OcularNightling.lifeStages.0.labelPlural>ocular nightling puppies</AA_OcularNightling.lifeStages.0.labelPlural>
+  <AA_OcularNightling.lifeStages.0.labelPlural>眼球夜行兽幼崽</AA_OcularNightling.lifeStages.0.labelPlural>
 </LanguageData>

@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Impact Damage-->
-  <BuildingCollisionMultiplier.label>Impact Damage</BuildingCollisionMultiplier.label>
+  <BuildingCollisionMultiplier.label>撞击伤害</BuildingCollisionMultiplier.label>
   <!--EN: Impact Damage Received-->
-  <BuildingCollisionRecoilMultiplier.label>Impact Damage Received</BuildingCollisionRecoilMultiplier.label>
+  <BuildingCollisionRecoilMultiplier.label>承受撞击伤害</BuildingCollisionRecoilMultiplier.label>
   <!--EN: Charge Rate-->
-  <ChargeRate.label>Charge Rate</ChargeRate.label>
+  <ChargeRate.label>充电速率</ChargeRate.label>
   <!--EN: Discharge Rate-->
-  <DischargeRate.label>Discharge Rate</DischargeRate.label>
+  <DischargeRate.label>放电速率</DischargeRate.label>
   <!--EN: Fuel Capacity-->
-  <FuelCapacity.label>Fuel Capacity</FuelCapacity.label>
+  <FuelCapacity.label>燃料容量</FuelCapacity.label>
   <!--EN: Fuel Consumption-->
-  <FuelConsumptionRate.label>Fuel Consumption</FuelConsumptionRate.label>
+  <FuelConsumptionRate.label>燃料消耗</FuelConsumptionRate.label>
   <!--EN: Off Road Cost-->
-  <OffRoadMultiplier.label>Off Road Cost</OffRoadMultiplier.label>
+  <OffRoadMultiplier.label>越野消耗</OffRoadMultiplier.label>
   <!--EN: Impact Damage-->
-  <PawnCollisionMultiplier.label>Impact Damage</PawnCollisionMultiplier.label>
+  <PawnCollisionMultiplier.label>撞击伤害</PawnCollisionMultiplier.label>
   <!--EN: Impact Damage Received-->
-  <PawnCollisionRecoilMultiplier.label>Impact Damage Received</PawnCollisionRecoilMultiplier.label>
+  <PawnCollisionRecoilMultiplier.label>承受撞击伤害</PawnCollisionRecoilMultiplier.label>
   <!--EN: Winter Cost-->
-  <WinterCostMultiplier.label>Winter Cost</WinterCostMultiplier.label>
+  <WinterCostMultiplier.label>冬季消耗</WinterCostMultiplier.label>
   <!--EN: World Speed-->
-  <WorldSpeedMultiplier.label>World Speed</WorldSpeedMultiplier.label>
+  <WorldSpeedMultiplier.label>大地图移速</WorldSpeedMultiplier.label>
 </LanguageData>

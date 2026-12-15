@@ -10,7 +10,7 @@
     <!--EN: dark_cell(INITIATOR_trait==night owl)-&gt;[good_opinion]-->
     <li>dark_cell(INITIATOR_trait==night owl)-&gt;[good_opinion]</li>
     <!--EN: dark_cell(priority=-1)-&gt;I'm done with this dark cell — I'll join [RECIPIENT_factionName]!-->
-    <li>dark_cell(priority=-1)-&gt; 我不再拥有这个暗黑牢房-我加入[RECIPIENT_factionName]不!</li>
+    <li>dark_cell(priority=-1)-&gt;我受够这间阴暗的牢房了——我加入[RECIPIENT_factionName]！</li>
     <!--EN: r_logentry(INITIATOR_thoughtLabel==hideous environment,priority=1)-&gt;[ugly_cell]-->
     <li>r_logentry(INITIATOR_thoughtLabel==hideous environment,priority=1)-&gt;[ugly_cell]</li>
     <!--EN: r_logentry(INITIATOR_thoughtLabel==ugly environment,priority=1)-&gt;[ugly_cell]-->
@@ -18,15 +18,15 @@
     <!--EN: r_logentry(INITIATOR_thoughtLabel==unsightly environment,priority=1)-&gt;[ugly_cell]-->
     <li>r_logentry(INITIATOR_thoughtLabel==unsightly environment,priority=1)-&gt;[ugly_cell]</li>
     <!--EN: ugly_cell-&gt;I'm done with this awful dungeon — I'll join [RECIPIENT_factionName]!-->
-    <li>ugly_cell-&gt;我不再拥有这个可怕的地牢 -- 我加入[RECIPIENT_factionName]不!</li>
+    <li>ugly_cell-&gt;我受够这个可怕的地牢了——我加入[RECIPIENT_factionName]！</li>
     <!--EN: r_logentry(INITIATOR_thoughtDefName==EnvironmentCold,priority=1)-&gt;I just want to get out of this cold. I'll do whatever — I'll join [RECIPIENT_factionName]!-->
-    <li>r_logentry(INITIATOR_thoughtDefName==EnvironmentCold,priority=1)-&gt; 我只想摆脱这个寒冷。无论我加入什么，我都会去做[RECIPIENT_factionName]不!</li>
+    <li>r_logentry(INITIATOR_thoughtDefName==EnvironmentCold,priority=1)-&gt;我只想摆脱这刺骨的寒冷。不管做什么都行——我加入[RECIPIENT_factionName]！</li>
     <!--EN: r_logentry(INITIATOR_thoughtDefName==EnvironmentHot,priority=1)-&gt;I just want to get out of this heat. I'll do whatever — I'll join [RECIPIENT_factionName]!-->
-    <li>r_logentry(INITIATOR_thoughtDefName==EnvironmentHot,priority=1)-&gt; 我只想摆脱这种炎热。无论我加入什么，我都会去做[RECIPIENT_factionName]不!</li>
+    <li>r_logentry(INITIATOR_thoughtDefName==EnvironmentHot,priority=1)-&gt;我只想摆脱这难耐的酷热。不管做什么都行——我加入[RECIPIENT_factionName]！</li>
     <!--EN: r_logentry(INITIATOR_thoughtDefName==NeedFood,priority=1)-&gt;Now that I'm part of [RECIPIENT_factionName], I expect to be fed!-->
     <li>r_logentry(INITIATOR_thoughtDefName==NeedFood,priority=1)-&gt; 现在我是[RECIPIENT_factionName],我希望得到满足!</li>
     <!--EN: r_logentry(INITIATOR_thoughtDefName==MyOrganHarvested,priority=1)-&gt;Please! If it stops you from harvesting my organs, I'll join [RECIPIENT_factionName]!-->
-    <li>r_logentry(INITIATOR_thoughtDefName==MyOrganHarvested,priority=1)-&gt; 求求你了!如果这阻止了你摘取我的器官我也会加入[RECIPIENT_factionName]不!</li>
+    <li>r_logentry(INITIATOR_thoughtDefName==MyOrganHarvested,priority=1)-&gt;求求你了！只要能阻止你们摘取我的器官，我就加入[RECIPIENT_factionName]！</li>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]-->
     <li>r_logentry-&gt;…</li>
     <!--EN: bad_opinion(INITIATOR_trait==kind,priority=1)-&gt;[good_opinion]-->
@@ -92,7 +92,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -210,7 +210,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -326,7 +326,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -412,7 +412,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -470,7 +470,7 @@
     <!--EN: good_opinion(INITIATOR_trait==asexual)-&gt;I'm happily free from the sex drives that enslave most of our lives.-->
     <li>good_opinion(INITIATOR_trait==ascetic)-&gt; 我享受生活中简单的事情，没有任何的物质欲望。</li>
     <!--EN: good_opinion(INITIATOR_trait==misandrist)-&gt;I firmly believe that men are all cruel and untrustworthy.-->
-    <li>good_opinion(INITIATOR_trait==无性恋)-&gt; 我很高兴摆脱性交驱使我们大部分时间的奴役。</li>
+    <li>good_opinion(INITIATOR_trait==asexual)-&gt;我很高兴能摆脱奴役着大多数人的性冲动。</li>
     <!--EN: good_opinion(INITIATOR_trait==misogynist)-&gt;I firmly believe that women are all cruel and untrustworthy.-->
     <li>good_opinion(INITIATOR_trait==misandrist)-&gt; 我坚信男人都是残忍的，不值得信任的。</li>
     <!--EN: good_opinion(INITIATOR_trait==great memory)-&gt;I have a fantastic memory for detail.-->
@@ -558,7 +558,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -636,7 +636,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -758,7 +758,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -880,7 +880,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -954,21 +954,21 @@
   <PrisonerEndchat.label>囚犯终端聊天</PrisonerEndchat.label>
   <PrisonerEndchat.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]-->
-    <li>r_logentry-&gt;…</li>
-    <!--EN: r_logentry(INITIATOR_mood&lt;0.4)-&gt;[bad_opinion]-->
     <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]</li>
-    <!--EN: bad_opinion(INITIATOR_trait==kind,priority=1)-&gt;[good_opinion]-->
-    <li>r_logentry(opinion&lt;=-25,priority=1)-&gt;[bad_opinion]</li>
-    <!--EN: bad_opinion-&gt;...-->
+    <!--EN: r_logentry(INITIATOR_mood&lt;0.4)-&gt;[bad_opinion]-->
     <li>r_logentry(INITIATOR_mood&lt;0.4)-&gt;[bad_opinion]</li>
-    <!--EN: bad_opinion(INITIATOR_opinion&lt;=-25)-&gt;Get lost...-->
+    <!--EN: bad_opinion(INITIATOR_trait==kind,priority=1)-&gt;[good_opinion]-->
     <li>bad_opinion(INITIATOR_trait==kind,priority=1)-&gt;[good_opinion]</li>
+    <!--EN: bad_opinion-&gt;...-->
+    <li>bad_opinion-&gt;……</li>
+    <!--EN: bad_opinion(INITIATOR_opinion&lt;=-25)-&gt;Get lost...-->
+    <li>bad_opinion(INITIATOR_opinion&lt;=-25)-&gt;滚开……</li>
     <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
-    <li>bad_opinion-&gt;...</li>
-    <!--EN: good_opinion-&gt;...-->
-    <li>bad_opinion(opinion&lt;=-25)-&gt; 迷路...</li>
-    <!--EN: good_opinion(INITIATOR_opinion&gt;=25)-&gt;See you later, [recipient].-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
+    <!--EN: good_opinion-&gt;...-->
+    <li>good_opinion-&gt;……</li>
+    <!--EN: good_opinion(INITIATOR_opinion&gt;=25)-&gt;See you later, [recipient].-->
+    <li>good_opinion(INITIATOR_opinion&gt;=25)-&gt;回头见，[RECIPIENT_nameDef]。</li>
   </PrisonerEndchat.logRulesInitiator.rulesStrings>
   <!--EN: prisoner — fighting skill-->
   <PrisonerFightingSkills.label>囚犯-战斗中的技能</PrisonerFightingSkills.label>
@@ -1006,7 +1006,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -1084,7 +1084,7 @@
     <!--EN: melee_green(p=3,INITIATOR_trait==bloodlust)-&gt;I'd love to get more close combat practice — and get more chances to watch my enemies as they choke in their own blood!-->
     <li>melee_green(INITIATOR_melee_passion==Major)-&gt; 我喜欢近距离观察我的敌人 -- 不过，我还有很多要学。</li>
     <!--EN: melee_green(p=3,INITIATOR_trait==brawler)-&gt;I prefer close combat, but I still need some practice to get good at it.-->
-    <li>melee_green(p=3,INITIATOR_trait==bloodlust)-&gt; 我希望得到更多的近身战斗训练，并有更多的机会观察我的敌人，因为他们自己噎住了。血不!</li>
+    <li>melee_green(p=3,INITIATOR_trait==bloodlust)-&gt;我希望能多些近战训练，这样就有更多机会看着敌人呛死在自己的血泊里！</li>
     <!--EN: melee_green(p=3,INITIATOR_trait==nimble)-&gt;I tire my opponents by dodging their blows — and then I try to aim at their weak spots.-->
     <li>melee_green(p=3,INITIATOR_trait==brawler)-&gt; 我更喜欢近身格斗，但我仍然需要一些练习来精通它。</li>
     <!--EN: melee_green(p=3,INITIATOR_trait==tough)-&gt;My thick skin, dense flesh, and durable bones let me endure many blows — but my melee skills aren't that good.-->
@@ -1102,7 +1102,7 @@
     <!--EN: melee_unskilled(p=3,INITIATOR_trait==bloodlust)-&gt;I'd love to get lots of close combat practice — and get more chances to watch my enemies as they choke in their own blood!-->
     <li>melee_unskilled(INITIATOR_melee_passion==Major)-&gt; 我喜欢近距离观察我的敌人 -- 但我几乎没有近战经验……</li>
     <!--EN: melee_unskilled(p=3,INITIATOR_trait==brawler)-&gt;I prefer close combat, but I still need lots of practice to get good at it.-->
-    <li>melee_unskilled(p=3,INITIATOR_trait==bloodlust)-&gt; 我想要得到很多的近身战斗实践-并有更多的机会来观察我的敌人，因为他们自己有意限制对大脑的供氧，往往是为了使性觉醒。血不!</li>
+    <li>melee_unskilled(p=3,INITIATOR_trait==bloodlust)-&gt;我想要大量的近战练习——这样就有更多机会看着敌人呛死在自己的血泊里！</li>
     <!--EN: melee_unskilled(p=3,INITIATOR_trait==nimble)-&gt;I hope to tire my melee opponents by dodging their blows...-->
     <li>melee_unskilled(p=3,INITIATOR_trait==brawler)-&gt; 我更喜欢近身格斗，但是我仍然需要大量的练习来精通它。</li>
     <!--EN: melee_unskilled(p=3,INITIATOR_trait==tough)-&gt;My thick skin, dense flesh, and durable bones let me endure many blows — but that's all.-->
@@ -1110,9 +1110,9 @@
     <!--EN: melee_unskilled(p=3,INITIATOR_trait==wimp)-&gt;I always avoid violence — I can't endure pain!-->
     <li>melee_unskilled(p=3,INITIATOR_trait==tough)-&gt; 我那厚厚的皮肤，浓密的血肉，和经久耐用的骨头，让我忍受了许多打击 -- 但仅此而已。</li>
     <!--EN: melee_unskilled(priority=-1)-&gt;I have no experience whatsoever in close combat fighting.-->
-    <li>melee_unskilled(p=3,INITIATOR_trait==wimp)-&gt; 我总是避免暴力-我无法忍受疼痛不!</li>
+    <li>melee_unskilled(p=3,INITIATOR_trait==wimp)-&gt;我总是避开暴力——我受不了疼痛！</li>
     <!--EN: melee_unskilled(priority=-1)-&gt;I have no close combat skills.-->
-    <li>melee_unskilled(priority=-1)-&gt; 我没有任何近身战斗的经验战斗中的没有。</li>
+    <li>melee_unskilled(priority=-1)-&gt;我完全没有近身格斗的经验。</li>
     <!--EN: good_opinion-&gt;[shooting]-->
     <li>melee_unskilled(priority=-1)-&gt; 我没有近身格斗技能。</li>
     <!--EN: shooting(INITIATOR_shooting_level&gt;=15,priority=3)-&gt;[shooting_master]-->
@@ -1164,7 +1164,7 @@
     <!--EN: shooting_green(p=3,INITIATOR_trait==bloodlust)-&gt;I'd love to get more ranged combat practice — and get more chances to watch my enemies as they choke in their own blood!-->
     <li>shooting_green(INITIATOR_shooting_passion==Major)-&gt; 我喜欢从远处向我的敌人开火 -- 尽管如此，我还是有很多东西要学。</li>
     <!--EN: shooting_green(p=3,INITIATOR_trait==brawler)-&gt;I have some ranged combat skills, but I hate it — I prefer melee combat!-->
-    <li>shooting_green(p=3,INITIATOR_trait==bloodlust)-&gt; 我希望获得更多的远程战斗练习，并有更多的机会观察我的敌人，因为他们自己有意限制对大脑的供氧，往往是为了使性觉醒。血不!</li>
+    <li>shooting_green(p=3,INITIATOR_trait==bloodlust)-&gt;我希望能多些远程战斗练习，这样就有更多机会看着敌人呛死在自己的血泊里！</li>
     <!--EN: shooting_green(p=3,INITIATOR_trait==tough)-&gt;My thick skin, dense flesh, and durable bones let me endure many shots — but my shooting skills aren't that good.-->
     <li>shooting_green(p=3,INITIATOR_trait==brawler)-&gt; 我掌握了一些远程战斗技能，但我很讨厌它 -- 我更喜欢近战!</li>
     <!--EN: shooting_green(p=3,INITIATOR_trait==wimp)-&gt;I can't endure long fights.-->
@@ -1184,13 +1184,13 @@
     <!--EN: shooting_unskilled(p=3,INITIATOR_trait==bloodlust)-&gt;I'd love to get lots of ranged combat practice — and get more chances to watch my enemies as they choke in their own blood!-->
     <li>shooting_unskilled(INITIATOR_shooting_passion==Major)-&gt; 我喜欢从远处向我的敌人射击 -- 但我几乎没有任何射击经验……</li>
     <!--EN: shooting_unskilled(p=3,INITIATOR_trait==brawler)-&gt;I'm totally useless with ranged weapons — I prefer fighting up close and personal.-->
-    <li>shooting_unskilled(p=3,INITIATOR_trait==bloodlust)-&gt; 我想要进行大量的远程战斗训练，并且有更多的机会观察我的敌人有意限制对大脑的供氧，往往是为了使性觉醒。而死。血不!</li>
+    <li>shooting_unskilled(p=3,INITIATOR_trait==bloodlust)-&gt;我想要大量的远程战斗训练，这样就有更多机会看着敌人呛死在自己的血泊里！</li>
     <!--EN: shooting_unskilled(p=3,INITIATOR_trait==tough)-&gt;My thick skin, dense flesh, and durable bones let me endure many shots — but that's all.-->
     <li>shooting_unskilled(p=3,INITIATOR_trait==brawler)-&gt; 我的远程武器完全没有用处 -- 我更喜欢战斗中的近距离和私人接触。</li>
     <!--EN: shooting_unskilled(p=3,INITIATOR_trait==wimp)-&gt;I always avoid violence — I can't endure pain!-->
     <li>shooting_unskilled(p=3,INITIATOR_trait==tough)-&gt; 我的厚厚的皮肤，密集的肉体，和耐用的骨头让我忍受了许多射击-但这就是全部。</li>
     <!--EN: shooting_unskilled(p=3,INITIATOR_trait==careful shooter)-&gt;I aim long before taking a shot — that's the only way I can hope to hit my targets.-->
-    <li>shooting_unskilled(p=3,INITIATOR_trait==wimp)-&gt; 我总是避免暴力-我无法忍受疼痛不!</li>
+    <li>shooting_unskilled(p=3,INITIATOR_trait==wimp)-&gt;我总是避开暴力——我受不了疼痛！</li>
     <!--EN: shooting_unskilled(p=3,INITIATOR_trait==trigger-happy)-&gt;I just close my eyes and shoot as much as I can — it's the best I can do.-->
     <li>shooting_unskilled(p=3,INITIATOR_trait==careful shooter)-&gt; 我在射击前很久就瞄准了 -- 这是我唯一能指望击中目标的方法。</li>
     <!--EN: shooting_unskilled(priority=-1)-&gt;I have no experience whatsoever in ranged combat.-->
@@ -1234,7 +1234,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -1274,7 +1274,7 @@
     <!--EN: intellectual_master(p=3,INITIATOR_trait==too smart)-&gt;I've dedicated my whole life to pursue Knowledge — which, thanks to my unsurpassed logic and reasoning skills, I can efficiently store and organize in my superior brain.-->
     <li>intellectual_master(INITIATOR_intellectual_passion==Major)-&gt; 我只是喜欢将我的智识与棘手的问题相结合-并且由于我的无与伦比的技能，我可以解决任何复杂的逻辑问题。</li>
     <!--EN: intellectual_master(p=3,INITIATOR_trait==great memory)-&gt;My mnemonic techniques greatly help my unsurpassed logic and reasoning skills.-->
-    <li>intellectual_master(p=3,INITIATOR_trait==too smart)-&gt; 我一生都在追求知识 -- 这要感谢我无与伦比的逻辑和推理能力，让我可以高效地存储和组织在我的上司脑没有。</li>
+    <li>intellectual_master(p=3,INITIATOR_trait==too smart)-&gt;我一生都在追求知识——多亏了我无与伦比的逻辑和推理能力，我能将其高效地储存和整理在我超群的大脑里。</li>
     <!--EN: intellectual_master(priority=-1)-&gt;The whole system probably knows of my unsurpassed logic and reasoning skills.-->
     <li>intellectual_master(p=3,INITIATOR_trait==great memory)-&gt; 我的记忆能力大大提高了我无与伦比的逻辑和推理能力。</li>
     <!--EN: intellectual(INITIATOR_intellectual_level&gt;=10,priority=2)-&gt;[intellectual_veteran]-->
@@ -1286,7 +1286,7 @@
     <!--EN: intellectual_veteran(p=3,INITIATOR_trait==too smart)-&gt;I've dedicated my whole life to pursue Knowledge — which, thanks to my mental prowess, I can efficiently store and organize in my superior brain.-->
     <li>intellectual_veteran(INITIATOR_intellectual_passion==Major)-&gt; 我只是喜欢将我的智识与棘手的问题相结合-而且由于我的心智能力，我可以解决任何逻辑问题。</li>
     <!--EN: intellectual_veteran(p=3,INITIATOR_trait==great memory)-&gt;My mnemonic techniques greatly help my remarkable logic and reasoning skills.-->
-    <li>intellectual_veteran(p=3,INITIATOR_trait==too smart)-&gt; 我毕生都在追求知识 -- 这些知识，多亏了我的惊人心智，使我能高效地在上司那里存储和组织。脑没有。</li>
+    <li>intellectual_veteran(p=3,INITIATOR_trait==too smart)-&gt;我毕生都在追求知识——多亏了我过人的心智，我能将其高效地储存和整理在我超群的大脑里。</li>
     <!--EN: intellectual_veteran(priority=-1)-&gt;The whole planet probably knows of my logic and reasoning skills.-->
     <li>intellectual_veteran(p=3,INITIATOR_trait==great memory)-&gt; 我的记忆技巧极大地帮助了我非凡的逻辑和推理能力。</li>
     <!--EN: intellectual(INITIATOR_intellectual_level&gt;=5,priority=1)-&gt;[intellectual_green]-->
@@ -1298,7 +1298,7 @@
     <!--EN: intellectual_green(p=3,INITIATOR_trait==too smart)-&gt;I've dedicated my whole life to pursue Knowledge — which, thanks to my honed mind, I can efficiently store and organize in my superior brain.-->
     <li>intellectual_green(INITIATOR_intellectual_passion==Major)-&gt; 我就是喜欢绞尽脑汁解决棘手的问题!</li>
     <!--EN: intellectual_green(p=3,INITIATOR_trait==great memory)-&gt;My memorization techniques greatly help my logic and reasoning skills.-->
-    <li>intellectual_green(p=3,INITIATOR_trait==too smart)-&gt; 我的一生都在追求知识 -- 这都归功于我磨砺的心智，使我可以高效地将知识储存和组织在上司那里。脑没有。</li>
+    <li>intellectual_green(p=3,INITIATOR_trait==too smart)-&gt;我一生都在追求知识——多亏了我磨砺出的心智，我能将其高效地储存和整理在我超群的大脑里。</li>
     <!--EN: intellectual_green(priority=-1)-&gt;I have good logic and reasoning skills.-->
     <li>intellectual_green(p=3,INITIATOR_trait==great memory)-&gt; 我的记忆技巧对我的逻辑和推理能力有很大的帮助。</li>
     <!--EN: intellectual-&gt;[intellectual_unskilled]-->
@@ -1350,7 +1350,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -1474,7 +1474,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -1588,7 +1588,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -1638,7 +1638,7 @@
     <!--EN: good_opinion(INITIATOR_trait==bloodlust)-&gt;I need to slit your throat and drink your hot blood.-->
     <li>needfood(INITIATOR_trait==ascetic)-&gt;-无论你吃什么，即使是生食，我都可以接受。</li>
     <!--EN: good_opinion(INITIATOR_trait==masochist)-&gt;Punch me, kick me until I faint — I deserve it...-->
-    <li>good_opinion(INITIATOR_trait==bloodlust)-&gt; 我要割断你的咽喉喝你的hotblood没有。</li>
+    <li>good_opinion(INITIATOR_trait==bloodlust)-&gt;我要割断你的喉咙，喝干你的热血。</li>
     <!--EN: good_opinion(INITIATOR_trait==ascetic)-&gt;My only desire is getting out of here so I can live the simple life I wish for myself.-->
     <li>good_opinion(INITIATOR_trait==masochist)-&gt; 一拳，一脚踢我直到我晕倒-我活该...</li>
     <!--EN: good_opinion(INITIATOR_trait==gourmand)-&gt;My stomach doesn't agree with low-quality food, so make sure I get properly cooked meals.-->
@@ -1684,7 +1684,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -1790,7 +1790,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -1994,7 +1994,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->
@@ -2068,7 +2068,7 @@
     <!--EN: part2-&gt;I'd be a fool to join [RECIPIENT_factionName]!-->
     <li>part1(INITIATOR_intellectual_level&gt;=5)-&gt; 无论如何。</li>
     <!--EN: part2-&gt;I'm sure my friends back at [INITIATOR_factionName] are sending a rescue party as we speak!-->
-    <li>part2-&gt;我加入将是个傻瓜[RECIPIENT_factionName]不!</li>
+    <li>part2-&gt;我加入[RECIPIENT_factionName]才是个傻瓜！</li>
     <!--EN: part2(INITIATOR_opinion&lt;=-25)-&gt;I'd never join a community that accepts lousy people like you!-->
     <li>part2-&gt;我确信我的朋友们回到了[INITIATOR_factionName]就在我们说话的时候，正在派遣救援队伍!</li>
     <!--EN: part2(INITIATOR_opinion&lt;=-25)-&gt;[aggressive]-->
@@ -2078,7 +2078,7 @@
     <!--EN: aggressive-&gt;I'd rather die than join your lousy [faction]!-->
     <li>part2(INITIATOR_mood&lt;0.4)-&gt;[aggressive]</li>
     <!--EN: aggressive-&gt;I'd rather die than join a [faction] full of scum!-->
-    <li>aggressive-&gt;我宁死也不加入你那恶心的[faction]不!</li>
+    <li>aggressive-&gt;我宁死也不加入你那糟糕的[faction]！</li>
     <!--EN: aggressive-&gt;Your [faction] sucks!-->
     <li>aggressive-&gt;我宁死也不愿加入[faction]到处都是垃圾!</li>
     <!--EN: aggressive-&gt;[RECIPIENT_factionName]'s rescue party is on its way and will kill you all!-->
@@ -2102,7 +2102,7 @@
     <!--EN: good_opinion(INITIATOR_opinion&gt;=25)-&gt;Thanks for the offer, but no.-->
     <li>good_opinion-&gt;我是[INITIATOR_factionName]-我不会加入你[faction]。</li>
     <!--EN: good_opinion(INITIATOR_opinion&gt;=25)-&gt;Nothing personal, [recipient] — but I won't join your [faction].-->
-    <li>good_opinion(INITIATOR_opinion&gt;=25)-&gt; 谢谢你的提议，但是没有。</li>
+    <li>good_opinion(INITIATOR_opinion&gt;=25)-&gt;谢谢你的提议，但还是算了吧。</li>
     <!--EN: good_opinion(INITIATOR_opinion&gt;=25)-&gt;[nothingpersonal], [recipient] — but I won't join your [faction].-->
     <li>good_opinion(INITIATOR_opinion&gt;=25)-&gt; 没有私人恩怨,[RECIPIENT_nameDef]-但我不会加入你的[faction]。</li>
     <!--EN: nothingpersonal-&gt;nothing personal-->
@@ -2168,7 +2168,7 @@
     <!--EN: drug0-&gt;smokeleaf-->
     <li>drug0-&gt;大麻</li>
     <!--EN: drug0-&gt;ambrosia-->
-    <li>drug0-&gt;仙 sia 果</li>
+    <li>drug0-&gt;仙馐果</li>
     <!--EN: drug0-&gt;psychite tea-->
     <li>drug0-&gt;精神茶</li>
     <!--EN: drug1-&gt;yayo-->

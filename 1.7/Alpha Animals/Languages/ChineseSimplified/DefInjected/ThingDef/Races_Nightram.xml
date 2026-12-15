@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Nightram is a stubborn herbivore that shares much of its genome with the predatory Nightling, hinting at a common origin. They both originate from a RimWorld orbiting a very faint star -the native planet of an elusive race known as the Forsaken- so they have adapted to environments with low sunlight. When found on other worlds, the Nightram are exclusively nocturnal, instinctively avoiding natural sunlight.\n\nNightrams are peaceful unless disturbed or threatened.-->
-  <AA_NightRam.description>The Nightram is a stubborn herbivore that shares much of its genome with the predatory Nightling, hinting at a common origin. They both originate from a RimWorld orbiting a very faint star -the native planet of an elusive race known as the Forsaken- so they have adapted to environments with low sunlight. When found on other worlds, the Nightram are exclusively nocturnal, instinctively avoiding natural sunlight.\n\nNightrams are peaceful unless disturbed or threatened.</AA_NightRam.description>
+  <AA_NightRam.description>夜行公羊是一种性情倔强的草食动物，与掠食性的夜行兽共享大量基因，暗示着它们拥有共同的起源。两者皆源自一颗围绕极其黯淡恒星运转的边缘世界——神秘种族“遗弃者”的母星——因此适应了低光照环境。在其他星球上，夜行公羊完全在夜间活动，本能地避开自然阳光。\n\n除非受到打扰或威胁，否则夜行公羊性情温顺。</AA_NightRam.description>
   <!--EN: nightram-->
-  <AA_NightRam.label>nightram</AA_NightRam.label>
+  <AA_NightRam.label>夜行公羊</AA_NightRam.label>
   <!--EN: horn-->
-  <AA_NightRam.tools.0.label>horn</AA_NightRam.tools.0.label>
+  <AA_NightRam.tools.0.label>尖角</AA_NightRam.tools.0.label>
   <!--EN: left hoof-->
-  <AA_NightRam.tools.1.label>left hoof</AA_NightRam.tools.1.label>
+  <AA_NightRam.tools.1.label>左蹄</AA_NightRam.tools.1.label>
   <!--EN: right hoof-->
-  <AA_NightRam.tools.2.label>right hoof</AA_NightRam.tools.2.label>
+  <AA_NightRam.tools.2.label>右蹄</AA_NightRam.tools.2.label>
   <!--EN: head-->
-  <AA_NightRam.tools.4.label>head</AA_NightRam.tools.4.label>
+  <AA_NightRam.tools.4.label>头部</AA_NightRam.tools.4.label>
 </LanguageData>

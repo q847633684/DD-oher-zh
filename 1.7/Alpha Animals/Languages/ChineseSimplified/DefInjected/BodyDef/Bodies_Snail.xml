@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: left lung-->
-  <AA_Snail.corePart.parts.1.customLabel>left lung</AA_Snail.corePart.parts.1.customLabel>
+  <AA_Snail.corePart.parts.1.customLabel>左肺</AA_Snail.corePart.parts.1.customLabel>
   <!--EN: right lung-->
-  <AA_Snail.corePart.parts.2.customLabel>right lung</AA_Snail.corePart.parts.2.customLabel>
+  <AA_Snail.corePart.parts.2.customLabel>右肺</AA_Snail.corePart.parts.2.customLabel>
   <!--EN: left kidney-->
-  <AA_Snail.corePart.parts.5.customLabel>left kidney</AA_Snail.corePart.parts.5.customLabel>
+  <AA_Snail.corePart.parts.5.customLabel>左肾</AA_Snail.corePart.parts.5.customLabel>
   <!--EN: right kidney-->
-  <AA_Snail.corePart.parts.6.customLabel>right kidney</AA_Snail.corePart.parts.6.customLabel>
+  <AA_Snail.corePart.parts.6.customLabel>右肾</AA_Snail.corePart.parts.6.customLabel>
   <!--EN: armoured snail carapace-->
-  <AA_Snail.corePart.parts.7.customLabel>armoured snail carapace</AA_Snail.corePart.parts.7.customLabel>
+  <AA_Snail.corePart.parts.7.customLabel>装甲蜗牛背甲</AA_Snail.corePart.parts.7.customLabel>
   <!--EN: first left eyestalk-->
-  <AA_Snail.corePart.parts.8.parts.1.customLabel>first left eyestalk</AA_Snail.corePart.parts.8.parts.1.customLabel>
+  <AA_Snail.corePart.parts.8.parts.1.customLabel>左第一眼柄</AA_Snail.corePart.parts.8.parts.1.customLabel>
   <!--EN: first right eyestalk-->
-  <AA_Snail.corePart.parts.8.parts.2.customLabel>first right eyestalk</AA_Snail.corePart.parts.8.parts.2.customLabel>
+  <AA_Snail.corePart.parts.8.parts.2.customLabel>右第一眼柄</AA_Snail.corePart.parts.8.parts.2.customLabel>
   <!--EN: second left eyestalk-->
-  <AA_Snail.corePart.parts.8.parts.3.customLabel>second left eyestalk</AA_Snail.corePart.parts.8.parts.3.customLabel>
+  <AA_Snail.corePart.parts.8.parts.3.customLabel>左第二眼柄</AA_Snail.corePart.parts.8.parts.3.customLabel>
   <!--EN: second right eyestalk-->
-  <AA_Snail.corePart.parts.8.parts.4.customLabel>second right eyestalk</AA_Snail.corePart.parts.8.parts.4.customLabel>
+  <AA_Snail.corePart.parts.8.parts.4.customLabel>右第二眼柄</AA_Snail.corePart.parts.8.parts.4.customLabel>
   <!--EN: snail-->
-  <AA_Snail.label>snail</AA_Snail.label>
+  <AA_Snail.label>蜗牛躯体</AA_Snail.label>
 </LanguageData>

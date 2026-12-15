@@ -1,61 +1,61 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Basically a biological version of a mech disruptor. Any mechanoids in its effect radius will have reduced agility, movement and targeting skill.-->
-  <AA_BioMechDisruptor.description>Basically a biological version of a mech disruptor. Any mechanoids in its effect radius will have reduced agility, movement and targeting skill.</AA_BioMechDisruptor.description>
+  <AA_BioMechDisruptor.description>本质上是机械干扰器的生物版本。处于其作用半径内的任何机械族都会降低敏捷性、移动速度和瞄准能力。</AA_BioMechDisruptor.description>
   <!--EN: bio mech disruptor-->
-  <AA_BioMechDisruptor.label>bio mech disruptor</AA_BioMechDisruptor.label>
+  <AA_BioMechDisruptor.label>生物机械干扰器</AA_BioMechDisruptor.label>
   <!--EN: A hive-like structure created by giant insects. It converts already created creep into black creep, which is identical stat and mechanics wise. Use this merely for aesthetics. Contrary to normal creepers they won't even generate jelly once they are done, and they will work much faster.-->
-  <AA_BlackCreeper.description>A hive-like structure created by giant insects. It converts already created creep into black creep, which is identical stat and mechanics wise. Use this merely for aesthetics. Contrary to normal creepers they won't even generate jelly once they are done, and they will work much faster.</AA_BlackCreeper.description>
+  <AA_BlackCreeper.description>巨型昆虫建造的巢穴状结构。它能将已生成的菌毯转化为黑色菌毯，两者在属性和机制上完全相同，纯粹用于美观。与普通菌毯扩散器不同，它们完成后不会生成虫胶，但工作速度要快得多。</AA_BlackCreeper.description>
   <!--EN: black creeper-->
-  <AA_BlackCreeper.label>black creeper</AA_BlackCreeper.label>
+  <AA_BlackCreeper.label>黑色菌毯扩散器</AA_BlackCreeper.label>
   <!--EN: A small mound serving as the entrance to an expansive deephive cluster below ground, topped by the emergence of a black defiler insectoid. This creature is capable of vomiting huge amounts of vile spit towards nearby enemies, provided it is regularly fed with insect jelly. If starved, the mound will gradually deteriorate. Once completely deteriorated, the black defiler will retreat back into the deephive tunnels.-->
-  <AA_BlackDefiler.description>A small mound serving as the entrance to an expansive deephive cluster below ground, topped by the emergence of a black defiler insectoid. This creature is capable of vomiting huge amounts of vile spit towards nearby enemies, provided it is regularly fed with insect jelly. If starved, the mound will gradually deteriorate. Once completely deteriorated, the black defiler will retreat back into the deephive tunnels.</AA_BlackDefiler.description>
+  <AA_BlackDefiler.description>一座通往地下庞大深巢集群入口的小土丘，顶部盘踞着一只探出头来的黑巢亵渎者虫族。只要定期喂食虫胶，这种生物就能向附近敌人喷吐大量剧毒黏液。如果挨饿，土丘会逐渐恶化；一旦完全崩毁，黑巢亵渎者便会退回深巢隧道中。</AA_BlackDefiler.description>
   <!--EN: black defiler-->
-  <AA_BlackDefiler.label>black defiler</AA_BlackDefiler.label>
+  <AA_BlackDefiler.label>黑巢亵渎者</AA_BlackDefiler.label>
   <!--EN: A small mound serving as the entrance to an expansive deephive cluster below ground, topped by the emergence of a black defiler insectoid. This creature is capable of vomiting huge amounts of vile spit towards nearby enemies, provided it is regularly fed with insect jelly. This spit will cause toxic damage to fleshy targets, but a dangerous acidic damage over time to mechanoids. If starved, the mound will gradually deteriorate. Once completely deteriorated, the black defiler will retreat back into the deephive tunnels.-->
-  <AA_BlackDefiler_Gun.description>A small mound serving as the entrance to an expansive deephive cluster below ground, topped by the emergence of a black defiler insectoid. This creature is capable of vomiting huge amounts of vile spit towards nearby enemies, provided it is regularly fed with insect jelly. This spit will cause toxic damage to fleshy targets, but a dangerous acidic damage over time to mechanoids. If starved, the mound will gradually deteriorate. Once completely deteriorated, the black defiler will retreat back into the deephive tunnels.</AA_BlackDefiler_Gun.description>
+  <AA_BlackDefiler_Gun.description>一座通往地下庞大深巢集群入口的小土丘，顶部盘踞着一只探出头来的黑巢亵渎者虫族。只要定期喂食虫胶，这种生物就能向附近敌人喷吐大量剧毒黏液。这种毒液会对血肉目标造成毒素伤害，并对机械族造成危险的持续酸性伤害。如果挨饿，土丘会逐渐恶化；一旦完全崩毁，黑巢亵渎者便会退回深巢隧道中。</AA_BlackDefiler_Gun.description>
   <!--EN: black defiler-->
-  <AA_BlackDefiler_Gun.label>black defiler</AA_BlackDefiler_Gun.label>
+  <AA_BlackDefiler_Gun.label>黑巢亵渎者</AA_BlackDefiler_Gun.label>
   <!--EN: black defiler projectile-->
-  <AA_BlackDefiler_Projectile.label>black defiler projectile</AA_BlackDefiler_Projectile.label>
+  <AA_BlackDefiler_Projectile.label>黑巢亵渎者喷吐物</AA_BlackDefiler_Projectile.label>
   <!--EN: An exotic, pulsating bioformation that forces attached insect jelly to undergo a chemical process that changes it into black jelly. Produced by giant insects. Needs to be constructed on the creep and requires refueling with insect jelly in order to produce the black variant.-->
-  <AA_BlackJellyMorpher.description>An exotic, pulsating bioformation that forces attached insect jelly to undergo a chemical process that changes it into black jelly. Produced by giant insects. Needs to be constructed on the creep and requires refueling with insect jelly in order to produce the black variant.</AA_BlackJellyMorpher.description>
+  <AA_BlackJellyMorpher.description>一种奇异而搏动的生物结构，能迫使附着的虫胶发生化学变化，转化为黑虫胶。由巨型昆虫制造。需要建造在菌毯上，并需补充虫胶作为燃料才能产出黑色变体。</AA_BlackJellyMorpher.description>
   <!--EN: black jelly morpher-->
-  <AA_BlackJellyMorpher.label>black jelly morpher</AA_BlackJellyMorpher.label>
+  <AA_BlackJellyMorpher.label>黑虫胶转化器</AA_BlackJellyMorpher.label>
   <!--EN: An impassable, hard wall made from black jelly, constructed by the worker caste of an insectoid geneline. Capable of holding up a roof. More resistant than a normal insect jelly wall, but still a bit flammable.-->
-  <AA_BlackJellyWall.description>An impassable, hard wall made from black jelly, constructed by the worker caste of an insectoid geneline. Capable of holding up a roof. More resistant than a normal insect jelly wall, but still a bit flammable.</AA_BlackJellyWall.description>
+  <AA_BlackJellyWall.description>由虫族基因谱系中的工虫阶层用黑虫胶建造的坚硬不可通行墙壁，能够支撑屋顶。比普通虫胶墙更坚固，但仍略微易燃。</AA_BlackJellyWall.description>
   <!--EN: black jelly wall-->
-  <AA_BlackJellyWall.label>black jelly wall</AA_BlackJellyWall.label>
+  <AA_BlackJellyWall.label>黑虫胶墙</AA_BlackJellyWall.label>
   <!--EN: A large cluster of darklight pods produced by giant insects. Glows under its own light and does not perish with time. Needs to be constructed on the creep.-->
-  <AA_DarkGlowPodFormation.description>A large cluster of darklight pods produced by giant insects. Glows under its own light and does not perish with time. Needs to be constructed on the creep.</AA_DarkGlowPodFormation.description>
+  <AA_DarkGlowPodFormation.description>由巨型昆虫制造的大型暗光囊簇。可自行发光且不会随时间枯萎。需要建造在菌毯上。</AA_DarkGlowPodFormation.description>
   <!--EN: dark glow pod formation-->
-  <AA_DarkGlowPodFormation.label>dark glow pod formation</AA_DarkGlowPodFormation.label>
+  <AA_DarkGlowPodFormation.label>暗光囊簇</AA_DarkGlowPodFormation.label>
   <!--EN: A large darklight pod produced by giant insects. Glows under its own light and does not perish with time. Needs to be constructed on the creep.-->
-  <AA_DarkLargeGlowPod.description>A large darklight pod produced by giant insects. Glows under its own light and does not perish with time. Needs to be constructed on the creep.</AA_DarkLargeGlowPod.description>
+  <AA_DarkLargeGlowPod.description>由巨型昆虫制造的大型暗光囊。可自行发光且不会随时间枯萎。需要建造在菌毯上。</AA_DarkLargeGlowPod.description>
   <!--EN: large dark glow pod-->
-  <AA_DarkLargeGlowPod.label>large dark glow pod</AA_DarkLargeGlowPod.label>
+  <AA_DarkLargeGlowPod.label>大型暗光囊</AA_DarkLargeGlowPod.label>
   <!--EN: An organic, firefoam pod produced by giant insects. When it senses fire, the pod sprays a fire-retardant foam in a cone. Contrary to basic foam pods it won't be destroyed after some time, but needs to be built on the creep. Needs insect jelly to work.-->
-  <AA_FoamBelcher.description>An organic, firefoam pod produced by giant insects. When it senses fire, the pod sprays a fire-retardant foam in a cone. Contrary to basic foam pods it won't be destroyed after some time, but needs to be built on the creep. Needs insect jelly to work.</AA_FoamBelcher.description>
+  <AA_FoamBelcher.description>由巨型昆虫制造的有机灭火泡沫囊。侦测到火焰时，它会呈扇形喷射阻燃泡沫。与基础泡沫囊不同，它不会在一段时间后损毁，但必须建造在菌毯上，且需要虫胶才能运作。</AA_FoamBelcher.description>
   <!--EN: foam belcher-->
-  <AA_FoamBelcher.label>foam belcher</AA_FoamBelcher.label>
+  <AA_FoamBelcher.label>泡沫喷吐囊</AA_FoamBelcher.label>
   <!--EN: An organic, firefoam pod produced by giant insects. When it senses fire, the pod sprays a fire-retardant foam in a cone. Contrary to basic foam pods it won't be destroyed after some time, but needs to be built on the creep. Needs insect jelly to work.-->
-  <AA_FoamBelcher_Gun.description>An organic, firefoam pod produced by giant insects. When it senses fire, the pod sprays a fire-retardant foam in a cone. Contrary to basic foam pods it won't be destroyed after some time, but needs to be built on the creep. Needs insect jelly to work.</AA_FoamBelcher_Gun.description>
+  <AA_FoamBelcher_Gun.description>由巨型昆虫制造的有机灭火泡沫囊。侦测到火焰时，它会呈扇形喷射阻燃泡沫。与基础泡沫囊不同，它不会在一段时间后损毁，但必须建造在菌毯上，且需要虫胶才能运作。</AA_FoamBelcher_Gun.description>
   <!--EN: foam belcher-->
-  <AA_FoamBelcher_Gun.label>foam belcher</AA_FoamBelcher_Gun.label>
+  <AA_FoamBelcher_Gun.label>泡沫喷吐囊</AA_FoamBelcher_Gun.label>
   <!--EN: A bioluminescent pod produced by giant insects. Glows under its own light for a long time, then dies. Seems to emanate a chilling cold.-->
-  <AA_FreezePod.description>A bioluminescent pod produced by giant insects. Glows under its own light for a long time, then dies. Seems to emanate a chilling cold.</AA_FreezePod.description>
+  <AA_FreezePod.description>由巨型昆虫制造的生物发光囊。会自行发光很长时间，随后枯萎。它似乎散发着刺骨的寒意。</AA_FreezePod.description>
   <!--EN: freeze pod-->
-  <AA_FreezePod.label>freeze pod</AA_FreezePod.label>
+  <AA_FreezePod.label>冰冻囊</AA_FreezePod.label>
   <!--EN: An artificially constructed hive of giant insects. It is capable of spawning various Black Hive geneline insectoids over time, as well as some amount of black insect jelly. It requires regular maintenance, and constructing too many hives near each other will increase the maintenance required.-->
-  <VFEI2_AA_ArtificialBlackHive.description>An artificially constructed hive of giant insects. It is capable of spawning various Black Hive geneline insectoids over time, as well as some amount of black insect jelly. It requires regular maintenance, and constructing too many hives near each other will increase the maintenance required.</VFEI2_AA_ArtificialBlackHive.description>
+  <VFEI2_AA_ArtificialBlackHive.description>人工建造的巨型昆虫巢穴。能够随时间生成各种黑巢基因谱系虫族以及一定数量的黑虫胶。需要定期维护，彼此距离过近建造过多虫巢会增加所需的维护量。</VFEI2_AA_ArtificialBlackHive.description>
   <!--EN: artificial black hive-->
-  <VFEI2_AA_ArtificialBlackHive.label>artificial black hive</VFEI2_AA_ArtificialBlackHive.label>
+  <VFEI2_AA_ArtificialBlackHive.label>人造黑巢</VFEI2_AA_ArtificialBlackHive.label>
   <!--EN: A hive of giant insects of the Black Hive geneline. If activated, it will spawn additional insects and hives over time, as well as valuable black insect jelly. May explode if damaged.-->
-  <VFEI2_AA_BlackHive.description>A hive of giant insects of the Black Hive geneline. If activated, it will spawn additional insects and hives over time, as well as valuable black insect jelly. May explode if damaged.</VFEI2_AA_BlackHive.description>
+  <VFEI2_AA_BlackHive.description>属于黑巢基因谱系的巨型昆虫巢穴。一旦激活，会随时间生成更多虫族和虫巢，以及珍贵的黑虫胶。受损时可能会爆炸。</VFEI2_AA_BlackHive.description>
   <!--EN: black hive-->
-  <VFEI2_AA_BlackHive.label>black hive</VFEI2_AA_BlackHive.label>
+  <VFEI2_AA_BlackHive.label>黑巢</VFEI2_AA_BlackHive.label>
   <!--EN: These jelly cocoons keep black swarmlings safe from fire, extreme temperatures, and other threats while they undergo a metamorphosis process. After some time has passed, the cocoon will burst, releasing a fully grown insectoid.-->
-  <VFEI2_BlackInsectoidCocoon.description>These jelly cocoons keep black swarmlings safe from fire, extreme temperatures, and other threats while they undergo a metamorphosis process. After some time has passed, the cocoon will burst, releasing a fully grown insectoid.</VFEI2_BlackInsectoidCocoon.description>
+  <VFEI2_BlackInsectoidCocoon.description>这些虫胶茧能在黑巢幼体经历蜕变过程时保护它们免受火焰、极端温度和其他威胁。一段时间后，茧会破裂，钻出一只完全成年的虫族。</VFEI2_BlackInsectoidCocoon.description>
   <!--EN: black insectoid cocoon-->
-  <VFEI2_BlackInsectoidCocoon.label>black insectoid cocoon</VFEI2_BlackInsectoidCocoon.label>
+  <VFEI2_BlackInsectoidCocoon.label>黑巢虫茧</VFEI2_BlackInsectoidCocoon.label>
 </LanguageData>

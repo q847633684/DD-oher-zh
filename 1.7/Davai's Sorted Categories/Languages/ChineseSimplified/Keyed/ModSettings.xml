@@ -1,93 +1,93 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Change default Social drugs policy.-->
-  <Davai_ChangeSocialDrugsPolicy_Label>Change default Social drugs policy.</Davai_ChangeSocialDrugsPolicy_Label>
+  <Davai_ChangeSocialDrugsPolicy_Label>更改默认“社交药物”方案。</Davai_ChangeSocialDrugsPolicy_Label>
   <!--EN: Changes work only for new saves.-->
-  <Davai_ChangeSocialDrugsPolicy_Warning>Changes work only for new saves.</Davai_ChangeSocialDrugsPolicy_Warning>
+  <Davai_ChangeSocialDrugsPolicy_Warning>更改仅对新存档生效。</Davai_ChangeSocialDrugsPolicy_Warning>
   <!--EN: Check all-->
-  <Davai_CheckAll_Label>Check all</Davai_CheckAll_Label>
+  <Davai_CheckAll_Label>全选</Davai_CheckAll_Label>
   <!--EN: Check default-->
-  <Davai_CheckDefault_Label>Check default</Davai_CheckDefault_Label>
+  <Davai_CheckDefault_Label>选中默认项</Davai_CheckDefault_Label>
   <!--EN: Check recommended-->
-  <Davai_CheckRecommended_Label>Check recommended</Davai_CheckRecommended_Label>
+  <Davai_CheckRecommended_Label>选中推荐项</Davai_CheckRecommended_Label>
   <!--EN: Check social drugs-->
-  <Davai_CheckSocial_Label>Check social drugs</Davai_CheckSocial_Label>
+  <Davai_CheckSocial_Label>选中社交药物</Davai_CheckSocial_Label>
   <!--EN: Add Animal feed category-->
-  <Davai_CreateAnimalFeedCategory_Label>Add Animal feed category</Davai_CreateAnimalFeedCategory_Label>
+  <Davai_CreateAnimalFeedCategory_Label>添加“动物饲料”分类</Davai_CreateAnimalFeedCategory_Label>
   <!--EN: New category in Foods for Hay, Kibble, etc.-->
-  <Davai_CreateAnimalFeedCategory_Tooltip>New category in Foods for Hay, Kibble, etc.</Davai_CreateAnimalFeedCategory_Tooltip>
+  <Davai_CreateAnimalFeedCategory_Tooltip>在“食物”下新增分类，用于存放干草、动物饲料等。</Davai_CreateAnimalFeedCategory_Tooltip>
   <!--EN: Add Caravan food category-->
-  <Davai_CreateCaravanFoodCategory_Label>Add Caravan food category</Davai_CreateCaravanFoodCategory_Label>
+  <Davai_CreateCaravanFoodCategory_Label>添加“远行队食物”分类</Davai_CreateCaravanFoodCategory_Label>
   <!--EN: New category in Foods for Pemmican, Survival meal, etc.-->
-  <Davai_CreateCaravanFoodCategory_Tooltip>New category in Foods for Pemmican, Survival meal, etc.</Davai_CreateCaravanFoodCategory_Tooltip>
+  <Davai_CreateCaravanFoodCategory_Tooltip>在“食物”下新增分类，用于存放干肉饼、包装生存食品等。</Davai_CreateCaravanFoodCategory_Tooltip>
   <!--EN: Add Components category-->
-  <Davai_CreateComponentsCategory_Label>Add Components category</Davai_CreateComponentsCategory_Label>
+  <Davai_CreateComponentsCategory_Label>添加“零部件”分类</Davai_CreateComponentsCategory_Label>
   <!--EN: New category for components.-->
-  <Davai_CreateComponentsCategory_Tooltip>New category for components.</Davai_CreateComponentsCategory_Tooltip>
+  <Davai_CreateComponentsCategory_Tooltip>新增用于存放零部件的分类。</Davai_CreateComponentsCategory_Tooltip>
   <!--EN: Split drugs into subcategories-->
-  <Davai_CreateDrugsSubcategories_Label>Split drugs into subcategories</Davai_CreateDrugsSubcategories_Label>
+  <Davai_CreateDrugsSubcategories_Label>将药物拆分为子分类</Davai_CreateDrugsSubcategories_Label>
   <!--EN: Add subcategories for drugs: social, medical, hard, etc.-->
-  <Davai_CreateDrugsSubcategories_Tooltip>Add subcategories for drugs: social, medical, hard, etc.</Davai_CreateDrugsSubcategories_Tooltip>
+  <Davai_CreateDrugsSubcategories_Tooltip>为药物添加子分类：社交药物、医用药物、烈性药物等。</Davai_CreateDrugsSubcategories_Tooltip>
   <!--EN: Add Hemogen category-->
-  <Davai_CreateHemogenCategory_Label>Add Hemogen category</Davai_CreateHemogenCategory_Label>
+  <Davai_CreateHemogenCategory_Label>添加“血原”分类</Davai_CreateHemogenCategory_Label>
   <!--EN: New category in Foods for Hemogen packs, including ones from Vanilla Races Expanded - Sanguophage mod.-->
-  <Davai_CreateHemogenCategory_Tooltip>New category in Foods for Hemogen packs, including ones from Vanilla Races Expanded - Sanguophage mod.</Davai_CreateHemogenCategory_Tooltip>
+  <Davai_CreateHemogenCategory_Tooltip>在“食物”下新增分类，用于存放血原包（包括原版种族扩展-血族模组中的血原包）。</Davai_CreateHemogenCategory_Tooltip>
   <!--EN: Split meals into subcategories-->
-  <Davai_CreateMealsSubcategories_Label>Split meals into subcategories</Davai_CreateMealsSubcategories_Label>
+  <Davai_CreateMealsSubcategories_Label>将餐食拆分为子分类</Davai_CreateMealsSubcategories_Label>
   <!--EN: Add subcategories for meals, including ones from Vanilla Cooking Expanded.-->
-  <Davai_CreateMealsSubcategories_Tooltip>Add subcategories for meals, including ones from Vanilla Cooking Expanded.</Davai_CreateMealsSubcategories_Tooltip>
+  <Davai_CreateMealsSubcategories_Tooltip>为餐食添加子分类，包括原版烹饪扩展中的各类餐食。</Davai_CreateMealsSubcategories_Tooltip>
   <!--EN: Add Milk category-->
-  <Davai_CreateMilkCategory_Label>Add Milk category</Davai_CreateMilkCategory_Label>
+  <Davai_CreateMilkCategory_Label>添加“奶类”分类</Davai_CreateMilkCategory_Label>
   <!--EN: New category in Animal products for Milk, including ones from Vanilla Genetics Expanded mod.-->
-  <Davai_CreateMilkCategory_Tooltip>New category in Animal products for Milk, including ones from Vanilla Genetics Expanded mod.</Davai_CreateMilkCategory_Tooltip>
+  <Davai_CreateMilkCategory_Tooltip>在“动物制品”下新增分类，用于存放奶类（包括原版基因扩展模组中的奶类）。</Davai_CreateMilkCategory_Tooltip>
   <!--EN: Add Nasty meat category-->
-  <Davai_CreateNastyMeatCategory_Label>Add Nasty meat category</Davai_CreateNastyMeatCategory_Label>
+  <Davai_CreateNastyMeatCategory_Label>添加“令人作呕的肉”分类</Davai_CreateNastyMeatCategory_Label>
   <!--EN: New category for nasty meat like Human meat, Insect meat, etc.-->
-  <Davai_CreateNastyMeatCategory_Tooltip>New category for nasty meat like Human meat, Insect meat, etc.</Davai_CreateNastyMeatCategory_Tooltip>
+  <Davai_CreateNastyMeatCategory_Tooltip>新增分类，用于存放人肉、虫肉等令人作呕的肉类。</Davai_CreateNastyMeatCategory_Tooltip>
   <!--EN: Add Raw tasty category-->
-  <Davai_CreateRawTastyCategory_Label>Add Raw tasty category</Davai_CreateRawTastyCategory_Label>
+  <Davai_CreateRawTastyCategory_Label>添加“美味生食”分类</Davai_CreateRawTastyCategory_Label>
   <!--EN: Add category for raw edible foods like berries, milk, etc.-->
-  <Davai_CreateRawTastyCategory_Tooltip>Add category for raw edible foods like berries, milk, etc.</Davai_CreateRawTastyCategory_Tooltip>
+  <Davai_CreateRawTastyCategory_Tooltip>新增分类，用于存放浆果、牛奶等可直接食用的生食。</Davai_CreateRawTastyCategory_Tooltip>
   <!--EN: Add Semi-manufactures category-->
-  <Davai_CreateSemiManufacturesCategory_Label>Add Semi-manufactures category</Davai_CreateSemiManufacturesCategory_Label>
+  <Davai_CreateSemiManufacturesCategory_Label>添加“半成品”分类</Davai_CreateSemiManufacturesCategory_Label>
   <!--EN: New category in Foods for semi-manufactures like Wort, Uncooked soups, etc.-->
-  <Davai_CreateSemiManufacturesCategory_Tooltip>New category in Foods for semi-manufactures like Wort, Uncooked soups, etc.</Davai_CreateSemiManufacturesCategory_Tooltip>
+  <Davai_CreateSemiManufacturesCategory_Tooltip>在“食物”下新增分类，用于存放麦芽汁、未煮熟的汤等半成品。</Davai_CreateSemiManufacturesCategory_Tooltip>
   <!--EN: Add Sweets category-->
-  <Davai_CreateSweetsCategory_Label>Add Sweets category</Davai_CreateSweetsCategory_Label>
+  <Davai_CreateSweetsCategory_Label>添加“甜食”分类</Davai_CreateSweetsCategory_Label>
   <!--EN: New category in Foods for sweets like Chocolate, Insect jelly, etc.-->
-  <Davai_CreateSweetsCategory_Tooltip>New category in Foods for sweets like Chocolate, Insect jelly, etc.</Davai_CreateSweetsCategory_Tooltip>
+  <Davai_CreateSweetsCategory_Tooltip>在“食物”下新增分类，用于存放巧克力、虫胶等甜食。</Davai_CreateSweetsCategory_Tooltip>
   <!--EN: Debug mode-->
-  <Davai_DebugMode_Label>Debug mode</Davai_DebugMode_Label>
+  <Davai_DebugMode_Label>调试模式</Davai_DebugMode_Label>
   <!--EN: Social drugs policy-->
-  <Davai_DrugsTab>Social drugs policy</Davai_DrugsTab>
+  <Davai_DrugsTab>社交药物方案</Davai_DrugsTab>
   <!--EN: Foods and drinks-->
-  <Davai_FoodsAndDrinksTab>Foods and drinks</Davai_FoodsAndDrinksTab>
+  <Davai_FoodsAndDrinksTab>食物与饮品</Davai_FoodsAndDrinksTab>
   <!--EN: Move Ambrosia to Sweets category-->
-  <Davai_MoveAmbrosiaToSweetsCategory_Label>Move Ambrosia to Sweets category</Davai_MoveAmbrosiaToSweetsCategory_Label>
+  <Davai_MoveAmbrosiaToSweetsCategory_Label>将仙馐果移动至“甜食”分类</Davai_MoveAmbrosiaToSweetsCategory_Label>
   <!--EN: Move Chocolate to Sweets category-->
-  <Davai_MoveChocolateToSweetsCategory_Label>Move Chocolate to Sweets category</Davai_MoveChocolateToSweetsCategory_Label>
+  <Davai_MoveChocolateToSweetsCategory_Label>将巧克力移动至“甜食”分类</Davai_MoveChocolateToSweetsCategory_Label>
   <!--EN: Move Dye to Manufactured category-->
-  <Davai_MoveDyeToManufacturedCategory_Label>Move Dye to Manufactured category</Davai_MoveDyeToManufacturedCategory_Label>
+  <Davai_MoveDyeToManufacturedCategory_Label>将染料移动至“制造品”分类</Davai_MoveDyeToManufacturedCategory_Label>
   <!--EN: Move Insect jelly to Sweets category-->
-  <Davai_MoveInsectJellyToSweetsCategory_Label>Move Insect jelly to Sweets category</Davai_MoveInsectJellyToSweetsCategory_Label>
+  <Davai_MoveInsectJellyToSweetsCategory_Label>将虫胶移动至“甜食”分类</Davai_MoveInsectJellyToSweetsCategory_Label>
   <!--EN: Move Plant matter category to Foods category-->
-  <Davai_MovePlantMatterToFoodsCategory_Label>Move Plant matter category to Foods category</Davai_MovePlantMatterToFoodsCategory_Label>
+  <Davai_MovePlantMatterToFoodsCategory_Label>将“植物原料”分类移动至“食物”分类下</Davai_MovePlantMatterToFoodsCategory_Label>
   <!--EN: Move Yayo's Combat Ammo category to Weapons category-->
-  <Davai_MoveYayoCombatAmmoCategoryToWeaponsCategory_Label>Move Yayo's Combat Ammo category to Weapons category</Davai_MoveYayoCombatAmmoCategoryToWeaponsCategory_Label>
+  <Davai_MoveYayoCombatAmmoCategoryToWeaponsCategory_Label>将 Yayo's Combat 弹药分类移动至“武器”分类下</Davai_MoveYayoCombatAmmoCategoryToWeaponsCategory_Label>
   <!--EN: Nasty meat-->
-  <Davai_NastyMeatTab>Nasty meat</Davai_NastyMeatTab>
+  <Davai_NastyMeatTab>令人作呕的肉</Davai_NastyMeatTab>
   <!--EN: Other-->
-  <Davai_OtherTab>Other</Davai_OtherTab>
+  <Davai_OtherTab>其他</Davai_OtherTab>
   <!--EN: Changes require game reboot!-->
-  <Davai_Reboot_Warning>Changes require game reboot!</Davai_Reboot_Warning>
+  <Davai_Reboot_Warning>更改需要重启游戏才能生效！</Davai_Reboot_Warning>
   <!--EN: Search-->
-  <Davai_Search_Label>Search</Davai_Search_Label>
+  <Davai_Search_Label>搜索</Davai_Search_Label>
   <!--EN: Show all-->
-  <Davai_ShowAll_Label>Show all</Davai_ShowAll_Label>
+  <Davai_ShowAll_Label>显示全部</Davai_ShowAll_Label>
   <!--EN: Show checked only-->
-  <Davai_ShowCheckedOnly_Label>Show checked only</Davai_ShowCheckedOnly_Label>
+  <Davai_ShowCheckedOnly_Label>仅显示已勾选</Davai_ShowCheckedOnly_Label>
   <!--EN: Davai's Sorted Categories-->
-  <Davai_SortedCategories>Davai's Sorted Categories</Davai_SortedCategories>
+  <Davai_SortedCategories>Davai 物品分类整理</Davai_SortedCategories>
   <!--EN: Uncheck all-->
-  <Davai_UncheckAll_Label>Uncheck all</Davai_UncheckAll_Label>
+  <Davai_UncheckAll_Label>取消全选</Davai_UncheckAll_Label>
 </LanguageData>

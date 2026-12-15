@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A large flightless bird, genetically modified to produce both edible eggs and a valuable silk-like textile. The giant crowned silkie was designed from the ground up as a versatile farm animal, perfectly domesticated and -contrary to other ratites- showing very little aggression.-->
-  <AA_GiantCrownedSilkie.description>A large flightless bird, genetically modified to produce both edible eggs and a valuable silk-like textile. The giant crowned silkie was designed from the ground up as a versatile farm animal, perfectly domesticated and -contrary to other ratites- showing very little aggression.</AA_GiantCrownedSilkie.description>
+  <AA_GiantCrownedSilkie.description>一种大型不会飞的鸟类，经基因改造可同时产出可食用的蛋和珍贵的丝绸状纺织品。巨冠丝羽鸡从一开始就被设计为多功能农场动物，完全驯化且与其他走禽不同，几乎没有攻击性。</AA_GiantCrownedSilkie.description>
   <!--EN: giant crowned silkie-->
-  <AA_GiantCrownedSilkie.label>giant crowned silkie</AA_GiantCrownedSilkie.label>
+  <AA_GiantCrownedSilkie.label>巨冠丝羽鸡</AA_GiantCrownedSilkie.label>
 </LanguageData>

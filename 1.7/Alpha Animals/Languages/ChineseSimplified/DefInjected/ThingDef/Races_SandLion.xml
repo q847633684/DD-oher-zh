@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Sand Lion is a variant of the genetically modified arctic lion, specifically engineered as ambush units by the navy for extreme high temperature environments. Instead of a light reflecting pelt, the sand lion has the unique ability of constantly digging into sand, producing dense clouds of particulate matter that obscures line of sight of its prey, making it easier for the lion to attack them.\n\nDue to this ability, attacking a sand lion with guns is not really advisable, unless they are VERY big guns.-->
-  <AA_SandLion.description>The Sand Lion is a variant of the genetically modified arctic lion, specifically engineered as ambush units by the navy for extreme high temperature environments. Instead of a light reflecting pelt, the sand lion has the unique ability of constantly digging into sand, producing dense clouds of particulate matter that obscures line of sight of its prey, making it easier for the lion to attack them.\n\nDue to this ability, attacking a sand lion with guns is not really advisable, unless they are VERY big guns.</AA_SandLion.description>
+  <AA_SandLion.description>沙地狮是基因改造极地狮的变种，由海军专门培育为极端高温环境下的伏击单位。沙地狮没有光反射毛皮，而是拥有不断刨沙的独特能力，能扬起浓密的沙尘颗粒云遮蔽猎物视线，从而更轻松地发动突袭。\n\n正因这一能力，用枪械对付沙地狮实在不算明智——除非你的枪口径大得惊人。</AA_SandLion.description>
   <!--EN: sand lion-->
-  <AA_SandLion.label>sand lion</AA_SandLion.label>
+  <AA_SandLion.label>沙地狮</AA_SandLion.label>
   <!--EN: left claw-->
-  <AA_SandLion.tools.0.label>left claw</AA_SandLion.tools.0.label>
+  <AA_SandLion.tools.0.label>左爪</AA_SandLion.tools.0.label>
   <!--EN: right claw-->
-  <AA_SandLion.tools.1.label>right claw</AA_SandLion.tools.1.label>
+  <AA_SandLion.tools.1.label>右爪</AA_SandLion.tools.1.label>
   <!--EN: head-->
-  <AA_SandLion.tools.3.label>head</AA_SandLion.tools.3.label>
+  <AA_SandLion.tools.3.label>头部</AA_SandLion.tools.3.label>
 </LanguageData>

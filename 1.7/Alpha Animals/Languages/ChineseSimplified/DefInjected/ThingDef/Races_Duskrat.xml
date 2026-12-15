@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A widely-hated rodent known for soiling kitchens and spreading disease, rats have a way of following humans everywhere they go. It eats almost anything and lives almost anywhere.\n\nThis rat seems to be markedly different from other rats. It is a purely nocturnal animal, and it has four glowing eyes.-->
-  <AA_DuskRat.description>A widely-hated rodent known for soiling kitchens and spreading disease, rats have a way of following humans everywhere they go. It eats almost anything and lives almost anywhere.\n\nThis rat seems to be markedly different from other rats. It is a purely nocturnal animal, and it has four glowing eyes.</AA_DuskRat.description>
+  <AA_DuskRat.description>一种因弄脏厨房、传播疾病而广受痛恨的啮齿动物，老鼠总有办法追随人类的脚步无处不在。它几乎什么都吃，几乎哪儿都能活。\n\n这只老鼠似乎与其他老鼠截然不同：它是纯粹的夜行动物，还长着四只发光的眼睛。</AA_DuskRat.description>
   <!--EN: dusk rat-->
-  <AA_DuskRat.label>dusk rat</AA_DuskRat.label>
+  <AA_DuskRat.label>暮光鼠</AA_DuskRat.label>
   <!--EN: left claw-->
-  <AA_DuskRat.tools.0.label>left claw</AA_DuskRat.tools.0.label>
+  <AA_DuskRat.tools.0.label>左爪</AA_DuskRat.tools.0.label>
   <!--EN: right claw-->
-  <AA_DuskRat.tools.1.label>right claw</AA_DuskRat.tools.1.label>
+  <AA_DuskRat.tools.1.label>右爪</AA_DuskRat.tools.1.label>
   <!--EN: head-->
-  <AA_DuskRat.tools.3.label>head</AA_DuskRat.tools.3.label>
+  <AA_DuskRat.tools.3.label>头部</AA_DuskRat.tools.3.label>
 </LanguageData>

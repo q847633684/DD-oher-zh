@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Manage helixien gas.-->
-  <Ferny_HelixienGasNetwork.description>Manage helixien gas.</Ferny_HelixienGasNetwork.description>
+  <Ferny_HelixienGasNetwork.description>管理赫利西恩气。</Ferny_HelixienGasNetwork.description>
   <!--EN: Gas-->
-  <Ferny_HelixienGasNetwork.label>Gas</Ferny_HelixienGasNetwork.label>
+  <Ferny_HelixienGasNetwork.label>燃气</Ferny_HelixienGasNetwork.label>
 </LanguageData>

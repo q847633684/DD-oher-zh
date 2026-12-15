@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Ripper Hounds were created as a purely biological defense against Insectoids, a genetically engineered species bred for hunting and defeating them. These hulking canines sport two viciously sharp claws specially designed to attach to chitinous plates and rip them apart.\n\nDespite their fearsome appearance, Ripper Hounds can be extremely affectionate and loyal, and they love to be pet by those they trust.\n\nArt by PaptrishA (check out her Twitter at https://twitter.com/PaptrishA)-->
-  <AA_RipperHound.description>Ripper Hounds were created as a purely biological defense against Insectoids, a genetically engineered species bred for hunting and defeating them. These hulking canines sport two viciously sharp claws specially designed to attach to chitinous plates and rip them apart.\n\nDespite their fearsome appearance, Ripper Hounds can be extremely affectionate and loyal, and they love to be pet by those they trust.\n\nArt by PaptrishA (check out her Twitter at https://twitter.com/PaptrishA)</AA_RipperHound.description>
+  <AA_RipperHound.description>撕裂猎犬是被创造出来纯粹用于对抗虫族的生物防线，专为猎杀并击败虫族而培育的基因工程物种。这些体型壮硕的犬类长有两只极其锋利的利爪，专门用来扣住并撕碎几丁质甲壳。\n\n尽管外表凶悍，撕裂猎犬其实可以非常深情忠诚，而且超喜欢被自己信任的人抚摸。\n\n美术：PaptrishA（欢迎访问她的 Twitter：https://twitter.com/PaptrishA）。</AA_RipperHound.description>
   <!--EN: ripper hound-->
-  <AA_RipperHound.label>ripper hound</AA_RipperHound.label>
+  <AA_RipperHound.label>撕裂猎犬</AA_RipperHound.label>
   <!--EN: left claw-->
-  <AA_RipperHound.tools.0.label>left claw</AA_RipperHound.tools.0.label>
+  <AA_RipperHound.tools.0.label>左爪</AA_RipperHound.tools.0.label>
   <!--EN: right claw-->
-  <AA_RipperHound.tools.1.label>right claw</AA_RipperHound.tools.1.label>
+  <AA_RipperHound.tools.1.label>右爪</AA_RipperHound.tools.1.label>
   <!--EN: head-->
-  <AA_RipperHound.tools.3.label>head</AA_RipperHound.tools.3.label>
+  <AA_RipperHound.tools.3.label>头部</AA_RipperHound.tools.3.label>
 </LanguageData>

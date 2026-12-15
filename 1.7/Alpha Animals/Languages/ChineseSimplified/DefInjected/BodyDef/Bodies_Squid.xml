@@ -1,45 +1,45 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: left lung-->
-  <AA_Squid.corePart.parts.0.parts.4.customLabel>left lung</AA_Squid.corePart.parts.0.parts.4.customLabel>
+  <AA_Squid.corePart.parts.0.parts.4.customLabel>左肺</AA_Squid.corePart.parts.0.parts.4.customLabel>
   <!--EN: right lung-->
-  <AA_Squid.corePart.parts.0.parts.5.customLabel>right lung</AA_Squid.corePart.parts.0.parts.5.customLabel>
+  <AA_Squid.corePart.parts.0.parts.5.customLabel>右肺</AA_Squid.corePart.parts.0.parts.5.customLabel>
   <!--EN: left kidney-->
-  <AA_Squid.corePart.parts.0.parts.8.customLabel>left kidney</AA_Squid.corePart.parts.0.parts.8.customLabel>
+  <AA_Squid.corePart.parts.0.parts.8.customLabel>左肾</AA_Squid.corePart.parts.0.parts.8.customLabel>
   <!--EN: right kidney-->
-  <AA_Squid.corePart.parts.0.parts.9.customLabel>right kidney</AA_Squid.corePart.parts.0.parts.9.customLabel>
+  <AA_Squid.corePart.parts.0.parts.9.customLabel>右肾</AA_Squid.corePart.parts.0.parts.9.customLabel>
   <!--EN: conical shell-->
-  <AA_Squid.corePart.parts.1.customLabel>conical shell</AA_Squid.corePart.parts.1.customLabel>
+  <AA_Squid.corePart.parts.1.customLabel>锥形壳</AA_Squid.corePart.parts.1.customLabel>
   <!--EN: first tentacle-->
-  <AA_Squid.corePart.parts.2.customLabel>first tentacle</AA_Squid.corePart.parts.2.customLabel>
+  <AA_Squid.corePart.parts.2.customLabel>第一触手</AA_Squid.corePart.parts.2.customLabel>
   <!--EN: second tentacle-->
-  <AA_Squid.corePart.parts.3.customLabel>second tentacle</AA_Squid.corePart.parts.3.customLabel>
+  <AA_Squid.corePart.parts.3.customLabel>第二触手</AA_Squid.corePart.parts.3.customLabel>
   <!--EN: third tentacle-->
-  <AA_Squid.corePart.parts.4.customLabel>third tentacle</AA_Squid.corePart.parts.4.customLabel>
+  <AA_Squid.corePart.parts.4.customLabel>第三触手</AA_Squid.corePart.parts.4.customLabel>
   <!--EN: squid-->
-  <AA_Squid.label>squid</AA_Squid.label>
+  <AA_Squid.label>鱿鱼躯体</AA_Squid.label>
   <!--EN: left kidney-->
-  <AA_Squid_NoShell.corePart.parts.0.parts.12.customLabel>left kidney</AA_Squid_NoShell.corePart.parts.0.parts.12.customLabel>
+  <AA_Squid_NoShell.corePart.parts.0.parts.12.customLabel>左肾</AA_Squid_NoShell.corePart.parts.0.parts.12.customLabel>
   <!--EN: right kidney-->
-  <AA_Squid_NoShell.corePart.parts.0.parts.13.customLabel>right kidney</AA_Squid_NoShell.corePart.parts.0.parts.13.customLabel>
+  <AA_Squid_NoShell.corePart.parts.0.parts.13.customLabel>右肾</AA_Squid_NoShell.corePart.parts.0.parts.13.customLabel>
   <!--EN: first eye-->
-  <AA_Squid_NoShell.corePart.parts.0.parts.2.customLabel>first eye</AA_Squid_NoShell.corePart.parts.0.parts.2.customLabel>
+  <AA_Squid_NoShell.corePart.parts.0.parts.2.customLabel>第一眼</AA_Squid_NoShell.corePart.parts.0.parts.2.customLabel>
   <!--EN: second eye-->
-  <AA_Squid_NoShell.corePart.parts.0.parts.3.customLabel>second eye</AA_Squid_NoShell.corePart.parts.0.parts.3.customLabel>
+  <AA_Squid_NoShell.corePart.parts.0.parts.3.customLabel>第二眼</AA_Squid_NoShell.corePart.parts.0.parts.3.customLabel>
   <!--EN: third eye-->
-  <AA_Squid_NoShell.corePart.parts.0.parts.4.customLabel>third eye</AA_Squid_NoShell.corePart.parts.0.parts.4.customLabel>
+  <AA_Squid_NoShell.corePart.parts.0.parts.4.customLabel>第三眼</AA_Squid_NoShell.corePart.parts.0.parts.4.customLabel>
   <!--EN: fourth eye-->
-  <AA_Squid_NoShell.corePart.parts.0.parts.5.customLabel>fourth eye</AA_Squid_NoShell.corePart.parts.0.parts.5.customLabel>
+  <AA_Squid_NoShell.corePart.parts.0.parts.5.customLabel>第四眼</AA_Squid_NoShell.corePart.parts.0.parts.5.customLabel>
   <!--EN: left lung-->
-  <AA_Squid_NoShell.corePart.parts.0.parts.8.customLabel>left lung</AA_Squid_NoShell.corePart.parts.0.parts.8.customLabel>
+  <AA_Squid_NoShell.corePart.parts.0.parts.8.customLabel>左肺</AA_Squid_NoShell.corePart.parts.0.parts.8.customLabel>
   <!--EN: right lung-->
-  <AA_Squid_NoShell.corePart.parts.0.parts.9.customLabel>right lung</AA_Squid_NoShell.corePart.parts.0.parts.9.customLabel>
+  <AA_Squid_NoShell.corePart.parts.0.parts.9.customLabel>右肺</AA_Squid_NoShell.corePart.parts.0.parts.9.customLabel>
   <!--EN: first tentacle-->
-  <AA_Squid_NoShell.corePart.parts.1.customLabel>first tentacle</AA_Squid_NoShell.corePart.parts.1.customLabel>
+  <AA_Squid_NoShell.corePart.parts.1.customLabel>第一触手</AA_Squid_NoShell.corePart.parts.1.customLabel>
   <!--EN: second tentacle-->
-  <AA_Squid_NoShell.corePart.parts.2.customLabel>second tentacle</AA_Squid_NoShell.corePart.parts.2.customLabel>
+  <AA_Squid_NoShell.corePart.parts.2.customLabel>第二触手</AA_Squid_NoShell.corePart.parts.2.customLabel>
   <!--EN: third tentacle-->
-  <AA_Squid_NoShell.corePart.parts.3.customLabel>third tentacle</AA_Squid_NoShell.corePart.parts.3.customLabel>
+  <AA_Squid_NoShell.corePart.parts.3.customLabel>第三触手</AA_Squid_NoShell.corePart.parts.3.customLabel>
   <!--EN: squid-->
-  <AA_Squid_NoShell.label>squid</AA_Squid_NoShell.label>
+  <AA_Squid_NoShell.label>鱿鱼躯体</AA_Squid_NoShell.label>
 </LanguageData>

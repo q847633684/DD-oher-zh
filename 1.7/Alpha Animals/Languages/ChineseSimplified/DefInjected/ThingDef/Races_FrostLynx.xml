@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A genetically altered hybrid of a lynx and a snow leopard, the Frost lynx shares its genetic template with the Genix, both having diverged due to environmental pressure after their creation.\n\nThe Frost lynx was modified with hydrofluorocarbon-laced hemoglobin in its blood, allowing it to survive in extremely low temperatures, with a core body heat that would normally kill most creatures. As such, it is capable of using its low body heat to cause frostbite wounds in its victims, quickly incapacitating them. If it feels threatened, it can produce a ranged spit projectile containing particles of its blood, which explodes on impact and coves an area in dangerous freezing crystals.-->
-  <AA_FrostLynx.description>A genetically altered hybrid of a lynx and a snow leopard, the Frost lynx shares its genetic template with the Genix, both having diverged due to environmental pressure after their creation.\n\nThe Frost lynx was modified with hydrofluorocarbon-laced hemoglobin in its blood, allowing it to survive in extremely low temperatures, with a core body heat that would normally kill most creatures. As such, it is capable of using its low body heat to cause frostbite wounds in its victims, quickly incapacitating them. If it feels threatened, it can produce a ranged spit projectile containing particles of its blood, which explodes on impact and coves an area in dangerous freezing crystals.</AA_FrostLynx.description>
+  <AA_FrostLynx.description>霜寒猞猁是经过基因改造的猞猁与雪豹混血种，与吉尼克斯共享同一基因模板，两者在诞生后因环境压力而分化演化。\n\n霜寒猞猁的血液被改造成了含氢氟碳化物的血红蛋白，使其能在极低温度下生存，其核心体温足以冻死绝大多数生物。因此，它能利用自身低温在猎物身上造成冻伤，迅速使其丧失行动能力。若感到受威胁，它还能喷吐含有血液微粒的远程吐息，命中后爆裂并将一片区域覆盖在危险的冰晶之中。</AA_FrostLynx.description>
   <!--EN: frost lynx-->
-  <AA_FrostLynx.label>frost lynx</AA_FrostLynx.label>
+  <AA_FrostLynx.label>霜寒猞猁</AA_FrostLynx.label>
   <!--EN: left claw-->
-  <AA_FrostLynx.tools.0.label>left claw</AA_FrostLynx.tools.0.label>
+  <AA_FrostLynx.tools.0.label>左爪</AA_FrostLynx.tools.0.label>
   <!--EN: right claw-->
-  <AA_FrostLynx.tools.1.label>right claw</AA_FrostLynx.tools.1.label>
+  <AA_FrostLynx.tools.1.label>右爪</AA_FrostLynx.tools.1.label>
   <!--EN: head-->
-  <AA_FrostLynx.tools.3.label>head</AA_FrostLynx.tools.3.label>
+  <AA_FrostLynx.tools.3.label>头部</AA_FrostLynx.tools.3.label>
 </LanguageData>

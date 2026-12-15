@@ -1,45 +1,45 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Entering TargetA.-->
-  <Board.reportString>Entering TargetA.</Board.reportString>
+  <Board.reportString>正在登乘TargetA。</Board.reportString>
   <!--EN: Loading TargetA onto TargetB-->
-  <CarryItemToVehicle.reportString>Loading TargetA onto TargetB</CarryItemToVehicle.reportString>
+  <CarryItemToVehicle.reportString>正在将TargetA装入TargetB</CarryItemToVehicle.reportString>
   <!--EN: Carrying TargetA to TargetB.-->
-  <CarryPawnToVehicle.reportString>Carrying TargetA to TargetB.</CarryPawnToVehicle.reportString>
+  <CarryPawnToVehicle.reportString>正在将TargetA搬运至TargetB。</CarryPawnToVehicle.reportString>
   <!--EN: Deploying.-->
-  <DeployVehicle.reportString>Deploying.</DeployVehicle.reportString>
+  <DeployVehicle.reportString>正在部署。</DeployVehicle.reportString>
   <!--EN: Disassembling TargetA.-->
-  <DisassembleVehicle.reportString>Disassembling TargetA.</DisassembleVehicle.reportString>
+  <DisassembleVehicle.reportString>正在拆解TargetA。</DisassembleVehicle.reportString>
   <!--EN: Escorting TargetA.-->
-  <EscortVehicle.reportString>Escorting TargetA.</EscortVehicle.reportString>
+  <EscortVehicle.reportString>正在护送TargetA。</EscortVehicle.reportString>
   <!--EN: Following TargetA.-->
-  <FollowVehicle.reportString>Following TargetA.</FollowVehicle.reportString>
+  <FollowVehicle.reportString>正在跟随TargetA。</FollowVehicle.reportString>
   <!--EN: Idle.-->
-  <IdleVehicle.reportString>Idle.</IdleVehicle.reportString>
+  <IdleVehicle.reportString>待命。</IdleVehicle.reportString>
   <!--EN: Idle.-->
-  <IdleVehicleDeSpawned.reportString>Idle.</IdleVehicleDeSpawned.reportString>
+  <IdleVehicleDeSpawned.reportString>待命。</IdleVehicleDeSpawned.reportString>
   <!--EN: Loading upgrade materials into TargetB.-->
-  <LoadUpgradeMaterials.reportString>Loading upgrade materials into TargetB.</LoadUpgradeMaterials.reportString>
+  <LoadUpgradeMaterials.reportString>正在向TargetB装填升级材料。</LoadUpgradeMaterials.reportString>
   <!--EN: Loading TargetA onto TargetB-->
-  <LoadVehicle.reportString>Loading TargetA onto TargetB</LoadVehicle.reportString>
+  <LoadVehicle.reportString>正在将TargetA装入TargetB</LoadVehicle.reportString>
   <!--EN: Painting TargetA.-->
-  <PaintVehicle.reportString>Painting TargetA.</PaintVehicle.reportString>
+  <PaintVehicle.reportString>正在涂装TargetA。</PaintVehicle.reportString>
   <!--EN: Loading cargo for TargetB.-->
-  <PrepareCaravan_GatheringVehicle.reportString>Loading cargo for TargetB.</PrepareCaravan_GatheringVehicle.reportString>
+  <PrepareCaravan_GatheringVehicle.reportString>正在为TargetB装载货物。</PrepareCaravan_GatheringVehicle.reportString>
   <!--EN: Refueling TargetA-->
-  <RefuelVehicle.reportString>Refueling TargetA</RefuelVehicle.reportString>
+  <RefuelVehicle.reportString>正在为TargetA加注燃料</RefuelVehicle.reportString>
   <!--EN: Refueling TargetA-->
-  <RefuelVehicleAtomic.reportString>Refueling TargetA</RefuelVehicleAtomic.reportString>
+  <RefuelVehicleAtomic.reportString>正在为TargetA加注燃料</RefuelVehicleAtomic.reportString>
   <!--EN: Emptying TargetA-->
-  <RemoveFuelFromVehicle.reportString>Emptying TargetA</RemoveFuelFromVehicle.reportString>
+  <RemoveFuelFromVehicle.reportString>正在排空TargetA的燃料</RemoveFuelFromVehicle.reportString>
   <!--EN: Repairing TargetA.-->
-  <RepairVehicle.reportString>Repairing TargetA.</RepairVehicle.reportString>
+  <RepairVehicle.reportString>正在修理TargetA。</RepairVehicle.reportString>
   <!--EN: Roping {0} to TargetA.-->
-  <RopeAnimalToVehicle.reportString>Roping {0} to TargetA.</RopeAnimalToVehicle.reportString>
+  <RopeAnimalToVehicle.reportString>正在将{0}牵引至TargetA。</RopeAnimalToVehicle.reportString>
   <!--EN: Working on TargetA.-->
-  <UpgradeVehicle.reportString>Working on TargetA.</UpgradeVehicle.reportString>
+  <UpgradeVehicle.reportString>正在升级TargetA。</UpgradeVehicle.reportString>
   <!--EN: Capturing TargetA in TargetB.-->
-  <VF_CapturePawnToVehicle.reportString>Capturing TargetA in TargetB.</VF_CapturePawnToVehicle.reportString>
+  <VF_CapturePawnToVehicle.reportString>正在将TargetA俘虏至TargetB。</VF_CapturePawnToVehicle.reportString>
   <!--EN: Carrying TargetA to TargetB.-->
-  <VF_RescuePawnToVehicle.reportString>Carrying TargetA to TargetB.</VF_RescuePawnToVehicle.reportString>
+  <VF_RescuePawnToVehicle.reportString>正在将TargetA救援至TargetB。</VF_RescuePawnToVehicle.reportString>
 </LanguageData>

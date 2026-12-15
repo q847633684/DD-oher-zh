@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A manned utility console is required! The utility console is located in the Barricades category under the Fight tab.-->
-  <SubWall_MannedError>A manned utility console is required! The utility console is located in the Barricades category under the Fight tab.</SubWall_MannedError>
+  <SubWall_MannedError>需要有人操作的实用控制台！实用控制台位于“战斗”选项卡下的“路障”分类中。</SubWall_MannedError>
 </LanguageData>

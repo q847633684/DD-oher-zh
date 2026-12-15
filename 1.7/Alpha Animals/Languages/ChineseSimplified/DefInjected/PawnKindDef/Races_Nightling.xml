@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: nightling-->
-  <AA_Nightling.label>nightling</AA_Nightling.label>
+  <AA_Nightling.label>夜行兽</AA_Nightling.label>
   <!--EN: nightling cub-->
-  <AA_Nightling.lifeStages.0.label>nightling cub</AA_Nightling.lifeStages.0.label>
+  <AA_Nightling.lifeStages.0.label>夜行兽幼崽</AA_Nightling.lifeStages.0.label>
   <!--EN: nightling puppies-->
-  <AA_Nightling.lifeStages.0.labelPlural>nightling puppies</AA_Nightling.lifeStages.0.labelPlural>
+  <AA_Nightling.lifeStages.0.labelPlural>夜行兽幼崽</AA_Nightling.lifeStages.0.labelPlural>
 </LanguageData>

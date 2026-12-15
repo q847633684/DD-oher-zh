@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A genetically modified variant of wild sheep that produces a thick grey wool that acts as a great insulator.-->
-  <AA_GreyCoatedMouflon.description>A genetically modified variant of wild sheep that produces a thick grey wool that acts as a great insulator.</AA_GreyCoatedMouflon.description>
+  <AA_GreyCoatedMouflon.description>经过基因改造的野生绵羊变体，产出厚实且极佳保暖的灰色羊毛。</AA_GreyCoatedMouflon.description>
   <!--EN: grey-coated mouflon-->
-  <AA_GreyCoatedMouflon.label>grey-coated mouflon</AA_GreyCoatedMouflon.label>
+  <AA_GreyCoatedMouflon.label>灰毛摩弗伦羊</AA_GreyCoatedMouflon.label>
   <!--EN: A stubborn herbivore that shares much of its genome with the predatory Nightling, hinting at a common origin.-->
-  <AA_NightRam.description>A stubborn herbivore that shares much of its genome with the predatory Nightling, hinting at a common origin.</AA_NightRam.description>
+  <AA_NightRam.description>一种倔强的草食动物，与掠食性的夜行兽共享大量基因组，暗示着它们拥有共同的起源。</AA_NightRam.description>
   <!--EN: nightram-->
-  <AA_NightRam.label>nightram</AA_NightRam.label>
+  <AA_NightRam.label>夜羊</AA_NightRam.label>
 </LanguageData>

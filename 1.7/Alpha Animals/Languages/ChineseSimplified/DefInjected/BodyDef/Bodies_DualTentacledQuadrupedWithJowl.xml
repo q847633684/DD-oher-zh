@@ -1,41 +1,41 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: front left leg-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.10.customLabel>front left leg</AA_DualTentacledQuadrupedWithJowl.corePart.parts.10.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.10.customLabel>左前腿</AA_DualTentacledQuadrupedWithJowl.corePart.parts.10.customLabel>
   <!--EN: front left paw-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.10.parts.0.customLabel>front left paw</AA_DualTentacledQuadrupedWithJowl.corePart.parts.10.parts.0.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.10.parts.0.customLabel>左前掌</AA_DualTentacledQuadrupedWithJowl.corePart.parts.10.parts.0.customLabel>
   <!--EN: front right leg-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.11.customLabel>front right leg</AA_DualTentacledQuadrupedWithJowl.corePart.parts.11.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.11.customLabel>右前腿</AA_DualTentacledQuadrupedWithJowl.corePart.parts.11.customLabel>
   <!--EN: front right paw-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.11.parts.0.customLabel>front right paw</AA_DualTentacledQuadrupedWithJowl.corePart.parts.11.parts.0.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.11.parts.0.customLabel>右前掌</AA_DualTentacledQuadrupedWithJowl.corePart.parts.11.parts.0.customLabel>
   <!--EN: rear left leg-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.12.customLabel>rear left leg</AA_DualTentacledQuadrupedWithJowl.corePart.parts.12.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.12.customLabel>左后腿</AA_DualTentacledQuadrupedWithJowl.corePart.parts.12.customLabel>
   <!--EN: rear left paw-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.12.parts.0.customLabel>rear left paw</AA_DualTentacledQuadrupedWithJowl.corePart.parts.12.parts.0.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.12.parts.0.customLabel>左后掌</AA_DualTentacledQuadrupedWithJowl.corePart.parts.12.parts.0.customLabel>
   <!--EN: rear right leg-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.13.customLabel>rear right leg</AA_DualTentacledQuadrupedWithJowl.corePart.parts.13.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.13.customLabel>右后腿</AA_DualTentacledQuadrupedWithJowl.corePart.parts.13.customLabel>
   <!--EN: rear right paw-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.13.parts.0.customLabel>rear right paw</AA_DualTentacledQuadrupedWithJowl.corePart.parts.13.parts.0.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.13.parts.0.customLabel>右后掌</AA_DualTentacledQuadrupedWithJowl.corePart.parts.13.parts.0.customLabel>
   <!--EN: left lung-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.4.customLabel>left lung</AA_DualTentacledQuadrupedWithJowl.corePart.parts.4.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.4.customLabel>左肺</AA_DualTentacledQuadrupedWithJowl.corePart.parts.4.customLabel>
   <!--EN: right lung-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.5.customLabel>right lung</AA_DualTentacledQuadrupedWithJowl.corePart.parts.5.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.5.customLabel>右肺</AA_DualTentacledQuadrupedWithJowl.corePart.parts.5.customLabel>
   <!--EN: left kidney-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.6.customLabel>left kidney</AA_DualTentacledQuadrupedWithJowl.corePart.parts.6.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.6.customLabel>左肾</AA_DualTentacledQuadrupedWithJowl.corePart.parts.6.customLabel>
   <!--EN: right kidney-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.7.customLabel>right kidney</AA_DualTentacledQuadrupedWithJowl.corePart.parts.7.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.7.customLabel>右肾</AA_DualTentacledQuadrupedWithJowl.corePart.parts.7.customLabel>
   <!--EN: left eye-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.1.customLabel>left eye</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.1.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.1.customLabel>左眼</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.1.customLabel>
   <!--EN: right eye-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.2.customLabel>right eye</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.2.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.2.customLabel>右眼</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.2.customLabel>
   <!--EN: internal left ear-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.3.customLabel>internal left ear</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.3.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.3.customLabel>左内耳</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.3.customLabel>
   <!--EN: internal right ear-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.4.customLabel>internal right ear</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.4.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.4.customLabel>右内耳</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.4.customLabel>
   <!--EN: left tentacle-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.8.customLabel>left tentacle</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.8.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.8.customLabel>左触手</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.8.customLabel>
   <!--EN: right tentacle-->
-  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.9.customLabel>right tentacle</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.9.customLabel>
+  <AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.9.customLabel>右触手</AA_DualTentacledQuadrupedWithJowl.corePart.parts.9.parts.0.parts.9.customLabel>
   <!--EN: dual tentacled quadruped with jowl animal-->
-  <AA_DualTentacledQuadrupedWithJowl.label>dual tentacled quadruped with jowl animal</AA_DualTentacledQuadrupedWithJowl.label>
+  <AA_DualTentacledQuadrupedWithJowl.label>双触手垂肉四足动物</AA_DualTentacledQuadrupedWithJowl.label>
 </LanguageData>

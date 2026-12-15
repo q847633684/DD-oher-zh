@@ -1,199 +1,201 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: claws-->
-  <AA_AnoleGrown.comps.0.tools.0.label>claws</AA_AnoleGrown.comps.0.tools.0.label>
+  <AA_AnoleGrown.comps.0.tools.0.label>利爪</AA_AnoleGrown.comps.0.tools.0.label>
   <!--EN: An unstable cocktail of growth hormones and biomechanical mechanites is causing a runaway growth of this creature's cells. This will greatly increase its metabolism, fighting power and resistance for a few hours. Afterwards it will be exhausted and require some extra food to recover its energy.-->
-  <AA_AnoleGrown.description>An unstable cocktail of growth hormones and biomechanical mechanites is causing a runaway growth of this creature's cells. This will greatly increase its metabolism, fighting power and resistance for a few hours. Afterwards it will be exhausted and require some extra food to recover its energy.</AA_AnoleGrown.description>
+  <AA_AnoleGrown.description>一种由生长激素与生物机械微粒构成的不稳定混合物正在引发这种生物的细胞失控增殖。这将在数小时内大幅提升其新陈代谢、战斗力与抗性。之后它会陷入精疲力竭的状态，需要额外进食来恢复体力。</AA_AnoleGrown.description>
   <!--EN: explosive growth-->
-  <AA_AnoleGrown.label>explosive growth</AA_AnoleGrown.label>
+  <AA_AnoleGrown.label>爆发式生长</AA_AnoleGrown.label>
   <!--EN: This creature has recently been subject to anomalous growth, exhausting it and making it ravenously hungry. It won't be able to activate this explosive growth again until this condition has passed.-->
-  <AA_AnoleGrownExhausted.description>This creature has recently been subject to anomalous growth, exhausting it and making it ravenously hungry. It won't be able to activate this explosive growth again until this condition has passed.</AA_AnoleGrownExhausted.description>
+  <AA_AnoleGrownExhausted.description>这种生物近期经历了异常生长，导致精疲力竭且饥肠辘辘。在此状态消退之前，它无法再次触发爆发式生长。</AA_AnoleGrownExhausted.description>
   <!--EN: explosive growth (exhausted)-->
-  <AA_AnoleGrownExhausted.label>explosive growth (exhausted)</AA_AnoleGrownExhausted.label>
+  <AA_AnoleGrownExhausted.label>爆发式生长（力竭）</AA_AnoleGrownExhausted.label>
   <!--EN: Ate black truffles. A delicious and valuable variety of fungus.-->
-  <AA_AteBlackTruffleIngredient.description>Ate black truffles. A delicious and valuable variety of fungus.</AA_AteBlackTruffleIngredient.description>
+  <AA_AteBlackTruffleIngredient.description>食用了黑松露。一种美味且珍贵的真菌品种。</AA_AteBlackTruffleIngredient.description>
   <!--EN: consumed black truffle (from meal)-->
-  <AA_AteBlackTruffleIngredient.label>consumed black truffle (from meal)</AA_AteBlackTruffleIngredient.label>
+  <AA_AteBlackTruffleIngredient.label>食用了黑松露（源自食物）</AA_AteBlackTruffleIngredient.label>
   <!--EN: This Angel Moth has recently consumed clothes of Legendary quality.-->
-  <AA_AteFinestClothes.description>This Angel Moth has recently consumed clothes of Legendary quality.</AA_AteFinestClothes.description>
+  <AA_AteFinestClothes.description>这只天使蛾近期吞食了传奇品质的衣物。</AA_AteFinestClothes.description>
   <!--EN: feasted on legendary clothing-->
-  <AA_AteFinestClothes.label>feasted on legendary clothing</AA_AteFinestClothes.label>
+  <AA_AteFinestClothes.label>享用传奇衣物</AA_AteFinestClothes.label>
   <!--EN: This Sand Prowler is burrowing under the sand, making it very resistant to damage. I hate sand. Its course, and ruff, and irritating. And it gets everywhere.-->
-  <AA_BurrowingUnderSand.description>This Sand Prowler is burrowing under the sand, making it very resistant to damage. I hate sand. Its course, and ruff, and irritating. And it gets everywhere.</AA_BurrowingUnderSand.description>
+  <AA_BurrowingUnderSand.description>这只沙地潜行者正潜伏在沙下，使其具有极高的伤害抗性。我讨厌沙子。它粗糙、磨人、烦人，而且无处不在。</AA_BurrowingUnderSand.description>
   <!--EN: burrowing under sand-->
-  <AA_BurrowingUnderSand.label>burrowing under sand</AA_BurrowingUnderSand.label>
+  <AA_BurrowingUnderSand.label>潜伏沙下</AA_BurrowingUnderSand.label>
   <!--EN: This animal has recently fed on decaying human corpses. The tastiest meat.-->
-  <AA_CorpseFeast.description>This animal has recently fed on decaying human corpses. The tastiest meat.</AA_CorpseFeast.description>
+  <AA_CorpseFeast.description>这只动物近期以腐烂的人类尸体为食。最美味的肉。</AA_CorpseFeast.description>
   <!--EN: feasted on human corpses-->
-  <AA_CorpseFeast.label>feasted on human corpses</AA_CorpseFeast.label>
+  <AA_CorpseFeast.label>享用人类尸体</AA_CorpseFeast.label>
   <!--EN: If I were you, I wouldn't get in the path of a rampaging Summit Crab...-->
-  <AA_CrushingEverything.description>If I were you, I wouldn't get in the path of a rampaging Summit Crab...</AA_CrushingEverything.description>
+  <AA_CrushingEverything.description>如果我是你，我绝对不会挡在狂暴山峰蟹的前进路线上……</AA_CrushingEverything.description>
   <!--EN: crushing everything on its path-->
-  <AA_CrushingEverything.label>crushing everything on its path</AA_CrushingEverything.label>
+  <AA_CrushingEverything.label>碾碎沿途一切</AA_CrushingEverything.label>
   <!--EN: This animal is sporting a nice desert pelt, giving it great resistance against the heat.-->
-  <AA_DesertPelt.description>This animal is sporting a nice desert pelt, giving it great resistance against the heat.</AA_DesertPelt.description>
+  <AA_DesertPelt.description>这只动物长着一身漂亮的沙漠毛皮，赋予它极佳的耐热能力。</AA_DesertPelt.description>
   <!--EN: desert pelt-->
-  <AA_DesertPelt.label>desert pelt</AA_DesertPelt.label>
+  <AA_DesertPelt.label>沙漠毛皮</AA_DesertPelt.label>
   <!--EN: Erins love a good, tasty corpse. Eating a fresh corpse will provide the Erin with a considerable boost to its health for almost half a day.-->
-  <AA_EatenACorpse.description>Erins love a good, tasty corpse. Eating a fresh corpse will provide the Erin with a considerable boost to its health for almost half a day.</AA_EatenACorpse.description>
+  <AA_EatenACorpse.description>食尸犬酷爱美味的尸体。吃下一具新鲜尸体能为食尸犬提供持续近半天的显著健康加成。</AA_EatenACorpse.description>
   <!--EN: eaten a corpse-->
-  <AA_EatenACorpse.label>eaten a corpse</AA_EatenACorpse.label>
+  <AA_EatenACorpse.label>食用了尸体</AA_EatenACorpse.label>
   <!--EN: A dangerous electric shock. It might damage the heart, and higher intensities increase the possibility of a heart attack.-->
-  <AA_Electric.description>A dangerous electric shock. It might damage the heart, and higher intensities increase the possibility of a heart attack.</AA_Electric.description>
+  <AA_Electric.description>危险的电击。这可能会损伤心脏，电击强度越高，引发心脏病发作的概率就越大。</AA_Electric.description>
   <!--EN: electric shock-->
-  <AA_Electric.label>electric shock</AA_Electric.label>
+  <AA_Electric.label>电击</AA_Electric.label>
   <!--EN: initial-->
-  <AA_Electric.stages.0.label>initial</AA_Electric.stages.0.label>
+  <AA_Electric.stages.0.label>初期</AA_Electric.stages.0.label>
   <!--EN: shocked-->
-  <AA_Electric.stages.1.label>shocked</AA_Electric.stages.1.label>
+  <AA_Electric.stages.1.label>触电</AA_Electric.stages.1.label>
   <!--EN: very shocked-->
-  <AA_Electric.stages.2.label>very shocked</AA_Electric.stages.2.label>
+  <AA_Electric.stages.2.label>严重触电</AA_Electric.stages.2.label>
   <!--EN: paralysed-->
-  <AA_Electric.stages.3.label>paralysed</AA_Electric.stages.3.label>
+  <AA_Electric.stages.3.label>麻痹</AA_Electric.stages.3.label>
   <!--EN: This Sand Squid has recently fertilized some sandy terrain.-->
-  <AA_FertilizedTerrain.description>This Sand Squid has recently fertilized some sandy terrain.</AA_FertilizedTerrain.description>
+  <AA_FertilizedTerrain.description>这只沙鱿近期刚刚为一片沙地施肥。</AA_FertilizedTerrain.description>
   <!--EN: fertilized terrain-->
-  <AA_FertilizedTerrain.label>fertilized terrain</AA_FertilizedTerrain.label>
+  <AA_FertilizedTerrain.label>已施肥地形</AA_FertilizedTerrain.label>
   <!--EN: This colonist has recently gathered an animal resource.-->
-  <AA_GatheredResource.description>This colonist has recently gathered an animal resource.</AA_GatheredResource.description>
+  <AA_GatheredResource.description>这名殖民者近期采集了动物资源。</AA_GatheredResource.description>
   <!--EN: gathered animal resource-->
-  <AA_GatheredResource.label>gathered animal resource</AA_GatheredResource.label>
+  <AA_GatheredResource.label>已采集动物资源</AA_GatheredResource.label>
   <!--EN: This arctic lion is stalking its prey and... Hey, how are you reading this, you cheater??-->
-  <AA_InvisibleArcticLion.description>This arctic lion is stalking its prey and... Hey, how are you reading this, you cheater??</AA_InvisibleArcticLion.description>
+  <AA_InvisibleArcticLion.description>这只极地狮正在潜行猎物，而且……嘿，你怎么能看到这段字，你个作弊者？？</AA_InvisibleArcticLion.description>
   <!--EN: stalking-->
-  <AA_InvisibleArcticLion.label>stalking</AA_InvisibleArcticLion.label>
+  <AA_InvisibleArcticLion.label>潜行中</AA_InvisibleArcticLion.label>
   <!--EN: This animal is sporting a nice jungle pelt, giving it slight resistance against the heat.-->
-  <AA_JunglePelt.description>This animal is sporting a nice jungle pelt, giving it slight resistance against the heat.</AA_JunglePelt.description>
+  <AA_JunglePelt.description>这只动物长着一身漂亮的丛林毛皮，赋予它轻微的耐热能力。</AA_JunglePelt.description>
   <!--EN: jungle pelt-->
-  <AA_JunglePelt.label>jungle pelt</AA_JunglePelt.label>
+  <AA_JunglePelt.label>丛林毛皮</AA_JunglePelt.label>
   <!--EN: Boom.-->
-  <AA_Kamikaze.description>Boom.</AA_Kamikaze.description>
+  <AA_Kamikaze.description>轰。</AA_Kamikaze.description>
   <!--EN: sudden detonation-->
-  <AA_Kamikaze.label>sudden detonation</AA_Kamikaze.label>
+  <AA_Kamikaze.label>突发自爆</AA_Kamikaze.label>
   <!--EN: initial-hidden-->
-  <AA_Kamikaze.stages.0.label>initial-hidden</AA_Kamikaze.stages.0.label>
+  <AA_Kamikaze.stages.0.label>初期-隐藏</AA_Kamikaze.stages.0.label>
   <!--EN: critical-->
-  <AA_Kamikaze.stages.1.label>critical</AA_Kamikaze.stages.1.label>
+  <AA_Kamikaze.stages.1.label>危急</AA_Kamikaze.stages.1.label>
   <!--EN: A painful and uncomfortable disease that inflames the jaw, making it very hard to eat or talk. The disease will go away after it has been successfully treated a set number of times.-->
-  <AA_LockJawDisease.description>A painful and uncomfortable disease that inflames the jaw, making it very hard to eat or talk. The disease will go away after it has been successfully treated a set number of times.</AA_LockJawDisease.description>
+  <AA_LockJawDisease.description>一种痛苦而难受的疾病，会引发下颌发炎，导致极难进食或说话。经过一定次数的成功治疗后，该疾病将会痊愈。</AA_LockJawDisease.description>
   <!--EN: lockjaw disease-->
-  <AA_LockJawDisease.label>lockjaw disease</AA_LockJawDisease.label>
+  <AA_LockJawDisease.label>破伤风锁颚症</AA_LockJawDisease.label>
   <!--EN: This creature has little need for sleep, and can stay awake for a long time.-->
-  <AA_LowRest.description>This creature has little need for sleep, and can stay awake for a long time.</AA_LowRest.description>
+  <AA_LowRest.description>这种生物几乎不需要睡眠，可以长时间保持清醒。</AA_LowRest.description>
   <!--EN: needs little sleep-->
-  <AA_LowRest.label>needs little sleep</AA_LowRest.label>
+  <AA_LowRest.label>极少需要睡眠</AA_LowRest.label>
   <!--EN: This creature has very little need for sleep, and can stay awake for a long time.-->
-  <AA_LowRest_HighRank.description>This creature has very little need for sleep, and can stay awake for a long time.</AA_LowRest_HighRank.description>
+  <AA_LowRest_HighRank.description>这种生物非常不需要睡眠，可以极长时间保持清醒。</AA_LowRest_HighRank.description>
   <!--EN: needs very little sleep-->
-  <AA_LowRest_HighRank.label>needs very little sleep</AA_LowRest_HighRank.label>
+  <AA_LowRest_HighRank.label>几乎不需要睡眠</AA_LowRest_HighRank.label>
   <!--EN: This creature has almost no need for sleep, and can stay awake for an incredibly long time.-->
-  <AA_LowRest_HighestRank.description>This creature has almost no need for sleep, and can stay awake for an incredibly long time.</AA_LowRest_HighestRank.description>
+  <AA_LowRest_HighestRank.description>这种生物几乎完全不需要睡眠，可以惊人地长时间保持清醒。</AA_LowRest_HighestRank.description>
   <!--EN: needs almost no sleep-->
-  <AA_LowRest_HighestRank.label>needs almost no sleep</AA_LowRest_HighestRank.label>
+  <AA_LowRest_HighestRank.label>近乎无需睡眠</AA_LowRest_HighestRank.label>
   <!--EN: This creature has less need for sleep than other animals, and can stay awake for a bit longer.-->
-  <AA_LowRest_LowRank.description>This creature has less need for sleep than other animals, and can stay awake for a bit longer.</AA_LowRest_LowRank.description>
+  <AA_LowRest_LowRank.description>这种生物比其他动物需要更少的睡眠，可以多保持清醒一会儿。</AA_LowRest_LowRank.description>
   <!--EN: needs less sleep-->
-  <AA_LowRest_LowRank.label>needs less sleep</AA_LowRest_LowRank.label>
+  <AA_LowRest_LowRank.label>较少需要睡眠</AA_LowRest_LowRank.label>
   <!--EN: Due to their poor genetics, this creature has the same need to sleep as any other animal.-->
-  <AA_LowRest_LowestRank.description>Due to their poor genetics, this creature has the same need to sleep as any other animal.</AA_LowRest_LowestRank.description>
+  <AA_LowRest_LowestRank.description>由于基因缺陷，这种生物的睡眠需求与普通动物无异。</AA_LowRest_LowestRank.description>
   <!--EN: normal sleep needs-->
-  <AA_LowRest_LowestRank.label>normal sleep needs</AA_LowRest_LowestRank.label>
+  <AA_LowRest_LowestRank.label>正常睡眠需求</AA_LowRest_LowestRank.label>
   <!--EN: This colonist may not be a real person after all...-->
-  <AA_MimeHediff.description>This colonist may not be a real person after all...</AA_MimeHediff.description>
+  <AA_MimeHediff.description>这名殖民者或许根本不是真正的人类……</AA_MimeHediff.description>
   <!--EN: hiding in plain sight-->
-  <AA_MimeHediff.label>hiding in plain sight</AA_MimeHediff.label>
+  <AA_MimeHediff.label>大隐于市</AA_MimeHediff.label>
   <!--EN: This creature has a reduced pain sensitivity, and it takes longer to be downed due to pain.-->
-  <AA_NoPain.description>This creature has a reduced pain sensitivity, and it takes longer to be downed due to pain.</AA_NoPain.description>
+  <AA_NoPain.description>这种生物的痛觉敏感度较低，更难因疼痛而倒地。</AA_NoPain.description>
   <!--EN: no pain sensitivity-->
-  <AA_NoPain.label>no pain sensitivity</AA_NoPain.label>
+  <AA_NoPain.label>无痛觉敏感</AA_NoPain.label>
   <!--EN: Deprecated nocturnal animal Hediff. This shouldn't ever appear in-game.-->
-  <AA_Nocturnal.description>Deprecated nocturnal animal Hediff. This shouldn't ever appear in-game.</AA_Nocturnal.description>
+  <AA_Nocturnal.description>已弃用的夜行动物状态。这不应在游戏中出现。</AA_Nocturnal.description>
   <!--EN: nocturnal animal-->
-  <AA_Nocturnal.label>nocturnal animal</AA_Nocturnal.label>
+  <AA_Nocturnal.label>夜行动物</AA_Nocturnal.label>
   <!--EN: A fast acting toxin is coursing through this creature's veins, paralyzing his muscles. It will wear off after a while.-->
-  <AA_Paralysis.description>A fast acting toxin is coursing through this creature's veins, paralyzing his muscles. It will wear off after a while.</AA_Paralysis.description>
+  <AA_Paralysis.description>一种速效毒素正在这种生物的血管中流淌，麻痹了它的肌肉。一段时间后效果会消退。</AA_Paralysis.description>
   <!--EN: paralysis-->
-  <AA_Paralysis.label>paralysis</AA_Paralysis.label>
+  <AA_Paralysis.label>麻痹</AA_Paralysis.label>
   <!--EN: initial-->
-  <AA_Paralysis.stages.0.label>initial</AA_Paralysis.stages.0.label>
+  <AA_Paralysis.stages.0.label>初期</AA_Paralysis.stages.0.label>
   <!--EN: stunned-->
-  <AA_Paralysis.stages.1.label>stunned</AA_Paralysis.stages.1.label>
+  <AA_Paralysis.stages.1.label>晕眩</AA_Paralysis.stages.1.label>
   <!--EN: very stunned-->
-  <AA_Paralysis.stages.2.label>very stunned</AA_Paralysis.stages.2.label>
+  <AA_Paralysis.stages.2.label>重度晕眩</AA_Paralysis.stages.2.label>
   <!--EN: paralysed-->
-  <AA_Paralysis.stages.3.label>paralysed</AA_Paralysis.stages.3.label>
+  <AA_Paralysis.stages.3.label>麻痹</AA_Paralysis.stages.3.label>
   <!--EN: permanent burn-->
-  <AA_PermanentBurn.comps.1.permanentLabel>permanent burn</AA_PermanentBurn.comps.1.permanentLabel>
+  <AA_PermanentBurn.comps.1.permanentLabel>永久烧伤</AA_PermanentBurn.comps.1.permanentLabel>
   <!--EN: A permanent burn scar that cannot be treated.-->
-  <AA_PermanentBurn.description>A permanent burn scar that cannot be treated.</AA_PermanentBurn.description>
+  <AA_PermanentBurn.description>无法治疗的永久性烧伤疤痕。</AA_PermanentBurn.description>
   <!--EN: Burned off-->
-  <AA_PermanentBurn.injuryProps.destroyedLabel>Burned off</AA_PermanentBurn.injuryProps.destroyedLabel>
+  <AA_PermanentBurn.injuryProps.destroyedLabel>烧毁</AA_PermanentBurn.injuryProps.destroyedLabel>
   <!--EN: Burned out-->
-  <AA_PermanentBurn.injuryProps.destroyedOutLabel>Burned out</AA_PermanentBurn.injuryProps.destroyedOutLabel>
+  <AA_PermanentBurn.injuryProps.destroyedOutLabel>烧穿</AA_PermanentBurn.injuryProps.destroyedOutLabel>
   <!--EN: permanent burn-->
-  <AA_PermanentBurn.label>permanent burn</AA_PermanentBurn.label>
+  <AA_PermanentBurn.label>永久烧伤</AA_PermanentBurn.label>
   <!--EN: a permanent burn-->
-  <AA_PermanentBurn.labelNoun>a permanent burn</AA_PermanentBurn.labelNoun>
+  <AA_PermanentBurn.labelNoun>一处永久烧伤</AA_PermanentBurn.labelNoun>
   <!--EN: Blessed by an Animus Vox.-->
-  <AA_PsionicallyNuzzled.description>Blessed by an Animus Vox.</AA_PsionicallyNuzzled.description>
+  <AA_PsionicallyNuzzled.description>受到了灵狐的祝福。</AA_PsionicallyNuzzled.description>
   <!--EN: psionically nuzzled-->
-  <AA_PsionicallyNuzzled.label>psionically nuzzled</AA_PsionicallyNuzzled.label>
+  <AA_PsionicallyNuzzled.label>被灵能依偎</AA_PsionicallyNuzzled.label>
   <!--EN: This creature has recently recharged a nearby battery.-->
-  <AA_RechargingBatteries.description>This creature has recently recharged a nearby battery.</AA_RechargingBatteries.description>
+  <AA_RechargingBatteries.description>这种生物近期为附近的蓄电池充过电。</AA_RechargingBatteries.description>
   <!--EN: recharging batteries-->
-  <AA_RechargingBatteries.label>recharging batteries</AA_RechargingBatteries.label>
+  <AA_RechargingBatteries.label>为蓄电池充电</AA_RechargingBatteries.label>
   <!--EN: This animal can survive up to 9 fatal wounds, coming back from the dead.-->
-  <AA_Resurrection.description>This animal can survive up to 9 fatal wounds, coming back from the dead.</AA_Resurrection.description>
+  <AA_Resurrection.description>这只动物可以抵御多达9次致命伤，死而复生。</AA_Resurrection.description>
   <!--EN: rise from your grave!-->
-  <AA_Resurrection.label>rise from your grave!</AA_Resurrection.label>
+  <AA_Resurrection.label>起死回生！</AA_Resurrection.label>
   <!--EN: Affected by Swarmling implantation. If the disease is not properly treated, or if the creature dies when it is sufficiently advanced, Swarmling larvae will devour it from inside and hatch from its corpse.-->
-  <AA_SwarmlingImplantation.description>Affected by Swarmling implantation. If the disease is not properly treated, or if the creature dies when it is sufficiently advanced, Swarmling larvae will devour it from inside and hatch from its corpse.</AA_SwarmlingImplantation.description>
+  <AA_SwarmlingImplantation.description>受到虫群幼体寄生。如果未能妥善治疗，或者宿主在病情恶化到一定程度时死亡，虫群幼虫将从内部吞噬宿主并破尸而出。</AA_SwarmlingImplantation.description>
   <!--EN: swarmling implantation-->
-  <AA_SwarmlingImplantation.label>swarmling implantation</AA_SwarmlingImplantation.label>
+  <AA_SwarmlingImplantation.label>虫群幼体寄生</AA_SwarmlingImplantation.label>
   <!--EN: minor-->
-  <AA_SwarmlingImplantation.stages.0.label>minor</AA_SwarmlingImplantation.stages.0.label>
+  <AA_SwarmlingImplantation.stages.0.label>轻微</AA_SwarmlingImplantation.stages.0.label>
   <!--EN: major-->
-  <AA_SwarmlingImplantation.stages.1.label>major</AA_SwarmlingImplantation.stages.1.label>
+  <AA_SwarmlingImplantation.stages.1.label>严重</AA_SwarmlingImplantation.stages.1.label>
   <!--EN: extreme-->
-  <AA_SwarmlingImplantation.stages.2.label>extreme</AA_SwarmlingImplantation.stages.2.label>
+  <AA_SwarmlingImplantation.stages.2.label>极重</AA_SwarmlingImplantation.stages.2.label>
   <!--EN: extreme-->
-  <AA_SwarmlingImplantation.stages.3.label>extreme</AA_SwarmlingImplantation.stages.3.label>
+  <AA_SwarmlingImplantation.stages.3.label>极重</AA_SwarmlingImplantation.stages.3.label>
   <!--EN: Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.
 \nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.
 \nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten.-->
-  <AA_ToxicBuildup.description>Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.
-\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.
-\nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten.</AA_ToxicBuildup.description>
+  <AA_ToxicBuildup.description>血液中的毒素。这可能来自多种途径，包括环境毒素、毒液撕咬或淬毒武器。
+
+高剂量的毒素积累会致命，即使低剂量也可能诱发癌症。
+
+与原版毒素积累不同，死于此类毒素伤害的生物仍然可以食用。</AA_ToxicBuildup.description>
   <!--EN: toxic buildup-->
-  <AA_ToxicBuildup.label>toxic buildup</AA_ToxicBuildup.label>
+  <AA_ToxicBuildup.label>毒素积累</AA_ToxicBuildup.label>
   <!--EN: initial-->
-  <AA_ToxicBuildup.stages.0.label>initial</AA_ToxicBuildup.stages.0.label>
+  <AA_ToxicBuildup.stages.0.label>初期</AA_ToxicBuildup.stages.0.label>
   <!--EN: initial-->
-  <AA_ToxicBuildup.stages.1.label>initial</AA_ToxicBuildup.stages.1.label>
+  <AA_ToxicBuildup.stages.1.label>初期</AA_ToxicBuildup.stages.1.label>
   <!--EN: minor-->
-  <AA_ToxicBuildup.stages.2.label>minor</AA_ToxicBuildup.stages.2.label>
+  <AA_ToxicBuildup.stages.2.label>轻微</AA_ToxicBuildup.stages.2.label>
   <!--EN: moderate-->
-  <AA_ToxicBuildup.stages.3.label>moderate</AA_ToxicBuildup.stages.3.label>
+  <AA_ToxicBuildup.stages.3.label>中度</AA_ToxicBuildup.stages.3.label>
   <!--EN: serious-->
-  <AA_ToxicBuildup.stages.4.label>serious</AA_ToxicBuildup.stages.4.label>
+  <AA_ToxicBuildup.stages.4.label>严重</AA_ToxicBuildup.stages.4.label>
   <!--EN: extreme-->
-  <AA_ToxicBuildup.stages.5.label>extreme</AA_ToxicBuildup.stages.5.label>
+  <AA_ToxicBuildup.stages.5.label>极重</AA_ToxicBuildup.stages.5.label>
   <!--EN: Fungal infection in a wound. Without treatment, the infection will advance at an astonishing rate, killing the afflicted in a few hours. Luckily, it is very easy to treat, and it will be kept contained and disappear as long as a medic treats it fast and with a decent treatment quality.-->
-  <AA_VirulentFungalInfection.description>Fungal infection in a wound. Without treatment, the infection will advance at an astonishing rate, killing the afflicted in a few hours. Luckily, it is very easy to treat, and it will be kept contained and disappear as long as a medic treats it fast and with a decent treatment quality.</AA_VirulentFungalInfection.description>
+  <AA_VirulentFungalInfection.description>伤口处的真菌感染。如果不加治疗，感染将以惊人的速度恶化，在数小时内夺走感染者的性命。幸运的是，它非常容易治疗，只要医生以较高质量迅速施治，就能控制病情并使其痊愈。</AA_VirulentFungalInfection.description>
   <!--EN: virulent fungal infection-->
-  <AA_VirulentFungalInfection.label>virulent fungal infection</AA_VirulentFungalInfection.label>
+  <AA_VirulentFungalInfection.label>剧毒真菌感染</AA_VirulentFungalInfection.label>
   <!--EN: a virulent fungal infection-->
-  <AA_VirulentFungalInfection.labelNoun>a virulent fungal infection</AA_VirulentFungalInfection.labelNoun>
+  <AA_VirulentFungalInfection.labelNoun>一处剧毒真菌感染</AA_VirulentFungalInfection.labelNoun>
   <!--EN: minor-->
-  <AA_VirulentFungalInfection.stages.0.label>minor</AA_VirulentFungalInfection.stages.0.label>
+  <AA_VirulentFungalInfection.stages.0.label>轻微</AA_VirulentFungalInfection.stages.0.label>
   <!--EN: major-->
-  <AA_VirulentFungalInfection.stages.1.label>major</AA_VirulentFungalInfection.stages.1.label>
+  <AA_VirulentFungalInfection.stages.1.label>严重</AA_VirulentFungalInfection.stages.1.label>
   <!--EN: extreme-->
-  <AA_VirulentFungalInfection.stages.2.label>extreme</AA_VirulentFungalInfection.stages.2.label>
+  <AA_VirulentFungalInfection.stages.2.label>极重</AA_VirulentFungalInfection.stages.2.label>
   <!--EN: extreme-->
-  <AA_VirulentFungalInfection.stages.3.label>extreme</AA_VirulentFungalInfection.stages.3.label>
+  <AA_VirulentFungalInfection.stages.3.label>极重</AA_VirulentFungalInfection.stages.3.label>
   <!--EN: This animal is sporting a nice winter pelt, giving it good resistance against the cold.-->
-  <AA_WinterPelt.description>This animal is sporting a nice winter pelt, giving it good resistance against the cold.</AA_WinterPelt.description>
+  <AA_WinterPelt.description>这只动物长着一身漂亮的冬季毛皮，赋予它良好的抗寒能力。</AA_WinterPelt.description>
   <!--EN: winter pelt-->
-  <AA_WinterPelt.label>winter pelt</AA_WinterPelt.label>
+  <AA_WinterPelt.label>冬季毛皮</AA_WinterPelt.label>
 </LanguageData>

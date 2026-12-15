@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This lumbering mass of apparently decomposing plant matter is a Wildpod, a sentient mycoid creature native to some jungle infested planet on the Rim. The Wildpod is almost impervious to gunfire, with bullets simply being absorbed into its mass without doing much damage, but very weak to fire. Interestingly, it reproduces asexually by releasing clumps of spores every few weeks, so its children are completely wild and independent of it, with no concept of parenthood. Note that asexual creatures can't be sterilized.\n\nAlthough risky, the Wildpod can be hunted or farmed for decent amounts of edible raw fungus.-->
-  <AA_Wildpod.description>This lumbering mass of apparently decomposing plant matter is a Wildpod, a sentient mycoid creature native to some jungle infested planet on the Rim. The Wildpod is almost impervious to gunfire, with bullets simply being absorbed into its mass without doing much damage, but very weak to fire. Interestingly, it reproduces asexually by releasing clumps of spores every few weeks, so its children are completely wild and independent of it, with no concept of parenthood. Note that asexual creatures can't be sterilized.\n\nAlthough risky, the Wildpod can be hunted or farmed for decent amounts of edible raw fungus.</AA_Wildpod.description>
+  <AA_Wildpod.description>这团步履沉重、看似正在腐烂的植物团块就是狂野菌体——一种栖息于边缘星域某些丛林密布星球的知觉真菌生物。狂野菌体几乎无惧枪火，子弹会被其躯体直接吸收而几乎无法造成伤害，但它极度畏惧火焰。有趣的是，它每隔几周便会释放孢子团进行无性繁殖，因此它们的后代完全野生且独立，没有任何亲子概念。注意：无性繁殖生物无法进行绝育手术。\n\n虽然有一定风险，但可以通过狩猎或养殖狂野菌体获取可观数量的可食用生蘑菇。</AA_Wildpod.description>
   <!--EN: wildpod-->
-  <AA_Wildpod.label>wildpod</AA_Wildpod.label>
+  <AA_Wildpod.label>狂野菌体</AA_Wildpod.label>
   <!--EN: left paw-->
-  <AA_Wildpod.tools.0.label>left paw</AA_Wildpod.tools.0.label>
+  <AA_Wildpod.tools.0.label>左爪</AA_Wildpod.tools.0.label>
   <!--EN: right paw-->
-  <AA_Wildpod.tools.1.label>right paw</AA_Wildpod.tools.1.label>
+  <AA_Wildpod.tools.1.label>右爪</AA_Wildpod.tools.1.label>
   <!--EN: head-->
-  <AA_Wildpod.tools.3.label>head</AA_Wildpod.tools.3.label>
+  <AA_Wildpod.tools.3.label>头部</AA_Wildpod.tools.3.label>
 </LanguageData>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: nightram-->
-  <AA_NightRam.label>nightram</AA_NightRam.label>
+  <AA_NightRam.label>夜行公羊</AA_NightRam.label>
   <!--EN: nightram calf-->
-  <AA_NightRam.lifeStages.0.label>nightram calf</AA_NightRam.lifeStages.0.label>
+  <AA_NightRam.lifeStages.0.label>夜行公羊幼崽</AA_NightRam.lifeStages.0.label>
   <!--EN: nightram calves-->
-  <AA_NightRam.lifeStages.0.labelPlural>nightram calves</AA_NightRam.lifeStages.0.labelPlural>
+  <AA_NightRam.lifeStages.0.labelPlural>夜行公羊幼崽</AA_NightRam.lifeStages.0.labelPlural>
 </LanguageData>

@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Literally the "giant spiked amoeba", this strange creature is a huge unicellular organism genetically modified to serve as a biological cleaning machine. Acanthamoebas will happily feed on most types of non-metallic trash, engorging themselves in the process.\n\nAfter a certain amount of feedings, Acanthamoebas will increase in size and, after reaching a threshold, they will split into two different individuals. Note that asexual creatures can't be sterilized.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_AcanthamoebaGiganteaHuge.description>Literally the "giant spiked amoeba", this strange creature is a huge unicellular organism genetically modified to serve as a biological cleaning machine. Acanthamoebas will happily feed on most types of non-metallic trash, engorging themselves in the process.\n\nAfter a certain amount of feedings, Acanthamoebas will increase in size and, after reaching a threshold, they will split into two different individuals. Note that asexual creatures can't be sterilized.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_AcanthamoebaGiganteaHuge.description>
+  <AA_AcanthamoebaGiganteaHuge.description>字面意思是“巨型带刺变形虫”，这种奇异生物是一种经过基因改造的巨型单细胞生物，被用作生物清洁机。巨棘变形虫乐于以大多数非金属垃圾为食，并在进食过程中不断膨胀。\n\n进食到一定次数后，巨棘变形虫的体型会增大，达到阈值后便会分裂为两个独立个体。注意：无性繁殖生物无法进行绝育手术。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_AcanthamoebaGiganteaHuge.description>
   <!--EN: acanthamoeba gigantea, huge-->
-  <AA_AcanthamoebaGiganteaHuge.label>acanthamoeba gigantea, huge</AA_AcanthamoebaGiganteaHuge.label>
+  <AA_AcanthamoebaGiganteaHuge.label>巨型巨棘变形虫</AA_AcanthamoebaGiganteaHuge.label>
   <!--EN: pseudopods-->
-  <AA_AcanthamoebaGiganteaHuge.tools.0.label>pseudopods</AA_AcanthamoebaGiganteaHuge.tools.0.label>
+  <AA_AcanthamoebaGiganteaHuge.tools.0.label>伪足</AA_AcanthamoebaGiganteaHuge.tools.0.label>
   <!--EN: Literally the "giant spiked amoeba", this strange creature is a huge unicellular organism genetically modified to serve as a biological cleaning machine. Acanthamoebas will happily feed on most types of non-metallic trash, engorging themselves in the process.\n\nAfter a certain amount of feedings, Acanthamoebas will increase in size and, after reaching a threshold, they will split into two different individuals. Note that asexual creatures can't be sterilized.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_AcanthamoebaGiganteaLarge.description>Literally the "giant spiked amoeba", this strange creature is a huge unicellular organism genetically modified to serve as a biological cleaning machine. Acanthamoebas will happily feed on most types of non-metallic trash, engorging themselves in the process.\n\nAfter a certain amount of feedings, Acanthamoebas will increase in size and, after reaching a threshold, they will split into two different individuals. Note that asexual creatures can't be sterilized.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_AcanthamoebaGiganteaLarge.description>
+  <AA_AcanthamoebaGiganteaLarge.description>字面意思是“巨型带刺变形虫”，这种奇异生物是一种经过基因改造的巨型单细胞生物，被用作生物清洁机。巨棘变形虫乐于以大多数非金属垃圾为食，并在进食过程中不断膨胀。\n\n进食到一定次数后，巨棘变形虫的体型会增大，达到阈值后便会分裂为两个独立个体。注意：无性繁殖生物无法进行绝育手术。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_AcanthamoebaGiganteaLarge.description>
   <!--EN: acanthamoeba gigantea, large-->
-  <AA_AcanthamoebaGiganteaLarge.label>acanthamoeba gigantea, large</AA_AcanthamoebaGiganteaLarge.label>
+  <AA_AcanthamoebaGiganteaLarge.label>大型巨棘变形虫</AA_AcanthamoebaGiganteaLarge.label>
   <!--EN: pseudopods-->
-  <AA_AcanthamoebaGiganteaLarge.tools.0.label>pseudopods</AA_AcanthamoebaGiganteaLarge.tools.0.label>
+  <AA_AcanthamoebaGiganteaLarge.tools.0.label>伪足</AA_AcanthamoebaGiganteaLarge.tools.0.label>
   <!--EN: Literally the "giant spiked amoeba", this strange creature is a huge unicellular organism genetically modified to serve as a biological cleaning machine. Acanthamoebas will happily feed on most types of non-metallic trash, engorging themselves in the process.\n\nAfter a certain amount of feedings, Acanthamoebas will increase in size and, after reaching a threshold, they will split into two different individuals. Note that asexual creatures can't be sterilized.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_AcanthamoebaGiganteaSmall.description>Literally the "giant spiked amoeba", this strange creature is a huge unicellular organism genetically modified to serve as a biological cleaning machine. Acanthamoebas will happily feed on most types of non-metallic trash, engorging themselves in the process.\n\nAfter a certain amount of feedings, Acanthamoebas will increase in size and, after reaching a threshold, they will split into two different individuals. Note that asexual creatures can't be sterilized.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_AcanthamoebaGiganteaSmall.description>
+  <AA_AcanthamoebaGiganteaSmall.description>字面意思是“巨型带刺变形虫”，这种奇异生物是一种经过基因改造的巨型单细胞生物，被用作生物清洁机。巨棘变形虫乐于以大多数非金属垃圾为食，并在进食过程中不断膨胀。\n\n进食到一定次数后，巨棘变形虫的体型会增大，达到阈值后便会分裂为两个独立个体。注意：无性繁殖生物无法进行绝育手术。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_AcanthamoebaGiganteaSmall.description>
   <!--EN: acanthamoeba gigantea, small-->
-  <AA_AcanthamoebaGiganteaSmall.label>acanthamoeba gigantea, small</AA_AcanthamoebaGiganteaSmall.label>
+  <AA_AcanthamoebaGiganteaSmall.label>小型巨棘变形虫</AA_AcanthamoebaGiganteaSmall.label>
   <!--EN: pseudopods-->
-  <AA_AcanthamoebaGiganteaSmall.tools.0.label>pseudopods</AA_AcanthamoebaGiganteaSmall.tools.0.label>
+  <AA_AcanthamoebaGiganteaSmall.tools.0.label>伪足</AA_AcanthamoebaGiganteaSmall.tools.0.label>
 </LanguageData>

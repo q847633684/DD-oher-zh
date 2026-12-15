@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The concept behind the creation of Skiphounds was conceptually simple: DNA from an Animus Vox spliced into the genome of loyal companion dogs to create a creature that could always come when called, being capable of psionically detecting the wishes of its master. The result, however, was completely unexpected: Skiphounds uncontrollably use their latent psionic powers to "blink" in and out of existence, making them extremely unpredictable.\n\nSkiphounds will use this psionic power constantly, unless eating or sleeping. An attacking Skiphound will rapidly teleport close to its prey, rendering a lot of defenses such as barricades and walls completely useless.-->
-  <AA_Skiphound.description>The concept behind the creation of Skiphounds was conceptually simple: DNA from an Animus Vox spliced into the genome of loyal companion dogs to create a creature that could always come when called, being capable of psionically detecting the wishes of its master. The result, however, was completely unexpected: Skiphounds uncontrollably use their latent psionic powers to "blink" in and out of existence, making them extremely unpredictable.\n\nSkiphounds will use this psionic power constantly, unless eating or sleeping. An attacking Skiphound will rapidly teleport close to its prey, rendering a lot of defenses such as barricades and walls completely useless.</AA_Skiphound.description>
+  <AA_Skiphound.description>创造瞬移猎犬的构想在概念上很简单：将灵语犬的 DNA 拼接到忠诚伴侣犬的基因组中，造出一种能通过心灵感应察觉主人心意、随叫随到的狗。然而结果完全出乎意料：瞬移猎犬会不受控制地动用潜在灵能不断“闪烁”进出空间，变得极其难以捉摸。\n\n除非正在进食或睡觉，瞬移猎犬会持续不断使用这种灵能。发起攻击的瞬移猎犬会迅速瞬移至猎物身旁，令路障、城墙等诸多防御工事形同虚设。</AA_Skiphound.description>
   <!--EN: skiphound-->
-  <AA_Skiphound.label>skiphound</AA_Skiphound.label>
+  <AA_Skiphound.label>瞬移猎犬</AA_Skiphound.label>
   <!--EN: left claw-->
-  <AA_Skiphound.tools.0.label>left claw</AA_Skiphound.tools.0.label>
+  <AA_Skiphound.tools.0.label>左爪</AA_Skiphound.tools.0.label>
   <!--EN: right claw-->
-  <AA_Skiphound.tools.1.label>right claw</AA_Skiphound.tools.1.label>
+  <AA_Skiphound.tools.1.label>右爪</AA_Skiphound.tools.1.label>
   <!--EN: head-->
-  <AA_Skiphound.tools.3.label>head</AA_Skiphound.tools.3.label>
+  <AA_Skiphound.tools.3.label>头部</AA_Skiphound.tools.3.label>
 </LanguageData>

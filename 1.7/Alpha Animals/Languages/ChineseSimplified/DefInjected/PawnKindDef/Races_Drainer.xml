@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: drainer-->
-  <AA_Drainer.label>drainer</AA_Drainer.label>
+  <AA_Drainer.label>噬电蝶</AA_Drainer.label>
   <!--EN: drainer larva-->
-  <AA_DrainerLarva.label>drainer larva</AA_DrainerLarva.label>
+  <AA_DrainerLarva.label>噬电蝶幼虫</AA_DrainerLarva.label>
 </LanguageData>

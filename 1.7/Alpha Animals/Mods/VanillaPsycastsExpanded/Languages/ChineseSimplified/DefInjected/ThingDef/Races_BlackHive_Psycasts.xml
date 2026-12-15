@@ -1,33 +1,47 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This large, genetically-engineered beetle is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Black scarabs are little more than cannon fodder, released ahead of the main insectoid horde to draw enemy fire. A eusocial creature, it cannot reproduce individually.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_BlackScarab_Temporary.description>This large, genetically-engineered beetle is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Black scarabs are little more than cannon fodder, released ahead of the main insectoid horde to draw enemy fire. A eusocial creature, it cannot reproduce individually.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BlackScarab_Temporary.description>
+  <AA_BlackScarab_Temporary.description>这种大型基因工程甲虫隶属于黑巢——一个专为对抗机械族入侵而打造的人造虫族生态系统。黑巢被设计得比普通虫族更具攻击性，并培育了多个新物种加入虫巢以增强杀伤力。黑圣甲虫不过是炮灰，常被派在主力虫群前方吸引敌方火力。作为真社会性生物，它无法独自繁殖。
+
+美术绘制：Feroxiious（Instagram：https://www.instagram.com/feroxiious/）。</AA_BlackScarab_Temporary.description>
   <!--EN: summoned black scarab-->
-  <AA_BlackScarab_Temporary.label>summoned black scarab</AA_BlackScarab_Temporary.label>
+  <AA_BlackScarab_Temporary.label>召唤的黑圣甲虫</AA_BlackScarab_Temporary.label>
   <!--EN: mandibles-->
-  <AA_BlackScarab_Temporary.tools.0.label>mandibles</AA_BlackScarab_Temporary.tools.0.label>
+  <AA_BlackScarab_Temporary.tools.0.label>上颚</AA_BlackScarab_Temporary.tools.0.label>
   <!--EN: head-->
-  <AA_BlackScarab_Temporary.tools.1.label>head</AA_BlackScarab_Temporary.tools.1.label>
+  <AA_BlackScarab_Temporary.tools.1.label>头部</AA_BlackScarab_Temporary.tools.1.label>
   <!--EN: A medium-sized bioengineered insectoid the size of a sheep that is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. The spelopede is the middle caste of a hive, taking care of most work tasks as well as fighting with its digging claws. It's dangerous in combat, but slow on open ground.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_BlackSpelopede_Temporary.description>A medium-sized bioengineered insectoid the size of a sheep that is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. The spelopede is the middle caste of a hive, taking care of most work tasks as well as fighting with its digging claws. It's dangerous in combat, but slow on open ground.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BlackSpelopede_Temporary.description>
+  <AA_BlackSpelopede_Temporary.description>一种绵羊大小的中型生物工程虫族，隶属于黑巢——一个专为对抗机械族入侵而打造的人造虫族生态系统。黑巢被设计得比普通虫族更具攻击性，并培育了多个新物种加入虫巢以增强杀伤力。洞穴蜈蚣是虫巢的中层阶层，承担大部分劳作任务，同时用挖掘爪进行战斗。它在战斗中很危险，但在开阔地带行动缓慢。
+
+美术绘制：Feroxiious（Instagram：https://www.instagram.com/feroxiious/）。</AA_BlackSpelopede_Temporary.description>
   <!--EN: summoned black spelopede-->
-  <AA_BlackSpelopede_Temporary.label>summoned black spelopede</AA_BlackSpelopede_Temporary.label>
+  <AA_BlackSpelopede_Temporary.label>召唤的黑洞穴蜈蚣</AA_BlackSpelopede_Temporary.label>
   <!--EN: head claw-->
-  <AA_BlackSpelopede_Temporary.tools.0.label>head claw</AA_BlackSpelopede_Temporary.tools.0.label>
+  <AA_BlackSpelopede_Temporary.tools.0.label>头螯</AA_BlackSpelopede_Temporary.tools.0.label>
   <!--EN: head-->
-  <AA_BlackSpelopede_Temporary.tools.1.label>head</AA_BlackSpelopede_Temporary.tools.1.label>
+  <AA_BlackSpelopede_Temporary.tools.1.label>头部</AA_BlackSpelopede_Temporary.tools.1.label>
   <!--EN: Not actually a spider, the  blackspider is a genetically-engineered giant insectoid the size of a bear. This creature is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Designed for heavy work and combat, its thick chitinous armor makes it hard to kill, while its long ripper-blades make it deadly at close quarters.\n\nArt by Gon (check more at https://twitter.com/GON_again).-->
-  <AA_BlackSpider_Temporary.description>Not actually a spider, the  blackspider is a genetically-engineered giant insectoid the size of a bear. This creature is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Designed for heavy work and combat, its thick chitinous armor makes it hard to kill, while its long ripper-blades make it deadly at close quarters.\n\nArt by Gon (check more at https://twitter.com/GON_again).</AA_BlackSpider_Temporary.description>
+  <AA_BlackSpider_Temporary.description>黑巨蛛实际上并非蜘蛛，而是一种熊大小的基因工程巨型虫族。它隶属于黑巢——一个专为对抗机械族入侵而打造的人造虫族生态系统。黑巢被设计得比普通虫族更具攻击性，并培育了多个新物种加入虫巢以增强杀伤力。专为重体力劳动和战斗而设计，厚重的几丁质护甲使其极难击杀，而修长的撕裂利刃在近距离极为致命。
+
+美术绘制：Gon（更多作品：https://twitter.com/GON_again）。</AA_BlackSpider_Temporary.description>
   <!--EN: summoned blackspider-->
-  <AA_BlackSpider_Temporary.label>summoned blackspider</AA_BlackSpider_Temporary.label>
+  <AA_BlackSpider_Temporary.label>召唤的黑巨蛛</AA_BlackSpider_Temporary.label>
   <!--EN: head claw-->
-  <AA_BlackSpider_Temporary.tools.0.label>head claw</AA_BlackSpider_Temporary.tools.0.label>
+  <AA_BlackSpider_Temporary.tools.0.label>头螯</AA_BlackSpider_Temporary.tools.0.label>
   <!--EN: head-->
-  <AA_BlackSpider_Temporary.tools.1.label>head</AA_BlackSpider_Temporary.tools.1.label>
+  <AA_BlackSpider_Temporary.tools.1.label>头部</AA_BlackSpider_Temporary.tools.1.label>
   <!--EN: An extremely large, genetically-engineered worm. Despite its incredibly intimidating size and arsenal, these huge creatures are rather quite peaceful. It was once part of the worker caste of an artificial ecosystem of insectoids designed to fight mechanoid invasions. It carried and moved things that its little cousins cannot.\n\nWhile generally peaceful, if provoked, it becomes a terrifying force that can rival those of mechanoid Centipedes.\n\nOriginally, the Mammoth Worm was specifically bred as a living siege engine to destroy mechanoid structures, and as such it can be extremely effective.\n\nMammoth Worms are also pretty good mounts, they will move slightly faster when mounted, and shrug off incoming projectiles (this interaction needs the Giddy-Up, combat mounts mod, and it will make the Mammoth Worm move 25% faster when used as mounts and increase their armor by 50%).\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_MammothWorm_Temporary.description>An extremely large, genetically-engineered worm. Despite its incredibly intimidating size and arsenal, these huge creatures are rather quite peaceful. It was once part of the worker caste of an artificial ecosystem of insectoids designed to fight mechanoid invasions. It carried and moved things that its little cousins cannot.\n\nWhile generally peaceful, if provoked, it becomes a terrifying force that can rival those of mechanoid Centipedes.\n\nOriginally, the Mammoth Worm was specifically bred as a living siege engine to destroy mechanoid structures, and as such it can be extremely effective.\n\nMammoth Worms are also pretty good mounts, they will move slightly faster when mounted, and shrug off incoming projectiles (this interaction needs the Giddy-Up, combat mounts mod, and it will make the Mammoth Worm move 25% faster when used as mounts and increase their armor by 50%).\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_MammothWorm_Temporary.description>
+  <AA_MammothWorm_Temporary.description>一种极其庞大的基因工程蠕虫。尽管体型与武装令人望而生畏，这些庞然大物其实相当温顺。它曾是专为对抗机械族入侵而打造的人造虫族生态系统中的工虫阶层，负责搬运那些体型较小的同类无法挪动的重物。
+
+虽然平时温顺，但一旦被激怒，它便会化作足以匹敌机械蜈蚣的恐怖战力。
+
+猛犸蠕虫最初是作为活体攻城器械专门培育的，用于摧毁机械族建筑，因此在这方面极其高效。
+
+猛犸蠕虫也是相当不错的坐骑，骑乘时移动速度会略有提升，并能抵挡袭来的投射物（此互动需要 Giddy-Up 战斗坐骑模组，骑乘时猛犸蠕虫移速提升 25%，护甲提升 50%）。
+
+美术绘制：Feroxiious（Instagram：https://www.instagram.com/feroxiious/）。</AA_MammothWorm_Temporary.description>
   <!--EN: summoned mammoth worm-->
-  <AA_MammothWorm_Temporary.label>summoned mammoth worm</AA_MammothWorm_Temporary.label>
+  <AA_MammothWorm_Temporary.label>召唤的猛犸蠕虫</AA_MammothWorm_Temporary.label>
   <!--EN: body-->
-  <AA_MammothWorm_Temporary.tools.0.label>body</AA_MammothWorm_Temporary.tools.0.label>
+  <AA_MammothWorm_Temporary.tools.0.label>躯体</AA_MammothWorm_Temporary.tools.0.label>
 </LanguageData>

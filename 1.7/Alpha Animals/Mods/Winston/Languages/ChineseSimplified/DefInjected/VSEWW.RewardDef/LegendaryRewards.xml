@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Cargo pod drops 1 tamed gallatross-->
-  <AA_GallatrossDrop.description>Cargo pod drops 1 tamed gallatross</AA_GallatrossDrop.description>
+  <AA_GallatrossDrop.description>空投舱投放 1 只驯服的盖拉特罗斯</AA_GallatrossDrop.description>
   <!--EN: Gallatross drop-->
-  <AA_GallatrossDrop.label>Gallatross drop</AA_GallatrossDrop.label>
+  <AA_GallatrossDrop.label>盖拉特罗斯空投</AA_GallatrossDrop.label>
 </LanguageData>

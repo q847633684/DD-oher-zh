@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Thermadon is a large Blackspider that has been biologically augmented with volatile chemical glands. Originally, the Thermadon was bred by the long forgotten creators of the Black Hive as a fearsome fire-breathing shock trooper, using thermal grenades capable of affecting even fire-resistant Mechanoids, the primary objective of the Black Hive. Mechanoids however managed to adapt to these biological grenades quickly, and thus the Thermadon project was scrapped.\n\nApparently, some of them managed to escape into the wild.\n\nJust... don't attack this thing if your base is made of wood, mmkay?-->
-  <AA_Thermadon.description>The Thermadon is a large Blackspider that has been biologically augmented with volatile chemical glands. Originally, the Thermadon was bred by the long forgotten creators of the Black Hive as a fearsome fire-breathing shock trooper, using thermal grenades capable of affecting even fire-resistant Mechanoids, the primary objective of the Black Hive. Mechanoids however managed to adapt to these biological grenades quickly, and thus the Thermadon project was scrapped.\n\nApparently, some of them managed to escape into the wild.\n\nJust... don't attack this thing if your base is made of wood, mmkay?</AA_Thermadon.description>
+  <AA_Thermadon.description>热能巨蛛是经过生物改造、植入挥发性化学腺体的大型黑巢巨蛛。最初，热能巨蛛由早已被遗忘的黑巢创造者培育为骇人的喷火突击兵，使用能波及甚至防火机械族（黑巢的首要目标）的热能手雷。然而机械族很快适应了这些生物手雷，热能巨蛛项目也随之废弃。\n\n显然，其中一些设法逃入了野外。\n\n只是……如果你的基地是木头造的，千万别去惹这玩意儿，懂吗？</AA_Thermadon.description>
   <!--EN: thermadon-->
-  <AA_Thermadon.label>thermadon</AA_Thermadon.label>
+  <AA_Thermadon.label>热能巨蛛</AA_Thermadon.label>
   <!--EN: head claw-->
-  <AA_Thermadon.tools.0.label>head claw</AA_Thermadon.tools.0.label>
+  <AA_Thermadon.tools.0.label>头爪</AA_Thermadon.tools.0.label>
   <!--EN: head-->
-  <AA_Thermadon.tools.1.label>head</AA_Thermadon.tools.1.label>
+  <AA_Thermadon.tools.1.label>头部</AA_Thermadon.tools.1.label>
 </LanguageData>

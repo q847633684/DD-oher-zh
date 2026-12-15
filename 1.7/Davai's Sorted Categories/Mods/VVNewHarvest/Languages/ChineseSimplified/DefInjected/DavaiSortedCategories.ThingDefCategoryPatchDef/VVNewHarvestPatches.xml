@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Animal feed to Animal feed category-->
-  <DSC_VVNewHarvest_CreateAnimalFeedCategory.description>Move Animal feed to Animal feed category</DSC_VVNewHarvest_CreateAnimalFeedCategory.description>
+  <DSC_VVNewHarvest_CreateAnimalFeedCategory.description>将动物饲料移动至“动物饲料”分类</DSC_VVNewHarvest_CreateAnimalFeedCategory.description>
   <!--EN: Move Non-alcoholic drinks to Non-alcoholic drinks category-->
-  <DSC_VVNewHarvest_VBE_DrinksNonAlcoholic.description>Move Non-alcoholic drinks to Non-alcoholic drinks category</DSC_VVNewHarvest_VBE_DrinksNonAlcoholic.description>
+  <DSC_VVNewHarvest_VBE_DrinksNonAlcoholic.description>将无酒精饮品移动至“无酒精饮品”分类</DSC_VVNewHarvest_VBE_DrinksNonAlcoholic.description>
 </LanguageData>

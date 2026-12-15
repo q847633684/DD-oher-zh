@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This strange looking crustacean was created with a single goal in mind: mineral processing. The Terramorph can feed on iron compounds, and process them chemically to slowly turn them into a hardened mineral usually know as "sky steel", that is normally only found in asteroids.\n\nThe transmutation process is very slow, so the Terramorph needs to spend quite a lot of time surrounded by mined Steel lumps. The Terramorph can also slowly consume, but not convert, steel slag chunks.-->
-  <AA_Terramorph.description>This strange looking crustacean was created with a single goal in mind: mineral processing. The Terramorph can feed on iron compounds, and process them chemically to slowly turn them into a hardened mineral usually know as "sky steel", that is normally only found in asteroids.\n\nThe transmutation process is very slow, so the Terramorph needs to spend quite a lot of time surrounded by mined Steel lumps. The Terramorph can also slowly consume, but not convert, steel slag chunks.</AA_Terramorph.description>
+  <AA_Terramorph.description>这种长相奇特的甲壳动物被创造出来只有一个目的：矿物加工。炼岩甲虫能够以铁化合物为食，通过化学加工将其缓慢转化为一种通常仅见于小行星的硬化矿物——“天钢”。\n\n这种转化过程极其缓慢，因此炼岩甲虫需要长时间待在开采出的钢铁堆旁。炼岩甲虫也能缓慢啃食钢渣块，但无法将其转化。</AA_Terramorph.description>
   <!--EN: terramorph-->
-  <AA_Terramorph.label>terramorph</AA_Terramorph.label>
+  <AA_Terramorph.label>炼岩甲虫</AA_Terramorph.label>
   <!--EN: fangs-->
-  <AA_Terramorph.tools.0.label>fangs</AA_Terramorph.tools.0.label>
+  <AA_Terramorph.tools.0.label>毒牙</AA_Terramorph.tools.0.label>
   <!--EN: head-->
-  <AA_Terramorph.tools.1.label>head</AA_Terramorph.tools.1.label>
+  <AA_Terramorph.tools.1.label>头部</AA_Terramorph.tools.1.label>
 </LanguageData>

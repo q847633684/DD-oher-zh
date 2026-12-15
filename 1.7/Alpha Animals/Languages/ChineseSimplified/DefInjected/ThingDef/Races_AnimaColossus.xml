@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Anima Colossus is a variant of the Overgrown colossus native to the legendary anima forests.\n\nIt seems to be reptilian in nature, with cold blood, a slow metabolism, and a very weird body plan: it has six legs, two intertwined spines and six eyes. It has a symbiotic relationship with anima vegetation, with several Anima Trees and Mystic Cap mushrooms growing on its back. These plants seem to provide sustenance in a symbiotic relationship with the colossus.\n\nWhen tamed, the Anima Colossus can be periodically "trimmed" to obtain wood. It will also very rarely produce a huge, hardened anima pearl, which can be planted to grow a new Anima Tree (this interaction requires Royalty).\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_AnimaColossus.description>The Anima Colossus is a variant of the Overgrown colossus native to the legendary anima forests.\n\nIt seems to be reptilian in nature, with cold blood, a slow metabolism, and a very weird body plan: it has six legs, two intertwined spines and six eyes. It has a symbiotic relationship with anima vegetation, with several Anima Trees and Mystic Cap mushrooms growing on its back. These plants seem to provide sustenance in a symbiotic relationship with the colossus.\n\nWhen tamed, the Anima Colossus can be periodically "trimmed" to obtain wood. It will also very rarely produce a huge, hardened anima pearl, which can be planted to grow a new Anima Tree (this interaction requires Royalty).\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_AnimaColossus.description>
+  <AA_AnimaColossus.description>仙树巨像是繁茂巨像的变种，栖息于传说中的仙树森林。\n\n它似乎属于爬行类生物，冷血、新陈代谢缓慢，身体结构极其怪异：长有六条腿、两条交织的脊柱以及六只眼睛。它与仙树植被形成了共生关系，背上生长着数棵仙树与秘帽菇，这些植物以共生的方式为巨像提供养分。\n\n驯服后，可以定期对仙树巨像进行“修剪”以获取木材。它还会在极罕见的情况下产出一颗巨大而坚硬的仙树珍珠，种下后可长出一棵新的仙树（此交互需要《皇权》DLC）。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_AnimaColossus.description>
   <!--EN: anima colossus-->
-  <AA_AnimaColossus.label>anima colossus</AA_AnimaColossus.label>
+  <AA_AnimaColossus.label>仙树巨像</AA_AnimaColossus.label>
   <!--EN: head-->
-  <AA_AnimaColossus.tools.1.label>head</AA_AnimaColossus.tools.1.label>
+  <AA_AnimaColossus.tools.1.label>头部</AA_AnimaColossus.tools.1.label>
 </LanguageData>

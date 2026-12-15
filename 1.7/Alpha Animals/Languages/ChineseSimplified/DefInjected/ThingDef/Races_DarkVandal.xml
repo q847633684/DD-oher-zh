@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A creature of pure muscle, the Dark Vandal is known for its incredible strength. Often seen foraging in groups among the undergrowth, they have gathered renown for their fiercely protective behavior over other members of their brood. Once provoked, the resulting rampage is the last thing many colonies see before their destruction under the might of an enraged pack. Despite its infamous reputation, the beast is still hunted across the Rim, not only for their thick hide or ample supply of meat, but also by warrior societies as a rite of passage.\n\nSpecial abilities: Dark Vandals will dig searching for truffles if they are hungry. Bear in mind that they can only do so when on top of a diggable terrain.-->
-  <AA_DarkVandal.description>A creature of pure muscle, the Dark Vandal is known for its incredible strength. Often seen foraging in groups among the undergrowth, they have gathered renown for their fiercely protective behavior over other members of their brood. Once provoked, the resulting rampage is the last thing many colonies see before their destruction under the might of an enraged pack. Despite its infamous reputation, the beast is still hunted across the Rim, not only for their thick hide or ample supply of meat, but also by warrior societies as a rite of passage.\n\nSpecial abilities: Dark Vandals will dig searching for truffles if they are hungry. Bear in mind that they can only do so when on top of a diggable terrain.</AA_DarkVandal.description>
+  <AA_DarkVandal.description>浑身肌肉虬结的暗影暴徒兽以惊人的力量闻名。它们常成群结队在灌木丛中觅食，并以对族群成员极其强烈的保护欲著称。一旦遭到激怒，狂暴兽群的冲锋便是许多殖民地在覆灭前看到的最后景象。尽管恶名昭彰，边缘星域的猎人仍不断狩猎它，不仅为了其厚实的兽皮与充沛的肉量，许多尚武社会还将其作为成年礼的试炼。\n\n特殊能力：暗影暴徒兽在饥饿时会刨地寻找松露。请注意，它们只能在可挖掘的地形上进行此行为。</AA_DarkVandal.description>
   <!--EN: dark vandal-->
-  <AA_DarkVandal.label>dark vandal</AA_DarkVandal.label>
+  <AA_DarkVandal.label>暗影暴徒兽</AA_DarkVandal.label>
   <!--EN: tusk-->
-  <AA_DarkVandal.tools.0.label>tusk</AA_DarkVandal.tools.0.label>
+  <AA_DarkVandal.tools.0.label>獠牙</AA_DarkVandal.tools.0.label>
   <!--EN: head-->
-  <AA_DarkVandal.tools.2.label>head</AA_DarkVandal.tools.2.label>
+  <AA_DarkVandal.tools.2.label>头部</AA_DarkVandal.tools.2.label>
 </LanguageData>

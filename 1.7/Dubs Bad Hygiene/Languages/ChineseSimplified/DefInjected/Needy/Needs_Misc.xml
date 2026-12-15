@@ -9,7 +9,7 @@
   <!--EN: thirst-->
   <DBHThirst.label>饮水</DBHThirst.label>
   <!--EN: Good personal hygiene is important for reducing the risk of disease and keeping colonists happy and healthy.-->
-  <Hygiene.description>Good personal hygiene is important for reducing the risk of disease and keeping colonists happy and healthy.</Hygiene.description>
+  <Hygiene.description>良好的个人卫生对降低患病风险、保持殖民者健康和心情愉悦至关重要。</Hygiene.description>
   <!--EN: hygiene-->
-  <Hygiene.label>hygiene</Hygiene.label>
+  <Hygiene.label>卫生</Hygiene.label>
 </LanguageData>

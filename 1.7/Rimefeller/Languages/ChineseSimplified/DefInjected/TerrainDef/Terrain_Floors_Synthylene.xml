@@ -1,99 +1,99 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: blue tile lino-->
-  <LinoTile_Blue.label>blue tile lino</LinoTile_Blue.label>
+  <LinoTile_Blue.label>蓝色合成烯方砖</LinoTile_Blue.label>
   <!--EN: dark tile lino-->
-  <LinoTile_Dark.label>dark tile lino</LinoTile_Dark.label>
+  <LinoTile_Dark.label>深色合成烯方砖</LinoTile_Dark.label>
   <!--EN: gold tile lino-->
-  <LinoTile_Gold.label>gold tile lino</LinoTile_Gold.label>
+  <LinoTile_Gold.label>金色合成烯方砖</LinoTile_Gold.label>
   <!--EN: green tile lino-->
-  <LinoTile_Green.label>green tile lino</LinoTile_Green.label>
+  <LinoTile_Green.label>绿色合成烯方砖</LinoTile_Green.label>
   <!--EN: red tile lino-->
-  <LinoTile_Red.label>red tile lino</LinoTile_Red.label>
+  <LinoTile_Red.label>红色合成烯方砖</LinoTile_Red.label>
   <!--EN: white tile lino-->
-  <LinoTile_White.label>white tile lino</LinoTile_White.label>
+  <LinoTile_White.label>白色合成烯方砖</LinoTile_White.label>
   <!--EN: blue lino-->
-  <Lino_Blue.label>blue lino</Lino_Blue.label>
+  <Lino_Blue.label>蓝色合成烯地板</Lino_Blue.label>
   <!--EN: dark lino-->
-  <Lino_Dark.label>dark lino</Lino_Dark.label>
+  <Lino_Dark.label>深色合成烯地板</Lino_Dark.label>
   <!--EN: granite flagstone-->
-  <Lino_FlagstoneGranite.label>granite flagstone</Lino_FlagstoneGranite.label>
+  <Lino_FlagstoneGranite.label>花岗岩板石（合成烯）</Lino_FlagstoneGranite.label>
   <!--EN: limestone flagstone-->
-  <Lino_FlagstoneLimestone.label>limestone flagstone</Lino_FlagstoneLimestone.label>
+  <Lino_FlagstoneLimestone.label>石灰岩板石（合成烯）</Lino_FlagstoneLimestone.label>
   <!--EN: marble flagstone-->
-  <Lino_FlagstoneMarble.label>marble flagstone</Lino_FlagstoneMarble.label>
+  <Lino_FlagstoneMarble.label>大理石板石（合成烯）</Lino_FlagstoneMarble.label>
   <!--EN: sandstone flagstone-->
-  <Lino_FlagstoneSandstone.label>sandstone flagstone</Lino_FlagstoneSandstone.label>
+  <Lino_FlagstoneSandstone.label>砂岩板石（合成烯）</Lino_FlagstoneSandstone.label>
   <!--EN: slate flagstone-->
-  <Lino_FlagstoneSlate.label>slate flagstone</Lino_FlagstoneSlate.label>
+  <Lino_FlagstoneSlate.label>板岩板石（合成烯）</Lino_FlagstoneSlate.label>
   <!--EN: gold lino-->
-  <Lino_Gold.label>gold lino</Lino_Gold.label>
+  <Lino_Gold.label>金色合成烯地板</Lino_Gold.label>
   <!--EN: green lino-->
-  <Lino_Green.label>green lino</Lino_Green.label>
+  <Lino_Green.label>绿色合成烯地板</Lino_Green.label>
   <!--EN: granite herringbone-->
-  <Lino_HerringboneGranite.label>granite herringbone</Lino_HerringboneGranite.label>
+  <Lino_HerringboneGranite.label>花岗岩人字拼砖（合成烯）</Lino_HerringboneGranite.label>
   <!--EN: limestone herringbone-->
-  <Lino_HerringboneLimestone.label>limestone herringbone</Lino_HerringboneLimestone.label>
+  <Lino_HerringboneLimestone.label>石灰岩人字拼砖（合成烯）</Lino_HerringboneLimestone.label>
   <!--EN: marble herringbone-->
-  <Lino_HerringboneMarble.label>marble herringbone</Lino_HerringboneMarble.label>
+  <Lino_HerringboneMarble.label>大理石人字拼砖（合成烯）</Lino_HerringboneMarble.label>
   <!--EN: sandstone herringbone-->
-  <Lino_HerringboneSandstone.label>sandstone herringbone</Lino_HerringboneSandstone.label>
+  <Lino_HerringboneSandstone.label>砂岩人字拼砖（合成烯）</Lino_HerringboneSandstone.label>
   <!--EN: slate herringbone-->
-  <Lino_HerringboneSlate.label>slate herringbone</Lino_HerringboneSlate.label>
+  <Lino_HerringboneSlate.label>板岩人字拼砖（合成烯）</Lino_HerringboneSlate.label>
   <!--EN: blue mosaic-->
-  <Lino_MosaicBlue.label>blue mosaic</Lino_MosaicBlue.label>
+  <Lino_MosaicBlue.label>蓝色马赛克（合成烯）</Lino_MosaicBlue.label>
   <!--EN: white mosaic-->
-  <Lino_MosaicCream.label>white mosaic</Lino_MosaicCream.label>
+  <Lino_MosaicCream.label>白色马赛克（合成烯）</Lino_MosaicCream.label>
   <!--EN: dark mosaic-->
-  <Lino_MosaicDark.label>dark mosaic</Lino_MosaicDark.label>
+  <Lino_MosaicDark.label>深色马赛克（合成烯）</Lino_MosaicDark.label>
   <!--EN: gold mosaic-->
-  <Lino_MosaicGold.label>gold mosaic</Lino_MosaicGold.label>
+  <Lino_MosaicGold.label>金色马赛克（合成烯）</Lino_MosaicGold.label>
   <!--EN: green mosaic-->
-  <Lino_MosaicGreen.label>green mosaic</Lino_MosaicGreen.label>
+  <Lino_MosaicGreen.label>绿色马赛克（合成烯）</Lino_MosaicGreen.label>
   <!--EN: red mosaic-->
-  <Lino_MosaicRed.label>red mosaic</Lino_MosaicRed.label>
+  <Lino_MosaicRed.label>红色马赛克（合成烯）</Lino_MosaicRed.label>
   <!--EN: gold pavement-->
-  <Lino_PavementGold.label>gold pavement</Lino_PavementGold.label>
+  <Lino_PavementGold.label>金色铺路砖（合成烯）</Lino_PavementGold.label>
   <!--EN: granite pavement-->
-  <Lino_PavementGranite.label>granite pavement</Lino_PavementGranite.label>
+  <Lino_PavementGranite.label>花岗岩铺路砖（合成烯）</Lino_PavementGranite.label>
   <!--EN: limestone pavement-->
-  <Lino_PavementLimestone.label>limestone pavement</Lino_PavementLimestone.label>
+  <Lino_PavementLimestone.label>石灰岩铺路砖（合成烯）</Lino_PavementLimestone.label>
   <!--EN: marble pavement-->
-  <Lino_PavementMarble.label>marble pavement</Lino_PavementMarble.label>
+  <Lino_PavementMarble.label>大理石铺路砖（合成烯）</Lino_PavementMarble.label>
   <!--EN: sandstone pavement-->
-  <Lino_PavementSandstone.label>sandstone pavement</Lino_PavementSandstone.label>
+  <Lino_PavementSandstone.label>砂岩铺路砖（合成烯）</Lino_PavementSandstone.label>
   <!--EN: slate pavement-->
-  <Lino_PavementSlate.label>slate pavement</Lino_PavementSlate.label>
+  <Lino_PavementSlate.label>板岩铺路砖（合成烯）</Lino_PavementSlate.label>
   <!--EN: red lino-->
-  <Lino_Red.label>red lino</Lino_Red.label>
+  <Lino_Red.label>红色合成烯地板</Lino_Red.label>
   <!--EN: sterile tile-->
-  <Lino_SterileTile.label>sterile tile</Lino_SterileTile.label>
+  <Lino_SterileTile.label>无菌瓷砖（合成烯）</Lino_SterileTile.label>
   <!--EN: tactile tile-->
-  <Lino_TactileTile.label>tactile tile</Lino_TactileTile.label>
+  <Lino_TactileTile.label>盲道砖（合成烯）</Lino_TactileTile.label>
   <!--EN: granite tile-->
-  <Lino_TileGranite.label>granite tile</Lino_TileGranite.label>
+  <Lino_TileGranite.label>花岗岩地砖（合成烯）</Lino_TileGranite.label>
   <!--EN: limestone tile-->
-  <Lino_TileLimestone.label>limestone tile</Lino_TileLimestone.label>
+  <Lino_TileLimestone.label>石灰岩地砖（合成烯）</Lino_TileLimestone.label>
   <!--EN: marble tile-->
-  <Lino_TileMarble.label>marble tile</Lino_TileMarble.label>
+  <Lino_TileMarble.label>大理石地砖（合成烯）</Lino_TileMarble.label>
   <!--EN: sandstone tile-->
-  <Lino_TileSandstone.label>sandstone tile</Lino_TileSandstone.label>
+  <Lino_TileSandstone.label>砂岩地砖（合成烯）</Lino_TileSandstone.label>
   <!--EN: slate tile-->
-  <Lino_TileSlate.label>slate tile</Lino_TileSlate.label>
+  <Lino_TileSlate.label>板岩地砖（合成烯）</Lino_TileSlate.label>
   <!--EN: tiles diagonal-->
-  <Lino_TilesDiagonal.label>tiles diagonal</Lino_TilesDiagonal.label>
+  <Lino_TilesDiagonal.label>斜纹方砖（合成烯）</Lino_TilesDiagonal.label>
   <!--EN: tiles diamond-->
-  <Lino_TilesDiamond.label>tiles diamond</Lino_TilesDiamond.label>
+  <Lino_TilesDiamond.label>菱形方砖（合成烯）</Lino_TilesDiamond.label>
   <!--EN: white lino-->
-  <Lino_White.label>white lino</Lino_White.label>
+  <Lino_White.label>白色合成烯地板</Lino_White.label>
   <!--EN: wood floor-->
-  <Lino_WoodPlankFloor.label>wood floor</Lino_WoodPlankFloor.label>
+  <Lino_WoodPlankFloor.label>木地板（合成烯）</Lino_WoodPlankFloor.label>
   <!--EN: herringbone-->
-  <Lino_Wood_ParquetHerring.label>herringbone</Lino_Wood_ParquetHerring.label>
+  <Lino_Wood_ParquetHerring.label>人字拼木地板（合成烯）</Lino_Wood_ParquetHerring.label>
   <!--EN: versailles-->
-  <Lino_Wood_ParquetVersailles.label>versailles</Lino_Wood_ParquetVersailles.label>
+  <Lino_Wood_ParquetVersailles.label>凡尔赛拼花地板（合成烯）</Lino_Wood_ParquetVersailles.label>
   <!--EN: parquet herringbone-->
-  <Wood_ParquetHerring.label>parquet herringbone</Wood_ParquetHerring.label>
+  <Wood_ParquetHerring.label>人字拼花木地板</Wood_ParquetHerring.label>
   <!--EN: parquet versailles-->
-  <Wood_ParquetVersailles.label>parquet versailles</Wood_ParquetVersailles.label>
+  <Wood_ParquetVersailles.label>凡尔赛拼花木地板</Wood_ParquetVersailles.label>
 </LanguageData>

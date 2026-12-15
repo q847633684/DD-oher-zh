@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A grotesque mass of writhing tentacles, mouths and eyes, quivering in violent spasms as it strives to breathe. This poor creature knows only pain and suffering, and will be glad to inflict it upon others. Created by infusing an animal with the strange energies from an extradimensional corruption.-->
-  <AA_EngorgedTentacularAberration.description>A grotesque mass of writhing tentacles, mouths and eyes, quivering in violent spasms as it strives to breathe. This poor creature knows only pain and suffering, and will be glad to inflict it upon others. Created by infusing an animal with the strange energies from an extradimensional corruption.</AA_EngorgedTentacularAberration.description>
+  <AA_EngorgedTentacularAberration.description>一团由扭动触手、巨口与眼球构成的怪诞肉块，正剧烈痉挛着竭力呼吸。这只可怜的生物只知痛苦与折磨，并乐于将其施加于他人。由异维度腐化的奇异能量注入动物体内而诞生。</AA_EngorgedTentacularAberration.description>
   <!--EN: engorged tentacular aberration-->
-  <AA_EngorgedTentacularAberration.label>engorged tentacular aberration</AA_EngorgedTentacularAberration.label>
+  <AA_EngorgedTentacularAberration.label>膨胀触手畸变体</AA_EngorgedTentacularAberration.label>
   <!--EN: tentacles-->
-  <AA_EngorgedTentacularAberration.tools.1.label>tentacles</AA_EngorgedTentacularAberration.tools.1.label>
+  <AA_EngorgedTentacularAberration.tools.1.label>触手</AA_EngorgedTentacularAberration.tools.1.label>
 </LanguageData>

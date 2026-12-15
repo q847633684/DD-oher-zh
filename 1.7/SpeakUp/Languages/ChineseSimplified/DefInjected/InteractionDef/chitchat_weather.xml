@@ -68,11 +68,11 @@
     <!--EN: temperature(TEMPERATURE&gt;30,TEMPERATURE&lt;=44)-&gt;It's a very hot [DAYPERIOD], but it's still enjoyable.-->
     <li>outside_inside(OUTDOORS==Yes)-&gt;[temperature]</li>
     <!--EN: temperature(TEMPERATURE&gt;26,TEMPERATURE&lt;=30)-&gt;A warm, clear [DAYPERIOD] is a blessing!-->
-    <li>temperature(TEMPERATURE&gt;30,TEMPERATURE&lt;=44)-&gt; 这是一个非常性感的[DAYPERIOD],但仍然是愉悦的。</li>
+    <li>temperature(TEMPERATURE&gt;30,TEMPERATURE&lt;=44)-&gt;这是一个非常炎热的[DAYPERIOD]，但依然很惬意。</li>
     <!--EN: temperature(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt;Not too hot, not too cold — a perfect [DAYPERIOD]!-->
     <li>temperature(TEMPERATURE&gt;26,TEMPERATURE&lt;=30)-&gt; 一个温暖的，清晰的[DAYPERIOD]是一种祝福!</li>
     <!--EN: temperature(TEMPERATURE&gt;5,TEMPERATURE&lt;16)-&gt;A bit chilly, but a [nice] [DAYPERIOD] still.-->
-    <li>temperature(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt; 不太喜欢性感的,不太冷-完美[DAYPERIOD]不!</li>
+    <li>temperature(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt;不太热，也不太冷——完美的[DAYPERIOD]！</li>
     <!--EN: temperature(TEMPERATURE&gt;=0,TEMPERATURE&lt;=5)-&gt;But this cold is almost numbing[plants1]-->
     <li>temperature(TEMPERATURE&gt;5,TEMPERATURE&lt;16)-&gt; 有点冷，但是[nice][DAYPERIOD]安静。</li>
     <!--EN: temperature(TEMPERATURE&gt;=-10,TEMPERATURE&lt;0)-&gt;But it's freezing[plants2]-->
@@ -206,7 +206,7 @@
   <WeatherFogWimp.label>雾-特性-畏缩者</WeatherFogWimp.label>
   <WeatherFogWimp.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_trait==brawler,INITIATOR_opinion&lt;10)-&gt;Come on, [recipient] — stop being such a sissy! It's just fog!-->
-    <li>r_logentry(INITIATOR_trait==brawler,INITIATOR_opinion&lt;10)-&gt; 快点,[RECIPIENT_nameDef]Xstop真是个胆小鬼!雾霾!</li>
+    <li>r_logentry(INITIATOR_trait==brawler,INITIATOR_opinion&lt;10)-&gt;拜托，[RECIPIENT_nameDef]——别像个胆小鬼一样！不过是起雾而已！</li>
     <!--EN: r_logentry(INITIATOR_trait==brawler,INITIATOR_opinion&gt;=15)-&gt;Don't worry, [recipient] — if that happens, I'll just smash it out of existence!-->
     <li>r_logentry(INITIATOR_trait==brawler,INITIATOR_opinion&gt;=15)-&gt; 别担心,[RECIPIENT_nameDef]-如果这种情况发生，我就把它砸死!</li>
     <!--EN: r_logentry(INITIATOR_trait==wimp,priority=1)-&gt;You're right, [recipient] — this fog scares the hell out of me too!-->
@@ -292,7 +292,7 @@
     <!--EN: good_opinion(TEMPERATURE&gt;26)-&gt;It's so hot in here I'd rather stay out there in the rain to cool down!-->
     <li>good_opinion(TEMPERATURE&gt;=16,TEMPERATURE&lt;=26)-&gt; 幸运的是，我们都在里面，一切都很舒适。</li>
     <!--EN: good_opinion(INITIATOR_plants_level&gt;=5)-&gt;A gentle rain like this is great for the plants out there.-->
-    <li>good_opinion(TEMPERATURE&gt;26)-&gt; 就是这样性感的在这里，我宁愿在雨中待在外面降温!</li>
+    <li>good_opinion(TEMPERATURE&gt;26)-&gt;这里面太热了，我宁愿待在外面淋雨降降温！</li>
     <!--EN: good_opinion(INITIATOR_plants_level&gt;=5,INITIATOR_trait==lazy)-&gt;A gentle rain like this means I won't have to water the fields — good!-->
     <li>good_opinion(INITIATOR_plants_level&gt;=5)-&gt; 像这样的小雨对外面的植物来说是很棒的。</li>
     <!--EN: good_opinion(INITIATOR_plants_passion==Minor)-&gt;Rain is Nature's blessing for all the thirsty plants.-->

@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Make a crystallized cube of hexagel by compressing blue gel under high pressure.-->
-  <AA_BlueGel_To_Hexagel.description>Make a crystallized cube of hexagel by compressing blue gel under high pressure.</AA_BlueGel_To_Hexagel.description>
+  <AA_BlueGel_To_Hexagel.description>在高压下压缩蓝色凝胶，制成结晶化的六角凝胶块。</AA_BlueGel_To_Hexagel.description>
   <!--EN: Compressing blue gel.-->
-  <AA_BlueGel_To_Hexagel.jobString>Compressing blue gel.</AA_BlueGel_To_Hexagel.jobString>
+  <AA_BlueGel_To_Hexagel.jobString>正在压缩蓝色凝胶。</AA_BlueGel_To_Hexagel.jobString>
   <!--EN: Compress blue gel to hexagel.-->
-  <AA_BlueGel_To_Hexagel.label>Compress blue gel to hexagel.</AA_BlueGel_To_Hexagel.label>
+  <AA_BlueGel_To_Hexagel.label>将蓝色凝胶压缩为六角凝胶</AA_BlueGel_To_Hexagel.label>
   <!--EN: Extract uranium from .-->
-  <AA_ExtractUranium.description>Extract uranium from .</AA_ExtractUranium.description>
+  <AA_ExtractUranium.description>从未经提炼的铀矿晶体中提取铀。</AA_ExtractUranium.description>
   <!--EN: Extracting useful materials from unrefined uranium crystals.-->
-  <AA_ExtractUranium.jobString>Extracting useful materials from unrefined uranium crystals.</AA_ExtractUranium.jobString>
+  <AA_ExtractUranium.jobString>正在从未经提炼的铀矿晶体中提取有用材料。</AA_ExtractUranium.jobString>
   <!--EN: process uranium crystals-->
-  <AA_ExtractUranium.label>process uranium crystals</AA_ExtractUranium.label>
+  <AA_ExtractUranium.label>提炼铀矿晶体</AA_ExtractUranium.label>
   <!--EN: Craft hexagel cores using hexagel and uranium as a stabilizer.-->
-  <AA_Make_HexagelCore.description>Craft hexagel cores using hexagel and uranium as a stabilizer.</AA_Make_HexagelCore.description>
+  <AA_Make_HexagelCore.description>使用六角凝胶并以铀作为稳定剂制造六角凝胶核心。</AA_Make_HexagelCore.description>
   <!--EN: Crafting hexagel cores.-->
-  <AA_Make_HexagelCore.jobString>Crafting hexagel cores.</AA_Make_HexagelCore.jobString>
+  <AA_Make_HexagelCore.jobString>正在制造六角凝胶核心。</AA_Make_HexagelCore.jobString>
   <!--EN: Make hexagel cores.-->
-  <AA_Make_HexagelCore.label>Make hexagel cores.</AA_Make_HexagelCore.label>
+  <AA_Make_HexagelCore.label>制造六角凝胶核心</AA_Make_HexagelCore.label>
 </LanguageData>

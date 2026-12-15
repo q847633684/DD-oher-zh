@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A hive of giant insects. This mound was used by the Black Hive to tunnel to this territory, and is now inert. It will erode in a few days.-->
-  <AA_BlackHiveMound.description>A hive of giant insects. This mound was used by the Black Hive to tunnel to this territory, and is now inert. It will erode in a few days.</AA_BlackHiveMound.description>
+  <AA_BlackHiveMound.description>巨型虫族的巢穴。这座虫丘曾被黑巢用来掘进至这片区域，现已失去活性，将在几天内风化瓦解。</AA_BlackHiveMound.description>
   <!--EN: huge black hive mound-->
-  <AA_BlackHiveMound.label>huge black hive mound</AA_BlackHiveMound.label>
+  <AA_BlackHiveMound.label>巨大黑巢虫丘</AA_BlackHiveMound.label>
   <!--EN: A darklight pod produced by giant insects. Glows under its own light for a long time, then dies.-->
-  <AA_DarkGlowPod.description>A darklight pod produced by giant insects. Glows under its own light for a long time, then dies.</AA_DarkGlowPod.description>
+  <AA_DarkGlowPod.description>由巨型虫族制造的暗光囊，能依靠自身微光持续照明很长一段时间，随后枯萎。</AA_DarkGlowPod.description>
   <!--EN: dark glow pod-->
-  <AA_DarkGlowPod.label>dark glow pod</AA_DarkGlowPod.label>
+  <AA_DarkGlowPod.label>暗光囊</AA_DarkGlowPod.label>
   <!--EN: This standard issue drop pod seems to have been modified to host a small self-contained ecosystem. As soon as it impacted, strange creeping vines and weird creatures emerged from it. It seems to be some kind of terraforming machine.\n\nYou can destroy it to avoid release of hostile lifeforms into this region, or wait until its work is done to see what happens.-->
-  <AA_Overgrown_DropPod.description>This standard issue drop pod seems to have been modified to host a small self-contained ecosystem. As soon as it impacted, strange creeping vines and weird creatures emerged from it. It seems to be some kind of terraforming machine.\n\nYou can destroy it to avoid release of hostile lifeforms into this region, or wait until its work is done to see what happens.</AA_Overgrown_DropPod.description>
+  <AA_Overgrown_DropPod.description>这个标准规格的空投舱似乎经过了改造，内部承载着一个小型自给生态系统。坠落瞬间，奇异的蔓生藤蔓与怪异生物便从中涌出。它看起来像某种生态改造装置。\n\n你可以摧毁它以防敌对生命体释放到这片区域，也可以静待它完成工作，看看会发生什么。</AA_Overgrown_DropPod.description>
   <!--EN: overgrown drop pod-->
-  <AA_Overgrown_DropPod.label>overgrown drop pod</AA_Overgrown_DropPod.label>
+  <AA_Overgrown_DropPod.label>蔓生空投舱</AA_Overgrown_DropPod.label>
   <!--EN: This strange mineral is very hard and resilient. Perhaps you could find a way to extract useable materials from it.-->
-  <AA_SkySteelClumps.description>This strange mineral is very hard and resilient. Perhaps you could find a way to extract useable materials from it.</AA_SkySteelClumps.description>
+  <AA_SkySteelClumps.description>这种奇异的矿物极其坚硬且富有韧性。或许你能找到从中提取可用材料的方法。</AA_SkySteelClumps.description>
   <!--EN: strange shiny mineral-->
-  <AA_SkySteelClumps.label>strange shiny mineral</AA_SkySteelClumps.label>
+  <AA_SkySteelClumps.label>奇异闪光矿物</AA_SkySteelClumps.label>
 </LanguageData>

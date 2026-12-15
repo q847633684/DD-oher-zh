@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: radyak-->
-  <AA_Radyak.label>radyak</AA_Radyak.label>
+  <AA_Radyak.label>辐射牦牛</AA_Radyak.label>
   <!--EN: radyak calf-->
-  <AA_Radyak.lifeStages.0.label>radyak calf</AA_Radyak.lifeStages.0.label>
+  <AA_Radyak.lifeStages.0.label>辐射牦牛幼崽</AA_Radyak.lifeStages.0.label>
   <!--EN: radyak calves-->
-  <AA_Radyak.lifeStages.0.labelPlural>radyak calves</AA_Radyak.lifeStages.0.labelPlural>
+  <AA_Radyak.lifeStages.0.labelPlural>辐射牦牛幼崽</AA_Radyak.lifeStages.0.labelPlural>
 </LanguageData>

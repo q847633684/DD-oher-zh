@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: cargo capacity-->
-  <CargoCapacity.label>cargo capacity</CargoCapacity.label>
+  <CargoCapacity.label>货舱容量</CargoCapacity.label>
   <!--EN: mass-->
-  <Mass.label>mass</Mass.label>
+  <Mass.label>质量</Mass.label>
   <!--EN: move speed-->
-  <MoveSpeed.label>move speed</MoveSpeed.label>
+  <MoveSpeed.label>移动速度</MoveSpeed.label>
   <!--EN: type-->
-  <Type.label>type</Type.label>
+  <Type.label>类型</Type.label>
 </LanguageData>

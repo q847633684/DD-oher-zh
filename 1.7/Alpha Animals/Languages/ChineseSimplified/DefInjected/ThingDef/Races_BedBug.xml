@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: These oversized insects are considered a pest and a nuisance in every world they manage to infest. While not particularly dangerous or powerful on their own, their bite carries a powerful toxin that paralyzes its prey, so one small bite is enough to down prey much larger than themselves. Thankfully, humans are way too large for them, unless they are somehow maddened beyond all reason... Hunters should be wary not to tackle a bedbug on their own!\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_BedBug.description>These oversized insects are considered a pest and a nuisance in every world they manage to infest. While not particularly dangerous or powerful on their own, their bite carries a powerful toxin that paralyzes its prey, so one small bite is enough to down prey much larger than themselves. Thankfully, humans are way too large for them, unless they are somehow maddened beyond all reason... Hunters should be wary not to tackle a bedbug on their own!\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BedBug.description>
+  <AA_BedBug.description>这些体型硕大的昆虫在它们肆虐的每一个世界都被视为害虫与祸患。虽然单论自身并不算特别危险或强大，但它们的叮咬携带强效麻痹毒素，只需轻轻一口便能放倒比自己大得多的猎物。幸好人类对它们来说实在太大了，除非它们不知为何陷入了彻底的癫狂……猎人切记不要独自招惹巨型臭虫！\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_BedBug.description>
   <!--EN: bedbug-->
-  <AA_BedBug.label>bedbug</AA_BedBug.label>
+  <AA_BedBug.label>巨型臭虫</AA_BedBug.label>
   <!--EN: mandibles-->
-  <AA_BedBug.tools.0.label>mandibles</AA_BedBug.tools.0.label>
+  <AA_BedBug.tools.0.label>上颚</AA_BedBug.tools.0.label>
   <!--EN: head-->
-  <AA_BedBug.tools.1.label>head</AA_BedBug.tools.1.label>
+  <AA_BedBug.tools.1.label>头部</AA_BedBug.tools.1.label>
 </LanguageData>

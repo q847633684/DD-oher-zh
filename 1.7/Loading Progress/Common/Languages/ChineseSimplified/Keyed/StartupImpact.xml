@@ -1,373 +1,373 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Clearing filesystem cache-->
-  <LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache>Clearing filesystem cache</LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache>
+  <LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache>清除文件系统缓存</LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache>
   <!--EN: Applying patches-->
-  <LoadingProgress.StartupImpact.ApplyPatches>Applying patches</LoadingProgress.StartupImpact.ApplyPatches>
+  <LoadingProgress.StartupImpact.ApplyPatches>应用补丁</LoadingProgress.StartupImpact.ApplyPatches>
   <!--EN: Loading and injecting legacy backstory translations-->
-  <LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData>Loading and injecting legacy backstory translations</LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData>
+  <LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData>加载并注入旧版背景故事翻译</LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData>
   <!--EN: And {0} more-->
-  <LoadingProgress.StartupImpact.Breakdown.More>And {0} more</LoadingProgress.StartupImpact.Breakdown.More>
+  <LoadingProgress.StartupImpact.Breakdown.More>以及另外 {0} 项</LoadingProgress.StartupImpact.Breakdown.More>
   <!--EN: Clearing cached patches-->
-  <LoadingProgress.StartupImpact.ClearCachedPatches>Clearing cached patches</LoadingProgress.StartupImpact.ClearCachedPatches>
+  <LoadingProgress.StartupImpact.ClearCachedPatches>清除缓存的补丁</LoadingProgress.StartupImpact.ClearCachedPatches>
   <!--EN: Clearing cached XML inheritance-->
-  <LoadingProgress.StartupImpact.ClearCachedXmlInheritance>Clearing cached XML inheritance</LoadingProgress.StartupImpact.ClearCachedXmlInheritance>
+  <LoadingProgress.StartupImpact.ClearCachedXmlInheritance>清除缓存的 XML 继承</LoadingProgress.StartupImpact.ClearCachedXmlInheritance>
   <!--EN: Running global operations (early pass)-->
-  <LoadingProgress.StartupImpact.ColoredTextResetStaticData>Running global operations (early pass)</LoadingProgress.StartupImpact.ColoredTextResetStaticData>
+  <LoadingProgress.StartupImpact.ColoredTextResetStaticData>执行全局操作（早期阶段）</LoadingProgress.StartupImpact.ColoredTextResetStaticData>
   <!--EN: Impact-->
-  <LoadingProgress.StartupImpact.ColumnImpact>Impact</LoadingProgress.StartupImpact.ColumnImpact>
+  <LoadingProgress.StartupImpact.ColumnImpact>耗时</LoadingProgress.StartupImpact.ColumnImpact>
   <!--EN: Mod-->
-  <LoadingProgress.StartupImpact.ColumnName>Mod</LoadingProgress.StartupImpact.ColumnName>
+  <LoadingProgress.StartupImpact.ColumnName>模组</LoadingProgress.StartupImpact.ColumnName>
   <!--EN: Loading phase-->
-  <LoadingProgress.StartupImpact.ColumnPhase>Loading phase</LoadingProgress.StartupImpact.ColumnPhase>
+  <LoadingProgress.StartupImpact.ColumnPhase>加载阶段</LoadingProgress.StartupImpact.ColumnPhase>
   <!--EN: Combining XML into a single XML document-->
-  <LoadingProgress.StartupImpact.CombineXml>Combining XML into a single XML document</LoadingProgress.StartupImpact.CombineXml>
+  <LoadingProgress.StartupImpact.CombineXml>将 XML 合并为单个 XML 文档</LoadingProgress.StartupImpact.CombineXml>
   <!--EN: Mods only in the compared session-->
-  <LoadingProgress.StartupImpact.Compare.AddedMods>Mods only in the compared session</LoadingProgress.StartupImpact.Compare.AddedMods>
+  <LoadingProgress.StartupImpact.Compare.AddedMods>仅存在于对比记录中的模组</LoadingProgress.StartupImpact.Compare.AddedMods>
   <!--EN: {0} (baseline)-->
-  <LoadingProgress.StartupImpact.Compare.BaselineSession>{0} (baseline)</LoadingProgress.StartupImpact.Compare.BaselineSession>
+  <LoadingProgress.StartupImpact.Compare.BaselineSession>{0}（基准）</LoadingProgress.StartupImpact.Compare.BaselineSession>
   <!--EN: Compare-->
-  <LoadingProgress.StartupImpact.Compare.Button>Compare</LoadingProgress.StartupImpact.Compare.Button>
+  <LoadingProgress.StartupImpact.Compare.Button>对比</LoadingProgress.StartupImpact.Compare.Button>
   <!--EN: Change-->
-  <LoadingProgress.StartupImpact.Compare.Change>Change</LoadingProgress.StartupImpact.Compare.Change>
+  <LoadingProgress.StartupImpact.Compare.Change>变化</LoadingProgress.StartupImpact.Compare.Change>
   <!--EN: changed-->
-  <LoadingProgress.StartupImpact.Compare.Changed>changed</LoadingProgress.StartupImpact.Compare.Changed>
+  <LoadingProgress.StartupImpact.Compare.Changed>已变化</LoadingProgress.StartupImpact.Compare.Changed>
   <!--EN: Compared-->
-  <LoadingProgress.StartupImpact.Compare.Compared>Compared</LoadingProgress.StartupImpact.Compare.Compared>
+  <LoadingProgress.StartupImpact.Compare.Compared>对比项</LoadingProgress.StartupImpact.Compare.Compared>
   <!--EN: Defs parsed-->
-  <LoadingProgress.StartupImpact.Compare.DefsParsed>Defs parsed</LoadingProgress.StartupImpact.Compare.DefsParsed>
+  <LoadingProgress.StartupImpact.Compare.DefsParsed>已解析 Def 数</LoadingProgress.StartupImpact.Compare.DefsParsed>
   <!--EN: different-->
-  <LoadingProgress.StartupImpact.Compare.Different>different</LoadingProgress.StartupImpact.Compare.Different>
+  <LoadingProgress.StartupImpact.Compare.Different>不同</LoadingProgress.StartupImpact.Compare.Different>
   <!--EN: Harmony patches timed separately-->
-  <LoadingProgress.StartupImpact.Compare.HarmonyHooks>Harmony patches timed separately</LoadingProgress.StartupImpact.Compare.HarmonyHooks>
+  <LoadingProgress.StartupImpact.Compare.HarmonyHooks>单独统计 Harmony 补丁</LoadingProgress.StartupImpact.Compare.HarmonyHooks>
   <!--EN: Loading time: {0} → {1} ({2})-->
-  <LoadingProgress.StartupImpact.Compare.Headline>Loading time: {0} → {1} ({2})</LoadingProgress.StartupImpact.Compare.Headline>
+  <LoadingProgress.StartupImpact.Compare.Headline>加载时间：{0} → {1}（{2}）</LoadingProgress.StartupImpact.Compare.Headline>
   <!--EN: These sessions ran with different mod lists, so their times are not directly comparable.-->
-  <LoadingProgress.StartupImpact.Compare.Issue.DifferentModList>These sessions ran with different mod lists, so their times are not directly comparable.</LoadingProgress.StartupImpact.Compare.Issue.DifferentModList>
+  <LoadingProgress.StartupImpact.Compare.Issue.DifferentModList>这两次记录使用了不同的模组列表，因此其耗时无法直接对比。</LoadingProgress.StartupImpact.Compare.Issue.DifferentModList>
   <!--EN: 'Time other mods' Harmony patches separately' differs between these sessions. It moves time out of the steps the patches ran in and onto the mods they belong to, so per-mod and per-step changes can be moves rather than costs.-->
-  <LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers>'Time other mods' Harmony patches separately' differs between these sessions. It moves time out of the steps the patches ran in and onto the mods they belong to, so per-mod and per-step changes can be moves rather than costs.</LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers>
+  <LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers>这两次记录的“单独统计其他模组的 Harmony 补丁耗时”设置不同。该设置会将耗时从补丁运行所在的步骤转移到补丁所属的模组，因此单个模组或步骤的变化可能只是归属转移，而非实际开销变化。</LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers>
   <!--EN: At least one of these sessions was saved before Loading Progress recorded whether Harmony patches were timed separately.-->
-  <LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown>At least one of these sessions was saved before Loading Progress recorded whether Harmony patches were timed separately.</LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown>
+  <LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown>至少有一次记录是在 Loading Progress 支持记录 Harmony 补丁单独统计状态之前保存的。</LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown>
   <!--EN: The mods were loaded in a different order.-->
-  <LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged>The mods were loaded in a different order.</LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged>
+  <LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged>模组的加载顺序不同。</LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged>
   <!--EN: Only one of these sessions was timed to the main menu, so their startup times cover different spans. Compare their loading times instead.-->
-  <LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu>Only one of these sessions was timed to the main menu, so their startup times cover different spans. Compare their loading times instead.</LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu>
+  <LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu>这两次记录中只有一次计时到了主菜单，因此它们的总启动时间覆盖的范围不同。请改用“加载时间”进行对比。</LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu>
   <!--EN: Loading time-->
-  <LoadingProgress.StartupImpact.Compare.LoadingTime>Loading time</LoadingProgress.StartupImpact.Compare.LoadingTime>
+  <LoadingProgress.StartupImpact.Compare.LoadingTime>加载时间</LoadingProgress.StartupImpact.Compare.LoadingTime>
   <!--EN: Largest changes:-->
-  <LoadingProgress.StartupImpact.Compare.ModDetails>Largest changes:</LoadingProgress.StartupImpact.Compare.ModDetails>
+  <LoadingProgress.StartupImpact.Compare.ModDetails>最大变化：</LoadingProgress.StartupImpact.Compare.ModDetails>
   <!--EN: Mod list-->
-  <LoadingProgress.StartupImpact.Compare.ModList>Mod list</LoadingProgress.StartupImpact.Compare.ModList>
+  <LoadingProgress.StartupImpact.Compare.ModList>模组列表</LoadingProgress.StartupImpact.Compare.ModList>
   <!--EN: Mod load order-->
-  <LoadingProgress.StartupImpact.Compare.ModOrder>Mod load order</LoadingProgress.StartupImpact.Compare.ModOrder>
+  <LoadingProgress.StartupImpact.Compare.ModOrder>模组加载顺序</LoadingProgress.StartupImpact.Compare.ModOrder>
   <!--EN: Mods loaded-->
-  <LoadingProgress.StartupImpact.Compare.ModsLoaded>Mods loaded</LoadingProgress.StartupImpact.Compare.ModsLoaded>
+  <LoadingProgress.StartupImpact.Compare.ModsLoaded>已加载模组数</LoadingProgress.StartupImpact.Compare.ModsLoaded>
   <!--EN: Times vary from run to run, sometimes by seconds. A change is only likely to be real when it shows up every time you compare runs with and without it.-->
-  <LoadingProgress.StartupImpact.Compare.NoiseHint>Times vary from run to run, sometimes by seconds. A change is only likely to be real when it shows up every time you compare runs with and without it.</LoadingProgress.StartupImpact.Compare.NoiseHint>
+  <LoadingProgress.StartupImpact.Compare.NoiseHint>每次运行的耗时都会有所波动，有时甚至相差数秒。只有当某项变化在多次对比中稳定复现时，才可能是真实差异。</LoadingProgress.StartupImpact.Compare.NoiseHint>
   <!--EN: varies-->
-  <LoadingProgress.StartupImpact.Compare.Noisy>varies</LoadingProgress.StartupImpact.Compare.Noisy>
+  <LoadingProgress.StartupImpact.Compare.Noisy>波动较大</LoadingProgress.StartupImpact.Compare.Noisy>
   <!--EN: Most of this mod's change is in steps known to vary a lot between runs even when nothing has changed, so it may be noise.-->
-  <LoadingProgress.StartupImpact.Compare.Noisy.ModTip>Most of this mod's change is in steps known to vary a lot between runs even when nothing has changed, so it may be noise.</LoadingProgress.StartupImpact.Compare.Noisy.ModTip>
+  <LoadingProgress.StartupImpact.Compare.Noisy.ModTip>该模组的大部分耗时变化集中在本身波动就很大的步骤中，即使没有任何改动也可能不同，因此可能只是噪声。</LoadingProgress.StartupImpact.Compare.Noisy.ModTip>
   <!--EN: This is known to vary a lot between runs even when nothing has changed, so a change here may be noise.-->
-  <LoadingProgress.StartupImpact.Compare.Noisy.Tip>This is known to vary a lot between runs even when nothing has changed, so a change here may be noise.</LoadingProgress.StartupImpact.Compare.Noisy.Tip>
+  <LoadingProgress.StartupImpact.Compare.Noisy.Tip>该步骤即使在未做任何改动的情况下，每次运行的耗时波动也很大，因此此处的变化可能只是噪声。</LoadingProgress.StartupImpact.Compare.Noisy.Tip>
   <!--EN: not loaded-->
-  <LoadingProgress.StartupImpact.Compare.NotLoaded>not loaded</LoadingProgress.StartupImpact.Compare.NotLoaded>
+  <LoadingProgress.StartupImpact.Compare.NotLoaded>未加载</LoadingProgress.StartupImpact.Compare.NotLoaded>
   <!--EN: There is no other saved session with a breakdown to compare this one with.-->
-  <LoadingProgress.StartupImpact.Compare.NothingToCompare>There is no other saved session with a breakdown to compare this one with.</LoadingProgress.StartupImpact.Compare.NothingToCompare>
+  <LoadingProgress.StartupImpact.Compare.NothingToCompare>没有其他包含详细分解的已保存记录可供对比。</LoadingProgress.StartupImpact.Compare.NothingToCompare>
   <!--EN: off-->
-  <LoadingProgress.StartupImpact.Compare.Off>off</LoadingProgress.StartupImpact.Compare.Off>
+  <LoadingProgress.StartupImpact.Compare.Off>关闭</LoadingProgress.StartupImpact.Compare.Off>
   <!--EN: on-->
-  <LoadingProgress.StartupImpact.Compare.On>on</LoadingProgress.StartupImpact.Compare.On>
+  <LoadingProgress.StartupImpact.Compare.On>开启</LoadingProgress.StartupImpact.Compare.On>
   <!--EN: Patch operations applied-->
-  <LoadingProgress.StartupImpact.Compare.PatchOperations>Patch operations applied</LoadingProgress.StartupImpact.Compare.PatchOperations>
+  <LoadingProgress.StartupImpact.Compare.PatchOperations>已应用补丁操作数</LoadingProgress.StartupImpact.Compare.PatchOperations>
   <!--EN: Reference-->
-  <LoadingProgress.StartupImpact.Compare.Reference>Reference</LoadingProgress.StartupImpact.Compare.Reference>
+  <LoadingProgress.StartupImpact.Compare.Reference>参考项</LoadingProgress.StartupImpact.Compare.Reference>
   <!--EN: Mods only in the reference session-->
-  <LoadingProgress.StartupImpact.Compare.RemovedMods>Mods only in the reference session</LoadingProgress.StartupImpact.Compare.RemovedMods>
+  <LoadingProgress.StartupImpact.Compare.RemovedMods>仅存在于参考记录中的模组</LoadingProgress.StartupImpact.Compare.RemovedMods>
   <!--EN: same-->
-  <LoadingProgress.StartupImpact.Compare.Same>same</LoadingProgress.StartupImpact.Compare.Same>
+  <LoadingProgress.StartupImpact.Compare.Same>相同</LoadingProgress.StartupImpact.Compare.Same>
   <!--EN: Startup time-->
-  <LoadingProgress.StartupImpact.Compare.StartupTime>Startup time</LoadingProgress.StartupImpact.Compare.StartupTime>
+  <LoadingProgress.StartupImpact.Compare.StartupTime>启动时间</LoadingProgress.StartupImpact.Compare.StartupTime>
   <!--EN: Each mod's time. A setting that changes what time is credited to whom can move time from one mod to another, so use these to explain a stage's change rather than as a result on their own.-->
-  <LoadingProgress.StartupImpact.Compare.Summary.Mods>Each mod's time. A setting that changes what time is credited to whom can move time from one mod to another, so use these to explain a stage's change rather than as a result on their own.</LoadingProgress.StartupImpact.Compare.Summary.Mods>
+  <LoadingProgress.StartupImpact.Compare.Summary.Mods>各模组的耗时。更改耗时归属统计的设置可能会将耗时从一个模组转移到另一个模组，因此请将其用于解释某阶段的耗时变化，而非单独作为结论。</LoadingProgress.StartupImpact.Compare.Summary.Mods>
   <!--EN: The stages make up the loading time, and are not affected by how time is split between mods. Their changes add up to {0}.-->
-  <LoadingProgress.StartupImpact.Compare.Summary.Stages>The stages make up the loading time, and are not affected by how time is split between mods. Their changes add up to {0}.</LoadingProgress.StartupImpact.Compare.Summary.Stages>
+  <LoadingProgress.StartupImpact.Compare.Summary.Stages>各个阶段共同构成总加载时间，不受模组间耗时划分方式的影响。它们的变化总计为 {0}。</LoadingProgress.StartupImpact.Compare.Summary.Stages>
   <!--EN: Time per step, the base game's and all mods' together. A setting that changes what time is credited to whom can move time from one step to another, so use these to explain a stage's change rather than as a result on their own.-->
-  <LoadingProgress.StartupImpact.Compare.Summary.Steps>Time per step, the base game's and all mods' together. A setting that changes what time is credited to whom can move time from one step to another, so use these to explain a stage's change rather than as a result on their own.</LoadingProgress.StartupImpact.Compare.Summary.Steps>
+  <LoadingProgress.StartupImpact.Compare.Summary.Steps>每个步骤的耗时（包含游戏本体与所有模组）。更改耗时归属统计的设置可能会将耗时从一个步骤转移到另一个步骤，因此请将其用于解释某阶段的耗时变化，而非单独作为结论。</LoadingProgress.StartupImpact.Compare.Summary.Steps>
   <!--EN: Swap-->
-  <LoadingProgress.StartupImpact.Compare.Swap>Swap</LoadingProgress.StartupImpact.Compare.Swap>
+  <LoadingProgress.StartupImpact.Compare.Swap>互换</LoadingProgress.StartupImpact.Compare.Swap>
   <!--EN: Swap the reference and the compared session.-->
-  <LoadingProgress.StartupImpact.Compare.Swap.Tip>Swap the reference and the compared session.</LoadingProgress.StartupImpact.Compare.Swap.Tip>
+  <LoadingProgress.StartupImpact.Compare.Swap.Tip>互换参考记录与对比记录。</LoadingProgress.StartupImpact.Compare.Swap.Tip>
   <!--EN: Mods-->
-  <LoadingProgress.StartupImpact.Compare.Tab.Mods>Mods</LoadingProgress.StartupImpact.Compare.Tab.Mods>
+  <LoadingProgress.StartupImpact.Compare.Tab.Mods>模组</LoadingProgress.StartupImpact.Compare.Tab.Mods>
   <!--EN: Overview-->
-  <LoadingProgress.StartupImpact.Compare.Tab.Overview>Overview</LoadingProgress.StartupImpact.Compare.Tab.Overview>
+  <LoadingProgress.StartupImpact.Compare.Tab.Overview>概览</LoadingProgress.StartupImpact.Compare.Tab.Overview>
   <!--EN: Stages-->
-  <LoadingProgress.StartupImpact.Compare.Tab.Stages>Stages</LoadingProgress.StartupImpact.Compare.Tab.Stages>
+  <LoadingProgress.StartupImpact.Compare.Tab.Stages>阶段</LoadingProgress.StartupImpact.Compare.Tab.Stages>
   <!--EN: Steps-->
-  <LoadingProgress.StartupImpact.Compare.Tab.Steps>Steps</LoadingProgress.StartupImpact.Compare.Tab.Steps>
+  <LoadingProgress.StartupImpact.Compare.Tab.Steps>步骤</LoadingProgress.StartupImpact.Compare.Tab.Steps>
   <!--EN: Time to the main menu-->
-  <LoadingProgress.StartupImpact.Compare.TimeToMenu>Time to the main menu</LoadingProgress.StartupImpact.Compare.TimeToMenu>
+  <LoadingProgress.StartupImpact.Compare.TimeToMenu>到达主菜单耗时</LoadingProgress.StartupImpact.Compare.TimeToMenu>
   <!--EN: Compare startups-->
-  <LoadingProgress.StartupImpact.Compare.Title>Compare startups</LoadingProgress.StartupImpact.Compare.Title>
+  <LoadingProgress.StartupImpact.Compare.Title>对比启动记录</LoadingProgress.StartupImpact.Compare.Title>
   <!--EN: unknown-->
-  <LoadingProgress.StartupImpact.Compare.Unknown>unknown</LoadingProgress.StartupImpact.Compare.Unknown>
+  <LoadingProgress.StartupImpact.Compare.Unknown>未知</LoadingProgress.StartupImpact.Compare.Unknown>
   <!--EN: Compare with...-->
-  <LoadingProgress.StartupImpact.Compare.With>Compare with...</LoadingProgress.StartupImpact.Compare.With>
+  <LoadingProgress.StartupImpact.Compare.With>对比……</LoadingProgress.StartupImpact.Compare.With>
   <!--EN: Copying all Defs from mods to global databases-->
-  <LoadingProgress.StartupImpact.DefDatabaseAddAllInMods>Copying all Defs from mods to global databases</LoadingProgress.StartupImpact.DefDatabaseAddAllInMods>
+  <LoadingProgress.StartupImpact.DefDatabaseAddAllInMods>将所有模组的 Def 复制到全局数据库</LoadingProgress.StartupImpact.DefDatabaseAddAllInMods>
   <!--EN: Generating implied Defs (post-resolve)-->
-  <LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve>Generating implied Defs (post-resolve)</LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve>
+  <LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve>生成隐式 Def（解析后）</LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve>
   <!--EN: Generating implied Defs (pre-resolve)-->
-  <LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve>Generating implied Defs (pre-resolve)</LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve>
+  <LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve>生成隐式 Def（解析前）</LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve>
   <!--EN: Rebinding DefOfs (early)-->
-  <LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early>Rebinding DefOfs (early)</LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early>
+  <LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early>重新绑定 DefOf（早期）</LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early>
   <!--EN: Rebinding DefOfs (final)-->
-  <LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final>Rebinding DefOfs (final)</LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final>
+  <LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final>重新绑定 DefOf（最终）</LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final>
   <!--EN: Startup loading impact tracking was off when the game started, so there's no data to show for this session.-->
-  <LoadingProgress.StartupImpact.DisabledAtStartup>Startup loading impact tracking was off when the game started, so there's no data to show for this session.</LoadingProgress.StartupImpact.DisabledAtStartup>
+  <LoadingProgress.StartupImpact.DisabledAtStartup>本次游戏启动时未开启“追踪启动加载耗时”，因此当前会话没有可显示的数据。</LoadingProgress.StartupImpact.DisabledAtStartup>
   <!--EN: Enable startup loading impact tracking-->
-  <LoadingProgress.StartupImpact.EnableTracking>Enable startup loading impact tracking</LoadingProgress.StartupImpact.EnableTracking>
+  <LoadingProgress.StartupImpact.EnableTracking>启用启动加载耗时追踪</LoadingProgress.StartupImpact.EnableTracking>
   <!--EN: Enable it below to track it the next time the game starts.-->
-  <LoadingProgress.StartupImpact.EnableTrackingHint>Enable it below to track it the next time the game starts.</LoadingProgress.StartupImpact.EnableTrackingHint>
+  <LoadingProgress.StartupImpact.EnableTrackingHint>在下方启用后，将在下次启动游戏时开始追踪。</LoadingProgress.StartupImpact.EnableTrackingHint>
   <!--EN: Error checking all defs-->
-  <LoadingProgress.StartupImpact.ErrorCheckAllDefs>Error checking all defs</LoadingProgress.StartupImpact.ErrorCheckAllDefs>
+  <LoadingProgress.StartupImpact.ErrorCheckAllDefs>检查所有 Def 错误</LoadingProgress.StartupImpact.ErrorCheckAllDefs>
   <!--EN: Error checking patches-->
-  <LoadingProgress.StartupImpact.ErrorCheckPatches>Error checking patches</LoadingProgress.StartupImpact.ErrorCheckPatches>
+  <LoadingProgress.StartupImpact.ErrorCheckPatches>检查补丁错误</LoadingProgress.StartupImpact.ErrorCheckPatches>
   <!--EN: Running delayed initialization task {0}-->
-  <LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished>Running delayed initialization task {0}</LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished>
+  <LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished>运行延迟初始化任务 {0}</LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished>
   <!--EN: Running delayed initialization tasks-->
-  <LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped>Running delayed initialization tasks</LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped>
+  <LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped>运行延迟初始化任务</LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped>
   <!--EN: Export failed: {0}-->
-  <LoadingProgress.StartupImpact.ExportFailed>Export failed: {0}</LoadingProgress.StartupImpact.ExportFailed>
+  <LoadingProgress.StartupImpact.ExportFailed>导出失败：{0}</LoadingProgress.StartupImpact.ExportFailed>
   <!--EN: Export HTML-->
-  <LoadingProgress.StartupImpact.ExportHtml>Export HTML</LoadingProgress.StartupImpact.ExportHtml>
+  <LoadingProgress.StartupImpact.ExportHtml>导出 HTML</LoadingProgress.StartupImpact.ExportHtml>
   <!--EN: Export this session's startup impact data as a self-contained HTML report you can open in a browser or share with others, without needing this game running.-->
-  <LoadingProgress.StartupImpact.ExportHtml.Tip>Export this session's startup impact data as a self-contained HTML report you can open in a browser or share with others, without needing this game running.</LoadingProgress.StartupImpact.ExportHtml.Tip>
+  <LoadingProgress.StartupImpact.ExportHtml.Tip>将本次会话的启动耗时数据导出为独立的 HTML 报告，无需运行游戏即可在浏览器中打开或分享给他人。</LoadingProgress.StartupImpact.ExportHtml.Tip>
   <!--EN: Exported successfully-->
-  <LoadingProgress.StartupImpact.Exported>Exported successfully</LoadingProgress.StartupImpact.Exported>
+  <LoadingProgress.StartupImpact.Exported>导出成功</LoadingProgress.StartupImpact.Exported>
   <!--EN: Saved to {0}-->
-  <LoadingProgress.StartupImpact.Exported.Tip>Saved to {0}</LoadingProgress.StartupImpact.Exported.Tip>
+  <LoadingProgress.StartupImpact.Exported.Tip>已保存至 {0}</LoadingProgress.StartupImpact.Exported.Tip>
   <!--EN: Filter:-->
-  <LoadingProgress.StartupImpact.FilterMods>Filter:</LoadingProgress.StartupImpact.FilterMods>
+  <LoadingProgress.StartupImpact.FilterMods>筛选：</LoadingProgress.StartupImpact.FilterMods>
   <!--EN: Filter by mod name or package ID-->
-  <LoadingProgress.StartupImpact.FilterMods.Placeholder>Filter by mod name or package ID</LoadingProgress.StartupImpact.FilterMods.Placeholder>
+  <LoadingProgress.StartupImpact.FilterMods.Placeholder>按模组名称或 Package ID 筛选</LoadingProgress.StartupImpact.FilterMods.Placeholder>
   <!--EN: Initializing float menu maker map-->
-  <LoadingProgress.StartupImpact.FloatMenuMakerMapInit>Initializing float menu maker map</LoadingProgress.StartupImpact.FloatMenuMakerMapInit>
+  <LoadingProgress.StartupImpact.FloatMenuMakerMapInit>初始化右键菜单生成器映射</LoadingProgress.StartupImpact.FloatMenuMakerMapInit>
   <!--EN: Garbage collection and asset unload-->
-  <LoadingProgress.StartupImpact.GarbageCollection>Garbage collection and asset unload</LoadingProgress.StartupImpact.GarbageCollection>
+  <LoadingProgress.StartupImpact.GarbageCollection>垃圾回收与资源卸载</LoadingProgress.StartupImpact.GarbageCollection>
   <!--EN: Texture atlas baking-->
-  <LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases>Texture atlas baking</LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases>
+  <LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases>烘焙静态贴图集</LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases>
   <!--EN: Grouping: by mod-->
-  <LoadingProgress.StartupImpact.GroupByMod>Grouping: by mod</LoadingProgress.StartupImpact.GroupByMod>
+  <LoadingProgress.StartupImpact.GroupByMod>分组：按模组</LoadingProgress.StartupImpact.GroupByMod>
   <!--EN: Grouping: by loading phase-->
-  <LoadingProgress.StartupImpact.GroupByPhase>Grouping: by loading phase</LoadingProgress.StartupImpact.GroupByPhase>
+  <LoadingProgress.StartupImpact.GroupByPhase>分组：按加载阶段</LoadingProgress.StartupImpact.GroupByPhase>
   <!--EN: Switch between showing each mod's impact, and showing the total time all mods together spent in each loading phase.-->
-  <LoadingProgress.StartupImpact.Grouping.Tip>Switch between showing each mod's impact, and showing the total time all mods together spent in each loading phase.</LoadingProgress.StartupImpact.Grouping.Tip>
+  <LoadingProgress.StartupImpact.Grouping.Tip>在显示每个模组的耗时与显示所有模组在各加载阶段的总耗时之间切换。</LoadingProgress.StartupImpact.Grouping.Tip>
   <!--EN: Harmony hooks on {0}-->
-  <LoadingProgress.StartupImpact.HarmonyHook>Harmony hooks on {0}</LoadingProgress.StartupImpact.HarmonyHook>
+  <LoadingProgress.StartupImpact.HarmonyHook>{0} 上的 Harmony 钩子</LoadingProgress.StartupImpact.HarmonyHook>
   <!--EN: Harmony hooks-->
-  <LoadingProgress.StartupImpact.HarmonyHook.Grouped>Harmony hooks</LoadingProgress.StartupImpact.HarmonyHook.Grouped>
+  <LoadingProgress.StartupImpact.HarmonyHook.Grouped>Harmony 钩子</LoadingProgress.StartupImpact.HarmonyHook.Grouped>
   <!--EN: History-->
-  <LoadingProgress.StartupImpact.History>History</LoadingProgress.StartupImpact.History>
+  <LoadingProgress.StartupImpact.History>历史记录</LoadingProgress.StartupImpact.History>
   <!--EN: Choose a baseline-->
-  <LoadingProgress.StartupImpact.History.ChooseBaseline>Choose a baseline</LoadingProgress.StartupImpact.History.ChooseBaseline>
+  <LoadingProgress.StartupImpact.History.ChooseBaseline>选择基准</LoadingProgress.StartupImpact.History.ChooseBaseline>
   <!--EN: Clear-->
-  <LoadingProgress.StartupImpact.History.ClearBaseline>Clear</LoadingProgress.StartupImpact.History.ClearBaseline>
+  <LoadingProgress.StartupImpact.History.ClearBaseline>清除</LoadingProgress.StartupImpact.History.ClearBaseline>
   <!--EN: List-->
-  <LoadingProgress.StartupImpact.History.Column.List>List</LoadingProgress.StartupImpact.History.Column.List>
+  <LoadingProgress.StartupImpact.History.Column.List>列表</LoadingProgress.StartupImpact.History.Column.List>
   <!--EN: Time-->
-  <LoadingProgress.StartupImpact.History.Column.Load>Time</LoadingProgress.StartupImpact.History.Column.Load>
+  <LoadingProgress.StartupImpact.History.Column.Load>耗时</LoadingProgress.StartupImpact.History.Column.Load>
   <!--EN: Mods-->
-  <LoadingProgress.StartupImpact.History.Column.Mods>Mods</LoadingProgress.StartupImpact.History.Column.Mods>
+  <LoadingProgress.StartupImpact.History.Column.Mods>模组数</LoadingProgress.StartupImpact.History.Column.Mods>
   <!--EN: Notes-->
-  <LoadingProgress.StartupImpact.History.Column.Notes>Notes</LoadingProgress.StartupImpact.History.Column.Notes>
+  <LoadingProgress.StartupImpact.History.Column.Notes>备注</LoadingProgress.StartupImpact.History.Column.Notes>
   <!--EN: When-->
-  <LoadingProgress.StartupImpact.History.Column.When>When</LoadingProgress.StartupImpact.History.Column.When>
+  <LoadingProgress.StartupImpact.History.Column.When>时间</LoadingProgress.StartupImpact.History.Column.When>
   <!--EN: This is the baseline. Deleting it leaves no baseline until you choose another.-->
-  <LoadingProgress.StartupImpact.History.Confirm.Baseline>This is the baseline. Deleting it leaves no baseline until you choose another.</LoadingProgress.StartupImpact.History.Confirm.Baseline>
+  <LoadingProgress.StartupImpact.History.Confirm.Baseline>此记录当前为基准。删除后将不再有基准记录，直到你重新选择。</LoadingProgress.StartupImpact.History.Confirm.Baseline>
   <!--EN: Delete the saved session from {0}?-->
-  <LoadingProgress.StartupImpact.History.Confirm.Delete>Delete the saved session from {0}?</LoadingProgress.StartupImpact.History.Confirm.Delete>
+  <LoadingProgress.StartupImpact.History.Confirm.Delete>确定要删除 {0} 的已保存记录吗？</LoadingProgress.StartupImpact.History.Confirm.Delete>
   <!--EN: Delete-->
-  <LoadingProgress.StartupImpact.History.Delete>Delete</LoadingProgress.StartupImpact.History.Delete>
+  <LoadingProgress.StartupImpact.History.Delete>删除</LoadingProgress.StartupImpact.History.Delete>
   <!--EN: No baseline chosen. A baseline is kept whatever the limit is set to.-->
-  <LoadingProgress.StartupImpact.History.Empty.Baseline>No baseline chosen. A baseline is kept whatever the limit is set to.</LoadingProgress.StartupImpact.History.Empty.Baseline>
+  <LoadingProgress.StartupImpact.History.Empty.Baseline>未选择基准。无论保留上限设为多少，基准记录都会被永久保留。</LoadingProgress.StartupImpact.History.Empty.Baseline>
   <!--EN: Nothing pinned. A pinned session is kept even once it falls outside the limit.-->
-  <LoadingProgress.StartupImpact.History.Empty.Pinned>Nothing pinned. A pinned session is kept even once it falls outside the limit.</LoadingProgress.StartupImpact.History.Empty.Pinned>
+  <LoadingProgress.StartupImpact.History.Empty.Pinned>暂无置顶记录。即使超出保留上限，置顶记录也会被保留。</LoadingProgress.StartupImpact.History.Empty.Pinned>
   <!--EN: No sessions saved yet.-->
-  <LoadingProgress.StartupImpact.History.Empty.Recent>No sessions saved yet.</LoadingProgress.StartupImpact.History.Empty.Recent>
+  <LoadingProgress.StartupImpact.History.Empty.Recent>尚未保存任何记录。</LoadingProgress.StartupImpact.History.Empty.Recent>
   <!--EN: Baseline-->
-  <LoadingProgress.StartupImpact.History.Group.Baseline>Baseline</LoadingProgress.StartupImpact.History.Group.Baseline>
+  <LoadingProgress.StartupImpact.History.Group.Baseline>基准</LoadingProgress.StartupImpact.History.Group.Baseline>
   <!--EN: Pinned-->
-  <LoadingProgress.StartupImpact.History.Group.Pinned>Pinned</LoadingProgress.StartupImpact.History.Group.Pinned>
+  <LoadingProgress.StartupImpact.History.Group.Pinned>已置顶</LoadingProgress.StartupImpact.History.Group.Pinned>
   <!--EN: Recent-->
-  <LoadingProgress.StartupImpact.History.Group.Recent>Recent</LoadingProgress.StartupImpact.History.Group.Recent>
+  <LoadingProgress.StartupImpact.History.Group.Recent>最近</LoadingProgress.StartupImpact.History.Group.Recent>
   <!--EN: Load-->
-  <LoadingProgress.StartupImpact.History.Load>Load</LoadingProgress.StartupImpact.History.Load>
+  <LoadingProgress.StartupImpact.History.Load>加载</LoadingProgress.StartupImpact.History.Load>
   <!--EN: This startup never finished, so there is no per-mod breakdown to show.-->
-  <LoadingProgress.StartupImpact.History.NoBreakdown>This startup never finished, so there is no per-mod breakdown to show.</LoadingProgress.StartupImpact.History.NoBreakdown>
+  <LoadingProgress.StartupImpact.History.NoBreakdown>本次启动未完成，因此没有按模组划分的耗时明细可显示。</LoadingProgress.StartupImpact.History.NoBreakdown>
   <!--EN: none-->
-  <LoadingProgress.StartupImpact.History.NoLoadTime>none</LoadingProgress.StartupImpact.History.NoLoadTime>
+  <LoadingProgress.StartupImpact.History.NoLoadTime>无</LoadingProgress.StartupImpact.History.NoLoadTime>
   <!--EN: Different mod list, not comparable-->
-  <LoadingProgress.StartupImpact.History.Note.DifferentList>Different mod list, not comparable</LoadingProgress.StartupImpact.History.Note.DifferentList>
+  <LoadingProgress.StartupImpact.History.Note.DifferentList>模组列表不同，无法对比</LoadingProgress.StartupImpact.History.Note.DifferentList>
   <!--EN: Not timed to the main menu-->
-  <LoadingProgress.StartupImpact.History.Note.ToEndOfLoading>Not timed to the main menu</LoadingProgress.StartupImpact.History.Note.ToEndOfLoading>
+  <LoadingProgress.StartupImpact.History.Note.ToEndOfLoading>未计时至主菜单</LoadingProgress.StartupImpact.History.Note.ToEndOfLoading>
   <!--EN: Never finished-->
-  <LoadingProgress.StartupImpact.History.Note.Unfinished>Never finished</LoadingProgress.StartupImpact.History.Note.Unfinished>
+  <LoadingProgress.StartupImpact.History.Note.Unfinished>未完成</LoadingProgress.StartupImpact.History.Note.Unfinished>
   <!--EN: Stopped after loading, before the main menu was usable-->
-  <LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading>Stopped after loading, before the main menu was usable</LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading>
+  <LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading>在加载完成后、主菜单可用前中止</LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading>
   <!--EN: Stopped at {0}-->
-  <LoadingProgress.StartupImpact.History.Note.UnfinishedAt>Stopped at {0}</LoadingProgress.StartupImpact.History.Note.UnfinishedAt>
+  <LoadingProgress.StartupImpact.History.Note.UnfinishedAt>中止于 {0}</LoadingProgress.StartupImpact.History.Note.UnfinishedAt>
   <!--EN: Pin-->
-  <LoadingProgress.StartupImpact.History.Pin>Pin</LoadingProgress.StartupImpact.History.Pin>
+  <LoadingProgress.StartupImpact.History.Pin>置顶</LoadingProgress.StartupImpact.History.Pin>
   <!--EN: Set as baseline-->
-  <LoadingProgress.StartupImpact.History.SetBaseline>Set as baseline</LoadingProgress.StartupImpact.History.SetBaseline>
+  <LoadingProgress.StartupImpact.History.SetBaseline>设为基准</LoadingProgress.StartupImpact.History.SetBaseline>
   <!--EN: Baseline cleared. No session holds the role until you choose another.-->
-  <LoadingProgress.StartupImpact.History.Status.BaselineCleared>Baseline cleared. No session holds the role until you choose another.</LoadingProgress.StartupImpact.History.Status.BaselineCleared>
+  <LoadingProgress.StartupImpact.History.Status.BaselineCleared>已清除基准。在你重新选择之前没有基准记录。</LoadingProgress.StartupImpact.History.Status.BaselineCleared>
   <!--EN: Baseline set.-->
-  <LoadingProgress.StartupImpact.History.Status.BaselineSet>Baseline set.</LoadingProgress.StartupImpact.History.Status.BaselineSet>
+  <LoadingProgress.StartupImpact.History.Status.BaselineSet>已设为基准。</LoadingProgress.StartupImpact.History.Status.BaselineSet>
   <!--EN: Session deleted.-->
-  <LoadingProgress.StartupImpact.History.Status.Deleted>Session deleted.</LoadingProgress.StartupImpact.History.Status.Deleted>
+  <LoadingProgress.StartupImpact.History.Status.Deleted>记录已删除。</LoadingProgress.StartupImpact.History.Status.Deleted>
   <!--EN: That session's data could not be read.-->
-  <LoadingProgress.StartupImpact.History.Status.LoadFailed>That session's data could not be read.</LoadingProgress.StartupImpact.History.Status.LoadFailed>
+  <LoadingProgress.StartupImpact.History.Status.LoadFailed>无法读取该记录的数据。</LoadingProgress.StartupImpact.History.Status.LoadFailed>
   <!--EN: Showing the run from {0}.-->
-  <LoadingProgress.StartupImpact.History.Status.Loaded>Showing the run from {0}.</LoadingProgress.StartupImpact.History.Status.Loaded>
+  <LoadingProgress.StartupImpact.History.Status.Loaded>正在显示 {0} 的运行记录。</LoadingProgress.StartupImpact.History.Status.Loaded>
   <!--EN: Pinned.-->
-  <LoadingProgress.StartupImpact.History.Status.Pinned>Pinned.</LoadingProgress.StartupImpact.History.Status.Pinned>
+  <LoadingProgress.StartupImpact.History.Status.Pinned>已置顶。</LoadingProgress.StartupImpact.History.Status.Pinned>
   <!--EN: Unpinned.-->
-  <LoadingProgress.StartupImpact.History.Status.Unpinned>Unpinned.</LoadingProgress.StartupImpact.History.Status.Unpinned>
+  <LoadingProgress.StartupImpact.History.Status.Unpinned>已取消置顶。</LoadingProgress.StartupImpact.History.Status.Unpinned>
   <!--EN: {0} saved, keeping up to {1}-->
-  <LoadingProgress.StartupImpact.History.Summary>{0} saved, keeping up to {1}</LoadingProgress.StartupImpact.History.Summary>
+  <LoadingProgress.StartupImpact.History.Summary>已保存 {0} 条，最多保留 {1} 条</LoadingProgress.StartupImpact.History.Summary>
   <!--EN: Startup impact history-->
-  <LoadingProgress.StartupImpact.History.Title>Startup impact history</LoadingProgress.StartupImpact.History.Title>
+  <LoadingProgress.StartupImpact.History.Title>启动耗时历史记录</LoadingProgress.StartupImpact.History.Title>
   <!--EN: Unpin-->
-  <LoadingProgress.StartupImpact.History.Unpin>Unpin</LoadingProgress.StartupImpact.History.Unpin>
+  <LoadingProgress.StartupImpact.History.Unpin>取消置顶</LoadingProgress.StartupImpact.History.Unpin>
   <!--EN: Generated by Loading Progress on {0}.-->
-  <LoadingProgress.StartupImpact.HtmlReport.Footer>Generated by Loading Progress on {0}.</LoadingProgress.StartupImpact.HtmlReport.Footer>
+  <LoadingProgress.StartupImpact.HtmlReport.Footer>由 Loading Progress 生成于 {0}。</LoadingProgress.StartupImpact.HtmlReport.Footer>
   <!--EN: Startup Impact Report-->
-  <LoadingProgress.StartupImpact.HtmlReport.Title>Startup Impact Report</LoadingProgress.StartupImpact.HtmlReport.Title>
+  <LoadingProgress.StartupImpact.HtmlReport.Title>启动耗时报告</LoadingProgress.StartupImpact.HtmlReport.Title>
   <!--EN: Loading keyboard preferences-->
-  <LoadingProgress.StartupImpact.KeyPrefsInit>Loading keyboard preferences</LoadingProgress.StartupImpact.KeyPrefsInit>
+  <LoadingProgress.StartupImpact.KeyPrefsInit>加载快捷键偏好设置</LoadingProgress.StartupImpact.KeyPrefsInit>
   <!--EN: Loading language metadata-->
-  <LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata>Loading language metadata</LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata>
+  <LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata>加载语言元数据</LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata>
   <!--EN: Loading defs-->
-  <LoadingProgress.StartupImpact.LoadDefs>Loading defs</LoadingProgress.StartupImpact.LoadDefs>
+  <LoadingProgress.StartupImpact.LoadDefs>加载 Def</LoadingProgress.StartupImpact.LoadDefs>
   <!--EN: Loading patches-->
-  <LoadingProgress.StartupImpact.LoadPatches>Loading patches</LoadingProgress.StartupImpact.LoadPatches>
+  <LoadingProgress.StartupImpact.LoadPatches>加载补丁</LoadingProgress.StartupImpact.LoadPatches>
   <!--EN: Injecting selected language data into game data-->
-  <LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs>Injecting selected language data into game data</LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs>
+  <LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs>将所选语言数据注入游戏数据</LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs>
   <!--EN: Injecting selected language data into game data (early pass)-->
-  <LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs>Injecting selected language data into game data (early pass)</LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs>
+  <LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs>将所选语言数据注入游戏数据（早期阶段）</LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs>
   <!--EN: Parsing and processing XML-->
-  <LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML>Parsing and processing XML</LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML>
+  <LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML>解析并处理 XML</LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML>
   <!--EN: Use logarithmic scale-->
-  <LoadingProgress.StartupImpact.LogarithmicScale>Use logarithmic scale</LoadingProgress.StartupImpact.LogarithmicScale>
+  <LoadingProgress.StartupImpact.LogarithmicScale>使用对数刻度</LoadingProgress.StartupImpact.LogarithmicScale>
   <!--EN: When this is enabled, the startup impact values will be displayed on a logarithmic scale, compressing large differences in impact so they are easier to compare. Use the Detail slider that appears next to this option to fine-tune how strong the compression is.-->
-  <LoadingProgress.StartupImpact.LogarithmicScale.Tip>When this is enabled, the startup impact values will be displayed on a logarithmic scale, compressing large differences in impact so they are easier to compare. Use the Detail slider that appears next to this option to fine-tune how strong the compression is.</LoadingProgress.StartupImpact.LogarithmicScale.Tip>
+  <LoadingProgress.StartupImpact.LogarithmicScale.Tip>启用后，启动耗时将以对数刻度显示，压缩大幅差距以便于对比。可使用旁边的“细节”滑块微调压缩强度。</LoadingProgress.StartupImpact.LogarithmicScale.Tip>
   <!--EN: {0} ms-->
-  <LoadingProgress.StartupImpact.Milliseconds>{0} ms</LoadingProgress.StartupImpact.Milliseconds>
+  <LoadingProgress.StartupImpact.Milliseconds>{0} 毫秒</LoadingProgress.StartupImpact.Milliseconds>
   <!--EN: Running mod constructor-->
-  <LoadingProgress.StartupImpact.ModConstructor>Running mod constructor</LoadingProgress.StartupImpact.ModConstructor>
+  <LoadingProgress.StartupImpact.ModConstructor>运行模组构造函数</LoadingProgress.StartupImpact.ModConstructor>
   <!--EN: Loading asset bundles-->
-  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles>Loading asset bundles</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles>
+  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles>加载资源包</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles>
   <!--EN: Loading audio clips-->
-  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips>Loading audio clips</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips>
+  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips>加载音频剪辑</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips>
   <!--EN: Loading strings-->
-  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings>Loading strings</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings>
+  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings>加载文本字符串</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings>
   <!--EN: Loading textures-->
-  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures>Loading textures</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures>
+  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures>加载贴图</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures>
   <!--EN: Not directly related to mods, largest steps first:-->
-  <LoadingProgress.StartupImpact.Nonmods.BySteps>Not directly related to mods, largest steps first:</LoadingProgress.StartupImpact.Nonmods.BySteps>
+  <LoadingProgress.StartupImpact.Nonmods.BySteps>非直接归属于模组的耗时（按步骤降序）：</LoadingProgress.StartupImpact.Nonmods.BySteps>
   <!--EN: On other threads, summed across them-->
-  <LoadingProgress.StartupImpact.OnOtherThreads.Tip>On other threads, summed across them</LoadingProgress.StartupImpact.OnOtherThreads.Tip>
+  <LoadingProgress.StartupImpact.OnOtherThreads.Tip>其他线程上的耗时总和</LoadingProgress.StartupImpact.OnOtherThreads.Tip>
   <!--EN: Other def binding, resetting and global operations (post-resolve)-->
-  <LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost>Other def binding, resetting and global operations (post-resolve)</LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost>
+  <LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost>其他 Def 绑定、重置与全局操作（解析后）</LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost>
   <!--EN: Other def binding, resetting and global operations (pre-resolve)-->
-  <LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre>Other def binding, resetting and global operations (pre-resolve)</LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre>
+  <LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre>其他 Def 绑定、重置与全局操作（解析前）</LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre>
   <!--EN: After loading: {0}-->
-  <LoadingProgress.StartupImpact.PostLoadLongEvent>After loading: {0}</LoadingProgress.StartupImpact.PostLoadLongEvent>
+  <LoadingProgress.StartupImpact.PostLoadLongEvent>加载完成后：{0}</LoadingProgress.StartupImpact.PostLoadLongEvent>
   <!--EN: After loading-->
-  <LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped>After loading</LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped>
+  <LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped>加载完成后</LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped>
   <!--EN: Registering XML inheritance-->
-  <LoadingProgress.StartupImpact.RegisterXmlInheritance>Registering XML inheritance</LoadingProgress.StartupImpact.RegisterXmlInheritance>
+  <LoadingProgress.StartupImpact.RegisterXmlInheritance>注册 XML 继承</LoadingProgress.StartupImpact.RegisterXmlInheritance>
   <!--EN: After loading, until the main menu was usable-->
-  <LoadingProgress.StartupImpact.Remaining.AfterLoading>After loading, until the main menu was usable</LoadingProgress.StartupImpact.Remaining.AfterLoading>
+  <LoadingProgress.StartupImpact.Remaining.AfterLoading>加载完成后至主菜单可用期间</LoadingProgress.StartupImpact.Remaining.AfterLoading>
   <!--EN: Remaining time by loading stage, largest first:-->
-  <LoadingProgress.StartupImpact.Remaining.ByStage>Remaining time by loading stage, largest first:</LoadingProgress.StartupImpact.Remaining.ByStage>
+  <LoadingProgress.StartupImpact.Remaining.ByStage>各加载阶段的剩余耗时（降序）：</LoadingProgress.StartupImpact.Remaining.ByStage>
   <!--EN: Setting up and removing the timing of hooks on the static constructor pass-->
-  <LoadingProgress.StartupImpact.Remaining.CallAllHookTiming>Setting up and removing the timing of hooks on the static constructor pass</LoadingProgress.StartupImpact.Remaining.CallAllHookTiming>
+  <LoadingProgress.StartupImpact.Remaining.CallAllHookTiming>在静态构造函数阶段安装与移除钩子计时器</LoadingProgress.StartupImpact.Remaining.CallAllHookTiming>
   <!--EN: {0} (second pass)-->
-  <LoadingProgress.StartupImpact.Remaining.SecondPass>{0} (second pass)</LoadingProgress.StartupImpact.Remaining.SecondPass>
+  <LoadingProgress.StartupImpact.Remaining.SecondPass>{0}（第二轮）</LoadingProgress.StartupImpact.Remaining.SecondPass>
   <!--EN: {0} (replaced by {1})-->
-  <LoadingProgress.StartupImpact.ReplacedBy>{0} (replaced by {1})</LoadingProgress.StartupImpact.ReplacedBy>
+  <LoadingProgress.StartupImpact.ReplacedBy>{0}（已被 {1} 替换）</LoadingProgress.StartupImpact.ReplacedBy>
   <!--EN: Checking for missing StaticConstructorOnStartup attributes (development mode)-->
-  <LoadingProgress.StartupImpact.ReportProbablyMissingAttributes>Checking for missing StaticConstructorOnStartup attributes (development mode)</LoadingProgress.StartupImpact.ReportProbablyMissingAttributes>
+  <LoadingProgress.StartupImpact.ReportProbablyMissingAttributes>检查缺失的 StaticConstructorOnStartup 特性（开发模式）</LoadingProgress.StartupImpact.ReportProbablyMissingAttributes>
   <!--EN: Resolving cross-references between Defs made by the implied defs-->
-  <LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied>Resolving cross-references between Defs made by the implied defs</LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied>
+  <LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied>解析隐式 Def 之间的交叉引用</LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied>
   <!--EN: Resolving cross-references between non-implied Defs-->
-  <LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied>Resolving cross-references between non-implied Defs</LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied>
+  <LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied>解析非隐式 Def 之间的交叉引用</LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied>
   <!--EN: Resolving references-->
-  <LoadingProgress.StartupImpact.ResolveReferences>Resolving references</LoadingProgress.StartupImpact.ResolveReferences>
+  <LoadingProgress.StartupImpact.ResolveReferences>解析引用</LoadingProgress.StartupImpact.ResolveReferences>
   <!--EN: Resolving XML inheritance-->
-  <LoadingProgress.StartupImpact.ResolveXmlInheritance>Resolving XML inheritance</LoadingProgress.StartupImpact.ResolveXmlInheritance>
+  <LoadingProgress.StartupImpact.ResolveXmlInheritance>解析 XML 继承</LoadingProgress.StartupImpact.ResolveXmlInheritance>
   <!--EN: Saving failed: {0}-->
-  <LoadingProgress.StartupImpact.SaveFailed>Saving failed: {0}</LoadingProgress.StartupImpact.SaveFailed>
+  <LoadingProgress.StartupImpact.SaveFailed>保存失败：{0}</LoadingProgress.StartupImpact.SaveFailed>
   <!--EN: Saved successfully-->
-  <LoadingProgress.StartupImpact.Saved>Saved successfully</LoadingProgress.StartupImpact.Saved>
+  <LoadingProgress.StartupImpact.Saved>保存成功</LoadingProgress.StartupImpact.Saved>
   <!--EN: Detail: {0}-->
-  <LoadingProgress.StartupImpact.ScaleDetail>Detail: {0}</LoadingProgress.StartupImpact.ScaleDetail>
+  <LoadingProgress.StartupImpact.ScaleDetail>细节：{0}</LoadingProgress.StartupImpact.ScaleDetail>
   <!--EN: Impact values below this amount of time are shown close to their true proportions; values above it get compressed more heavily so a single very slow mod does not drown out the rest of the bar. Lower this to make small differences between fast mods easier to see; raise it to keep large impacts looking proportionally larger.-->
-  <LoadingProgress.StartupImpact.ScaleDetail.Tip>Impact values below this amount of time are shown close to their true proportions; values above it get compressed more heavily so a single very slow mod does not drown out the rest of the bar. Lower this to make small differences between fast mods easier to see; raise it to keep large impacts looking proportionally larger.</LoadingProgress.StartupImpact.ScaleDetail.Tip>
+  <LoadingProgress.StartupImpact.ScaleDetail.Tip>低于此时长的耗时将接近真实比例显示；高于此时长的耗时会被更强地压缩，以防单个极慢的模组淹没其余进度条。调低此值可更清晰地查看快速模组间的细微差别；调高此值则可让高耗时项在比例上更突出。</LoadingProgress.StartupImpact.ScaleDetail.Tip>
   <!--EN: {0} s-->
-  <LoadingProgress.StartupImpact.Seconds>{0} s</LoadingProgress.StartupImpact.Seconds>
+  <LoadingProgress.StartupImpact.Seconds>{0} 秒</LoadingProgress.StartupImpact.Seconds>
   <!--EN: {0} on other threads-->
-  <LoadingProgress.StartupImpact.Section.OnOtherThreads>{0} on other threads</LoadingProgress.StartupImpact.Section.OnOtherThreads>
+  <LoadingProgress.StartupImpact.Section.OnOtherThreads>其他线程耗时 {0}</LoadingProgress.StartupImpact.Section.OnOtherThreads>
   <!--EN: Click to open or close this section.-->
-  <LoadingProgress.StartupImpact.Section.Tip>Click to open or close this section.</LoadingProgress.StartupImpact.Section.Tip>
+  <LoadingProgress.StartupImpact.Section.Tip>点击展开或折叠此分组。</LoadingProgress.StartupImpact.Section.Tip>
   <!--EN: {0} defs parsed, {1} patch operations applied, {2} mods loaded-->
-  <LoadingProgress.StartupImpact.SessionStats>{0} defs parsed, {1} patch operations applied, {2} mods loaded</LoadingProgress.StartupImpact.SessionStats>
+  <LoadingProgress.StartupImpact.SessionStats>已解析 {0} 个 Def，应用了 {1} 项补丁操作，加载了 {2} 个模组</LoadingProgress.StartupImpact.SessionStats>
   <!--EN: Short hash giving-->
-  <LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes>Short hash giving</LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes>
+  <LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes>分配短哈希</LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes>
   <!--EN: Saved run from {0}-->
-  <LoadingProgress.StartupImpact.ShowingSaved>Saved run from {0}</LoadingProgress.StartupImpact.ShowingSaved>
+  <LoadingProgress.StartupImpact.ShowingSaved>已保存的运行记录（{0}）</LoadingProgress.StartupImpact.ShowingSaved>
   <!--EN: Loading all bios-->
-  <LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios>Loading all bios</LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios>
+  <LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios>加载所有人物传记</LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios>
   <!--EN: Mods startup impact: {0}-->
-  <LoadingProgress.StartupImpact.StartupMods>Mods startup impact: {0}</LoadingProgress.StartupImpact.StartupMods>
+  <LoadingProgress.StartupImpact.StartupMods>模组启动耗时：{0}</LoadingProgress.StartupImpact.StartupMods>
   <!--EN: Not directly related to mods: {0}-->
-  <LoadingProgress.StartupImpact.StartupNonmods>Not directly related to mods: {0}</LoadingProgress.StartupImpact.StartupNonmods>
+  <LoadingProgress.StartupImpact.StartupNonmods>非直接归属于模组：{0}</LoadingProgress.StartupImpact.StartupNonmods>
   <!--EN: Remaining time: {0}-->
-  <LoadingProgress.StartupImpact.StartupRemaining>Remaining time: {0}</LoadingProgress.StartupImpact.StartupRemaining>
+  <LoadingProgress.StartupImpact.StartupRemaining>剩余耗时：{0}</LoadingProgress.StartupImpact.StartupRemaining>
   <!--EN: Startup time: {0}-->
-  <LoadingProgress.StartupImpact.StartupTime>Startup time: {0}</LoadingProgress.StartupImpact.StartupTime>
+  <LoadingProgress.StartupImpact.StartupTime>启动耗时：{0}</LoadingProgress.StartupImpact.StartupTime>
   <!--EN: Running static constructors-->
-  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll>Running static constructors</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll>
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll>运行静态构造函数</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll>
   <!--EN: Hook on the static constructor pass: {0}-->
-  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook>Hook on the static constructor pass: {0}</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook>
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook>静态构造函数阶段上的钩子：{0}</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook>
   <!--EN: Hooks on the static constructor pass-->
-  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped>Hooks on the static constructor pass</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped>
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped>静态构造函数阶段上的钩子</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped>
   <!--EN: Static constructor pass for other mods' hooks-->
-  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass>Static constructor pass for other mods' hooks</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass>
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass>其他模组钩子的静态构造函数轮次</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass>
   <!--EN: Static constructor pass for other mods' hooks, with hooks not timed on their own: {0}-->
-  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks>Static constructor pass for other mods' hooks, with hooks not timed on their own: {0}</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks>
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks>其他模组钩子的静态构造函数轮次（含未单独计时的钩子：{0}）</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks>
   <!--EN: Translation key system mapping-->
-  <LoadingProgress.StartupImpact.TKeySystemBuildMappings>Translation key system mapping</LoadingProgress.StartupImpact.TKeySystemBuildMappings>
+  <LoadingProgress.StartupImpact.TKeySystemBuildMappings>构建翻译键系统映射</LoadingProgress.StartupImpact.TKeySystemBuildMappings>
   <!--EN: Translation key system parsing-->
-  <LoadingProgress.StartupImpact.TKeySystemParse>Translation key system parsing</LoadingProgress.StartupImpact.TKeySystemParse>
+  <LoadingProgress.StartupImpact.TKeySystemParse>解析翻译键系统</LoadingProgress.StartupImpact.TKeySystemParse>
   <!--EN: Toggle the visibility of this mod's impact on startup performance. If this is currently the mod with the highest impact, its impact will no longer be used as a reference point for other mods, but instead the next highest impact mod will be used.-->
-  <LoadingProgress.StartupImpact.ToggleModVisibility.Tip>Toggle the visibility of this mod's impact on startup performance. If this is currently the mod with the highest impact, its impact will no longer be used as a reference point for other mods, but instead the next highest impact mod will be used.</LoadingProgress.StartupImpact.ToggleModVisibility.Tip>
+  <LoadingProgress.StartupImpact.ToggleModVisibility.Tip>切换此模组启动耗时的可见性。如果它当前是耗时最高的模组，隐藏后将不再作为其他模组的比例基准，改由下一个耗时最高的模组作为基准。</LoadingProgress.StartupImpact.ToggleModVisibility.Tip>
   <!--EN: Not directly related to mods-->
-  <LoadingProgress.StartupImpact.Total.BaseGame>Not directly related to mods</LoadingProgress.StartupImpact.Total.BaseGame>
+  <LoadingProgress.StartupImpact.Total.BaseGame>非直接归属于模组</LoadingProgress.StartupImpact.Total.BaseGame>
   <!--EN: Early game launch-->
-  <LoadingProgress.StartupImpact.Total.EarlyLaunch>Early game launch</LoadingProgress.StartupImpact.Total.EarlyLaunch>
+  <LoadingProgress.StartupImpact.Total.EarlyLaunch>游戏早期启动</LoadingProgress.StartupImpact.Total.EarlyLaunch>
   <!--EN: From the moment the game was started until Loading Progress began timing: starting the engine, reading the mod list, loading the mods' code, and running the constructors of mods loaded before Loading Progress.-->
-  <LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip>From the moment the game was started until Loading Progress began timing: starting the engine, reading the mod list, loading the mods' code, and running the constructors of mods loaded before Loading Progress.</LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip>
+  <LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip>从启动游戏到 Loading Progress 开始计时之间的耗时：包括启动引擎、读取模组列表、加载模组代码，以及运行在 Loading Progress 之前加载的模组的构造函数。</LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip>
   <!--EN: Mods-->
-  <LoadingProgress.StartupImpact.Total.Mods>Mods</LoadingProgress.StartupImpact.Total.Mods>
+  <LoadingProgress.StartupImpact.Total.Mods>模组</LoadingProgress.StartupImpact.Total.Mods>
   <!--EN: Hidden mods-->
-  <LoadingProgress.StartupImpact.Total.ModsHidden>Hidden mods</LoadingProgress.StartupImpact.Total.ModsHidden>
+  <LoadingProgress.StartupImpact.Total.ModsHidden>已隐藏的模组</LoadingProgress.StartupImpact.Total.ModsHidden>
   <!--EN: Remaining-->
-  <LoadingProgress.StartupImpact.Total.Others>Remaining</LoadingProgress.StartupImpact.Total.Others>
+  <LoadingProgress.StartupImpact.Total.Others>剩余部分</LoadingProgress.StartupImpact.Total.Others>
   <!--EN: It's now enabled, so it'll be tracked the next time the game starts.-->
-  <LoadingProgress.StartupImpact.WillTrackNextStartup>It's now enabled, so it'll be tracked the next time the game starts.</LoadingProgress.StartupImpact.WillTrackNextStartup>
+  <LoadingProgress.StartupImpact.WillTrackNextStartup>现已启用，将在下次启动游戏时开始追踪。</LoadingProgress.StartupImpact.WillTrackNextStartup>
 </LanguageData>

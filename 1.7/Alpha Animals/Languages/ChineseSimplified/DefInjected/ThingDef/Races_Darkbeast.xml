@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The darkbeast is a mechanoid-infused variant of the thunderbeast, in which the bioelectric organs have been removed and replaced with metallic spikes housing a distributed cloud of sun-blocking mechanites.\n\nThese deployable mechanite clouds can cover a huge region, blanketing it in darkness, and it is thought that the darkbeast was created as a terrorist weapon that attacks settlements by depriving them of sunlight, affecting their agricultural yields. Darkbeasts have naturally evolved over the centuries making them extremely unstable, and they will only release enough mechanites upon death. Thankfully, predators usually give them a wide berth.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_Darkbeast.description>The darkbeast is a mechanoid-infused variant of the thunderbeast, in which the bioelectric organs have been removed and replaced with metallic spikes housing a distributed cloud of sun-blocking mechanites.\n\nThese deployable mechanite clouds can cover a huge region, blanketing it in darkness, and it is thought that the darkbeast was created as a terrorist weapon that attacks settlements by depriving them of sunlight, affecting their agricultural yields. Darkbeasts have naturally evolved over the centuries making them extremely unstable, and they will only release enough mechanites upon death. Thankfully, predators usually give them a wide berth.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Darkbeast.description>
+  <AA_Darkbeast.description>暗黑兽是融合了机械族技术的雷霆兽变种，其生物发电器官已被移除，取而代之的是装有分布式遮阳纳米体云的金属尖刺。\n\n这些可部署的纳米体云能覆盖大片区域，将其笼罩在黑暗之中。人们认为暗黑兽最初是作为一种恐怖武器制造的，通过剥夺定居点的阳光来摧毁农业收成。历经数个世纪的自然演化，暗黑兽变得极度不稳定，只有在死亡时才会释放出足量的纳米体。幸好掠食者通常都会对它们敬而远之。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_Darkbeast.description>
   <!--EN: darkbeast-->
-  <AA_Darkbeast.label>darkbeast</AA_Darkbeast.label>
+  <AA_Darkbeast.label>暗黑兽</AA_Darkbeast.label>
   <!--EN: horn-->
-  <AA_Darkbeast.tools.0.label>horn</AA_Darkbeast.tools.0.label>
+  <AA_Darkbeast.tools.0.label>尖角</AA_Darkbeast.tools.0.label>
   <!--EN: head-->
-  <AA_Darkbeast.tools.2.label>head</AA_Darkbeast.tools.2.label>
+  <AA_Darkbeast.tools.2.label>头部</AA_Darkbeast.tools.2.label>
 </LanguageData>

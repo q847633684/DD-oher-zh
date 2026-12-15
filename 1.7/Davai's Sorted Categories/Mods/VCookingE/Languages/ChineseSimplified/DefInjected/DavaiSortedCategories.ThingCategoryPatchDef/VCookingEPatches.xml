@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Uncooked soups category to Semi-manufactures category-->
-  <DSC_VCookingE_CreateSemiManufacturesCategory_VCE_UncookedSoups.description>Move Uncooked soups category to Semi-manufactures category</DSC_VCookingE_CreateSemiManufacturesCategory_VCE_UncookedSoups.description>
+  <DSC_VCookingE_CreateSemiManufacturesCategory_VCE_UncookedSoups.description>将“未煮熟的汤”分类移动至“半成品”分类下</DSC_VCookingE_CreateSemiManufacturesCategory_VCE_UncookedSoups.description>
   <!--EN: Remove Condiments category from resource readout root-->
-  <DSC_VCookingE_VCE_Condiments_resourceReadoutRoot.description>Remove Condiments category from resource readout root</DSC_VCookingE_VCE_Condiments_resourceReadoutRoot.description>
+  <DSC_VCookingE_VCE_Condiments_resourceReadoutRoot.description>将“调味品”分类从左侧资源列表根目录中移除</DSC_VCookingE_VCE_Condiments_resourceReadoutRoot.description>
   <!--EN: Remove Uncooked soups category from resource readout root-->
-  <DSC_VCookingE_VCE_UncookedSoups_resourceReadoutRoot.description>Remove Uncooked soups category from resource readout root</DSC_VCookingE_VCE_UncookedSoups_resourceReadoutRoot.description>
+  <DSC_VCookingE_VCE_UncookedSoups_resourceReadoutRoot.description>将“未煮熟的汤”分类从左侧资源列表根目录中移除</DSC_VCookingE_VCE_UncookedSoups_resourceReadoutRoot.description>
 </LanguageData>

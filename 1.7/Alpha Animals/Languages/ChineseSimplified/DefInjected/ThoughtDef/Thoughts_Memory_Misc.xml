@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: That pretty fox sure seems to know how to make you feel loved...-->
-  <AA_BeenPsionicallyNuzzled.stages.0.description>That pretty fox sure seems to know how to make you feel loved...</AA_BeenPsionicallyNuzzled.stages.0.description>
+  <AA_BeenPsionicallyNuzzled.stages.0.description>那只漂亮的狐狸似乎很懂得怎么让人感受到被爱……</AA_BeenPsionicallyNuzzled.stages.0.description>
   <!--EN: psionically nuzzled-->
-  <AA_BeenPsionicallyNuzzled.stages.0.label>psionically nuzzled</AA_BeenPsionicallyNuzzled.stages.0.label>
+  <AA_BeenPsionicallyNuzzled.stages.0.label>被灵能依偎</AA_BeenPsionicallyNuzzled.stages.0.label>
   <!--EN: That fox is so cute, and supportive, and loving... I feel fulfilled and refreshed.-->
-  <AA_BeenPsionicallyNuzzled.stages.1.description>That fox is so cute, and supportive, and loving... I feel fulfilled and refreshed.</AA_BeenPsionicallyNuzzled.stages.1.description>
+  <AA_BeenPsionicallyNuzzled.stages.1.description>那只狐狸太可爱、太体贴、太有爱了……我感到充实又焕然一新。</AA_BeenPsionicallyNuzzled.stages.1.description>
   <!--EN: psionically nuzzled-->
-  <AA_BeenPsionicallyNuzzled.stages.1.label>psionically nuzzled</AA_BeenPsionicallyNuzzled.stages.1.label>
+  <AA_BeenPsionicallyNuzzled.stages.1.label>被灵能依偎</AA_BeenPsionicallyNuzzled.stages.1.label>
   <!--EN: I witnessed a revolting giant slug reeking of the stench of corpse bile. I want to puke.-->
-  <AA_Disgust.stages.0.description>I witnessed a revolting giant slug reeking of the stench of corpse bile. I want to puke.</AA_Disgust.stages.0.description>
+  <AA_Disgust.stages.0.description>我目睹了一只散发着腐尸胆汁恶臭的恶心巨型蛞蝓。我想吐。</AA_Disgust.stages.0.description>
   <!--EN: disgusting creature-->
-  <AA_Disgust.stages.0.label>disgusting creature</AA_Disgust.stages.0.label>
+  <AA_Disgust.stages.0.label>令人作呕的生物</AA_Disgust.stages.0.label>
   <!--EN: A Grey-Coated Mouflon nearby is angry or hurt, creating psychic waves of agony that are extremely distracting...-->
-  <AA_PsychicHarmonyBad.stages.0.description>A Grey-Coated Mouflon nearby is angry or hurt, creating psychic waves of agony that are extremely distracting...</AA_PsychicHarmonyBad.stages.0.description>
+  <AA_PsychicHarmonyBad.stages.0.description>附近的一只灰毛摩弗伦羊正处于愤怒或痛苦中，散发出的痛苦灵能波让人极其分心……</AA_PsychicHarmonyBad.stages.0.description>
   <!--EN: psychic harmony (bad)-->
-  <AA_PsychicHarmonyBad.stages.0.label>psychic harmony (bad)</AA_PsychicHarmonyBad.stages.0.label>
+  <AA_PsychicHarmonyBad.stages.0.label>灵能共鸣（负面）</AA_PsychicHarmonyBad.stages.0.label>
   <!--EN: A Grey-Coated Mouflon nearby is well-fed and cared for.-->
-  <AA_PsychicHarmonyGood.stages.0.description>A Grey-Coated Mouflon nearby is well-fed and cared for.</AA_PsychicHarmonyGood.stages.0.description>
+  <AA_PsychicHarmonyGood.stages.0.description>附近的一只灰毛摩弗伦羊吃得很饱，得到了悉心照料。</AA_PsychicHarmonyGood.stages.0.description>
   <!--EN: psychic harmony (good)-->
-  <AA_PsychicHarmonyGood.stages.0.label>psychic harmony (good)</AA_PsychicHarmonyGood.stages.0.label>
+  <AA_PsychicHarmonyGood.stages.0.label>灵能共鸣（正面）</AA_PsychicHarmonyGood.stages.0.label>
 </LanguageData>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Fire wasps are predatory creatures that feed on burning flesh and vegetation. The wasps themselves are not particularly dangerous for humans, though they may prey on small animals and pets. The danger comes from their eggs, whether fertilized or not: they constantly produce an intense heat, that might even cause fires in the vicinity. A single fire wasp egg unthinkingly placed in a refrigerator will be enough to spoil all the food inside.-->
-  <AA_FireWasp.description>Fire wasps are predatory creatures that feed on burning flesh and vegetation. The wasps themselves are not particularly dangerous for humans, though they may prey on small animals and pets. The danger comes from their eggs, whether fertilized or not: they constantly produce an intense heat, that might even cause fires in the vicinity. A single fire wasp egg unthinkingly placed in a refrigerator will be enough to spoil all the food inside.</AA_FireWasp.description>
+  <AA_FireWasp.description>烈焰黄蜂是以燃烧的血肉与植被为食的掠食性生物。黄蜂本身对人类并不算特别危险，但可能会捕食小型动物与宠物。真正的危险来自它们的卵——无论受精与否，都会持续散发惊人的高温，甚至可能引燃周围物体。只要不慎把一枚烈焰黄蜂卵放进冷藏室，就足以让里面的食物全部变质。</AA_FireWasp.description>
   <!--EN: fire wasp-->
-  <AA_FireWasp.label>fire wasp</AA_FireWasp.label>
+  <AA_FireWasp.label>烈焰黄蜂</AA_FireWasp.label>
   <!--EN: claws-->
-  <AA_FireWasp.tools.1.label>claws</AA_FireWasp.tools.1.label>
+  <AA_FireWasp.tools.1.label>利爪</AA_FireWasp.tools.1.label>
 </LanguageData>

@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A smaller relative of the Raptor Shrimp, the Blood Shrimp lacks the impressive regenerative abilities of its larger counterpart. Blood Shrimp compensate this disadvantage by being faster and more agile.\n\nBlood Shrimps are vampiric, feeding on blood and being able to regenerate their wounds when drinking the blood of live animals.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_BloodShrimp.description>A smaller relative of the Raptor Shrimp, the Blood Shrimp lacks the impressive regenerative abilities of its larger counterpart. Blood Shrimp compensate this disadvantage by being faster and more agile.\n\nBlood Shrimps are vampiric, feeding on blood and being able to regenerate their wounds when drinking the blood of live animals.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BloodShrimp.description>
+  <AA_BloodShrimp.description>迅猛虾的较小近亲，嗜血虾缺乏其庞大同类的惊人再生能力，但它以更快的速度与敏捷性弥补了这一不足。\n\n嗜血虾具有吸血习性，以血液为食，在吸食活体动物的血液时能够再生伤口。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_BloodShrimp.description>
   <!--EN: blood shrimp-->
-  <AA_BloodShrimp.label>blood shrimp</AA_BloodShrimp.label>
+  <AA_BloodShrimp.label>嗜血虾</AA_BloodShrimp.label>
   <!--EN: head-->
-  <AA_BloodShrimp.tools.0.label>head</AA_BloodShrimp.tools.0.label>
+  <AA_BloodShrimp.tools.0.label>头部</AA_BloodShrimp.tools.0.label>
   <!--EN: left blade-->
-  <AA_BloodShrimp.tools.2.label>left blade</AA_BloodShrimp.tools.2.label>
+  <AA_BloodShrimp.tools.2.label>左刃</AA_BloodShrimp.tools.2.label>
   <!--EN: right blade-->
-  <AA_BloodShrimp.tools.3.label>right blade</AA_BloodShrimp.tools.3.label>
+  <AA_BloodShrimp.tools.3.label>右刃</AA_BloodShrimp.tools.3.label>
 </LanguageData>

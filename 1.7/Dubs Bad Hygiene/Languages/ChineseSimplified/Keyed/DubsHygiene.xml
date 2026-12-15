@@ -77,9 +77,9 @@
   <!--EN: Connect the fixtures to a nearby bed so they inherit the ownership. Hold shift to assign multiple beds-->
   <ConnectFixturesToBedDesc>连接到附近的床上以确定所有权</ConnectFixturesToBedDesc>
   <!--EN: Connected demand/capacity: {0} / {1} U ({2})-->
-  <ConnectedCoolingCapacity>已连接制冷: {0} U ({1})</ConnectedCoolingCapacity>
+  <ConnectedCoolingCapacity>已连接制冷需求/容量：{0} / {1} U ({2})</ConnectedCoolingCapacity>
   <!--EN: Connected demand/capacity: {0} / {1} U ({2})-->
-  <ConnectedHeatingCapacity>已连接加热: {0} U ({1})</ConnectedHeatingCapacity>
+  <ConnectedHeatingCapacity>已连接供暖需求/容量：{0} / {1} U ({2})</ConnectedHeatingCapacity>
   <!--EN: Contains compost: {0}/{1} L-->
   <ContainsCompost>包含堆肥{0}/{1}</ContainsCompost>
   <!--EN: Contains fecal sludge: {0}/{1} L-->
@@ -355,7 +355,7 @@
   <!--EN: Too cold-->
   <SolarEfficiencyCold>太冷</SolarEfficiencyCold>
   <!--EN: Heating units (efficiency): {0} U ({1})-->
-  <SolarEfficiencyGood>效能: {0}</SolarEfficiencyGood>
+  <SolarEfficiencyGood>供暖单位（效率）：{0} U ({1})</SolarEfficiencyGood>
   <!--EN: Roofed-->
   <SolarEfficiencyRoof>有屋顶</SolarEfficiencyRoof>
   <!--EN: Stockpile water x{0}-->
@@ -407,7 +407,7 @@
   <!--EN: No space-->
   <WashingNoSpace>没有空间</WashingNoSpace>
   <!--EN: Fill Rate: {0}L/h-->
-  <WaterFillRate>装填速率</WaterFillRate>
+  <WaterFillRate>充水速率：{0}L/h</WaterFillRate>
   <!--EN: Water stored: {0} L-->
   <WaterStorage>储水: {0} L</WaterStorage>
   <!--EN: Water temp: {0}-->
@@ -479,23 +479,23 @@
   <!--EN: Adds water and sewage processing to life support, and adds pipes to ship structures.-->
   <sos2intTip>将水和污水处理添加到生命支持系统中，并为飞船结构添加管道功能。</sos2intTip>
   <!--EN: Compressor load: {0}-->
-  <AirconLoad>Compressor load: {0}</AirconLoad>
+  <AirconLoad>压缩机负载：{0}</AirconLoad>
   <!--EN: Children-->
-  <ChildrenGetNeeds>Children</ChildrenGetNeeds>
+  <ChildrenGetNeeds>儿童</ChildrenGetNeeds>
   <!--EN: Set if children should have needs. Babies never have a bladder need.-->
-  <ChildrenGetNeedsTip>Set if children should have needs. Babies never have a bladder need.</ChildrenGetNeedsTip>
+  <ChildrenGetNeedsTip>设置儿童是否拥有卫生与如厕需求。婴儿永远不会有如厕需求。</ChildrenGetNeedsTip>
   <!--EN: Child thirst-->
-  <ChildrenGetThirst>Child thirst</ChildrenGetThirst>
+  <ChildrenGetThirst>儿童口渴</ChildrenGetThirst>
   <!--EN: Children get the thirst need. Babies never do.-->
-  <ChildrenGetThirstTip>Children get the thirst need. Babies never do.</ChildrenGetThirstTip>
+  <ChildrenGetThirstTip>使儿童拥有口渴需求。婴儿永远不会有口渴需求。</ChildrenGetThirstTip>
   <!--EN: Fertilize (Bad Hygiene)-->
-  <DBH.FertilizeZone>Fertilize (Bad Hygiene)</DBH.FertilizeZone>
+  <DBH.FertilizeZone>施肥（Bad Hygiene）</DBH.FertilizeZone>
   <!--EN: Bad Hygiene: growers spread biosolids over this whole growing zone, as they do on the fertilizer area. To fertilize only part of a zone, use the fertilizer area instead.-->
-  <DBH.FertilizeZoneDesc>Bad Hygiene: growers spread biosolids over this whole growing zone, as they do on the fertilizer area. To fertilize only part of a zone, use the fertilizer area instead.</DBH.FertilizeZoneDesc>
+  <DBH.FertilizeZoneDesc>Bad Hygiene：种植者会将生物固体肥料撒满整片种植区，如同施肥区域一样。若只需给部分区域施肥，请改用施肥区域。</DBH.FertilizeZoneDesc>
   <!--EN: Must face fresh surface water: a river, lake or marsh.-->
-  <DBH.NeedsSurfaceWater>Must face fresh surface water: a river, lake or marsh.</DBH.NeedsSurfaceWater>
+  <DBH.NeedsSurfaceWater>必须朝向地表淡水：河流、湖泊或沼泽。</DBH.NeedsSurfaceWater>
   <!--EN: Surface water cells: river {0}, lake {1}, marsh {2}-->
-  <DBH.SurfaceWaterCells>Surface water cells: river {0}, lake {1}, marsh {2}</DBH.SurfaceWaterCells>
+  <DBH.SurfaceWaterCells>地表水格数：河流 {0}，湖泊 {1}，沼泽 {2}</DBH.SurfaceWaterCells>
   <!--EN: Stagnant marsh water: contaminates the water supply unless filtered.-->
-  <DBH.SurfaceWaterStagnant>Stagnant marsh water: contaminates the water supply unless filtered.</DBH.SurfaceWaterStagnant>
+  <DBH.SurfaceWaterStagnant>沼泽死水：未经水处理过滤将会污染供水系统。</DBH.SurfaceWaterStagnant>
 </LanguageData>

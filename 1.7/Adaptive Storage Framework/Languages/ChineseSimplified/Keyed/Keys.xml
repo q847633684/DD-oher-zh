@@ -33,7 +33,7 @@
   <!--EN: Other items-->
   <ASF_OtherItems>其他物品</ASF_OtherItems>
   <!--EN: That's the tab saying 'Contents' on the bottom left panel with a building selected. 'None' displays contents in the vanilla way through 'Select x' gizmos on the bar to the right instead of tab.-->
-  <ASF_SettingContentsTabDescription>这是选中建筑时左下角面板上显示的“内容”选项卡。选择“无”将以原版方式通过右侧栏的“选择 x”小工具显示内容，而不使用选项卡。</ASF_SettingContentsTabDescription>
+  <ASF_SettingContentsTabDescription>这是选中建筑时左下角面板上显示的“内容”选项卡。选择“无”将以原版方式通过右侧栏的“选择 x”按钮显示内容，而不使用选项卡。</ASF_SettingContentsTabDescription>
   <!--EN: Contents tab to display on adaptive storage buildings:-->
   <ASF_SettingContentsTabSelection>自适应存储建筑上显示的内容选项卡：</ASF_SettingContentsTabSelection>
   <!--EN: The maximum number of stacks fitting into this storage building for all cells combined.\n\n{sizeX} * {sizeZ} cells with individually set capacities.-->

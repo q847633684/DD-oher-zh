@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Toggle MissileGirl-->
-  <RocketKeyBindingDisable.label>Toggle MissileGirl</RocketKeyBindingDisable.label>
+  <RocketKeyBindingDisable.label>开关 MissileGirl</RocketKeyBindingDisable.label>
   <!--EN: Toggle all alerts-->
-  <RocketKeyToggleAlerts.label>Toggle all alerts</RocketKeyToggleAlerts.label>
+  <RocketKeyToggleAlerts.label>开关所有警报</RocketKeyToggleAlerts.label>
   <!--EN: Toggle MissileGirl debugging mode-->
-  <RocketKeyToggleDebugging.label>Toggle MissileGirl debugging mode</RocketKeyToggleDebugging.label>
+  <RocketKeyToggleDebugging.label>开关 MissileGirl 调试模式</RocketKeyToggleDebugging.label>
   <!--EN: Toggle global forced slowdowns-->
-  <RocketKeyToggleForcedSlowdowns.label>Toggle global forced slowdowns</RocketKeyToggleForcedSlowdowns.label>
+  <RocketKeyToggleForcedSlowdowns.label>开关全局强制减速</RocketKeyToggleForcedSlowdowns.label>
 </LanguageData>

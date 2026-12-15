@@ -1,43 +1,43 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Bakes uncured plasteel or synthamide composite into the final product.-->
-  <Autoclave.description>Bakes uncured plasteel or synthamide composite into the final product.</Autoclave.description>
+  <Autoclave.description>将未固化的玻璃钢或合成酰胺复合材料烘烤固化为成品。</Autoclave.description>
   <!--EN: autoclave-->
-  <Autoclave.label>autoclave</Autoclave.label>
+  <Autoclave.label>高压釜</Autoclave.label>
   <!--EN: Pumps chemfuel from chemfuel storage tanks into usable/sellable cans.-->
-  <ChemfuelHopper.description>Pumps chemfuel from chemfuel storage tanks into usable/sellable cans.</ChemfuelHopper.description>
+  <ChemfuelHopper.description>将化合燃料从化合燃料储罐中泵出，装入可使用或出售的燃料罐中。</ChemfuelHopper.description>
   <!--EN: chemfuel pump-->
-  <ChemfuelHopper.label>chemfuel pump</ChemfuelHopper.label>
+  <ChemfuelHopper.label>化合燃料泵</ChemfuelHopper.label>
   <!--EN: Siphons chemfuel from cans into chemfuel storage tanks.-->
-  <ChemfuelSiphon.description>Siphons chemfuel from cans into chemfuel storage tanks.</ChemfuelSiphon.description>
+  <ChemfuelSiphon.description>将化合燃料从燃料罐中抽入化合燃料储罐。</ChemfuelSiphon.description>
   <!--EN: chemfuel siphon-->
-  <ChemfuelSiphon.label>chemfuel siphon</ChemfuelSiphon.label>
+  <ChemfuelSiphon.label>化合燃料虹吸器</ChemfuelSiphon.label>
   <!--EN: Processes chemfuel into hyperweave, a high strength synthetic fibre.-->
-  <HyperweaveRefiner.description>Processes chemfuel into hyperweave, a high strength synthetic fibre.</HyperweaveRefiner.description>
+  <HyperweaveRefiner.description>将化合燃料加工为高强度合成纤维——超织物。</HyperweaveRefiner.description>
   <!--EN: hyperweave refiner-->
-  <HyperweaveRefiner.label>hyperweave refiner</HyperweaveRefiner.label>
+  <HyperweaveRefiner.label>超织物精炼机</HyperweaveRefiner.label>
   <!--EN: Processes chemfuel into napalm, a highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.-->
-  <NapalmRefiner.description>Processes chemfuel into napalm, a highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.</NapalmRefiner.description>
+  <NapalmRefiner.description>将化合燃料加工为凝固汽油——一种用于燃烧弹的极易燃黏性凝胶，由化合燃料与合成烯增稠混合而成。</NapalmRefiner.description>
   <!--EN: napalm refiner-->
-  <NapalmRefiner.label>napalm refiner</NapalmRefiner.label>
+  <NapalmRefiner.label>凝固汽油精炼机</NapalmRefiner.label>
   <!--EN: Processes chemfuel into neutroamine for making medicine.-->
-  <NeutroamineRefiner.description>Processes chemfuel into neutroamine for making medicine.</NeutroamineRefiner.description>
+  <NeutroamineRefiner.description>将化合燃料加工为用于制药的中性胺。</NeutroamineRefiner.description>
   <!--EN: neutroamine refiner-->
-  <NeutroamineRefiner.label>neutroamine refiner</NeutroamineRefiner.label>
+  <NeutroamineRefiner.label>中性胺精炼机</NeutroamineRefiner.label>
   <!--EN: Bay required by refineries to unload product.-->
-  <RefineryLoadingBay.description>Bay required by refineries to unload product.</RefineryLoadingBay.description>
+  <RefineryLoadingBay.description>精炼机用于卸出成品的装卸平台。</RefineryLoadingBay.description>
   <!--EN: refinery unloading bay-->
-  <RefineryLoadingBay.label>refinery unloading bay</RefineryLoadingBay.label>
+  <RefineryLoadingBay.label>精炼机卸货台</RefineryLoadingBay.label>
   <!--EN: Processes chemfuel into synthamide weave, a high strength synthetic fibre.-->
-  <SynthamideRefiner.description>Processes chemfuel into synthamide weave, a high strength synthetic fibre.</SynthamideRefiner.description>
+  <SynthamideRefiner.description>将化合燃料加工为高强度合成纤维——合成酰胺织物。</SynthamideRefiner.description>
   <!--EN: synthamide refiner-->
-  <SynthamideRefiner.label>synthamide refiner</SynthamideRefiner.label>
+  <SynthamideRefiner.label>合成酰胺精炼机</SynthamideRefiner.label>
   <!--EN: Processes chemfuel into synthread, a synthetic fibre for clothing.-->
-  <SynthreadRefiner.description>Processes chemfuel into synthread, a synthetic fibre for clothing.</SynthreadRefiner.description>
+  <SynthreadRefiner.description>将化合燃料加工为用于制作衣物的合成纤维。</SynthreadRefiner.description>
   <!--EN: synthread refiner-->
-  <SynthreadRefiner.label>synthread refiner</SynthreadRefiner.label>
+  <SynthreadRefiner.label>合成纤维精炼机</SynthreadRefiner.label>
   <!--EN: Processes chemfuel into synthylene, synthylene can be used as a generic building material and as an ingredient for components.-->
-  <SynthyleneRefiner.description>Processes chemfuel into synthylene, synthylene can be used as a generic building material and as an ingredient for components.</SynthyleneRefiner.description>
+  <SynthyleneRefiner.description>将化合燃料加工为合成烯。合成烯既可作为通用建筑材料，也可作为制作零部件的原料。</SynthyleneRefiner.description>
   <!--EN: synthylene refiner-->
-  <SynthyleneRefiner.label>synthylene refiner</SynthyleneRefiner.label>
+  <SynthyleneRefiner.label>合成烯精炼机</SynthyleneRefiner.label>
 </LanguageData>

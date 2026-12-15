@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Agaripawn is a subspecies of the Wildpawn that has grown in the secluded environment of a Mycotic Jungle. Its body is covered by Agarilux mushrooms that seem to be in a state of symbiosis. Agaripawns are less resistant to gunfire than Agaripods, but retain the weakness to fire of their bigger brethren. Agaripawns reproduce asexually by releasing clumps of spores every few weeks, so their children are completely wild and independent of them, with no concept of parenthood. Note that asexual creatures can't be sterilized.\n\nAlthough risky, the Agaripawn can be hunted or farmed for small amounts of edible raw agarilux, which can be eaten raw and lasts a bit more than regular fungus.-->
-  <AA_Agaripawn.description>The Agaripawn is a subspecies of the Wildpawn that has grown in the secluded environment of a Mycotic Jungle. Its body is covered by Agarilux mushrooms that seem to be in a state of symbiosis. Agaripawns are less resistant to gunfire than Agaripods, but retain the weakness to fire of their bigger brethren. Agaripawns reproduce asexually by releasing clumps of spores every few weeks, so their children are completely wild and independent of them, with no concept of parenthood. Note that asexual creatures can't be sterilized.\n\nAlthough risky, the Agaripawn can be hunted or farmed for small amounts of edible raw agarilux, which can be eaten raw and lasts a bit more than regular fungus.</AA_Agaripawn.description>
+  <AA_Agaripawn.description>伞菌幼菌是狂野幼菌的亚种，生长在幽闭的真菌丛林环境中。它的身体覆盖着似乎与之共生的发光伞菌。伞菌幼菌对枪火的抗性不如伞菌巨体，但保留了大型同类畏惧火焰的弱点。伞菌幼菌每隔几周便会释放孢子团进行无性繁殖，因此它们的后代完全野生且独立，没有任何亲子概念。注意：无性繁殖生物无法进行绝育手术。\n\n虽然有一定风险，但可以通过狩猎或养殖伞菌幼菌获取少量可食用的生发光伞菌，这种菌菇既可生吃，保质期也比普通蘑菇略长。</AA_Agaripawn.description>
   <!--EN: agaripawn-->
-  <AA_Agaripawn.label>agaripawn</AA_Agaripawn.label>
+  <AA_Agaripawn.label>伞菌幼菌</AA_Agaripawn.label>
   <!--EN: left paw-->
-  <AA_Agaripawn.tools.0.label>left paw</AA_Agaripawn.tools.0.label>
+  <AA_Agaripawn.tools.0.label>左爪</AA_Agaripawn.tools.0.label>
   <!--EN: right paw-->
-  <AA_Agaripawn.tools.1.label>right paw</AA_Agaripawn.tools.1.label>
+  <AA_Agaripawn.tools.1.label>右爪</AA_Agaripawn.tools.1.label>
   <!--EN: head-->
-  <AA_Agaripawn.tools.3.label>head</AA_Agaripawn.tools.3.label>
+  <AA_Agaripawn.tools.3.label>头部</AA_Agaripawn.tools.3.label>
 </LanguageData>

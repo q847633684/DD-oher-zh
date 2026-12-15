@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: An aerial vehicle capable of flight on the world map.-->
-  <AerialVehicle.description>An aerial vehicle capable of flight on the world map.</AerialVehicle.description>
+  <AerialVehicle.description>能够在世界地图上飞行的飞行载具。</AerialVehicle.description>
   <!--EN: Aerial Vehicle-->
-  <AerialVehicle.label>Aerial Vehicle</AerialVehicle.label>
+  <AerialVehicle.label>飞行载具</AerialVehicle.label>
   <!--EN: A recently downed aerial vehicle with possible survivors.-->
-  <CrashedShipSite.description>A recently downed aerial vehicle with possible survivors.</CrashedShipSite.description>
+  <CrashedShipSite.description>一处近期坠毁的飞行载具残骸点，可能存在幸存者。</CrashedShipSite.description>
   <!--EN: Crash Site-->
-  <CrashedShipSite.label>Crash Site</CrashedShipSite.label>
+  <CrashedShipSite.label>坠机地点</CrashedShipSite.label>
   <!--EN: Debug-->
-  <DebugSettlement.description>Debug</DebugSettlement.description>
+  <DebugSettlement.description>调试用</DebugSettlement.description>
   <!--EN: Original Location-->
-  <DebugSettlement.label>Original Location</DebugSettlement.label>
+  <DebugSettlement.label>原始位置</DebugSettlement.label>
   <!--EN: Stashed vehicles.-->
-  <StashedVehicle.description>Stashed vehicles.</StashedVehicle.description>
+  <StashedVehicle.description>暂存的载具。</StashedVehicle.description>
   <!--EN: Stashed Vehicle-->
-  <StashedVehicle.label>Stashed Vehicle</StashedVehicle.label>
+  <StashedVehicle.label>暂存载具</StashedVehicle.label>
   <!--EN: A group of traveling people with vehicles.-->
-  <VehicleCaravan.description>A group of traveling people with vehicles.</VehicleCaravan.description>
+  <VehicleCaravan.description>一支驾驶载具出行的远行队。</VehicleCaravan.description>
   <!--EN: Vehicle Caravan-->
-  <VehicleCaravan.label>Vehicle Caravan</VehicleCaravan.label>
+  <VehicleCaravan.label>载具远行队</VehicleCaravan.label>
 </LanguageData>

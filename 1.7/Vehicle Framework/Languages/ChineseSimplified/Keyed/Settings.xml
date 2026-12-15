@@ -1,161 +1,161 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Coastal weight-->
-  <VF_AdjustCoastWeight>Coastal weight</VF_AdjustCoastWeight>
+  <VF_AdjustCoastWeight>海岸权重</VF_AdjustCoastWeight>
   <!--EN: River weight-->
-  <VF_AdjustRiverWeight>River weight</VF_AdjustRiverWeight>
+  <VF_AdjustRiverWeight>河流权重</VF_AdjustRiverWeight>
   <!--EN: Settlement Relocation-->
-  <VF_AdjustSettlementRadius>Settlement Relocation</VF_AdjustSettlementRadius>
+  <VF_AdjustSettlementRadius>定居点位置调整</VF_AdjustSettlementRadius>
   <!--EN: Adjust settlements to nearby features for vehicle travel.-->
-  <VF_AdjustSettlementRadiusTooltip>Adjust settlements to nearby features for vehicle travel.</VF_AdjustSettlementRadiusTooltip>
+  <VF_AdjustSettlementRadiusTooltip>将定居点调整至附近适合载具通行的地形特征旁。</VF_AdjustSettlementRadiusTooltip>
   <!--EN: Aerial Vehicle Effects-->
-  <VF_AerialVehicleEffects>Aerial Vehicle Effects</VF_AerialVehicleEffects>
+  <VF_AerialVehicleEffects>飞行载具特效</VF_AerialVehicleEffects>
   <!--EN: When aerial vehicles takeoff and land, spawn flecks and render overlay textures.-->
-  <VF_AerialVehicleEffectsTooltip>When aerial vehicles takeoff and land, spawn flecks and render overlay textures.</VF_AerialVehicleEffectsTooltip>
+  <VF_AerialVehicleEffectsTooltip>飞行载具起飞和降落时生成粒子特效并渲染覆盖纹理。</VF_AerialVehicleEffectsTooltip>
   <!--EN: Aerial-->
-  <VF_AerialVehicles>Aerial</VF_AerialVehicles>
+  <VF_AerialVehicles>飞行载具</VF_AerialVehicles>
   <!--EN: Air Defenses-->
-  <VF_AirDefensesActive>Air Defenses</VF_AirDefensesActive>
+  <VF_AirDefensesActive>防空火力</VF_AirDefensesActive>
   <!--EN: Certain world objects are able to utilize air defenses to shoot down nearby aircraft.-->
-  <VF_AirDefensesActiveTooltip>Certain world objects are able to utilize air defenses to shoot down nearby aircraft.</VF_AirDefensesActiveTooltip>
+  <VF_AirDefensesActiveTooltip>部分世界地图地点可动用防空火力击落附近的飞行载具。</VF_AirDefensesActiveTooltip>
   <!--EN: Beach Size Multiplier-->
-  <VF_BeachGenMultiplier>Beach Size Multiplier</VF_BeachGenMultiplier>
+  <VF_BeachGenMultiplier>海滩尺寸倍率</VF_BeachGenMultiplier>
   <!--EN: Increase the amount of water on the coastline.-->
-  <VF_BeachGenMultiplierTooltip>Increase the amount of water on the coastline.</VF_BeachGenMultiplierTooltip>
+  <VF_BeachGenMultiplierTooltip>增加海岸线上的水域面积。</VF_BeachGenMultiplierTooltip>
   <!--EN: RimWorld crashed while attempting to load Vehicle Framework's external burst library.  It has been disabled to prevent further crashes, but can re-enabled from the mod settings.  This won't affect gameplay, the external burst library is only for performance.-->
-  <VF_BurstDisabledFromCrash>RimWorld crashed while attempting to load Vehicle Framework's external burst library.  It has been disabled to prevent further crashes, but can re-enabled from the mod settings.  This won't affect gameplay, the external burst library is only for performance.</VF_BurstDisabledFromCrash>
+  <VF_BurstDisabledFromCrash>RimWorld在尝试加载载具框架的外部Burst库时发生崩溃。该库已被禁用以防继续崩溃，但可在模组设置中重新启用。这不会影响游戏玩法，外部Burst库仅用于提升性能。</VF_BurstDisabledFromCrash>
   <!--EN: Friendly Fire Chance-->
-  <VF_ChanceToRunOverFriendlies>Friendly Fire Chance</VF_ChanceToRunOverFriendlies>
+  <VF_ChanceToRunOverFriendlies>误撞友军概率</VF_ChanceToRunOverFriendlies>
   <!--EN: Chance to run over friendly pawns.-->
-  <VF_ChanceToRunOverFriendliesTooltip>Chance to run over friendly pawns.</VF_ChanceToRunOverFriendliesTooltip>
+  <VF_ChanceToRunOverFriendliesTooltip>碾压到友方人物的概率。</VF_ChanceToRunOverFriendliesTooltip>
   <!--EN: Combat-->
-  <VF_CombatSettings>Combat</VF_CombatSettings>
+  <VF_CombatSettings>战斗</VF_CombatSettings>
   <!--EN: Use RGB Shaders-->
-  <VF_CustomShaders>Use RGB Shaders</VF_CustomShaders>
+  <VF_CustomShaders>使用RGB着色器</VF_CustomShaders>
   <!--EN: Enable use of custom shaders provided by the framework.-->
-  <VF_CustomShadersTooltip>Enable use of custom shaders provided by the framework.</VF_CustomShadersTooltip>
+  <VF_CustomShadersTooltip>启用载具框架提供的自定义着色器。</VF_CustomShadersTooltip>
   <!--EN: Delay on Landing-->
-  <VF_DelayOnLanding>Delay on Landing</VF_DelayOnLanding>
+  <VF_DelayOnLanding>降落延迟</VF_DelayOnLanding>
   <!--EN: When an aerial vehicle lands the deployment of all pawns will be delayed.-->
-  <VF_DelayOnLandingTooltip>When an aerial vehicle lands the deployment of all pawns will be delayed.</VF_DelayOnLandingTooltip>
+  <VF_DelayOnLandingTooltip>飞行载具降落时，延迟所有人物的下车时间。</VF_DelayOnLandingTooltip>
   <!--EN: seconds-->
-  <VF_DelaySeconds>seconds</VF_DelaySeconds>
+  <VF_DelaySeconds>秒</VF_DelaySeconds>
   <!--EN: Deploy on Landing-->
-  <VF_DeployOnLanding>Deploy on Landing</VF_DeployOnLanding>
+  <VF_DeployOnLanding>降落时自动下车</VF_DeployOnLanding>
   <!--EN: When an aerial vehicle lands all pawns onboard will be unloaded.-->
-  <VF_DeployOnLandingTooltip>When an aerial vehicle lands all pawns onboard will be unloaded.</VF_DeployOnLandingTooltip>
+  <VF_DeployOnLandingTooltip>飞行载具降落时，机上所有人物将自动下车。</VF_DeployOnLandingTooltip>
   <!--EN: Allow Diagonal Rendering-->
-  <VF_DiagonalVehicleRendering>Allow Diagonal Rendering</VF_DiagonalVehicleRendering>
+  <VF_DiagonalVehicleRendering>允许斜向渲染</VF_DiagonalVehicleRendering>
   <!--EN: Vehicles that support diagonal rendering will do so when set to diagonal rotations (NorthEast, SouthEast, SouthWest, NorthWest)-->
-  <VF_DiagonalVehicleRenderingTooltip>Vehicles that support diagonal rendering will do so when set to diagonal rotations (NorthEast, SouthEast, SouthWest, NorthWest)</VF_DiagonalVehicleRenderingTooltip>
+  <VF_DiagonalVehicleRenderingTooltip>支持斜向渲染的载具在朝向斜角方向（东北、东南、西南、西北）时将启用斜向贴图。</VF_DiagonalVehicleRenderingTooltip>
   <!--EN: Draw Landing Spot-->
-  <VF_DrawLandingGhost>Draw Landing Spot</VF_DrawLandingGhost>
+  <VF_DrawLandingGhost>显示降落虚影</VF_DrawLandingGhost>
   <!--EN: Draws a transparent 'blueprint' where an aerial vehicle is landing.-->
-  <VF_DrawLandingGhostTooltip>Draws a transparent 'blueprint' where an aerial vehicle is landing.</VF_DrawLandingGhostTooltip>
+  <VF_DrawLandingGhostTooltip>在飞行载具即将降落的位置绘制半透明的“蓝图”虚影。</VF_DrawLandingGhostTooltip>
   <!--EN: Dynamic Drawing-->
-  <VF_DynamicDrawing>Dynamic Drawing</VF_DynamicDrawing>
+  <VF_DynamicDrawing>动态绘制</VF_DynamicDrawing>
   <!--EN: Render aerial vehicles on the world map when zoomed in.-->
-  <VF_DynamicDrawingTooltip>Render aerial vehicles on the world map when zoomed in.</VF_DynamicDrawingTooltip>
+  <VF_DynamicDrawingTooltip>在世界地图缩放拉近时渲染飞行载具。</VF_DynamicDrawingTooltip>
   <!--EN: Explosive Damage Multiplier-->
-  <VF_ExplosiveDamageMultiplier>Explosive Damage Multiplier</VF_ExplosiveDamageMultiplier>
+  <VF_ExplosiveDamageMultiplier>爆炸伤害倍率</VF_ExplosiveDamageMultiplier>
   <!--EN: Fishing-->
-  <VF_Fishing>Fishing</VF_Fishing>
+  <VF_Fishing>捕鱼</VF_Fishing>
   <!--EN: Fishing (Inactive)-->
-  <VF_FishingInactive>Fishing (Inactive)</VF_FishingInactive>
+  <VF_FishingInactive>捕鱼（未启用）</VF_FishingInactive>
   <!--EN: Fishing Multiplier-->
-  <VF_FishingMultiplier>Fishing Multiplier</VF_FishingMultiplier>
+  <VF_FishingMultiplier>捕鱼产量倍率</VF_FishingMultiplier>
   <!--EN: Adjust the amount of fish gathered from fishing boat.-->
-  <VF_FishingMultiplierTooltip>Adjust the amount of fish gathered from fishing boat.</VF_FishingMultiplierTooltip>
+  <VF_FishingMultiplierTooltip>调整渔船捕捞获得的鱼类数量。</VF_FishingMultiplierTooltip>
   <!--EN: Fishing Skill-->
-  <VF_FishingSkill>Fishing Skill</VF_FishingSkill>
+  <VF_FishingSkill>捕鱼经验</VF_FishingSkill>
   <!--EN: How much exp is given by fishing on a boat-->
-  <VF_FishingSkillTooltip>How much exp is given by fishing on a boat</VF_FishingSkillTooltip>
+  <VF_FishingSkillTooltip>在船上捕鱼时获得的经验值。</VF_FishingSkillTooltip>
   <!--EN: Graphics-->
-  <VF_GraphicsSettings>Graphics</VF_GraphicsSettings>
+  <VF_GraphicsSettings>画面</VF_GraphicsSettings>
   <!--EN: Search...-->
-  <VF_ListSearchText>Search...</VF_ListSearchText>
+  <VF_ListSearchText>搜索...</VF_ListSearchText>
   <!--EN: Main-->
-  <VF_MainSettings>Main</VF_MainSettings>
+  <VF_MainSettings>主要</VF_MainSettings>
   <!--EN: Melee Damage Multiplier-->
-  <VF_MeleeDamageMultiplier>Melee Damage Multiplier</VF_MeleeDamageMultiplier>
+  <VF_MeleeDamageMultiplier>近战伤害倍率</VF_MeleeDamageMultiplier>
   <!--EN: Modifiable Settings-->
-  <VF_ModifiableSettings>Modifiable Settings</VF_ModifiableSettings>
+  <VF_ModifiableSettings>可修改设置</VF_ModifiableSettings>
   <!--EN: Toggle Modifiable Settings. Restarting with this disabled will bypass generation of modifiable settings.
 	
 Determines whether Vehicles should use values from the mod settings or Defs-->
-  <VF_ModifiableSettingsTooltip>Toggle Modifiable Settings. Restarting with this disabled will bypass generation of modifiable settings.
+  <VF_ModifiableSettingsTooltip>切换可修改设置。禁用此项并重启后将跳过可修改设置的生成。
 	
-Determines whether Vehicles should use values from the mod settings or Defs</VF_ModifiableSettingsTooltip>
+决定载具使用模组设置中的数值还是Def定义中的数值。</VF_ModifiableSettingsTooltip>
   <!--EN: Multi-Pawn Jobs-->
-  <VF_MultiplePawnsPerJob>Multi-Pawn Jobs</VF_MultiplePawnsPerJob>
+  <VF_MultiplePawnsPerJob>多人协作任务</VF_MultiplePawnsPerJob>
   <!--EN: Allows vehicle related jobs to allow more than 1 pawn to reserve and work on it. Max allowed pawns determined by modders.-->
-  <VF_MultiplePawnsPerJobTooltip>Allows vehicle related jobs to allow more than 1 pawn to reserve and work on it. Max allowed pawns determined by modders.</VF_MultiplePawnsPerJobTooltip>
+  <VF_MultiplePawnsPerJobTooltip>允许载具相关任务同时由超过1名人物预约并执行。最大允许人数由模组作者决定。</VF_MultiplePawnsPerJobTooltip>
   <!--EN: This vehicle cannot be upgraded.-->
-  <VF_NonUpgradeableSettingsTooltip>This vehicle cannot be upgraded.</VF_NonUpgradeableSettingsTooltip>
+  <VF_NonUpgradeableSettingsTooltip>此载具无法升级。</VF_NonUpgradeableSettingsTooltip>
   <!--EN: Override Draw Color-->
-  <VF_OverrideDrawColor>Override Draw Color</VF_OverrideDrawColor>
+  <VF_OverrideDrawColor>覆盖涂装颜色</VF_OverrideDrawColor>
   <!--EN: When any upgrade is applied that comes with a pattern or draw color, the previous paint job will be overridden.-->
-  <VF_OverrideDrawColorTooltip>When any upgrade is applied that comes with a pattern or draw color, the previous paint job will be overridden.</VF_OverrideDrawColorTooltip>
+  <VF_OverrideDrawColorTooltip>应用附带迷彩或颜色的升级时，覆盖载具原有的涂装配色。</VF_OverrideDrawColorTooltip>
   <!--EN: Passive Water Waves-->
-  <VF_PassiveWaterWaves>Passive Water Waves</VF_PassiveWaterWaves>
+  <VF_PassiveWaterWaves>静态水波</VF_PassiveWaterWaves>
   <!--EN: Generate passive waves when boat is idle.-->
-  <VF_PassiveWaterWavesTooltip>Generate passive waves when boat is idle.</VF_PassiveWaterWavesTooltip>
+  <VF_PassiveWaterWavesTooltip>船只静止时在周围生成水波效果。</VF_PassiveWaterWavesTooltip>
   <!--EN: Performance-->
-  <VF_PerformanceSettings>Performance</VF_PerformanceSettings>
+  <VF_PerformanceSettings>性能</VF_PerformanceSettings>
   <!--EN: Ranged Damage Multiplier-->
-  <VF_RangedDamageMultiplier>Ranged Damage Multiplier</VF_RangedDamageMultiplier>
+  <VF_RangedDamageMultiplier>远程伤害倍率</VF_RangedDamageMultiplier>
   <!--EN: Change default pattern-->
-  <VF_RecolorDefaultMaskTooltip>Change default pattern</VF_RecolorDefaultMaskTooltip>
+  <VF_RecolorDefaultMaskTooltip>更改默认迷彩</VF_RecolorDefaultMaskTooltip>
   <!--EN: River Size Multiplier-->
-  <VF_RiverGenMultiplier>River Size Multiplier</VF_RiverGenMultiplier>
+  <VF_RiverGenMultiplier>河流宽度倍率</VF_RiverGenMultiplier>
   <!--EN: Increase the width of rivers on maps.-->
-  <VF_RiverGenMultiplierTooltip>Increase the width of rivers on maps.</VF_RiverGenMultiplierTooltip>
+  <VF_RiverGenMultiplierTooltip>增加地图上河流的宽度。</VF_RiverGenMultiplierTooltip>
   <!--EN: Ignore Biomes on Roads-->
-  <VF_RoadBiomeCostPathing>Ignore Biomes on Roads</VF_RoadBiomeCostPathing>
+  <VF_RoadBiomeCostPathing>道路忽略生态区消耗</VF_RoadBiomeCostPathing>
   <!--EN: Vehicle Caravans moving over roads on the world map ignore biome path costs.-->
-  <VF_RoadBiomeCostPathingTooltip>Vehicle Caravans moving over roads on the world map ignore biome path costs.</VF_RoadBiomeCostPathingTooltip>
+  <VF_RoadBiomeCostPathingTooltip>载具远行队在世界地图的道路上行进时，忽略生态区的寻路移动消耗。</VF_RoadBiomeCostPathingTooltip>
   <!--EN: Rockets Burn-->
-  <VF_RocketsBurnRadius>Rockets Burn</VF_RocketsBurnRadius>
+  <VF_RocketsBurnRadius>火箭尾焰灼烧</VF_RocketsBurnRadius>
   <!--EN: Allow aerial vehicles which support this feature to burn all things within a small radius upon takeoff and landing.-->
-  <VF_RocketsBurnRadiusTooltip>Allow aerial vehicles which support this feature to burn all things within a small radius upon takeoff and landing.</VF_RocketsBurnRadiusTooltip>
+  <VF_RocketsBurnRadiusTooltip>允许支持此特性的飞行载具在起飞和降落时点燃周围小范围内的物体。</VF_RocketsBurnRadiusTooltip>
   <!--EN: Run Over Pawns-->
-  <VF_RunOverPawns>Run Over Pawns</VF_RunOverPawns>
+  <VF_RunOverPawns>碾压人物</VF_RunOverPawns>
   <!--EN: Vehicles can run over pawns and apply blunt damage based on mass and speed.-->
-  <VF_RunOverPawnsTooltip>Vehicles can run over pawns and apply blunt damage based on mass and speed.</VF_RunOverPawnsTooltip>
+  <VF_RunOverPawnsTooltip>载具可碾压人物，并根据质量与速度造成钝击伤害。</VF_RunOverPawnsTooltip>
   <!--EN: Settings have been locked for this vehicle and cannot be modified.-->
-  <VF_SettingsDisabledTooltip>Settings have been locked for this vehicle and cannot be modified.</VF_SettingsDisabledTooltip>
+  <VF_SettingsDisabledTooltip>此载具的设置已被锁定，无法修改。</VF_SettingsDisabledTooltip>
   <!--EN: General-->
-  <VF_SettingsGeneral>General</VF_SettingsGeneral>
+  <VF_SettingsGeneral>常规</VF_SettingsGeneral>
   <!--EN: Reduce Explosions on Water-->
-  <VF_ShellExplosionsOnWater>Reduce Explosions on Water</VF_ShellExplosionsOnWater>
+  <VF_ShellExplosionsOnWater>水面爆炸减弱</VF_ShellExplosionsOnWater>
   <!--EN: Explosive shells over water have their explosion radius reduced and sound effect changed to a splash.-->
-  <VF_ShellExplosionsOnWaterTooltip>Explosive shells over water have their explosion radius reduced and sound effect changed to a splash.</VF_ShellExplosionsOnWaterTooltip>
+  <VF_ShellExplosionsOnWaterTooltip>炮弹落入水中时缩小爆炸半径，并将音效替换为水花声。</VF_ShellExplosionsOnWaterTooltip>
   <!--EN: Smooth Vehicle Paths-->
-  <VF_SmoothVehiclePathing>Smooth Vehicle Paths</VF_SmoothVehiclePathing>
+  <VF_SmoothVehiclePathing>平滑载具路径</VF_SmoothVehiclePathing>
   <!--EN: Vehicle pathing will have an additional "turn" cost, preventing unnecessary zig zag patterns from shortest path.-->
-  <VF_SmoothVehiclePathingTooltip>Vehicle pathing will have an additional "turn" cost, preventing unnecessary zig zag patterns from shortest path.</VF_SmoothVehiclePathingTooltip>
+  <VF_SmoothVehiclePathingTooltip>为载具寻路增加额外的“转向”成本，避免最短路径出现不必要的锯齿状折返。</VF_SmoothVehiclePathingTooltip>
   <!--EN: Turret Overheating-->
-  <VF_TurretOverheatMechanics>Turret Overheating</VF_TurretOverheatMechanics>
+  <VF_TurretOverheatMechanics>炮塔过热机制</VF_TurretOverheatMechanics>
   <!--EN: Some turrets have overheat mechanics to prevent nonstop firing without consequences. Keep this enabled?-->
-  <VF_TurretOverheatMechanicsTooltip>Some turrets have overheat mechanics to prevent nonstop firing without consequences. Keep this enabled?</VF_TurretOverheatMechanicsTooltip>
+  <VF_TurretOverheatMechanicsTooltip>部分炮塔具有过热机制，以防止无限制地持续开火。是否保持启用？</VF_TurretOverheatMechanicsTooltip>
   <!--EN: Upgrades-->
-  <VF_Upgrades>Upgrades</VF_Upgrades>
+  <VF_Upgrades>升级</VF_Upgrades>
   <!--EN: Use Burst-->
-  <VF_UseBurstLib>Use Burst</VF_UseBurstLib>
+  <VF_UseBurstLib>使用Burst库</VF_UseBurstLib>
   <!--EN: Load external burst library for better performance.-->
-  <VF_UseBurstLibTooltip>Load external burst library for better performance.</VF_UseBurstLibTooltip>
+  <VF_UseBurstLibTooltip>加载外部Burst库以获得更好的性能。</VF_UseBurstLibTooltip>
   <!--EN: Use Hand Brakes-->
-  <VF_UseHandBrakes>Use Hand Brakes</VF_UseHandBrakes>
+  <VF_UseHandBrakes>使用手刹</VF_UseHandBrakes>
   <!--EN: Vehicles will apply hand brakes when signaled to stop, decelerating faster at the cost of some health.-->
-  <VF_UseHandBrakesTooltip>Vehicles will apply hand brakes when signaled to stop, decelerating faster at the cost of some health.</VF_UseHandBrakesTooltip>
+  <VF_UseHandBrakesTooltip>收到停止指令时载具将拉起手刹，以损耗少量耐久为代价更快减速。</VF_UseHandBrakesTooltip>
   <!--EN: Stats-->
-  <VF_VehicleStats>Stats</VF_VehicleStats>
+  <VF_VehicleStats>属性</VF_VehicleStats>
   <!--EN: Vehicle Turrets-->
-  <VF_VehicleTurrets>Vehicle Turrets</VF_VehicleTurrets>
+  <VF_VehicleTurrets>载具炮塔</VF_VehicleTurrets>
   <!--EN: This action requires a restart to take effect.-->
-  <VF_WillRequireRestart>This action requires a restart to take effect.</VF_WillRequireRestart>
+  <VF_WillRequireRestart>此操作需要重启游戏才能生效。</VF_WillRequireRestart>
   <!--EN: World/Map Generation-->
-  <VF_WorldMapGen>World/Map Generation</VF_WorldMapGen>
+  <VF_WorldMapGen>世界/地图生成</VF_WorldMapGen>
   <!--EN: tiles-->
-  <VF_WorldTiles>tiles</VF_WorldTiles>
+  <VF_WorldTiles>格</VF_WorldTiles>
 </LanguageData>

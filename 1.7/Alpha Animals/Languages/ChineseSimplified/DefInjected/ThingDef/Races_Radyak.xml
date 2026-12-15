@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The radyak is a peaceful herbivore bred to thrive in high radiation environments. Its ruminant digestive tract is composed of six bionic stomachs, reinforced with a lead-lined biolattice designed to extract residual radioactive material from grass cells. This radioactive material is then deposited in crystal-like formations that pierce the hard skin of the creature. This crystals can be harvested periodically, and refined into uranium in a standard chemfuel refinery.\n\nThe technology behind creating such carefully engineered creatures is completely out of reach of most Rim societies, so a radyak is a valued acquisition indeed.-->
-  <AA_Radyak.description>The radyak is a peaceful herbivore bred to thrive in high radiation environments. Its ruminant digestive tract is composed of six bionic stomachs, reinforced with a lead-lined biolattice designed to extract residual radioactive material from grass cells. This radioactive material is then deposited in crystal-like formations that pierce the hard skin of the creature. This crystals can be harvested periodically, and refined into uranium in a standard chemfuel refinery.\n\nThe technology behind creating such carefully engineered creatures is completely out of reach of most Rim societies, so a radyak is a valued acquisition indeed.</AA_Radyak.description>
+  <AA_Radyak.description>辐射牦牛是一种培育用来在高辐射环境中繁衍生息的温顺草食动物。它的反刍消化道由六个仿生胃构成，内衬含铅生物晶格，专门用于从草叶细胞中提取残留的放射性物质。这些放射性物质随后会沉积成结晶状结构，刺穿它的坚硬表皮。这些结晶可定期采集，并在标准化合燃料精炼机中精炼为铀。\n\n创造如此精密基因工程生物的技术远远超出了绝大多数边缘社会的能力范围，因此一头辐射牦牛无疑是弥足珍贵的宝物。</AA_Radyak.description>
   <!--EN: radyak-->
-  <AA_Radyak.label>radyak</AA_Radyak.label>
+  <AA_Radyak.label>辐射牦牛</AA_Radyak.label>
   <!--EN: head-->
-  <AA_Radyak.tools.0.label>head</AA_Radyak.tools.0.label>
+  <AA_Radyak.tools.0.label>头部</AA_Radyak.tools.0.label>
   <!--EN: left hoof-->
-  <AA_Radyak.tools.1.label>left hoof</AA_Radyak.tools.1.label>
+  <AA_Radyak.tools.1.label>左蹄</AA_Radyak.tools.1.label>
   <!--EN: right hoof-->
-  <AA_Radyak.tools.2.label>right hoof</AA_Radyak.tools.2.label>
+  <AA_Radyak.tools.2.label>右蹄</AA_Radyak.tools.2.label>
 </LanguageData>

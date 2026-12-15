@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Bakes to Bakes category-->
-  <DSC_VCookingE_CreateMealsSubcategories_DavaiBakes.description>Move Bakes to Bakes category</DSC_VCookingE_CreateMealsSubcategories_DavaiBakes.description>
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiBakes.description>将烘焙食品移动至“烘焙食品”分类</DSC_VCookingE_CreateMealsSubcategories_DavaiBakes.description>
   <!--EN: Move Deep fried meals to Deep fried category-->
-  <DSC_VCookingE_CreateMealsSubcategories_DavaiDeepFried.description>Move Deep fried meals to Deep fried category</DSC_VCookingE_CreateMealsSubcategories_DavaiDeepFried.description>
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiDeepFried.description>将油炸食品移动至“油炸食品”分类</DSC_VCookingE_CreateMealsSubcategories_DavaiDeepFried.description>
   <!--EN: Move Desserts to Desserts category-->
-  <DSC_VCookingE_CreateMealsSubcategories_DavaiDesserts.description>Move Desserts to Desserts category</DSC_VCookingE_CreateMealsSubcategories_DavaiDesserts.description>
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiDesserts.description>将甜点移动至“甜点”分类</DSC_VCookingE_CreateMealsSubcategories_DavaiDesserts.description>
   <!--EN: Move Grills to Grills category-->
-  <DSC_VCookingE_CreateMealsSubcategories_DavaiGrills.description>Move Grills to Grills category</DSC_VCookingE_CreateMealsSubcategories_DavaiGrills.description>
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiGrills.description>将烧烤食品移动至“烧烤”分类</DSC_VCookingE_CreateMealsSubcategories_DavaiGrills.description>
   <!--EN: Move Ruined grills to Ruined grills category-->
-  <DSC_VCookingE_CreateMealsSubcategories_DavaiRuinedGrills.description>Move Ruined grills to Ruined grills category</DSC_VCookingE_CreateMealsSubcategories_DavaiRuinedGrills.description>
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiRuinedGrills.description>将烤糊的烧烤移动至“烤糊的烧烤”分类</DSC_VCookingE_CreateMealsSubcategories_DavaiRuinedGrills.description>
   <!--EN: Move Soups to Soups category-->
-  <DSC_VCookingE_CreateMealsSubcategories_DavaiSoups.description>Move Soups to Soups category</DSC_VCookingE_CreateMealsSubcategories_DavaiSoups.description>
+  <DSC_VCookingE_CreateMealsSubcategories_DavaiSoups.description>将汤类移动至“汤类”分类</DSC_VCookingE_CreateMealsSubcategories_DavaiSoups.description>
   <!--EN: Move to Basic meals category-->
-  <DSC_VCookingE_CreateMealsSubcategories_VCE_MealGourmet.description>Move to Basic meals category</DSC_VCookingE_CreateMealsSubcategories_VCE_MealGourmet.description>
+  <DSC_VCookingE_CreateMealsSubcategories_VCE_MealGourmet.description>移动至“基础餐食”分类</DSC_VCookingE_CreateMealsSubcategories_VCE_MealGourmet.description>
   <!--EN: Remove Canned foods from Meals category-->
-  <DSC_VCookingE_RemoveCannedFoodFromMeals.description>Remove Canned foods from Meals category</DSC_VCookingE_RemoveCannedFoodFromMeals.description>
+  <DSC_VCookingE_RemoveCannedFoodFromMeals.description>将罐头食品从“餐食”分类中移除</DSC_VCookingE_RemoveCannedFoodFromMeals.description>
   <!--EN: Remove Cheese from Meals category-->
-  <DSC_VCookingE_RemoveCheeseFromMealsCategory.description>Remove Cheese from Meals category</DSC_VCookingE_RemoveCheeseFromMealsCategory.description>
+  <DSC_VCookingE_RemoveCheeseFromMealsCategory.description>将奶酪从“餐食”分类中移除</DSC_VCookingE_RemoveCheeseFromMealsCategory.description>
 </LanguageData>

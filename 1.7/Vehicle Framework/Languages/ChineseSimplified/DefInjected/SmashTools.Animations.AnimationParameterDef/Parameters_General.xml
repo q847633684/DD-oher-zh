@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Is Disabled-->
-  <VF_VehicleIsDisabled.label>Is Disabled</VF_VehicleIsDisabled.label>
+  <VF_VehicleIsDisabled.label>已瘫痪</VF_VehicleIsDisabled.label>
   <!--EN: Is Drafted-->
-  <VF_VehicleIsIgnitionOn.label>Is Drafted</VF_VehicleIsIgnitionOn.label>
+  <VF_VehicleIsIgnitionOn.label>已征召</VF_VehicleIsIgnitionOn.label>
   <!--EN: Is Moving-->
-  <VF_VehicleIsMoving.label>Is Moving</VF_VehicleIsMoving.label>
+  <VF_VehicleIsMoving.label>正在移动</VF_VehicleIsMoving.label>
 </LanguageData>

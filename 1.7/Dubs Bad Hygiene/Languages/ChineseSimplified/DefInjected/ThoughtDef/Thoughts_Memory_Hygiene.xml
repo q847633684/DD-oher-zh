@@ -13,9 +13,9 @@
   <!--EN: cold water-->
   <ColdWater.stages.0.label>水是冷的</ColdWater.stages.0.label>
   <!--EN: There was nowhere to go, so I went in my vac suit.-->
-  <DBHRelievedInVacSuit.stages.0.description>There was nowhere to go, so I went in my vac suit.</DBHRelievedInVacSuit.stages.0.description>
+  <DBHRelievedInVacSuit.stages.0.description>无处可去，我只能在宇航服里解决了。</DBHRelievedInVacSuit.stages.0.description>
   <!--EN: relieved in vac suit-->
-  <DBHRelievedInVacSuit.stages.0.label>relieved in vac suit</DBHRelievedInVacSuit.stages.0.label>
+  <DBHRelievedInVacSuit.stages.0.label>在宇航服内如厕</DBHRelievedInVacSuit.stages.0.label>
   <!--EN: Drank refreshing clean water.-->
   <DrankCleanWater.stages.0.description>喝了洁净清爽的水。</DrankCleanWater.stages.0.description>
   <!--EN: refreshed-->

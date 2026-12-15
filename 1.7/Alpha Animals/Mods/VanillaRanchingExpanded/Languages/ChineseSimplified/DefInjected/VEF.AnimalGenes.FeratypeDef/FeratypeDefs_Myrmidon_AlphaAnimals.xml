@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: An ant-like creature created as a replacement for the ubiquitous boomalope. Chemfuel Myrmidons consume both meat and vegetables and ferment them into a powerful chemfuel mixture, which can be periodically extracted from the animal.-->
-  <AA_ChemfuelMyrmidon.description>An ant-like creature created as a replacement for the ubiquitous boomalope. Chemfuel Myrmidons consume both meat and vegetables and ferment them into a powerful chemfuel mixture, which can be periodically extracted from the animal.</AA_ChemfuelMyrmidon.description>
+  <AA_ChemfuelMyrmidon.description>一种形似蚂蚁的生物，被创造出来以替代随处可见的爆炸羊。化合燃料蚁兽既吃肉也吃素，并将其发酵成强效的化合燃料混合物，可定期从其体内提取。</AA_ChemfuelMyrmidon.description>
   <!--EN: myrmidon-->
-  <AA_ChemfuelMyrmidon.label>myrmidon</AA_ChemfuelMyrmidon.label>
+  <AA_ChemfuelMyrmidon.label>化合燃料蚁兽</AA_ChemfuelMyrmidon.label>
 </LanguageData>

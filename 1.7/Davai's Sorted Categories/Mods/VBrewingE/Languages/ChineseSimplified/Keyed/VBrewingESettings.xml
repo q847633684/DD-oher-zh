@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Musts and syrups category to Foods category-->
-  <Davai_MoveMustsAndSyrupsCategoryToFoodsCategory_Label>Move Musts and syrups category to Foods category</Davai_MoveMustsAndSyrupsCategoryToFoodsCategory_Label>
+  <Davai_MoveMustsAndSyrupsCategoryToFoodsCategory_Label>将“果浆与糖浆”分类移动至“食物”分类下</Davai_MoveMustsAndSyrupsCategoryToFoodsCategory_Label>
   <!--EN: Remove Juice from Meals category-->
-  <Davai_RemoveJuiceFromMealsCategory_Label>Remove Juice from Meals category</Davai_RemoveJuiceFromMealsCategory_Label>
+  <Davai_RemoveJuiceFromMealsCategory_Label>将果汁从“餐食”分类中移除</Davai_RemoveJuiceFromMealsCategory_Label>
   <!--EN: Juice will remain only in Drinks category.-->
-  <Davai_RemoveJuiceFromMealsCategory_Tooltip>Juice will remain only in Drinks category.</Davai_RemoveJuiceFromMealsCategory_Tooltip>
+  <Davai_RemoveJuiceFromMealsCategory_Tooltip>果汁将仅保留在“饮品”分类中。</Davai_RemoveJuiceFromMealsCategory_Tooltip>
 </LanguageData>

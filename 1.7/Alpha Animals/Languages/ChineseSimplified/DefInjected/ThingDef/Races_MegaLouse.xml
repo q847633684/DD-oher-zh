@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A large genetically engineered pill-bug. These creatures once served as the frontline skirmishers of an insectoid hive; A collection of genetically modified insects made as a weapon against Mechanoid invasions. Their job consisted of reducing lone Mechanoid infantry to Swiss cheese; And they were good at it. Even the mighty Centipede was no match against the swarm of spikes.\n\nNowadays, they can be found roaming in packs that are a joke compared to their former numbers and with killer instincts that yearn to be reawakened once more.\n\n<color=#E5E54C>Gameplay effect:</color> Causes additional damage when fighting against mechanoids.-->
-  <AA_MegaLouse.description>A large genetically engineered pill-bug. These creatures once served as the frontline skirmishers of an insectoid hive; A collection of genetically modified insects made as a weapon against Mechanoid invasions. Their job consisted of reducing lone Mechanoid infantry to Swiss cheese; And they were good at it. Even the mighty Centipede was no match against the swarm of spikes.\n\nNowadays, they can be found roaming in packs that are a joke compared to their former numbers and with killer instincts that yearn to be reawakened once more.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; Causes additional damage when fighting against mechanoids.</AA_MegaLouse.description>
+  <AA_MegaLouse.description>一种经过基因工程改造的巨型潮虫。这些生物曾担任虫族巢穴的前线散兵——那是一群专为对抗机械族入侵而制造的基因改造昆虫。它们的职责是将落单的机械族步兵打成马蜂窝，而且干得相当出色。就连强悍的机械蜈蚣也抵挡不住铺天盖地的尖刺雨。\n\n如今，它们成群游荡的规模与昔日相比简直不值一提，但骨子里的杀戮本能仍渴望着再度苏醒。\n\n&lt;color=#E5E54C&gt;游戏机制效果：&lt;/color&gt;对抗机械族时造成额外伤害。</AA_MegaLouse.description>
   <!--EN: megalouse-->
-  <AA_MegaLouse.label>megalouse</AA_MegaLouse.label>
+  <AA_MegaLouse.label>巨型潮虫</AA_MegaLouse.label>
   <!--EN: tusks-->
-  <AA_MegaLouse.tools.0.label>tusks</AA_MegaLouse.tools.0.label>
+  <AA_MegaLouse.tools.0.label>獠牙</AA_MegaLouse.tools.0.label>
   <!--EN: head-->
-  <AA_MegaLouse.tools.1.label>head</AA_MegaLouse.tools.1.label>
+  <AA_MegaLouse.tools.1.label>头部</AA_MegaLouse.tools.1.label>
 </LanguageData>

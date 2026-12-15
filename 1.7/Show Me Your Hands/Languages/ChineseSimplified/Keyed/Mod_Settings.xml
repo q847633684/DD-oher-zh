@@ -1,157 +1,157 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Base handsize: {0}-->
-  <SMYH.basehandsize.label>Base handsize: {0}</SMYH.basehandsize.label>
+  <SMYH.basehandsize.label>基础手部尺寸：{0}</SMYH.basehandsize.label>
   <!--EN: The base handsize before any bodysize-recalculations-->
-  <SMYH.basehandsize.tooltip>The base handsize before any bodysize-recalculations</SMYH.basehandsize.tooltip>
+  <SMYH.basehandsize.tooltip>进行体型重新计算前的基础手部尺寸</SMYH.basehandsize.tooltip>
   <!--EN: Modified data copied to clipboard.-->
-  <SMYH.copied>Modified data copied to clipboard.</SMYH.copied>
+  <SMYH.copied>已将修改的数据复制到剪贴板。</SMYH.copied>
   <!--EN: Copy all-->
-  <SMYH.copy.button>Copy all</SMYH.copy.button>
+  <SMYH.copy.button>全部复制</SMYH.copy.button>
   <!--EN: Settings copied-->
-  <SMYH.copy.info>Settings copied</SMYH.copy.info>
+  <SMYH.copy.info>已复制设置</SMYH.copy.info>
   <!--EN: Copy manual values-->
-  <SMYH.copy.label>Copy manual values</SMYH.copy.label>
+  <SMYH.copy.label>复制手动设定值</SMYH.copy.label>
   <!--EN: Copies the changed values to a XML-format that can be used to create better default definitions-->
-  <SMYH.copy.tooltip>Copies the changed values to a XML-format that can be used to create better default definitions</SMYH.copy.tooltip>
+  <SMYH.copy.tooltip>将已更改的数值复制为 XML 格式，可用于制作更佳的默认定义</SMYH.copy.tooltip>
   <!--EN: Copy settings-->
-  <SMYH.copyone.button>Copy settings</SMYH.copyone.button>
+  <SMYH.copyone.button>复制设置</SMYH.copyone.button>
   <!--EN: Copy selected-->
-  <SMYH.copyselected.button>Copy selected</SMYH.copyselected.button>
+  <SMYH.copyselected.button>复制所选</SMYH.copyselected.button>
   <!--EN: {0}°-->
   <SMYH.degree>{0}°</SMYH.degree>
   <!--EN: Left-click drag to set the main-hand position, right-click drag to set the off-hand position.-->
-  <SMYH.draginfo>Left-click drag to set the main-hand position, right-click drag to set the off-hand position.</SMYH.draginfo>
+  <SMYH.draginfo>左键拖动设置主手位置，右键拖动设置副手位置。</SMYH.draginfo>
   <!--EN: Error, could not find handinfo of {0} in the database-->
-  <SMYH.error.hands>Error, could not find handinfo of {0} in the database</SMYH.error.hands>
+  <SMYH.error.hands>错误：数据库中找不到 {0} 的手部信息</SMYH.error.hands>
   <!--EN: Error, could not find texture info of {0} in the database-->
-  <SMYH.error.texture>Error, could not find texture info of {0} in the database</SMYH.error.texture>
+  <SMYH.error.texture>错误：数据库中找不到 {0} 的贴图信息</SMYH.error.texture>
   <!--EN: Error, could not find weapon {0} in the database-->
-  <SMYH.error.weapon>Error, could not find weapon {0} in the database</SMYH.error.weapon>
+  <SMYH.error.weapon>错误：数据库中找不到武器 {0}</SMYH.error.weapon>
   <!--EN: Enable verbose logging-->
-  <SMYH.logging.label>Enable verbose logging</SMYH.logging.label>
+  <SMYH.logging.label>启用详细日志</SMYH.logging.label>
   <!--EN: Shows verbose logging, for finding errors-->
-  <SMYH.logging.tooltip>Shows verbose logging, for finding errors</SMYH.logging.tooltip>
+  <SMYH.logging.tooltip>显示详细日志，用于排查错误</SMYH.logging.tooltip>
   <!--EN: Main hand horizontal-->
-  <SMYH.mainhandhorizontal.label>Main hand horizontal</SMYH.mainhandhorizontal.label>
+  <SMYH.mainhandhorizontal.label>主手水平偏移</SMYH.mainhandhorizontal.label>
   <!--EN: Main hand rotation-->
-  <SMYH.mainhandrotation.label>Main hand rotation</SMYH.mainhandrotation.label>
+  <SMYH.mainhandrotation.label>主手旋转角度</SMYH.mainhandrotation.label>
   <!--EN: Main hand vertical-->
-  <SMYH.mainhandvertical.label>Main hand vertical</SMYH.mainhandvertical.label>
+  <SMYH.mainhandvertical.label>主手垂直偏移</SMYH.mainhandvertical.label>
   <!--EN: Try to match armor color-->
-  <SMYH.matcharmor.label>Try to match armor color</SMYH.matcharmor.label>
+  <SMYH.matcharmor.label>尝试匹配护甲颜色</SMYH.matcharmor.label>
   <!--EN: If the pawn is wearing an armor that covers the hands, the color of the hands will try to match the armors color-->
-  <SMYH.matcharmor.tooltip>If the pawn is wearing an armor that covers the hands, the color of the hands will try to match the armors color</SMYH.matcharmor.tooltip>
+  <SMYH.matcharmor.tooltip>如果人物穿着覆盖手部的护甲，手部颜色将尝试与护甲颜色保持一致</SMYH.matcharmor.tooltip>
   <!--EN: Try to match replaced hands-->
-  <SMYH.matchartificiallimb.label>Try to match replaced hands</SMYH.matchartificiallimb.label>
+  <SMYH.matchartificiallimb.label>尝试匹配义肢手部</SMYH.matchartificiallimb.label>
   <!--EN: If the pawns hands are replaced with an artificial hand, it will try to show the color of the artificial limb instead-->
-  <SMYH.matchartificiallimb.tooltip>If the pawns hands are replaced with an artificial hand, it will try to show the color of the artificial limb instead</SMYH.matchartificiallimb.tooltip>
+  <SMYH.matchartificiallimb.tooltip>如果人物的手部被替换为仿生/义肢手，将尝试显示义肢的颜色</SMYH.matchartificiallimb.tooltip>
   <!--EN: Dont show missing hands-->
-  <SMYH.matchhandamounts.label>Dont show missing hands</SMYH.matchhandamounts.label>
+  <SMYH.matchhandamounts.label>不显示缺失的手</SMYH.matchhandamounts.label>
   <!--EN: If the pawn is missing a hand, it will only show the main-hand on two-handed weapons-->
-  <SMYH.matchhandamounts.tooltip>If the pawn is missing a hand, it will only show the main-hand on two-handed weapons</SMYH.matchhandamounts.tooltip>
+  <SMYH.matchhandamounts.tooltip>如果人物缺少一只手，持握双手武器时将仅显示主手</SMYH.matchhandamounts.tooltip>
   <!--EN: Uses no hands-->
-  <SMYH.nohands.label>Uses no hands</SMYH.nohands.label>
+  <SMYH.nohands.label>不使用手部</SMYH.nohands.label>
   <!--EN: Off hand horizontal-->
-  <SMYH.offhandhorizontal.label>Off hand horizontal</SMYH.offhandhorizontal.label>
+  <SMYH.offhandhorizontal.label>副手水平偏移</SMYH.offhandhorizontal.label>
   <!--EN: Off hand rotation-->
-  <SMYH.offhandrotation.label>Off hand rotation</SMYH.offhandrotation.label>
+  <SMYH.offhandrotation.label>副手旋转角度</SMYH.offhandrotation.label>
   <!--EN: Off hand vertical-->
-  <SMYH.offhandvertical.label>Off hand vertical</SMYH.offhandvertical.label>
+  <SMYH.offhandvertical.label>副手垂直偏移</SMYH.offhandvertical.label>
   <!--EN: Paste settings-->
-  <SMYH.paste.button>Paste settings</SMYH.paste.button>
+  <SMYH.paste.button>粘贴设置</SMYH.paste.button>
   <!--EN: Settings pasted-->
-  <SMYH.paste.info>Settings pasted</SMYH.paste.info>
+  <SMYH.paste.info>已粘贴设置</SMYH.paste.info>
   <!--EN: Render behind weapon-->
-  <SMYH.renderbehind.label>Render behind weapon</SMYH.renderbehind.label>
+  <SMYH.renderbehind.label>在武器后方渲染</SMYH.renderbehind.label>
   <!--EN: Assume replacement renderers draw weapons-->
-  <SMYH.replacementrenderer.label>Assume replacement renderers draw weapons</SMYH.replacementrenderer.label>
+  <SMYH.replacementrenderer.label>假定替代渲染器会绘制武器</SMYH.replacementrenderer.label>
   <!--EN: Enable if a mod skips the normal weapon-drawing method and weapon hands disappear. This only helps replacements that still call that method. Hands may appear on deliberately hidden weapons, or be positioned incorrectly.-->
-  <SMYH.replacementrenderer.tooltip>Enable if a mod skips the normal weapon-drawing method and weapon hands disappear. This only helps replacements that still call that method. Hands may appear on deliberately hidden weapons, or be positioned incorrectly.</SMYH.replacementrenderer.tooltip>
+  <SMYH.replacementrenderer.tooltip>如果某个模组跳过了常规的武器绘制方法导致武器手部消失，请启用此项。仅对仍调用该方法的替代渲染器有效。启用后可能会导致本应隐藏的武器显示手部，或手部位置错位。</SMYH.replacementrenderer.tooltip>
   <!--EN: Reposition hands on oversized weapons-->
-  <SMYH.repositionhands.label>Reposition hands on oversized weapons</SMYH.repositionhands.label>
+  <SMYH.repositionhands.label>重新定位超大武器的手部位置</SMYH.repositionhands.label>
   <!--EN: Will compensate for weapons that have a larger draw-size. This option can be turned off in some cases where another mod overrides the draw-size, for example the animations in Yayo Combat 3.-->
-  <SMYH.repositionhands.tooltip>Will compensate for weapons that have a larger draw-size. This option can be turned off in some cases where another mod overrides the draw-size, for example the animations in Yayo Combat 3.</SMYH.repositionhands.tooltip>
+  <SMYH.repositionhands.tooltip>对绘制尺寸较大的武器进行手部位置补偿。若其他模组覆盖了绘制尺寸（例如 Yayo Combat 3 的动画），可关闭此选项。</SMYH.repositionhands.tooltip>
   <!--EN: Reset-->
-  <SMYH.reset.button>Reset</SMYH.reset.button>
+  <SMYH.reset.button>重置</SMYH.reset.button>
   <!--EN: Reset all-->
-  <SMYH.resetall.button>Reset all</SMYH.resetall.button>
+  <SMYH.resetall.button>全部重置</SMYH.resetall.button>
   <!--EN: This will remove ALL saved hand-setting for ALL weapons and reload the default settings-->
-  <SMYH.resetall.confirm>This will remove ALL saved hand-setting for ALL weapons and reload the default settings</SMYH.resetall.confirm>
+  <SMYH.resetall.confirm>这将移除所有武器已保存的手部设置并重新加载默认设置</SMYH.resetall.confirm>
   <!--EN: Manual config reset-->
-  <SMYH.resetall.label>Manual config reset</SMYH.resetall.label>
+  <SMYH.resetall.label>重置手动配置</SMYH.resetall.label>
   <!--EN: Reset all defined hand-settings-->
-  <SMYH.resetall.tooltip>Reset all defined hand-settings</SMYH.resetall.tooltip>
+  <SMYH.resetall.tooltip>重置所有已定义的手部设置</SMYH.resetall.tooltip>
   <!--EN: Reset selected-->
-  <SMYH.resetselected.button>Reset selected</SMYH.resetselected.button>
+  <SMYH.resetselected.button>重置所选</SMYH.resetselected.button>
   <!--EN: This will remove all saved hand-setting for the mod {0}-->
-  <SMYH.resetselected.confirm>This will remove all saved hand-setting for the mod {0}</SMYH.resetselected.confirm>
+  <SMYH.resetselected.confirm>这将移除模组 {0} 的所有已保存手部设置</SMYH.resetselected.confirm>
   <!--EN: This will remove any saved hand-setting for the weapon and reload the default settings-->
-  <SMYH.resetsingle.confirm>This will remove any saved hand-setting for the weapon and reload the default settings</SMYH.resetsingle.confirm>
+  <SMYH.resetsingle.confirm>这将移除该武器已保存的手部设置并重新加载默认设置</SMYH.resetsingle.confirm>
   <!--EN: Resize hands based on body-drawsize-->
-  <SMYH.resizehands.label>Resize hands based on body-drawsize</SMYH.resizehands.label>
+  <SMYH.resizehands.label>根据体型绘制尺寸调整手部大小</SMYH.resizehands.label>
   <!--EN: Tries to match the size of the pawn when drawing the hands. This can look strange if the race-definition uses unexpected values.-->
-  <SMYH.resizehands.tooltip>Tries to match the size of the pawn when drawing the hands. This can look strange if the race-definition uses unexpected values.</SMYH.resizehands.tooltip>
+  <SMYH.resizehands.tooltip>绘制手部时尝试匹配人物的体型大小。如果种族定义使用了异常数值，显示效果可能会比较奇怪。</SMYH.resizehands.tooltip>
   <!--EN: Use the scroll wheel to rotate the hands, hold SHIFT for faster rotation-->
-  <SMYH.rotate>Use the scroll wheel to rotate the hands, hold SHIFT for faster rotation</SMYH.rotate>
+  <SMYH.rotate>使用鼠标滚轮旋转手部，按住 SHIFT 键可加快旋转速度</SMYH.rotate>
   <!--EN: Enable rotation support-->
-  <SMYH.rotation.label>Enable rotation support</SMYH.rotation.label>
+  <SMYH.rotation.label>启用旋转支持</SMYH.rotation.label>
   <!--EN: Allows defining custom rotation of hands, this will only have effect when using a non-standard hand-texture-->
-  <SMYH.rotation.tooltip>Allows defining custom rotation of hands, this will only have effect when using a non-standard hand-texture</SMYH.rotation.tooltip>
+  <SMYH.rotation.tooltip>允许自定义手部旋转角度，仅在使用非标准手部贴图时生效</SMYH.rotation.tooltip>
   <!--EN: Save-->
-  <SMYH.save.button>Save</SMYH.save.button>
+  <SMYH.save.button>保存</SMYH.save.button>
   <!--EN: Search by weapon name, defname or modname-->
-  <SMYH.search.tooltip>Search by weapon name, defname or modname</SMYH.search.tooltip>
+  <SMYH.search.tooltip>按武器名称、Def 名称或模组名称搜索</SMYH.search.tooltip>
   <!--EN: Settings-->
-  <SMYH.settings>Settings</SMYH.settings>
+  <SMYH.settings>设置</SMYH.settings>
   <!--EN: Show hands when crawling-->
-  <SMYH.showcrawling.label>Show hands when crawling</SMYH.showcrawling.label>
+  <SMYH.showcrawling.label>爬行时显示手部</SMYH.showcrawling.label>
   <!--EN: Will show hands when the pawn is knocked down and crawling-->
-  <SMYH.showcrawling.tooltip>Will show hands when the pawn is knocked down and crawling</SMYH.showcrawling.tooltip>
+  <SMYH.showcrawling.tooltip>人物倒地爬行时显示手部</SMYH.showcrawling.tooltip>
   <!--EN: Only show on colonists-->
-  <SMYH.showhandscolonistsonly.label>Only show on colonists</SMYH.showhandscolonistsonly.label>
+  <SMYH.showhandscolonistsonly.label>仅在殖民者身上显示</SMYH.showhandscolonistsonly.label>
   <!--EN: Hands will only be shown on colonists, slaves, colony mechs and other player controlled pawns.-->
-  <SMYH.showhandscolonistsonly.tooltip>Hands will only be shown on colonists, slaves, colony mechs and other player controlled pawns.</SMYH.showhandscolonistsonly.tooltip>
+  <SMYH.showhandscolonistsonly.tooltip>仅在殖民者、奴隶、殖民地机械体及其他玩家控制的人物身上显示手部。</SMYH.showhandscolonistsonly.tooltip>
   <!--EN: Show {0} hidden weapons-->
-  <SMYH.showhidden>Show {0} hidden weapons</SMYH.showhidden>
+  <SMYH.showhidden>显示 {0} 件隐藏武器</SMYH.showhidden>
   <!--EN: Enabled races-->
-  <SMYH.showonraces.label>Enabled races</SMYH.showonraces.label>
+  <SMYH.showonraces.label>启用的种族</SMYH.showonraces.label>
   <!--EN: Reset-->
-  <SMYH.showonraces.reset>Reset</SMYH.showonraces.reset>
+  <SMYH.showonraces.reset>重置</SMYH.showonraces.reset>
   <!--EN: Search-->
-  <SMYH.showonraces.search>Search</SMYH.showonraces.search>
+  <SMYH.showonraces.search>搜索</SMYH.showonraces.search>
   <!--EN: Always show hands-->
-  <SMYH.showothertimes.label>Always show hands</SMYH.showothertimes.label>
+  <SMYH.showothertimes.label>始终显示手部</SMYH.showothertimes.label>
   <!--EN: Will draw static hands at the sides of the pawn when not doing something else with them, some issues have been reported and Im working on a better way of doing this-->
-  <SMYH.showothertimes.tooltip>Will draw static hands at the sides of the pawn when not doing something else with them, some issues have been reported and Im working on a better way of doing this</SMYH.showothertimes.tooltip>
+  <SMYH.showothertimes.tooltip>当人物双手空闲时在身体两侧绘制静态手部。目前已收到部分问题反馈，正在寻找更好的实现方式</SMYH.showothertimes.tooltip>
   <!--EN: Show hands when carrying things-->
-  <SMYH.showwhencarry.label>Show hands when carrying things</SMYH.showwhencarry.label>
+  <SMYH.showwhencarry.label>搬运物品时显示手部</SMYH.showwhencarry.label>
   <!--EN: Will draw hands when pawns are carrying things-->
-  <SMYH.showwhencarry.tooltip>Will draw hands when pawns are carrying things</SMYH.showwhencarry.tooltip>
+  <SMYH.showwhencarry.tooltip>当人物搬运物品时绘制手部</SMYH.showwhencarry.tooltip>
   <!--EN: Style:-->
-  <SMYH.style.label>Style:</SMYH.style.label>
+  <SMYH.style.label>样式：</SMYH.style.label>
   <!--EN: Default-->
-  <SMYH.styledefault.label>Default</SMYH.styledefault.label>
+  <SMYH.styledefault.label>默认</SMYH.styledefault.label>
   <!--EN: Summary-->
-  <SMYH.summary>Summary</SMYH.summary>
+  <SMYH.summary>概览</SMYH.summary>
   <!--EN: Click on a mod-name to filter the list to only show weapons from that mod-->
-  <SMYH.summary.tooltip>Click on a mod-name to filter the list to only show weapons from that mod</SMYH.summary.tooltip>
+  <SMYH.summary.tooltip>点击模组名称以筛选列表，仅显示该模组的武器</SMYH.summary.tooltip>
   <!--EN: Uses two hands-->
-  <SMYH.twohands.label>Uses two hands</SMYH.twohands.label>
+  <SMYH.twohands.label>使用双手</SMYH.twohands.label>
   <!--EN: INFO \nUI-scale is not set to 1.0x. The settings GUI will look strange for some weapons.-->
-  <SMYH.uiscale.label>INFO \nUI-scale is not set to 1.0x. The settings GUI will look strange for some weapons.</SMYH.uiscale.label>
+  <SMYH.uiscale.label>提示 \n界面缩放当前未设为 1.0x，部分武器的设置界面可能会显示异常。</SMYH.uiscale.label>
   <!--EN: Some weapons need to be rotated as their texture dose not have the default angle. The rotation-function has issues when the UI-scale is set to anything else than 1.0x. It does not need to be changed for the settings to have effect.-->
-  <SMYH.uiscale.tooltip>Some weapons need to be rotated as their texture dose not have the default angle. The rotation-function has issues when the UI-scale is set to anything else than 1.0x. It does not need to be changed for the settings to have effect.</SMYH.uiscale.tooltip>
+  <SMYH.uiscale.tooltip>部分武器因贴图角度非默认而需要旋转。当界面缩放不为 1.0x 时，旋转功能会出现显示异常，但无需更改缩放设置即可让配置生效。</SMYH.uiscale.tooltip>
   <!--EN: Undo-->
-  <SMYH.undo.button>Undo</SMYH.undo.button>
+  <SMYH.undo.button>撤销</SMYH.undo.button>
   <!--EN: Unknown-->
-  <SMYH.unknown>Unknown</SMYH.unknown>
+  <SMYH.unknown>未知</SMYH.unknown>
   <!--EN: Installed mod-version: {0}-->
-  <SMYH.version.label>Installed mod-version: {0}</SMYH.version.label>
+  <SMYH.version.label>已安装的模组版本：{0}</SMYH.version.label>
   <!--EN: Has custom settings included in the mod-->
-  <SMYH.weaponrow.cyan>Has custom settings included in the mod</SMYH.weaponrow.cyan>
+  <SMYH.weaponrow.cyan>模组内置自定义设置</SMYH.weaponrow.cyan>
   <!--EN: Has personal settings defined by the player-->
-  <SMYH.weaponrow.green>Has personal settings defined by the player</SMYH.weaponrow.green>
+  <SMYH.weaponrow.green>玩家自定义的个人设置</SMYH.weaponrow.green>
   <!--EN: Uses the default settings-->
-  <SMYH.weaponrow.red>Uses the default settings</SMYH.weaponrow.red>
+  <SMYH.weaponrow.red>使用默认设置</SMYH.weaponrow.red>
 </LanguageData>

@@ -199,7 +199,7 @@
     <li>good_opinion-&gt;是的,[RECIPIENT_nameDef]你好吗？我们走吧!</li>
   </Billiards_ready.logRulesInitiator.rulesStrings>
   <!--EN: billiards — smart move-->
-  <Billiards_smart.label>台球桌-smart move</Billiards_smart.label>
+  <Billiards_smart.label>台球桌——妙招</Billiards_smart.label>
   <Billiards_smart.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]-->
     <li>r_logentry-&gt;…</li>
@@ -444,7 +444,7 @@
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;Forget it.-->
     <li>r_logentry(INITIATOR_opinion&lt;0)-&gt; 算了吧。</li>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;Hmph. Never mind.-->
-    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt; Hmph。算了吧。</li>
+    <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;哼，算了吧。</li>
     <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
     <!--EN: good_opinion-&gt;Uhhh, never mind. I forgot.-->
@@ -514,11 +514,11 @@
     <!--EN: keep_clean-&gt;let's keep it [clean]!-->
     <li>gorgeous-&gt;令人惊叹</li>
     <!--EN: keep_clean-&gt;we'll have to keep it [clean]!-->
-    <li>keep_clean-&gt;让我们保持它[clean]不!</li>
+    <li>keep_clean-&gt;让我们保持这里[clean]！</li>
     <!--EN: keep_clean-&gt;I hope it stays [clean]!-->
-    <li>keep_clean-&gt;我们将不得不保管它[clean]不!</li>
+    <li>keep_clean-&gt;我们得保持这里[clean]！</li>
     <!--EN: ugly-&gt;ugly-->
-    <li>keep_clean-&gt;我希望它能留下来[clean]不!</li>
+    <li>keep_clean-&gt;我希望能一直保持[clean]！</li>
     <!--EN: ugly-&gt;hideous-->
     <li>ugly-&gt;丑陋</li>
     <!--EN: ugly-&gt;horrible-->
@@ -598,15 +598,15 @@
     <!--EN: idle(INITIATOR_opinion&gt;=0)-&gt;Mmm... you might be right — but I'd rather say it looks like [a_cloudshape].-->
     <li>idle(INITIATOR_opinion&gt;=0)-&gt; 嗯... 你可能是对的-但我宁愿说它看起来[a_cloudshape]。</li>
     <!--EN: a_cloudshape-&gt;a [Animal]-->
-    <li>a_cloudshape-&gt;a[Animal]</li>
+    <li>a_cloudshape-&gt;一只[Animal]</li>
     <!--EN: a_cloudshape-&gt;a [Apparel]-->
-    <li>a_cloudshape-&gt;a[Apparel]</li>
+    <li>a_cloudshape-&gt;一件[Apparel]</li>
     <!--EN: a_cloudshape-&gt;a [TreeType]-->
-    <li>a_cloudshape-&gt;a[TreeType]</li>
+    <li>a_cloudshape-&gt;一棵[TreeType]</li>
     <!--EN: a_cloudshape-&gt;a [Vegetable]-->
-    <li>a_cloudshape-&gt;a[Vegetable]</li>
+    <li>a_cloudshape-&gt;一根[Vegetable]</li>
     <!--EN: a_cloudshape-&gt;a [Weapon]-->
-    <li>a_cloudshape-&gt;a[Weapon]</li>
+    <li>a_cloudshape-&gt;一把[Weapon]</li>
     <!--EN: r_logentry-&gt;[busy]-->
     <li>r_logentry-&gt;[busy]</li>
     <!--EN: busy(INITIATOR_opinion&lt;0)-&gt;...-->
@@ -650,7 +650,7 @@
     <!--EN: good_opinion(INITIATOR_social_level&gt;=5)-&gt;Prosit!-->
     <li>good_opinion(INITIATOR_medical_level&gt;=5)-&gt; 不要喝太多,[RECIPIENT_nameDef]-你可能会得肝硬化。</li>
     <!--EN: good_opinion(INITIATOR_trait==ascetic)-&gt;You don't need that beer to be happy, you know?-->
-    <li>good_opinion(INITIATOR_social_level&gt;=5)-&gt; Prosit!</li>
+    <li>good_opinion(INITIATOR_social_level&gt;=5)-&gt;干杯！</li>
     <!--EN: good_opinion-&gt;Cheers!-->
     <li>good_opinion(INITIATOR_trait==ascetic)-&gt; 你不需要啤酒就能开心，知道吗？</li>
     <!--EN: good_opinion-&gt;Here's to you, [recipient]!-->
@@ -870,13 +870,13 @@
     <!--EN: r_logentry(INITIATOR_opinion&gt;=-5,INITIATOR_thoughtDefName==Pain,priority=1)-&gt;[good_opinion_pain]-->
     <li>r_logentry(INITIATOR_opinion&gt;=-5,INITIATOR_thoughtDefName==Pain,priority=1)-&gt;[good_opinion_pain]</li>
     <!--EN: good_opinion_pain(INITIATOR_mood&gt;=0.7)-&gt;I'm in pain, but I'm sure it'll end soon! [whataboutyou]-->
-    <li>good_opinion_pain(INITIATOR_mood&gt;=0.7)-&gt; 我在疼痛,但我确信它很快就会结束![whataboutyou]</li>
+    <li>good_opinion_pain(INITIATOR_mood&gt;=0.7)-&gt;我浑身疼，但我确信很快就会好起来的！[whataboutyou]</li>
     <!--EN: good_opinion_pain(INITIATOR_mood&gt;=0.5,INITIATOR_mood&lt;0.7)-&gt;I'm in pain, but I believe I'll recover soon. [whataboutyou]-->
-    <li>good_opinion_pain(INITIATOR_mood&gt;=0.5,INITIATOR_mood&lt;0.7)-&gt; 我在疼痛,但我相信我很快就会恢复健康。[whataboutyou]</li>
+    <li>good_opinion_pain(INITIATOR_mood&gt;=0.5,INITIATOR_mood&lt;0.7)-&gt;我身上在疼，但我相信很快就会恢复健康的。[whataboutyou]</li>
     <!--EN: good_opinion_pain(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt;I'm in pain...-->
-    <li>good_opinion_pain(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt; 我在疼痛...</li>
+    <li>good_opinion_pain(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt;我好疼……</li>
     <!--EN: good_opinion_pain(INITIATOR_mood&lt;0.3)-&gt;[furious] And on top of that, I'm in pain!-->
-    <li>good_opinion_pain(INITIATOR_mood&lt;0.3)-&gt;[furious]最重要的是，我加入疼痛不!</li>
+    <li>good_opinion_pain(INITIATOR_mood&lt;0.3)-&gt;[furious]更糟的是，我还浑身剧痛！</li>
     <!--EN: r_logentry(INITIATOR_opinion&gt;=-5)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&gt;=-5)-&gt;[good_opinion]</li>
     <!--EN: good_opinion(INITIATOR_mood&gt;=0.7)-&gt;I'm feeling [great], thank you! [whataboutyou]-->
@@ -984,29 +984,29 @@
     <!--EN: r_logentry(INITIATOR_thoughtDefName==Pain,RECIPIENT_thoughtDefName==Pain,priority=3)-&gt;[both_pain]-->
     <li>r_logentry(INITIATOR_thoughtDefName==Pain,RECIPIENT_thoughtDefName==Pain,priority=3)-&gt;[both_pain]</li>
     <!--EN: both_pain(INITIATOR_mood&gt;=0.7)-&gt;I'm in pain too, but I can take it.-->
-    <li>both_pain(INITIATOR_mood&gt;=0.7)-&gt; 我在疼痛我也是，但是我能接受。</li>
+    <li>both_pain(INITIATOR_mood&gt;=0.7)-&gt;我也很疼，不过我还撑得住。</li>
     <!--EN: both_pain(priority=-1)-&gt;I'm in pain too...-->
-    <li>both_pain(priority=-1)-&gt; 我在疼痛太.</li>
+    <li>both_pain(priority=-1)-&gt;我也很疼。</li>
     <!--EN: both_pain(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt;I'm in pain too — and it's quite annoying.-->
-    <li>both_pain(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt; 我在疼痛也是-而且还挺烦人的.</li>
+    <li>both_pain(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt;我也很疼——而且真让人心烦。</li>
     <!--EN: both_pain(INITIATOR_mood&lt;0.3)-&gt;I'm in pain too — and I can't stand it anymore!-->
-    <li>both_pain(INITIATOR_mood&lt;0.3)-&gt; 我在疼痛我也是 -- 我再也受不了了!</li>
+    <li>both_pain(INITIATOR_mood&lt;0.3)-&gt;我也痛得要命——我快受不了了！</li>
     <!--EN: r_logentry(INITIATOR_thoughtDefName==Pain,priority=2)-&gt;[i_pain]-->
     <li>r_logentry(INITIATOR_thoughtDefName==Pain,priority=2)-&gt;[i_pain]</li>
     <!--EN: i_pain(INITIATOR_mood&gt;=0.7)-&gt;I'm in pain, but I can take it.-->
-    <li>i_pain(INITIATOR_mood&gt;=0.7)-&gt; 我在疼痛,但我可以接受。</li>
+    <li>i_pain(INITIATOR_mood&gt;=0.7)-&gt;我身上有点疼，不过还能忍受。</li>
     <!--EN: i_pain(priority=-1)-&gt;I'm in pain...-->
-    <li>i_pain(priority=-1)-&gt; 我在疼痛...</li>
+    <li>i_pain(priority=-1)-&gt;我好疼……</li>
     <!--EN: i_pain(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt;I'm in pain — and it's quite annoying.-->
-    <li>i_pain(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt; 我在疼痛-而且这很烦人.</li>
+    <li>i_pain(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt;我身上很疼——真让人心烦。</li>
     <!--EN: i_pain(INITIATOR_mood&lt;0.3)-&gt;I'm in pain — and I can't stand it anymore!-->
-    <li>i_pain(INITIATOR_mood&lt;0.3)-&gt; 我在疼痛-我受不了了!</li>
+    <li>i_pain(INITIATOR_mood&lt;0.3)-&gt;我痛得受不了了！</li>
     <!--EN: r_logentry(INITIATOR_mood&gt;=0.7,RECIPIENT_mood&gt;=0.7,priority=1)-&gt;Me too, thank you!-->
     <li>r_logentry(INITIATOR_mood&gt;=0.7,RECIPIENT_mood&gt;=0.7,priority=1)-&gt; 我也是，谢谢!</li>
     <!--EN: r_logentry(INITIATOR_mood&gt;=0.7)-&gt;I'm feeling [great], thank you!-->
     <li>r_logentry(INITIATOR_mood&gt;=0.7)-&gt; 我的感觉[great],谢谢!</li>
     <!--EN: r_logentry(INITIATOR_mood&gt;=0.5,INITIATOR_mood&lt;0.7,RECIPIENT_mood&gt;=0.5,RECIPIENT_mood&lt;0.7,priority=1)-&gt;Me too, thanks.-->
-    <li>r_logentry(INITIATOR_mood&gt;=0.5,INITIATOR_mood&lt;0.7,RECIPIENT_mood&gt;=0.5,RECIPIENT_mood&lt;0.7,priority=1)我也是，谢谢。</li>
+    <li>r_logentry(INITIATOR_mood&gt;=0.5,INITIATOR_mood&lt;0.7,RECIPIENT_mood&gt;=0.5,RECIPIENT_mood&lt;0.7,priority=1)-&gt;我也是，谢谢。</li>
     <!--EN: r_logentry(INITIATOR_mood&gt;=0.5,INITIATOR_mood&lt;0.7)-&gt;I'm [fine], thanks.-->
     <li>r_logentry(INITIATOR_mood&gt;=0.5,INITIATOR_mood&lt;0.7)-&gt; 我是[fine]非常感谢。</li>
     <!--EN: r_logentry(INITIATOR_mood&gt;=0.3,INITIATOR_mood&lt;0.5)-&gt;[not_so_well]-->
@@ -1140,9 +1140,9 @@
     <!--EN: insult_you-&gt;you [bloody] [insult]!-->
     <li>reaction-&gt;不[swearword_adverb]试试我,</li>
     <!--EN: insult_you(RECIPIENT_gender==Male)-&gt;you [bloody] son of a [bitch]!-->
-    <li>insult_you-&gt;你[bloody][insult]不!</li>
+    <li>insult_you-&gt;你这个[bloody][insult]！</li>
     <!--EN: bad_opinion(INITIATOR_mood&gt;=0.4)-&gt;Stop it, [recipient] — spare the shame.-->
-    <li>insult_you(RECIPIENT_gender==Male)-&gt; 你[bloody]一个孩子的孩子[bitch]不!</li>
+    <li>insult_you(RECIPIENT_gender==Male)-&gt;你这个[bloody][bitch]养的！</li>
     <!--EN: bad_opinion(INITIATOR_mood&gt;=0.4)-&gt;Don't be so [damned_intensifier]rude, [RECIPIENT_nameDef].-->
     <li>bad_opinion(INITIATOR_mood&gt;=0.4)-&gt;停止它,[RECIPIENT_nameDef]-不见天日吧.</li>
     <!--EN: bad_opinion(INITIATOR_mood&gt;=0.4)-&gt;That's enough bad-mouthing out of you, [recipient].-->
@@ -1282,11 +1282,11 @@
   <Job_BuildSnowman.label>建造雪人</Job_BuildSnowman.label>
   <Job_BuildSnowman.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
-    <li>r_logentry-&gt;…</li>
-    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
-    <!--EN: good_opinion-&gt;Why, thank you [recipient]!-->
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
+    <!--EN: good_opinion-&gt;Why, thank you [recipient]!-->
+    <li>good_opinion-&gt;哎呀，谢谢你，[RECIPIENT_nameDef]！</li>
   </Job_BuildSnowman.logRulesInitiator.rulesStrings>
   <!--EN: job — butchering skill-->
   <Job_ButcheringSkill.label>工作-屠宰技能</Job_ButcheringSkill.label>
@@ -1372,7 +1372,7 @@
     <!--EN: good_opinion-&gt;[yes] — [comment]!-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
     <!--EN: good_opinion(INITIATOR_trait==ascetic)-&gt;[yes], it is beautiful — but it still cannot rival the perfect beauty that Nature offers us every day.-->
-    <li>good_opinion-&gt;[yes]X[comment]不!</li>
+    <li>good_opinion-&gt;[yes]——[comment]！</li>
     <!--EN: good_opinion(INITIATOR_trait==tortured artist)-&gt;That art — it talks to me... I can hear its soothing words...-->
     <li>good_opinion(INITIATOR_trait==ascetic)-&gt;[yes],它很美，但仍然无法与大自然每天提供给我们的完美之美相媲美。</li>
     <!--EN: good_opinion(INITIATOR_trait==tortured artist)-&gt;That art — it screams at me... I can hear its words of madness...-->
@@ -1408,9 +1408,9 @@
     <!--EN: chemical-&gt;Art is no fun! Beer, smokeleaf, ambrosia — that's the real deal for me!-->
     <li>no_art_passion(INITIATOR_trait==chemical fascination)-&gt;[chemical]</li>
     <!--EN: no_art_passion(INITIATOR_trait==abrasive)-&gt;Hmpf... We should either get rid of this useless junk or barter it for something actually useful...-->
-    <li>chemical-&gt;艺术毫无乐趣!啤酒、大麻烟、仙 ambro果 -- 这才是真正的我!</li>
+    <li>chemical-&gt;艺术毫无乐趣！啤酒、大麻烟、仙馐果——这才是我的最爱！</li>
     <!--EN: no_art_passion(INITIATOR_trait==abrasive,INITIATOR_opinion&lt;0)-&gt;If you like it so much, [recipient], why don't you stick it up your ass and have an art opening?-->
-    <li>no_art_passion(INITIATOR_trait==abrasive)-&gt; Hmpf.我们要么扔掉这些无用的垃圾，要么用它来换取有用的东西……</li>
+    <li>no_art_passion(INITIATOR_trait==abrasive)-&gt;哼，我们要么把这堆没用的垃圾扔掉，要么拿它换点有用的东西……</li>
     <!--EN: no_art_passion(INITIATOR_trait==ascetic)-&gt;Look, [recipient] — Nature is the only Art I care about.-->
     <li>no_art_passion(INITIATOR_trait==abrasive,INITIATOR_opinion&lt;0)-&gt; 如果你真的很喜欢,[RECIPIENT_nameDef],你怎么不往里贴屁股有一个艺术开放吗？</li>
     <!--EN: no_art_passion(INITIATOR_trait==depressive)-&gt;[downbeat_no_art]-->
@@ -1526,7 +1526,7 @@
     <!--EN: bad_opinion-&gt;Ugh, I know you're being [ironic] — stop it!-->
     <li>bad_opinion-&gt;谢谢,[RECIPIENT_nameDef]。</li>
     <!--EN: bad_opinion-&gt;I hope you're not being [ironic] here, [recipient]. [threat]-->
-    <li>bad_opinion-&gt;呃，我知道你[ironic]Xstop它!</li>
+    <li>bad_opinion-&gt;呃，我知道你在[ironic]——别说了！</li>
     <!--EN: bad_opinion-&gt;I hope you're not mocking me right now, [recipient]. [threat]-->
     <li>bad_opinion-&gt;我希望你没有[ironic]在这里,[RECIPIENT_nameDef]。[threat]</li>
     <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
@@ -1610,45 +1610,45 @@
   <NearestPlant.label>最近的植物</NearestPlant.label>
   <NearestPlant.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]-->
-    <li>r_logentry-&gt;…</li>
-    <!--EN: bad_opinion-&gt;...-->
     <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]</li>
-    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
+    <!--EN: bad_opinion-&gt;...-->
     <li>bad_opinion-&gt;...</li>
-    <!--EN: good_opinion(INITIATOR_plants_passion!=None)-&gt;Yes, [recipient]! [comment]-->
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
-    <!--EN: comment(p=0.1)-&gt;-->
+    <!--EN: good_opinion(INITIATOR_plants_passion!=None)-&gt;Yes, [recipient]! [comment]-->
     <li>good_opinion(INITIATOR_plants_passion!=None)-&gt; 是,[RECIPIENT_nameDef]！[comment]</li>
-    <!--EN: comment(NEAREST_plant==birch tree)-&gt;[birch]-->
+    <!--EN: comment(p=0.1)-&gt;-->
     <li>comment(p=0.1)-&gt;</li>
-    <!--EN: birch-&gt;Birches have such slender and elegant trunks!-->
+    <!--EN: comment(NEAREST_plant==birch tree)-&gt;[birch]-->
     <li>comment(NEAREST_plant==birch tree)-&gt;[birch]</li>
-    <!--EN: birch-&gt;Birches are a blessing for the land — they improve its fertility.-->
+    <!--EN: birch-&gt;Birches have such slender and elegant trunks!-->
     <li>birch-&gt;桦树的树干是如此纤细典雅!</li>
-    <!--EN: comment(NEAREST_plant==oak tree)-&gt;[oak]-->
+    <!--EN: birch-&gt;Birches are a blessing for the land — they improve its fertility.-->
     <li>birch-&gt;桦树是这片土地的福音 -- 它们能提高土地的肥沃度。</li>
-    <!--EN: oak-&gt;Majestic and sturdy — oaks are a truly masterwork of Nature!-->
+    <!--EN: comment(NEAREST_plant==oak tree)-&gt;[oak]-->
     <li>comment(NEAREST_plant==oak tree)-&gt;[oak]</li>
-    <!--EN: oak-&gt;Oaks can live more than a thousand years — an inspiring symbol of endurance!-->
+    <!--EN: oak-&gt;Majestic and sturdy — oaks are a truly masterwork of Nature!-->
     <li>oak-&gt;壮丽而坚固的橡树是大自然真正的杰作!</li>
-    <!--EN: comment(NEAREST_plant==pine tree)-&gt;[pine]-->
+    <!--EN: oak-&gt;Oaks can live more than a thousand years — an inspiring symbol of endurance!-->
     <li>oak-&gt;橡树的寿命可以超过千年-一个鼓舞人心的耐力的象征!</li>
-    <!--EN: pine-&gt;Pines are so charming — and their bark has such a nice perfume!-->
+    <!--EN: comment(NEAREST_plant==pine tree)-&gt;[pine]-->
     <li>comment(NEAREST_plant==pine tree)-&gt;[pine]</li>
-    <!--EN: comment(NEAREST_plant==poplar tree)-&gt;[poplar]-->
+    <!--EN: pine-&gt;Pines are so charming — and their bark has such a nice perfume!-->
     <li>pine-&gt;松树是如此迷人，而且它们的树皮有着如此美妙的气味!</li>
-    <!--EN: poplar-&gt;Poplars are so beautiful! Moreover, they grow so quick — a perfect wood source!-->
+    <!--EN: comment(NEAREST_plant==poplar tree)-&gt;[poplar]-->
     <li>comment(NEAREST_plant==poplar tree)-&gt;[poplar]</li>
-    <!--EN: comment(NEAREST_plant==grass)-&gt;[grasses]-->
+    <!--EN: poplar-&gt;Poplars are so beautiful! Moreover, they grow so quick — a perfect wood source!-->
     <li>poplar-&gt;杨树真漂亮!此外，它们生长得如此之快 -- 完美的木材来源!</li>
+    <!--EN: comment(NEAREST_plant==grass)-&gt;[grasses]-->
+    <li>comment(NEAREST_plant==grass)-&gt;[grasses]</li>
     <!--EN: comment(NEAREST_plant==tall grass)-&gt;[grasses]-->
-    <li>comment(NEAREST_plant==草)-&gt;[grasses]</li>
+    <li>comment(NEAREST_plant==tall grass)-&gt;[grasses]</li>
     <!--EN: grasses-&gt;I love it too!-->
-    <li>comment(NEAREST_plant==tall 草)-&gt;[grasses]</li>
-    <!--EN: good_opinion(INITIATOR_plants_passion==None)-&gt;[no_passion]-->
     <li>grasses-&gt;我爱死它了!</li>
-    <!--EN: no_passion-&gt;Yes, [recipient] — quite a beautiful sight!-->
+    <!--EN: good_opinion(INITIATOR_plants_passion==None)-&gt;[no_passion]-->
     <li>good_opinion(INITIATOR_plants_passion==None)-&gt;[no_passion]</li>
+    <!--EN: no_passion-&gt;Yes, [recipient] — quite a beautiful sight!-->
+    <li>no_passion-&gt;是啊，[RECIPIENT_nameDef]——真是赏心悦目的景色！</li>
   </NearestPlant.logRulesInitiator.rulesStrings>
   <!--EN: poker — blunder-->
   <Poker_blunder.label>扑克失误</Poker_blunder.label>
@@ -1664,7 +1664,7 @@
     <!--EN: bad_opinion-&gt;Here's my hand — I win. That was a silly strategy, [RECIPIENT_nameDef] — [grab_pot]-->
     <li>bad_opinion-&gt;如你所见，亲爱的[RECIPIENT_nameDef],我在这里得到了更高的分数!永远是像你这样的失败者[gonna]失去[grab_pot]</li>
     <!--EN: you_thought-&gt;And you thought-->
-    <li>bad_opinion-&gt;这是我的手 -- 我赢了。这是个愚蠢的策略,[RECIPIENT_nameDef]X[grab_pot]</li>
+    <li>bad_opinion-&gt;这是我的牌——我赢了。这策略真蠢，[RECIPIENT_nameDef]——[grab_pot]</li>
     <!--EN: you_thought-&gt;What made you think-->
     <li>you_thought-&gt;而你认为</li>
     <!--EN: you_thought-&gt;How could you possibly think-->
@@ -1760,11 +1760,11 @@
     <!--EN: good_opinion-&gt;So much for my [hand_bluff], then. Congratulations, [recipient] — [you_win]!-->
     <li>good_opinion-&gt;我认为我的手不错...哦，好吧……[you_win],[RECIPIENT_nameDef]！</li>
     <!--EN: good_opinion-&gt;Gee, your bluff caught me completely by surprise... Well done, [recipient]!-->
-    <li>good_opinion-&gt;到此为止，我的[hand_bluff],那么。恭喜你,[RECIPIENT_nameDef]X[you_win]不!</li>
+    <li>good_opinion-&gt;我的[hand_bluff]就到此为止吧。恭喜你，[RECIPIENT_nameDef]——[you_win]！</li>
     <!--EN: good_opinion-&gt;Was my bluff that easy to see through? Well done, [recipient] — [you_win]!-->
     <li>good_opinion-&gt;哎呀，你的虚张声势被发现完全出乎我的意料...不错,[RECIPIENT_nameDef]！</li>
     <!--EN: hand_bluff-&gt;hand-->
-    <li>good_opinion-&gt;我的虚张声势就这么容易被看穿吗？不错,[RECIPIENT_nameDef]X[you_win]不!</li>
+    <li>good_opinion-&gt;我的虚张声势这么容易就被看穿了吗？干得漂亮，[RECIPIENT_nameDef]——[you_win]！</li>
     <!--EN: hand_bluff-&gt;bluff-->
     <li>hand_bluff-&gt;手</li>
     <!--EN: you_win-&gt;you win-->
@@ -1876,9 +1876,9 @@
     <!--EN: bad_opinion(RECIPIENT_trait==annoying voice)-&gt;Bravo, [recipient] — that was a perfect impression of a squealing pig!-->
     <li>bad_opinion(INITIATOR_trait==kind,priority=1)-&gt;[good_opinion]</li>
     <!--EN: bad_opinion(RECIPIENT_artistic_level&lt;5)-&gt;Stop that, [recipient] — my ears are bleeding already!-->
-    <li>bad_opinion(RECIPIENT_trait==annoying voice)-&gt; 布拉沃,[RECIPIENT_nameDef]-那尖叫声给人的印象真是太完美了任何猪属动物。不!</li>
+    <li>bad_opinion(RECIPIENT_trait==annoying voice)-&gt;太棒了，[RECIPIENT_nameDef]——你把尖叫的猪模仿得惟妙惟肖！</li>
     <!--EN: bad_opinion(RECIPIENT_artistic_level&gt;=10)-&gt;I suppose you have |some| talent, if not any...-->
-    <li>bad_opinion(RECIPIENT_artistic_level&lt;5)-&gt;停止那个,[RECIPIENT_nameDef]-我的耳朵已经在流血了!</li>
+    <li>bad_opinion(RECIPIENT_artistic_level&lt;5)-&gt;别唱了，[RECIPIENT_nameDef]——我的耳朵都要流血了！</li>
     <!--EN: bad_opinion(RECIPIENT_artistic_level&gt;=10)-&gt;Eh — I've heard much, much better...-->
     <li>bad_opinion(RECIPIENT_artistic_level&gt;=10)-&gt; 我想你已经 | 有些 | 天赋了，如果没有的话...</li>
     <!--EN: bad_opinion(RECIPIENT_artistic_level&gt;=15)-&gt;Talent shmalent. You're just showing off to make the rest of us look bad, [recipient].-->
@@ -1908,7 +1908,7 @@
     <!--EN: good_opinion(RECIPIENT_artistic_level&gt;=15)-&gt;That was some amazing singing, [recipient] — I loved it!-->
     <li>fine-&gt;很好</li>
     <!--EN: good_opinion(RECIPIENT_artistic_level&gt;=15,INITIATOR_opinion&gt;=35)-&gt;I think I have just heard an angelic choir of angels through you, [recipient]!-->
-    <li>good_opinion(RECIPIENT_artistic_level&gt;=5)-&gt; 布拉沃,[RECIPIENT_nameDef]-多么美妙的声音!</li>
+    <li>good_opinion(RECIPIENT_artistic_level&gt;=5)-&gt;太棒了，[RECIPIENT_nameDef]——多么美妙的歌声！</li>
   </Singing.logRulesInitiator.rulesStrings>
   <!--EN: slight — react to-->
   <Slight_generic.label>轻微反应</Slight_generic.label>
@@ -1920,7 +1920,7 @@
     <!--EN: bad_opinion-&gt;Ah, shut up you [fool]!-->
     <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]</li>
     <!--EN: bad_opinion-&gt;Frankly, my dear [recipient], I don't give a [damn] about what you think of me!-->
-    <li>bad_opinion-&gt;啊，闭嘴[fool]不!</li>
+    <li>bad_opinion-&gt;啊，闭嘴吧[fool]！</li>
     <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>bad_opinion-&gt;坦白说，亲爱的[RECIPIENT_nameDef],我不在乎[damn]你对我的看法!</li>
     <!--EN: good_opinion-&gt;Ouch — that hurt, [recipient]!-->
@@ -1964,7 +1964,7 @@
     <!--EN: adj(INITIATOR_intellectual_level&gt;=5)-&gt;lamebrain-->
     <li>adj(INITIATOR_intellectual_level&gt;=5)-&gt; 愚蠢</li>
     <!--EN: what_for-&gt;That was so uncalled for!-->
-    <li>adj(INITIATOR_intellectual_level&gt;=5)-&gt; Lamebrain</li>
+    <li>adj(INITIATOR_intellectual_level&gt;=5)-&gt;蠢货</li>
     <!--EN: what_for-&gt;What was that for?!-->
     <li>what_for-&gt;这太没有必要了!</li>
     <!--EN: what_for-&gt;What was that about?!-->
@@ -2196,7 +2196,7 @@
     <!--EN: r_logentry-&gt;Hmm... I don't know. Try [try_this]!-->
     <li>good_opinion-&gt;新闻[Color]遥控器上的按钮。</li>
     <!--EN: try_this-&gt;pressing on random buttons-->
-    <li>r_logentry-&gt;嗯...我也不知道。尝试[try_this]不!</li>
+    <li>r_logentry-&gt;嗯……我也不知道。试试[try_this]！</li>
     <!--EN: try_this-&gt;punching the television-->
     <li>try_this-&gt;随机压纽扣</li>
     <!--EN: try_this-&gt;asking someone else-->
@@ -2216,23 +2216,23 @@
     <!--EN: good_opinion-&gt;It's a [show] about [TalkTopicAny] — it's [adv_positive] [adj_show_good]!-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
     <!--EN: good_opinion-&gt;It's a [show] about a [adj_protagonist] [protagonist] [action].-->
-    <li>good_opinion-&gt;这是一个[show]关于[TalkTopicAny]-它的[adv_positive][adj_show_good]不!</li>
+    <li>good_opinion-&gt;这是一个关于[TalkTopicAny]的[show]——它[adv_positive][adj_show_good]！</li>
     <!--EN: good_opinion-&gt;It's a love story between a [adj_protagonist] [protagonist] and a [adj_protagonist] [protagonist].-->
     <li>good_opinion-&gt;这是一个[show]关于一个[adj_protagonist][protagonist][action]。</li>
     <!--EN: action-&gt;battling [addiction] addiction with the help of a [adj_protagonist] [protagonist]-->
     <li>good_opinion-&gt;这是一个情爱的故事,[adj_protagonist][protagonist]和一个[adj_protagonist][protagonist]。</li>
     <!--EN: action-&gt;hiding from [AdjectiveBadass] [Enemy]s-->
-    <li>action-&gt;战斗[addiction]成瘾的帮助下 a[adj_protagonist][protagonist]</li>
+    <li>action-&gt;在一位[adj_protagonist][protagonist]的帮助下克服[addiction]成瘾</li>
     <!--EN: action-&gt;fighting against [AdjectiveBadass] [Enemy]s with [AdjectiveAny] [Weapon]s-->
-    <li>action-&gt;躲避[AdjectiveBadass][Enemy]秒</li>
+    <li>action-&gt;躲避[AdjectiveBadass][Enemy]</li>
     <!--EN: action-&gt;who lost a [BodyPart] while fighting against a [AdjectiveBadass] [Enemy]-->
-    <li>action-&gt;战斗中的反对[AdjectiveBadass][Enemy]S 带[AdjectiveAny][Weapon]秒</li>
+    <li>action-&gt;用[AdjectiveAny][Weapon]对抗[AdjectiveBadass][Enemy]</li>
     <!--EN: action-&gt;who plans to destroy a [AdjectiveBadass] mechanoid cluster with the help of several [adj_protagonist] [protagonist]s-->
     <li>action-&gt;失去一个[BodyPart]期间战斗中的对抗一个[AdjectiveBadass][Enemy]</li>
     <!--EN: action-&gt;who, while exploring a long-forgotten [old_place], stumbles upon a [Community] of [AdjectiveBadass] [Enemy]s-->
-    <li>action-&gt;谁计划摧毁一个[AdjectiveBadass]在多名机械体帮助下的集群[adj_protagonist][protagonist]秒</li>
+    <li>action-&gt;计划在几位[adj_protagonist][protagonist]的帮助下摧毁一个[AdjectiveBadass]机械族集群</li>
     <!--EN: action-&gt;who, while exploring a dangerous [TerrainFeature], suffers a crippling [BodyPart] injury and must learn to live with it-->
-    <li>action-&gt;谁，在探索一个被遗忘了很久的[old_place],偶然发现一个[Community]来自[AdjectiveBadass][Enemy]秒</li>
+    <li>action-&gt;在探索一处被遗忘已久的[old_place]时，偶然发现了一个由[AdjectiveBadass][Enemy]组成的[Community]</li>
     <!--EN: action-&gt;who, while playing with fire, suffers a crippling [BodyPart] injury and must learn to live with it-->
     <li>action-&gt;谁，在探索危险的时候[TerrainFeature],崩溃[BodyPart]受伤并且必须学会忍受</li>
     <!--EN: action-&gt;who, after drinking chemfuel, gets fire-breathing abilities and decides to become a [super_what]-->
@@ -2242,13 +2242,13 @@
     <!--EN: action-&gt;getting lost in a transport pod after a space attack from [AdjectiveBadass] [Enemy]s-->
     <li>action-&gt;被闪电击中后获得电气能力并决定成为[super_what]</li>
     <!--EN: action-&gt;selling drugs to make money after an unexpected financial setback-->
-    <li>action-&gt;在一次太空攻击后，我们在运输舱中迷路了。[AdjectiveBadass][Enemy]秒</li>
+    <li>action-&gt;在遭到[AdjectiveBadass][Enemy]的太空袭击后，乘运输舱迷失方向</li>
     <!--EN: action-&gt;raising a happy family in a [Community] of [AdjectiveFriendly] [PersonJob]s-->
     <li>action-&gt;出售药物在一次意料之外的财务挫折后去赚钱</li>
     <!--EN: action-&gt;nurturing baby [Animal]s with [Vegetable]s that grow only on a specific [TerrainFeature]-->
-    <li>action-&gt;用[Community]来自[AdjectiveFriendly][PersonJob]秒</li>
+    <li>action-&gt;在一个由[AdjectiveFriendly][PersonJob]组成的[Community]里建立幸福家庭</li>
     <!--EN: action-&gt;living with [Apparel]-wearing insects-->
-    <li>action-&gt;哺育婴儿[Animal]S 带[Vegetable]只在特定生物上生长的[TerrainFeature]</li>
+    <li>action-&gt;用只生长在特定[TerrainFeature]上的[Vegetable]哺育[Animal]幼崽</li>
     <!--EN: action-&gt;living with [Apparel]-wearing mechanoids-->
     <li>action-&gt;和他人一起生活[Apparel]-穿着虫子</li>
     <!--EN: action-&gt;attacking random people with a [AdjectiveAny] [Weapon] for no apparent reason-->
@@ -2260,7 +2260,7 @@
     <!--EN: addiction-&gt;ambrosia-->
     <li>action-&gt;坠毁在一个外星球上[crashlanded]</li>
     <!--EN: addiction-&gt;yayo-->
-    <li>addiction-&gt;仙 sia 果</li>
+    <li>addiction-&gt;仙馐果</li>
     <!--EN: addiction-&gt;Wake-up-->
     <li>addiction-&gt;呀呦粉</li>
     <!--EN: addiction-&gt;Go-juice-->
@@ -2404,7 +2404,7 @@
     <!--EN: crashlanded-&gt;stumbling upon a [Community] of [adj_protagonist] [protagonist]s-->
     <li>crashlanded-&gt;诉诸食人</li>
     <!--EN: old_place-&gt;[old_place_adj]ruin-->
-    <li>crashlanded-&gt;偶然发现一个[Community]来自[adj_protagonist][protagonist]秒</li>
+    <li>crashlanded-&gt;偶然发现了一个由[adj_protagonist][protagonist]组成的[Community]</li>
     <!--EN: old_place-&gt;[old_place_adj]cavern complex-->
     <li>old_place-&gt;[old_place_adj]毁灭</li>
     <!--EN: old_place-&gt;[old_place_adj]lost city-->

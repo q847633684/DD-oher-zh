@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Processes chemfuel into FSX, a high-explosive chemical used in a variety of industrial and military applications.-->
-  <CombatExtendedFsxRefiner.description>Processes chemfuel into FSX, a high-explosive chemical used in a variety of industrial and military applications.</CombatExtendedFsxRefiner.description>
+  <CombatExtendedFsxRefiner.description>将化合燃料加工为FSX——一种广泛用于工业和军事领域的高爆炸性化学品。</CombatExtendedFsxRefiner.description>
   <!--EN: FSX Refiner-->
-  <CombatExtendedFsxRefiner.label>FSX Refiner</CombatExtendedFsxRefiner.label>
+  <CombatExtendedFsxRefiner.label>FSX精炼机</CombatExtendedFsxRefiner.label>
 </LanguageData>

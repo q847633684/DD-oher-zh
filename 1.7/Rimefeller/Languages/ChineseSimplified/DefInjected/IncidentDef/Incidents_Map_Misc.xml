@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: tremors-->
-  <DrillQuake.label>tremors</DrillQuake.label>
+  <DrillQuake.label>地层震动</DrillQuake.label>
   <!--EN: Tremors-->
-  <DrillQuake.letterLabel>Tremors</DrillQuake.letterLabel>
+  <DrillQuake.letterLabel>地层震动</DrillQuake.letterLabel>
   <!--EN: Excessive oil drilling has caused ground instability.-->
-  <DrillQuake.letterText>Excessive oil drilling has caused ground instability.</DrillQuake.letterText>
+  <DrillQuake.letterText>过度钻探石油导致地层不稳定。</DrillQuake.letterText>
   <!--EN: oil spill-->
-  <OilSpill.label>oil spill</OilSpill.label>
+  <OilSpill.label>原油泄漏</OilSpill.label>
   <!--EN: Oil Spill-->
-  <OilSpill.letterLabel>Oil Spill</OilSpill.letterLabel>
+  <OilSpill.letterLabel>原油泄漏</OilSpill.letterLabel>
   <!--EN: A section of pipeline has broken and Oil has spilled out, Oil can be cleaned using the clean oil designator.-->
-  <OilSpill.letterText>A section of pipeline has broken and Oil has spilled out, Oil can be cleaned using the clean oil designator.</OilSpill.letterText>
+  <OilSpill.letterText>一段输油管道破裂，原油已泄漏出来。可以使用“清理油污”指令来清除油污。</OilSpill.letterText>
 </LanguageData>

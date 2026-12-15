@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Administer Black pherocore to convert this person into a Black Empress.-->
-  <VFEI2_AdministerBlackPherocore.description>Administer Black pherocore to convert this person into a Black Empress.</VFEI2_AdministerBlackPherocore.description>
+  <VFEI2_AdministerBlackPherocore.description>植入黑巢信息素核心，将此人转化为一只黑巢女皇。</VFEI2_AdministerBlackPherocore.description>
   <!--EN: Administering Black pherocore to convert this person into a Black Empress.-->
-  <VFEI2_AdministerBlackPherocore.jobString>Administering Black pherocore to convert this person into a Black Empress.</VFEI2_AdministerBlackPherocore.jobString>
+  <VFEI2_AdministerBlackPherocore.jobString>正在植入黑巢信息素核心以将此人转化为黑巢女皇。</VFEI2_AdministerBlackPherocore.jobString>
   <!--EN: administer Black pherocore-->
-  <VFEI2_AdministerBlackPherocore.label>administer Black pherocore</VFEI2_AdministerBlackPherocore.label>
+  <VFEI2_AdministerBlackPherocore.label>植入黑巢信息素核心</VFEI2_AdministerBlackPherocore.label>
 </LanguageData>

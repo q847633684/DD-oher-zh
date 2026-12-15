@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Grey-Coated Mouflon (Ovis Cinerea) is a genetically modified variant of wild sheep that produces a thick grey wool that acts as a great insulator. This isn't however their most interesting ability: Grey-Coated Mouflons were created with a specialized organ capable of amplifying human brainwaves, acting as a biological psychic harmonizer.\n\nIf the Mouflon is happy, meaning not feeling hunger or pain, it will provide a mood bonus to nearby human beings. However, if the Mouflon is somehow suffering it will psychically affect everyone around it.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_GreyCoatedMouflon.description>The Grey-Coated Mouflon (Ovis Cinerea) is a genetically modified variant of wild sheep that produces a thick grey wool that acts as a great insulator. This isn't however their most interesting ability: Grey-Coated Mouflons were created with a specialized organ capable of amplifying human brainwaves, acting as a biological psychic harmonizer.\n\nIf the Mouflon is happy, meaning not feeling hunger or pain, it will provide a mood bonus to nearby human beings. However, if the Mouflon is somehow suffering it will psychically affect everyone around it.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_GreyCoatedMouflon.description>
+  <AA_GreyCoatedMouflon.description>灰毛盘羊（学名 Ovis Cinerea）是一种经过基因改造的野生绵羊变种，能产出保暖隔热极佳的厚实灰毛。但这并非它们最有趣的能力：灰毛盘羊拥有一个特化器官，能够放大人类脑电波，宛如一台活体心灵谐振器。\n\n只要灰毛盘羊心情愉快——即不挨饿不受痛——它就会为附近人类提供心情加成。反之，若灰毛盘羊正在受苦，它的痛苦也会通过心灵感应波及周围所有人。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_GreyCoatedMouflon.description>
   <!--EN: Grey-Coated Mouflon-->
-  <AA_GreyCoatedMouflon.label>Grey-Coated Mouflon</AA_GreyCoatedMouflon.label>
+  <AA_GreyCoatedMouflon.label>灰毛盘羊</AA_GreyCoatedMouflon.label>
   <!--EN: left hoof-->
-  <AA_GreyCoatedMouflon.tools.0.label>left hoof</AA_GreyCoatedMouflon.tools.0.label>
+  <AA_GreyCoatedMouflon.tools.0.label>左蹄</AA_GreyCoatedMouflon.tools.0.label>
   <!--EN: right hoof-->
-  <AA_GreyCoatedMouflon.tools.1.label>right hoof</AA_GreyCoatedMouflon.tools.1.label>
+  <AA_GreyCoatedMouflon.tools.1.label>右蹄</AA_GreyCoatedMouflon.tools.1.label>
   <!--EN: horns-->
-  <AA_GreyCoatedMouflon.tools.3.label>horns</AA_GreyCoatedMouflon.tools.3.label>
+  <AA_GreyCoatedMouflon.tools.3.label>羊角</AA_GreyCoatedMouflon.tools.3.label>
 </LanguageData>

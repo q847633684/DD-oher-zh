@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A small insectoid, genetically modified to produce small batches of Luciferium extract every few days. Even though they are useful as a source of the dangerous drug, the fact that Luciferium is a mechanite-based drug makes luciferbugs extremely unstable, and prone to violent detonation if damaged.-->
-  <AA_LuciferBug.description>A small insectoid, genetically modified to produce small batches of Luciferium extract every few days. Even though they are useful as a source of the dangerous drug, the fact that Luciferium is a mechanite-based drug makes luciferbugs extremely unstable, and prone to violent detonation if damaged.</AA_LuciferBug.description>
+  <AA_LuciferBug.description>一种小型虫族，经基因改造可每隔几天产出少量魔鬼素提取物。尽管它们是获取这种危险药物的实用来源，但由于魔鬼素是一种基于机械微粒的药物，魔鬼虫极其不稳定，受损时极易剧烈爆炸。</AA_LuciferBug.description>
   <!--EN: lucifer bug-->
-  <AA_LuciferBug.label>lucifer bug</AA_LuciferBug.label>
+  <AA_LuciferBug.label>魔鬼虫</AA_LuciferBug.label>
 </LanguageData>

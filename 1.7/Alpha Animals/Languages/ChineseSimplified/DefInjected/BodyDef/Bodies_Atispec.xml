@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: front left claw-->
-  <AA_Atispec.corePart.parts.11.customLabel>front left claw</AA_Atispec.corePart.parts.11.customLabel>
+  <AA_Atispec.corePart.parts.11.customLabel>左前爪</AA_Atispec.corePart.parts.11.customLabel>
   <!--EN: front right claw-->
-  <AA_Atispec.corePart.parts.12.customLabel>front right claw</AA_Atispec.corePart.parts.12.customLabel>
+  <AA_Atispec.corePart.parts.12.customLabel>右前爪</AA_Atispec.corePart.parts.12.customLabel>
   <!--EN: right wing-->
-  <AA_Atispec.corePart.parts.13.customLabel>right wing</AA_Atispec.corePart.parts.13.customLabel>
+  <AA_Atispec.corePart.parts.13.customLabel>右翼</AA_Atispec.corePart.parts.13.customLabel>
   <!--EN: left wing-->
-  <AA_Atispec.corePart.parts.14.customLabel>left wing</AA_Atispec.corePart.parts.14.customLabel>
+  <AA_Atispec.corePart.parts.14.customLabel>左翼</AA_Atispec.corePart.parts.14.customLabel>
   <!--EN: left lung-->
-  <AA_Atispec.corePart.parts.3.customLabel>left lung</AA_Atispec.corePart.parts.3.customLabel>
+  <AA_Atispec.corePart.parts.3.customLabel>左肺</AA_Atispec.corePart.parts.3.customLabel>
   <!--EN: right lung-->
-  <AA_Atispec.corePart.parts.4.customLabel>right lung</AA_Atispec.corePart.parts.4.customLabel>
+  <AA_Atispec.corePart.parts.4.customLabel>右肺</AA_Atispec.corePart.parts.4.customLabel>
   <!--EN: left kidney-->
-  <AA_Atispec.corePart.parts.7.customLabel>left kidney</AA_Atispec.corePart.parts.7.customLabel>
+  <AA_Atispec.corePart.parts.7.customLabel>左肾</AA_Atispec.corePart.parts.7.customLabel>
   <!--EN: right kidney-->
-  <AA_Atispec.corePart.parts.8.customLabel>right kidney</AA_Atispec.corePart.parts.8.customLabel>
+  <AA_Atispec.corePart.parts.8.customLabel>右肾</AA_Atispec.corePart.parts.8.customLabel>
   <!--EN: atispec body-->
-  <AA_Atispec.label>atispec body</AA_Atispec.label>
+  <AA_Atispec.label>幼虫躯体</AA_Atispec.label>
 </LanguageData>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Airdrop-->
-  <AirdropPackage.label>Airdrop</AirdropPackage.label>
+  <AirdropPackage.label>空投物资</AirdropPackage.label>
   <!--EN: Paratrooper-->
-  <AirdropParatrooper.label>Paratrooper</AirdropParatrooper.label>
+  <AirdropParatrooper.label>伞兵</AirdropParatrooper.label>
 </LanguageData>

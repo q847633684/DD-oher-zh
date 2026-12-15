@@ -2,107 +2,110 @@
 <LanguageData>
   <AM_Execution_Blunt.rulePack.rulesStrings>
     <!--EN: r_logentry->Performing a [exec_desc] execution, [INITIATOR_definite] [beat] [RECIPIENT_definite] to death!-->
-    <li>r_logentry-&gt;执行[exec_desc]处决，[INITIATOR_definite][beat][RECIPIENT_definite]致死！</li>
+    <li>r_logentry-&gt;在一次[exec_desc]处决中，[INITIATOR_definite]将[RECIPIENT_definite][beat]致死！</li>
     <!--EN: r_logentry->Performing a [exec_desc] execution, [INITIATOR_definite] [beat] [RECIPIENT_definite] using [INITIATOR_possessive] [TOOL_label].-->
-    <li>r_logentry-&gt;使用 [INITIATOR_possessive] [TOOL_label] 执行 [exec_desc] 执行，[INITIATOR_definite] [beat] [RECIPIENT_definite]。</li>
+    <li>r_logentry-&gt;在一次[exec_desc]处决中，[INITIATOR_definite]用[INITIATOR_possessive][TOOL_label][beat]了[RECIPIENT_definite]。</li>
   </AM_Execution_Blunt.rulePack.rulesStrings>
   <AM_Execution_Gilgamesh.rulePack.rulesStrings>
     <!--EN: r_logentry->In an impressive feat of psycast mastery [INITIATOR_definite] summoned dozens of weapons to impale [RECIPIENT_definite].-->
-    <li>r_logentry-&gt;在精神施法掌握方面取得了令人印象深刻的壮举[INITIATOR_definite]召唤了数十种武器来刺穿[RECIPIENT_definite]。</li>
+    <li>r_logentry-&gt;凭借精湛的心灵异能造诣，[INITIATOR_definite]召唤出数十件武器刺穿了[RECIPIENT_definite]。</li>
   </AM_Execution_Gilgamesh.rulePack.rulesStrings>
   <AM_Execution_Includes.rulePack.rulesStrings>
     <!--EN: exec_desc->skillful-->
-    <li>exec_desc-&gt;熟练</li>
+    <li>exec_desc-&gt;娴熟的</li>
     <!--EN: exec_desc->swift-->
-    <li>exec_desc-&gt;迅速</li>
+    <li>exec_desc-&gt;迅捷的</li>
     <!--EN: exec_desc->merciful-->
-    <li>exec_desc-&gt;仁慈</li>
+    <li>exec_desc-&gt;仁慈的</li>
     <!--EN: exec_desc->brutal-->
-    <li>exec_desc-&gt;残酷</li>
+    <li>exec_desc-&gt;残酷的</li>
     <!--EN: exec_desc->vengeful-->
-    <li>exec_desc-&gt;有报复心</li>
+    <li>exec_desc-&gt;复仇的</li>
     <!--EN: exec_desc->crude-->
-    <li>exec_desc-&gt;原油</li>
+    <li>exec_desc-&gt;粗暴的</li>
     <!--EN: exec_desc->efficient-->
-    <li>exec_desc-&gt;高效</li>
+    <li>exec_desc-&gt;高效的</li>
     <!--EN: exec_desc->clean-->
-    <li>exec_desc-&gt;干净</li>
+    <li>exec_desc-&gt;干脆利落的</li>
     <!--EN: exec_desc->shocking-->
-    <li>exec_desc-&gt;令人震惊</li>
+    <li>exec_desc-&gt;令人震惊的</li>
     <!--EN: exec_desc->spectacular-->
-    <li>exec_desc-&gt;壮观</li>
+    <li>exec_desc-&gt;华丽的</li>
     <!--EN: impaled->impaled-->
-    <li>impaled-&gt;被刺穿</li>
+    <li>impaled-&gt;刺穿</li>
     <!--EN: impaled->skewered-->
-    <li>impaled-&gt;串起来</li>
+    <li>impaled-&gt;贯穿</li>
     <!--EN: stabbed->stabbed-->
-    <li>stabbed-&gt;被刺伤</li>
+    <li>stabbed-&gt;刺伤</li>
     <!--EN: stabbed->skewered-->
-    <li>stabbed-&gt;串起来</li>
+    <li>stabbed-&gt;贯穿</li>
     <!--EN: slashed->slashed-->
-    <li>slashed-&gt;已削减</li>
+    <li>slashed-&gt;斩伤</li>
     <!--EN: slashed->lacerated-->
     <li>slashed-&gt;撕裂</li>
     <!--EN: slashed->cut into-->
-    <li>slashed-&gt;切入</li>
+    <li>slashed-&gt;劈开</li>
     <!--EN: slashed->split open-->
-    <li>slashed-&gt;分裂打开</li>
+    <li>slashed-&gt;斩裂</li>
     <!--EN: beat->beat-->
-    <li>beat-&gt;击败</li>
+    <li>beat-&gt;痛击</li>
     <!--EN: beat->battered-->
-    <li>beat-&gt;遭受重创</li>
+    <li>beat-&gt;重击</li>
     <!--EN: beat->bludgeoned-->
-    <li>beat-&gt;被殴打</li>
+    <li>beat-&gt;猛击</li>
     <!--EN: skillfully->skillfully-->
     <li>skillfully-&gt;熟练地</li>
     <!--EN: skillfully->masterfully-->
-    <li>skillfully-&gt;巧妙地</li>
+    <li>skillfully-&gt;精妙地</li>
     <!--EN: skillfully->nimbly-->
-    <li>skillfully-&gt;灵活地</li>
+    <li>skillfully-&gt;灵巧地</li>
     <!--EN: weeb_legend->the Demonic Spirit-->
     <li>weeb_legend-&gt;恶魔之灵</li>
     <!--EN: weeb_legend(p=6)->[INITIATOR_definite], Slayer of [RECIPIENT_labelPlural]-->
-    <li>weeb_legend(p=6)-&gt;[INITIATOR_definite]，[RECIPIENT_labelPlural]的杀手</li>
+    <li>weeb_legend(p=6)-&gt;[INITIATOR_definite]，[RECIPIENT_labelPlural]屠戮者</li>
     <!--EN: weeb_legend->[INITIATOR_definite] the Undying-->
-    <li>weeb_legend-&gt;[INITIATOR_definite] 不朽者</li>
+    <li>weeb_legend-&gt;不朽者[INITIATOR_definite]</li>
     <!--EN: weeb_legend->[INITIATOR_definite], Conqueror of the Stars-->
     <li>weeb_legend-&gt;[INITIATOR_definite]，星辰征服者</li>
     <!--EN: weeb_legend->[INITIATOR_definite] the Undead-->
-    <li>weeb_legend-&gt;[INITIATOR_definite]不死族</li>
+    <li>weeb_legend-&gt;不死者[INITIATOR_definite]</li>
     <!--EN: weeb_legend->[INITIATOR_definite] the Edgy-->
-    <li>weeb_legend-&gt;[INITIATOR_definite] 前卫</li>
+    <li>weeb_legend-&gt;中二之魂[INITIATOR_definite]</li>
     <!--EN: weeb_legend->[INITIATOR_definite], Edgelord Supreme-->
-    <li>weeb_legend-&gt;[INITIATOR_definite]，至尊刃领主</li>
+    <li>weeb_legend-&gt;[INITIATOR_definite]，至尊中二领主</li>
     <!--EN: weeb_legend->[INITIATOR_definite], Collector of Feetpics-->
-    <li>weeb_legend-&gt;[INITIATOR_definite]，足部照片收藏家</li>
+    <li>weeb_legend-&gt;[INITIATOR_definite]，玉足写真收藏家</li>
     <!--EN: weeb_legend->[INITIATOR_definite] the Penetrator-->
-    <li>weeb_legend-&gt;[INITIATOR_definite] 穿透者</li>
+    <li>weeb_legend-&gt;贯穿者[INITIATOR_definite]</li>
   </AM_Execution_Includes.rulePack.rulesStrings>
   <AM_Execution_Passover.rulePack.rulesStrings>
     <!--EN: r_logentry->Performing a [exec_desc] execution, [INITIATOR_definite] [impaled] [RECIPIENT_definite] on [INITIATOR_possessive] [TOOL_label], then tossed [RECIPIENT_definite] over [INITIATOR_possessive] back! Brutal!-->
-    <li>r_logentry-&gt;执行[exec_desc]处决，[INITIATOR_definite] [impaled] [RECIPIENT_definite]对[INITIATOR_possessive] [TOOL_label]，然后将[RECIPIENT_definite]扔到[INITIATOR_possessive]上！野蛮！</li>
+    <li>r_logentry-&gt;在一次[exec_desc]处决中，[INITIATOR_definite]用[INITIATOR_possessive][TOOL_label][impaled]了[RECIPIENT_definite]，随后将其反手甩过肩背！太残暴了！</li>
   </AM_Execution_Passover.rulePack.rulesStrings>
   <AM_Execution_Slashed.rulePack.rulesStrings>
     <!--EN: r_logentry->Performing a [exec_desc] execution, [INITIATOR_definite] [slashed] [RECIPIENT_definite] in the [recipient_part0_label].-->
-    <li>r_logentry-&gt;执行[exec_desc]执行，[INITIATOR_definite] [slashed] [RECIPIENT_definite]在[recipient_part0_label]中。</li>
+    <li>r_logentry-&gt;在一次[exec_desc]处决中，[INITIATOR_definite][slashed]了[RECIPIENT_definite]的[recipient_part0_label]。</li>
     <!--EN: r_logentry->Performing a [exec_desc] execution, [INITIATOR_definite] [slashed] [RECIPIENT_definite] with [INITIATOR_possessive] [TOOL_label].-->
-    <li>r_logentry-&gt;执行 [exec_desc] 执行，[INITIATOR_definite] [slashed] [RECIPIENT_definite] 和 [INITIATOR_possessive] [TOOL_label]。</li>
+    <li>r_logentry-&gt;在一次[exec_desc]处决中，[INITIATOR_definite]用[INITIATOR_possessive][TOOL_label][slashed]了[RECIPIENT_definite]。</li>
   </AM_Execution_Slashed.rulePack.rulesStrings>
   <AM_Execution_Stab.rulePack.rulesStrings>
     <!--EN: r_logentry->Performing a [exec_desc] execution, [INITIATOR_definite] [stabbed] [RECIPIENT_definite] in the [recipient_part0_label].-->
-    <li>r_logentry-&gt;执行[exec_desc]执行，[INITIATOR_definite] [stabbed] [RECIPIENT_definite]在[recipient_part0_label]中。</li>
+    <li>r_logentry-&gt;在一次[exec_desc]处决中，[INITIATOR_definite][stabbed]了[RECIPIENT_definite]的[recipient_part0_label]。</li>
     <!--EN: r_logentry->Performing a [exec_desc] execution, [INITIATOR_definite] [impaled] [RECIPIENT_definite] with [INITIATOR_possessive] [TOOL_label].-->
-    <li>r_logentry-&gt;执行 [exec_desc] 执行，[INITIATOR_definite] [impaled] [RECIPIENT_definite] 和 [INITIATOR_possessive] [TOOL_label]。</li>
+    <li>r_logentry-&gt;在一次[exec_desc]处决中，[INITIATOR_definite]用[INITIATOR_possessive][TOOL_label][impaled]了[RECIPIENT_definite]。</li>
   </AM_Execution_Stab.rulePack.rulesStrings>
   <AM_Execution_Weebstick.rulePack.rulesStrings>
-    <!--EN: r_logentry->Wielding [INITIATOR_possessive] [TOOL_label], a weapon said to have killed God, [INITIATOR_definite] confronted [RECIPIENT_definite]. Too fast for the eye to follow, [INITIATOR_pronoun] [slashed] [RECIPIENT_definite].\nEverybody clapped.-->
-    <li>r_logentry-&gt;挥舞着[INITIATOR_possessive] [TOOL_label]，一件据说杀死了上帝的武器，[INITIATOR_definite]与[RECIPIENT_definite]对峙。速度太快，眼睛无法跟上，[INITIATOR_pronoun] [slashed] [RECIPIENT_definite]。
-每个人都鼓掌。</li>
-    <!--EN: r_logentry(p=5)->Wielding [INITIATOR_possessive] [TOOL_label], a weapon said to have killed God, [INITIATOR_definite] confronted [RECIPIENT_definite]. Too fast for the eye to follow, [INITIATOR_pronoun] [slashed] [RECIPIENT_definite].\nThus the legend of [weeb_legend] was born.-->
-    <li>r_logentry(p=5)-&gt;挥舞着[INITIATOR_possessive] [TOOL_label]，一件据说杀死了上帝的武器，[INITIATOR_definite]对抗[RECIPIENT_definite]。速度太快，让人难以跟上，[INITIATOR_pronoun] [slashed] [RECIPIENT_definite]。
-因此，[weeb_legend] 的传奇诞生了。</li>
-    <!--EN: r_logentry->Wielding [INITIATOR_possessive] [TOOL_label], a weapon said to have killed God, [INITIATOR_definite] confronted [RECIPIENT_definite]. Too fast for the eye to follow, [INITIATOR_pronoun] [slashed] [RECIPIENT_definite].\nNobody can be sure if the blade dealt the killing blow, or whether [INITIATOR_definite] is simply so edgy that [INITIATOR_possessive] powerful aura completely sapped [RECIPIENT_definite] of the will to live.-->
-    <li>r_logentry-&gt;挥舞着[INITIATOR_possessive] [TOOL_label]，一种据说杀死了上帝的武器，[INITIATOR_definite]与[RECIPIENT_definite]对峙。速度太快，眼睛无法跟上，[INITIATOR_pronoun] [slashed] [RECIPIENT_definite]。
-没有人能确定刀片是否造成了致命一击，或者[INITIATOR_definite]是否太过急躁以至于[INITIATOR_possessive]强大的光环完全削弱了[RECIPIENT_definite]的生存意志。</li>
+    <!--EN: r_logentry->Wielding [INITIATOR_possessive] [TOOL_label], a weapon said to have killed God, [INITIATOR_definite] confronted [RECIPIENT_definite]. Too fast for the eye to follow, [INITIATOR_pronoun] [slashed] [RECIPIENT_definite].
+Everybody clapped.-->
+    <li>r_logentry-&gt;[INITIATOR_definite]手持据称曾弑神的武器[INITIATOR_possessive][TOOL_label]，与[RECIPIENT_definite]展开对峙。电光火石间，[INITIATOR_pronoun]以肉眼难以捕捉的速度[slashed]了[RECIPIENT_definite]。
+所有人都鼓起了掌。</li>
+    <!--EN: r_logentry(p=5)->Wielding [INITIATOR_possessive] [TOOL_label], a weapon said to have killed God, [INITIATOR_definite] confronted [RECIPIENT_definite]. Too fast for the eye to follow, [INITIATOR_pronoun] [slashed] [RECIPIENT_definite].
+Thus the legend of [weeb_legend] was born.-->
+    <li>r_logentry(p=5)-&gt;[INITIATOR_definite]手持据称曾弑神的武器[INITIATOR_possessive][TOOL_label]，与[RECIPIENT_definite]展开对峙。电光火石间，[INITIATOR_pronoun]以肉眼难以捕捉的速度[slashed]了[RECIPIENT_definite]。
+[weeb_legend]的传奇就此诞生。</li>
+    <!--EN: r_logentry->Wielding [INITIATOR_possessive] [TOOL_label], a weapon said to have killed God, [INITIATOR_definite] confronted [RECIPIENT_definite]. Too fast for the eye to follow, [INITIATOR_pronoun] [slashed] [RECIPIENT_definite].
+Nobody can be sure if the blade dealt the killing blow, or whether [INITIATOR_definite] is simply so edgy that [INITIATOR_possessive] powerful aura completely sapped [RECIPIENT_definite] of the will to live.-->
+    <li>r_logentry-&gt;[INITIATOR_definite]手持据称曾弑神的武器[INITIATOR_possessive][TOOL_label]，与[RECIPIENT_definite]展开对峙。电光火石间，[INITIATOR_pronoun]以肉眼难以捕捉的速度[slashed]了[RECIPIENT_definite]。
+没人能确定究竟是刀锋给予了致命一击，还是[INITIATOR_definite]实在太过中二，以至于[INITIATOR_possessive]强大气场彻底击垮了[RECIPIENT_definite]的求生意志。</li>
   </AM_Execution_Weebstick.rulePack.rulesStrings>
 </LanguageData>

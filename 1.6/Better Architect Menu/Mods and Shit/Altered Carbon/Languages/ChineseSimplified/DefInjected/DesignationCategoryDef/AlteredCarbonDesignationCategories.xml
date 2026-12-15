@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Manage sleeves.-->
-  <Ferny_Sleeving.description>Manage sleeves.</Ferny_Sleeving.description>
+  <Ferny_Sleeving.description>管理义体。</Ferny_Sleeving.description>
   <!--EN: Sleeving-->
-  <Ferny_Sleeving.label>Sleeving</Ferny_Sleeving.label>
+  <Ferny_Sleeving.label>义体</Ferny_Sleeving.label>
 </LanguageData>

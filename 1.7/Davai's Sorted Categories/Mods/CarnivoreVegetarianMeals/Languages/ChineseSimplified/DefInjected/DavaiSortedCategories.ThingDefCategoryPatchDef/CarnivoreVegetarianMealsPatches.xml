@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Bakes to Bakes category-->
-  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBakes.description>Move Bakes to Bakes category</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBakes.description>
+  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBakes.description>将烘焙食品移动至“烘焙食品”分类</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBakes.description>
   <!--EN: Move Gourmet Meals to Basic Meals category-->
-  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBasicMeals.description>Move Gourmet Meals to Basic Meals category</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBasicMeals.description>
+  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBasicMeals.description>将精致美食移动至“基础餐食”分类</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiBasicMeals.description>
   <!--EN: Move Soups to Soups category-->
-  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiSoups.description>Move Soups to Soups category</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiSoups.description>
+  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiSoups.description>将汤类移动至“汤类”分类</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiSoups.description>
   <!--EN: Move Stews to Stews category-->
-  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiStews.description>Move Stews to Stews category</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiStews.description>
+  <DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiStews.description>将炖菜移动至“炖菜”分类</DSC_CarnivoreVegetarianMeals_CreateMealsSubcategories_DavaiStews.description>
 </LanguageData>

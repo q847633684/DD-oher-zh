@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Mental state: Disoriented in sunlight-->
-  <AA_PhotosensitiveExoskeleton.baseInspectLine>Mental state: Disoriented in sunlight</AA_PhotosensitiveExoskeleton.baseInspectLine>
+  <AA_PhotosensitiveExoskeleton.baseInspectLine>精神状态：日光迷失</AA_PhotosensitiveExoskeleton.baseInspectLine>
   <!--EN: {0} is disoriented in sunlight.-->
-  <AA_PhotosensitiveExoskeleton.beginLetter>{0} is disoriented in sunlight.</AA_PhotosensitiveExoskeleton.beginLetter>
+  <AA_PhotosensitiveExoskeleton.beginLetter>{0}在日光下迷失了方向。</AA_PhotosensitiveExoskeleton.beginLetter>
   <!--EN: disoriented in sunlight-->
-  <AA_PhotosensitiveExoskeleton.beginLetterLabel>disoriented in sunlight</AA_PhotosensitiveExoskeleton.beginLetterLabel>
+  <AA_PhotosensitiveExoskeleton.beginLetterLabel>日光迷失</AA_PhotosensitiveExoskeleton.beginLetterLabel>
   <!--EN: sunlight disorientation-->
-  <AA_PhotosensitiveExoskeleton.label>sunlight disorientation</AA_PhotosensitiveExoskeleton.label>
+  <AA_PhotosensitiveExoskeleton.label>日光迷失</AA_PhotosensitiveExoskeleton.label>
   <!--EN: {0} is no longer disoriented in sunlight.-->
-  <AA_PhotosensitiveExoskeleton.recoveryMessage>{0} is no longer disoriented in sunlight.</AA_PhotosensitiveExoskeleton.recoveryMessage>
+  <AA_PhotosensitiveExoskeleton.recoveryMessage>{0}不再在日光下迷失方向了。</AA_PhotosensitiveExoskeleton.recoveryMessage>
 </LanguageData>

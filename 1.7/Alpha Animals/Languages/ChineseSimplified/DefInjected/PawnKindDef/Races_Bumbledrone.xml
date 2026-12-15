@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: bumbledrone-->
-  <AA_Bumbledrone.label>bumbledrone</AA_Bumbledrone.label>
+  <AA_Bumbledrone.label>巨蜂</AA_Bumbledrone.label>
   <!--EN: bumbledrone hierophant-->
-  <AA_BumbledroneHierophant.label>bumbledrone hierophant</AA_BumbledroneHierophant.label>
+  <AA_BumbledroneHierophant.label>巨蜂教主</AA_BumbledroneHierophant.label>
   <!--EN: bumbledrone queen-->
-  <AA_BumbledroneQueen.label>bumbledrone queen</AA_BumbledroneQueen.label>
+  <AA_BumbledroneQueen.label>巨蜂女王</AA_BumbledroneQueen.label>
 </LanguageData>

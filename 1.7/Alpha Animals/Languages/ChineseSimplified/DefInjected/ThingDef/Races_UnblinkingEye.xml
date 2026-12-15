@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A floating chitinous creature covered in spikes and unblinking eyes. Created by infusing a very large animal with the strange energies from an extradimensional corruption.-->
-  <AA_UnblinkingEye.description>A floating chitinous creature covered in spikes and unblinking eyes. Created by infusing a very large animal with the strange energies from an extradimensional corruption.</AA_UnblinkingEye.description>
+  <AA_UnblinkingEye.description>一只浑身布满尖刺与不眨眼球的漂浮几丁质生物。由异维度腐化的奇异能量注入极大型动物体内而诞生。</AA_UnblinkingEye.description>
   <!--EN: unblinking eye-->
-  <AA_UnblinkingEye.label>unblinking eye</AA_UnblinkingEye.label>
+  <AA_UnblinkingEye.label>不眨之眼</AA_UnblinkingEye.label>
 </LanguageData>

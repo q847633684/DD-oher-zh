@@ -1,91 +1,91 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Amortized visibility checks-->
-  <AMO_AmortizedVisibility>Amortized visibility checks</AMO_AmortizedVisibility>
+  <AMO_AmortizedVisibility>分摊可见性检查</AMO_AmortizedVisibility>
   <!--EN: Spread visibility recalculation across multiple frames. Returns stale cached values for expired entries and refreshes a small batch each frame. Reduces per-frame spikes at the cost of slightly delayed visibility updates.-->
-  <AMO_AmortizedVisibilityDesc>Spread visibility recalculation across multiple frames. Returns stale cached values for expired entries and refreshes a small batch each frame. Reduces per-frame spikes at the cost of slightly delayed visibility updates.</AMO_AmortizedVisibilityDesc>
+  <AMO_AmortizedVisibilityDesc>将可见性重新计算分散到多个帧中执行。过期条目会先返回旧缓存值，每帧仅刷新一小批。以轻微延迟可见性更新为代价，减少单帧卡顿。</AMO_AmortizedVisibilityDesc>
   <!--EN: Cache button sorting-->
-  <AMO_CacheGizmoGrid>Cache button sorting</AMO_CacheGizmoGrid>
+  <AMO_CacheGizmoGrid>缓存按钮排序</AMO_CacheGizmoGrid>
   <!--EN: Cache the sorted order of buttons to avoid re-sorting every frame.-->
-  <AMO_CacheGizmoGridDesc>Cache the sorted order of buttons to avoid re-sorting every frame.</AMO_CacheGizmoGridDesc>
+  <AMO_CacheGizmoGridDesc>缓存按钮的排序结果，避免每帧重新排序。</AMO_CacheGizmoGridDesc>
   <!--EN: Cache gizmo grouping-->
-  <AMO_CacheGizmoGrouping>Cache gizmo grouping</AMO_CacheGizmoGrouping>
+  <AMO_CacheGizmoGrouping>缓存指令按钮分组</AMO_CacheGizmoGrouping>
   <!--EN: Reuse building button groups while their grouping state is unchanged. Custom grouping behavior falls back to the original calculation. Changes take effect immediately.-->
-  <AMO_CacheGizmoGroupingDesc>Reuse building button groups while their grouping state is unchanged. Custom grouping behavior falls back to the original calculation. Changes take effect immediately.</AMO_CacheGizmoGroupingDesc>
+  <AMO_CacheGizmoGroupingDesc>在分组状态未变化时复用建筑按钮分组。自定义分组行为会回退至原始计算。更改立即生效。</AMO_CacheGizmoGroupingDesc>
   <!--EN: Cache gizmo width-->
-  <AMO_CacheGizmoWidth>Cache gizmo width</AMO_CacheGizmoWidth>
+  <AMO_CacheGizmoWidth>缓存指令按钮宽度</AMO_CacheGizmoWidth>
   <!--EN: Reuse variable button widths within a frame for the same available width. Standard fixed-width buttons use their original calculation. Changes take effect immediately.-->
-  <AMO_CacheGizmoWidthDesc>Reuse variable button widths within a frame for the same available width. Standard fixed-width buttons use their original calculation. Changes take effect immediately.</AMO_CacheGizmoWidthDesc>
+  <AMO_CacheGizmoWidthDesc>在同一帧且可用宽度相同时，复用可变按钮宽度。标准固定宽度按钮沿用原始计算。更改立即生效。</AMO_CacheGizmoWidthDesc>
   <!--EN: Cache icon colors-->
-  <AMO_CacheIconColor>Cache icon colors</AMO_CacheIconColor>
+  <AMO_CacheIconColor>缓存图标颜色</AMO_CacheIconColor>
   <!--EN: Cache icon draw colors to avoid per-frame ideology/material color lookups.-->
-  <AMO_CacheIconColorDesc>Cache icon draw colors to avoid per-frame ideology/material color lookups.</AMO_CacheIconColorDesc>
+  <AMO_CacheIconColorDesc>缓存图标绘制颜色，避免每帧查询文化风格/材料颜色。</AMO_CacheIconColorDesc>
   <!--EN: Cache label text-->
-  <AMO_CacheLabels>Cache label text</AMO_CacheLabels>
+  <AMO_CacheLabels>缓存标签文本</AMO_CacheLabels>
   <!--EN: Cache label strings to avoid per-frame memory allocation.-->
-  <AMO_CacheLabelsDesc>Cache label strings to avoid per-frame memory allocation.</AMO_CacheLabelsDesc>
+  <AMO_CacheLabelsDesc>缓存标签字符串，避免每帧产生内存分配。</AMO_CacheLabelsDesc>
   <!--EN: Cache material lookups-->
-  <AMO_CacheStuffDef>Cache material lookups</AMO_CacheStuffDef>
+  <AMO_CacheStuffDef>缓存材料查询</AMO_CacheStuffDef>
   <!--EN: Cache default material lookups to avoid enumerating all resources every frame.-->
-  <AMO_CacheStuffDefDesc>Cache default material lookups to avoid enumerating all resources every frame.</AMO_CacheStuffDefDesc>
+  <AMO_CacheStuffDefDesc>缓存默认材料查询结果，避免每帧遍历所有资源。</AMO_CacheStuffDefDesc>
   <!--EN: Cache text measurements-->
-  <AMO_CacheTextMeasure>Cache text measurements</AMO_CacheTextMeasure>
+  <AMO_CacheTextMeasure>缓存文本测量</AMO_CacheTextMeasure>
   <!--EN: Cache Text.CalcHeight/CalcSize results to avoid expensive Unity text layout calls.-->
-  <AMO_CacheTextMeasureDesc>Cache Text.CalcHeight/CalcSize results to avoid expensive Unity text layout calls.</AMO_CacheTextMeasureDesc>
+  <AMO_CacheTextMeasureDesc>缓存 Text.CalcHeight/CalcSize 结果，避免开销高昂的 Unity 文本布局调用。</AMO_CacheTextMeasureDesc>
   <!--EN: Cache visibility checks-->
-  <AMO_CacheVisibility>Cache visibility checks</AMO_CacheVisibility>
+  <AMO_CacheVisibility>缓存可见性检查</AMO_CacheVisibility>
   <!--EN: Cache research/prerequisite/PlaceWorker visibility checks for building designators. Highest impact optimization.-->
-  <AMO_CacheVisibilityDesc>Cache research/prerequisite/PlaceWorker visibility checks for building designators. Highest impact optimization.</AMO_CacheVisibilityDesc>
+  <AMO_CacheVisibilityDesc>缓存建筑规划器的研究/前置条件/PlaceWorker 可见性检查。性能提升最显著的优化项。</AMO_CacheVisibilityDesc>
   <!--EN: All caches cleared.-->
-  <AMO_CachesCleared>All caches cleared.</AMO_CachesCleared>
+  <AMO_CachesCleared>已清空所有缓存。</AMO_CachesCleared>
   <!--EN: Buttons per page: {0}-->
-  <AMO_CategoriesPerPage>Buttons per page: {0}</AMO_CategoriesPerPage>
+  <AMO_CategoriesPerPage>每页按钮数：{0}</AMO_CategoriesPerPage>
   <!--EN: Next page {0}/{1}-->
-  <AMO_CategoryPage>Next page {0}/{1}</AMO_CategoryPage>
+  <AMO_CategoryPage>下一页 {0}/{1}</AMO_CategoryPage>
   <!--EN: Clear All Caches-->
-  <AMO_ClearAllCaches>Clear All Caches</AMO_ClearAllCaches>
+  <AMO_ClearAllCaches>清空所有缓存</AMO_ClearAllCaches>
   <!--EN: Show cache statistics overlay-->
-  <AMO_DebugMode>Show cache statistics overlay</AMO_DebugMode>
+  <AMO_DebugMode>显示缓存统计信息</AMO_DebugMode>
   <!--EN: Display cache hit/miss rates in the architect menu for debugging.-->
-  <AMO_DebugModeDesc>Display cache hit/miss rates in the architect menu for debugging.</AMO_DebugModeDesc>
+  <AMO_DebugModeDesc>在建筑菜单中显示缓存命中率/未命中率以便调试。</AMO_DebugModeDesc>
   <!--EN: Enable pagination for building main menu-->
-  <AMO_EnableCategoryPagination>Enable pagination for building main menu</AMO_EnableCategoryPagination>
+  <AMO_EnableCategoryPagination>启用建筑主菜单分页</AMO_EnableCategoryPagination>
   <!--EN: Split the building main menu buttons into pages instead of showing all at once.-->
-  <AMO_EnableCategoryPaginationDesc>Split the building main menu buttons into pages instead of showing all at once.</AMO_EnableCategoryPaginationDesc>
+  <AMO_EnableCategoryPaginationDesc>将建筑主菜单按钮分页显示，而非一次性全部列出。</AMO_EnableCategoryPaginationDesc>
   <!--EN: Enable pagination for building submenu-->
-  <AMO_EnablePagination>Enable pagination for building submenu</AMO_EnablePagination>
+  <AMO_EnablePagination>启用建筑子菜单分页</AMO_EnablePagination>
   <!--EN: Split building submenus with many buildings into pages instead of showing all at once.-->
-  <AMO_EnablePaginationDesc>Split building submenus with many buildings into pages instead of showing all at once.</AMO_EnablePaginationDesc>
+  <AMO_EnablePaginationDesc>将包含大量建筑的子菜单分页显示，而非一次性全部列出。</AMO_EnablePaginationDesc>
   <!--EN: Event-driven cache invalidation-->
-  <AMO_EventDrivenInvalidation>Event-driven cache invalidation</AMO_EventDrivenInvalidation>
+  <AMO_EventDrivenInvalidation>事件驱动缓存失效</AMO_EventDrivenInvalidation>
   <!--EN: Refresh visibility after difficulty changes, anomaly level changes, and hidden item discoveries. Cache expiry remains a fallback for other changes. Changes take effect immediately.-->
-  <AMO_EventDrivenInvalidationDesc>Refresh visibility after difficulty changes, anomaly level changes, and hidden item discoveries. Cache expiry remains a fallback for other changes. Changes take effect immediately.</AMO_EventDrivenInvalidationDesc>
+  <AMO_EventDrivenInvalidationDesc>在难度变更、异象等级变更以及发现隐藏物品后刷新可见性。缓存过期仍作为其他变更的兜底机制。更改立即生效。</AMO_EventDrivenInvalidationDesc>
   <!--EN: Enable developer mode to access experimental settings.-->
-  <AMO_ExperimentalDevModeOnly>Enable developer mode to access experimental settings.</AMO_ExperimentalDevModeOnly>
+  <AMO_ExperimentalDevModeOnly>请启用开发者模式以访问实验性设置。</AMO_ExperimentalDevModeOnly>
   <!--EN: These features have not been thoroughly tested and may produce unexpected issues.-->
-  <AMO_ExperimentalWarning>These features have not been thoroughly tested and may produce unexpected issues.</AMO_ExperimentalWarning>
+  <AMO_ExperimentalWarning>这些功能尚未经过充分测试，可能会引发意外问题。</AMO_ExperimentalWarning>
   <!--EN: Buildings per page: {0}-->
-  <AMO_ItemsPerPage>Buildings per page: {0}</AMO_ItemsPerPage>
+  <AMO_ItemsPerPage>每页建筑数：{0}</AMO_ItemsPerPage>
   <!--EN: Switch to the next page of buildings.-->
-  <AMO_PageGizmoDesc>Switch to the next page of buildings.</AMO_PageGizmoDesc>
+  <AMO_PageGizmoDesc>切换到下一页建筑。</AMO_PageGizmoDesc>
   <!--EN: Cache Tuning-->
-  <AMO_SectionCacheTuning>Cache Tuning</AMO_SectionCacheTuning>
+  <AMO_SectionCacheTuning>缓存调优</AMO_SectionCacheTuning>
   <!--EN: Debug-->
-  <AMO_SectionDebug>Debug</AMO_SectionDebug>
+  <AMO_SectionDebug>调试</AMO_SectionDebug>
   <!--EN: Experimental Optimizations-->
-  <AMO_SectionExperimental>Experimental Optimizations</AMO_SectionExperimental>
+  <AMO_SectionExperimental>实验性优化</AMO_SectionExperimental>
   <!--EN: Pagination-->
-  <AMO_SectionPagination>Pagination</AMO_SectionPagination>
+  <AMO_SectionPagination>分页设置</AMO_SectionPagination>
   <!--EN: Performance Optimizations-->
-  <AMO_SectionPerformance>Performance Optimizations</AMO_SectionPerformance>
+  <AMO_SectionPerformance>性能优化</AMO_SectionPerformance>
   <!--EN: Architect Menu Optimizer-->
-  <AMO_SettingsCategory>Architect Menu Optimizer</AMO_SettingsCategory>
+  <AMO_SettingsCategory>建筑菜单优化器</AMO_SettingsCategory>
   <!--EN: Show experimental features-->
-  <AMO_ShowExperimentalButton>Show experimental features</AMO_ShowExperimentalButton>
+  <AMO_ShowExperimentalButton>显示实验性功能</AMO_ShowExperimentalButton>
   <!--EN: Material cache max age (ticks): {0}-->
-  <AMO_StuffDefCacheMaxAge>Material cache max age (ticks): {0}</AMO_StuffDefCacheMaxAge>
+  <AMO_StuffDefCacheMaxAge>材料缓存最大存活时间（Tick）：{0}</AMO_StuffDefCacheMaxAge>
   <!--EN: Visibility batch size per frame: {0}-->
-  <AMO_VisibilityBatchSize>Visibility batch size per frame: {0}</AMO_VisibilityBatchSize>
+  <AMO_VisibilityBatchSize>每帧可见性刷新批次数：{0}</AMO_VisibilityBatchSize>
   <!--EN: Visibility cache max age (ticks): {0}-->
-  <AMO_VisibilityCacheMaxAge>Visibility cache max age (ticks): {0}</AMO_VisibilityCacheMaxAge>
+  <AMO_VisibilityCacheMaxAge>可见性缓存最大存活时间（Tick）：{0}</AMO_VisibilityCacheMaxAge>
 </LanguageData>

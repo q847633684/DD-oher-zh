@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Painting TargetA.-->
-  <DPSPaintCells.reportString>Painting TargetA.</DPSPaintCells.reportString>
+  <DPSPaintCells.reportString>正在粉刷TargetA。</DPSPaintCells.reportString>
   <!--EN: Painting TargetA.-->
-  <DPSPaintThings.reportString>Painting TargetA.</DPSPaintThings.reportString>
+  <DPSPaintThings.reportString>正在涂装TargetA。</DPSPaintThings.reportString>
   <!--EN: Stripping paint from TargetA.-->
-  <DPSStripCells.reportString>Stripping paint from TargetA.</DPSStripCells.reportString>
+  <DPSStripCells.reportString>正在清除TargetA上的油漆。</DPSStripCells.reportString>
   <!--EN: Stripping paint from TargetA.-->
-  <DPSStripThings.reportString>Stripping paint from TargetA.</DPSStripThings.reportString>
+  <DPSStripThings.reportString>正在清除TargetA上的涂装。</DPSStripThings.reportString>
 </LanguageData>

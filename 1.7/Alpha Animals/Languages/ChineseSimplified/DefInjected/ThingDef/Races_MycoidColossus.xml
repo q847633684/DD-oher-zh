@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Mycoid Colossus is a variant of the Overgrown colossus native to a mycotic jungle.\n\nIt seems to be reptilian in nature, with cold blood, a slow metabolism, and a very weird body plan: it has six legs, two intertwined spines and six eyes. It has a symbiotic relationship with fungi, with several mutant Agarilux mushrooms growing on its back. These fungi trap insects and seem to provide sustenance in a symbiotic relationship with the colossus. Weirdly enough, this colossus reproduces by sporulation, instead of being a viviparous creature, so its children are completely wild and independent of it, with no concept of parenthood. Note that asexual creatures can't be sterilized.\n\nWhen tamed, the Mycoid Colossus can be periodically "trimmed" to obtain raw agarilux mushrooms.-->
-  <AA_MycoidColossus.description>The Mycoid Colossus is a variant of the Overgrown colossus native to a mycotic jungle.\n\nIt seems to be reptilian in nature, with cold blood, a slow metabolism, and a very weird body plan: it has six legs, two intertwined spines and six eyes. It has a symbiotic relationship with fungi, with several mutant Agarilux mushrooms growing on its back. These fungi trap insects and seem to provide sustenance in a symbiotic relationship with the colossus. Weirdly enough, this colossus reproduces by sporulation, instead of being a viviparous creature, so its children are completely wild and independent of it, with no concept of parenthood. Note that asexual creatures can't be sterilized.\n\nWhen tamed, the Mycoid Colossus can be periodically "trimmed" to obtain raw agarilux mushrooms.</AA_MycoidColossus.description>
+  <AA_MycoidColossus.description>真菌巨像是繁茂巨像的变种，栖息于真菌丛林。\n\n它似乎属于爬行类生物，冷血、新陈代谢缓慢，身体结构极其怪异：长有六条腿、两条交织的脊柱以及六只眼睛。它与真菌形成了共生关系，背上生长着数株变异发光伞菌。这些真菌会捕食昆虫，并以共生的方式为巨像提供养分。奇特的是，这种巨像并非胎生，而是通过孢子繁殖，因此它的后代完全野生且独立，没有任何亲子概念。注意：无性繁殖生物无法进行绝育手术。\n\n驯服后，可以定期对真菌巨像进行“修剪”以获取生发光伞菌。</AA_MycoidColossus.description>
   <!--EN: mycoid colossus-->
-  <AA_MycoidColossus.label>mycoid colossus</AA_MycoidColossus.label>
+  <AA_MycoidColossus.label>真菌巨像</AA_MycoidColossus.label>
   <!--EN: head-->
-  <AA_MycoidColossus.tools.1.label>head</AA_MycoidColossus.tools.1.label>
+  <AA_MycoidColossus.tools.1.label>头部</AA_MycoidColossus.tools.1.label>
 </LanguageData>

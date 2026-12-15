@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Walrus tusk to Misc category-->
-  <Davai_MoveWalrusTuskToMiscCategory_Label>Move Walrus tusk to Misc category</Davai_MoveWalrusTuskToMiscCategory_Label>
+  <Davai_MoveWalrusTuskToMiscCategory_Label>将海象牙移动至“杂项”分类</Davai_MoveWalrusTuskToMiscCategory_Label>
   <!--EN: Walrus tusk is a trade item added by Vanilla Animals Expanded mod. It is in Items category.-->
-  <Davai_MoveWalrusTuskToMiscCategory_Tooltip>Walrus tusk is a trade item added by Vanilla Animals Expanded mod. It is in Items category.</Davai_MoveWalrusTuskToMiscCategory_Tooltip>
+  <Davai_MoveWalrusTuskToMiscCategory_Tooltip>海象牙是原版动物扩展模组添加的贸易物品，原属于“物品”分类。</Davai_MoveWalrusTuskToMiscCategory_Tooltip>
 </LanguageData>

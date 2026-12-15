@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This large, genetically-engineered beetle is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Black scarabs are little more than cannon fodder, released ahead of the main insectoid horde to draw enemy fire. A eusocial creature, it cannot reproduce individually.\n\n<color=#E5E54C>Gameplay effect:</color> Causes additional damage when fighting against mechanoids.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_BlackScarab.description>This large, genetically-engineered beetle is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Black scarabs are little more than cannon fodder, released ahead of the main insectoid horde to draw enemy fire. A eusocial creature, it cannot reproduce individually.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; Causes additional damage when fighting against mechanoids.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BlackScarab.description>
+  <AA_BlackScarab.description>这种大型基因工程甲虫隶属于黑巢——一个专为对抗机械族入侵而设计的人造虫族生态系统。黑巢被设计得比普通虫族更具攻击性，并加入了多个新物种以提升杀伤力。黑巢圣甲虫充其量只是炮灰，会被投放在虫群主力之前吸引敌方火力。作为真社会性生物，它无法单独繁殖。\n\n&lt;color=#E5E54C&gt;游戏机制效果：&lt;/color&gt;对抗机械族时造成额外伤害。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_BlackScarab.description>
   <!--EN: black scarab-->
-  <AA_BlackScarab.label>black scarab</AA_BlackScarab.label>
+  <AA_BlackScarab.label>黑巢圣甲虫</AA_BlackScarab.label>
   <!--EN: mandibles-->
-  <AA_BlackScarab.tools.0.label>mandibles</AA_BlackScarab.tools.0.label>
+  <AA_BlackScarab.tools.0.label>上颚</AA_BlackScarab.tools.0.label>
   <!--EN: head-->
-  <AA_BlackScarab.tools.1.label>head</AA_BlackScarab.tools.1.label>
+  <AA_BlackScarab.tools.1.label>头部</AA_BlackScarab.tools.1.label>
   <!--EN: A medium-sized bioengineered insectoid the size of a sheep that is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. The spelopede is the middle caste of a hive, taking care of most work tasks as well as fighting with its digging claws. It's dangerous in combat, but slow on open ground.\n\n<color=#E5E54C>Gameplay effect:</color> Causes additional damage when fighting against mechanoids, with its ranged attacks causing acidic damage against mechanoids, and toxic against fleshy targets.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_BlackSpelopede.description>A medium-sized bioengineered insectoid the size of a sheep that is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. The spelopede is the middle caste of a hive, taking care of most work tasks as well as fighting with its digging claws. It's dangerous in combat, but slow on open ground.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; Causes additional damage when fighting against mechanoids, with its ranged attacks causing acidic damage against mechanoids, and toxic against fleshy targets.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BlackSpelopede.description>
+  <AA_BlackSpelopede.description>一种体型如绵羊般的中型生物工程虫族，隶属于黑巢——一个专为对抗机械族入侵而设计的人造虫族生态系统。黑巢被设计得比普通虫族更具攻击性，并加入了多个新物种以提升杀伤力。黑巢洞穴蜈蚣是虫巢的中层阶级，既负责大部分劳作，也能挥舞挖掘爪参与战斗。它在战斗中相当危险，但在开阔地带行动缓慢。\n\n&lt;color=#E5E54C&gt;游戏机制效果：&lt;/color&gt;对抗机械族时造成额外伤害，其远程攻击对机械族造成酸液伤害，对血肉目标造成毒性伤害。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_BlackSpelopede.description>
   <!--EN: black spelopede-->
-  <AA_BlackSpelopede.label>black spelopede</AA_BlackSpelopede.label>
+  <AA_BlackSpelopede.label>黑巢洞穴蜈蚣</AA_BlackSpelopede.label>
   <!--EN: head claw-->
-  <AA_BlackSpelopede.tools.0.label>head claw</AA_BlackSpelopede.tools.0.label>
+  <AA_BlackSpelopede.tools.0.label>头爪</AA_BlackSpelopede.tools.0.label>
   <!--EN: head-->
-  <AA_BlackSpelopede.tools.1.label>head</AA_BlackSpelopede.tools.1.label>
+  <AA_BlackSpelopede.tools.1.label>头部</AA_BlackSpelopede.tools.1.label>
   <!--EN: Not actually a spider, the  blackspider is a genetically-engineered giant insectoid the size of a bear. This creature is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Designed for heavy work and combat, its thick chitinous armor makes it hard to kill, while its long ripper-blades make it deadly at close quarters.\n\n<color=#E5E54C>Gameplay effect:</color> Causes additional damage when fighting against mechanoids, with its ranged attacks causing acidic damage against mechanoids, and toxic against fleshy targets.\n\nArt by Gon (check more at https://twitter.com/GON_again).-->
-  <AA_BlackSpider.description>Not actually a spider, the  blackspider is a genetically-engineered giant insectoid the size of a bear. This creature is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Black Hive was designed to be much more aggressive than usual, and several new species were created and added to the Hive to increase its lethality. Designed for heavy work and combat, its thick chitinous armor makes it hard to kill, while its long ripper-blades make it deadly at close quarters.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; Causes additional damage when fighting against mechanoids, with its ranged attacks causing acidic damage against mechanoids, and toxic against fleshy targets.\n\nArt by Gon (check more at https://twitter.com/GON_again).</AA_BlackSpider.description>
+  <AA_BlackSpider.description>黑巢巨蛛其实并非真正的蜘蛛，而是一种体型如熊的基因工程巨型虫族。它隶属于黑巢——一个专为对抗机械族入侵而设计的人造虫族生态系统。黑巢被设计得比普通虫族更具攻击性，并加入了多个新物种以提升杀伤力。它专为重型劳作与战斗而生，厚重的几丁质护甲使其极难被击杀，修长的撕裂利刃在近战中更是致命无比。\n\n&lt;color=#E5E54C&gt;游戏机制效果：&lt;/color&gt;对抗机械族时造成额外伤害，其远程攻击对机械族造成酸液伤害，对血肉目标造成毒性伤害。\n\n美术：Gon（更多作品请访问 https://twitter.com/GON_again）。</AA_BlackSpider.description>
   <!--EN: blackspider-->
-  <AA_BlackSpider.label>blackspider</AA_BlackSpider.label>
+  <AA_BlackSpider.label>黑巢巨蛛</AA_BlackSpider.label>
   <!--EN: head claw-->
-  <AA_BlackSpider.tools.0.label>head claw</AA_BlackSpider.tools.0.label>
+  <AA_BlackSpider.tools.0.label>头爪</AA_BlackSpider.tools.0.label>
   <!--EN: head-->
-  <AA_BlackSpider.tools.1.label>head</AA_BlackSpider.tools.1.label>
+  <AA_BlackSpider.tools.1.label>头部</AA_BlackSpider.tools.1.label>
 </LanguageData>

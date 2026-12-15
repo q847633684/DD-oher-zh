@@ -1,71 +1,71 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: {0} has arrived at their destination.-->
-  <VF_AerialVehicleArrived>{0} has arrived at their destination.</VF_AerialVehicleArrived>
+  <VF_AerialVehicleArrived>{0} 已抵达目的地。</VF_AerialVehicleArrived>
   <!--EN: Unable to launch, conditions are not suitable.-->
-  <VF_AerialVehicleLaunchNotValid>Unable to launch, conditions are not suitable.</VF_AerialVehicleLaunchNotValid>
+  <VF_AerialVehicleLaunchNotValid>当前条件不满足，无法起飞。</VF_AerialVehicleLaunchNotValid>
   <!--EN: {0} has left the map.-->
-  <VF_AerialVehicleLeft>{0} has left the map.</VF_AerialVehicleLeft>
+  <VF_AerialVehicleLeft>{0} 已离开地图。</VF_AerialVehicleLeft>
   <!--EN: Failed to assign seats. {0}-->
-  <VF_AssignFailure>Failed to assign seats. {0}</VF_AssignFailure>
+  <VF_AssignFailure>座位分配失败。{0}</VF_AssignFailure>
   <!--EN: {0} cannot be added to cargo.-->
-  <VF_CannotAddToCargo>{0} cannot be added to cargo.</VF_CannotAddToCargo>
+  <VF_CannotAddToCargo>无法将 {0} 装入货舱。</VF_CannotAddToCargo>
   <!--EN: {0_labelShort} cannot reach destination. Not enough space.-->
-  <VF_CannotFit>{0_labelShort} cannot reach destination. Not enough space.</VF_CannotFit>
+  <VF_CannotFit>{0_labelShort} 无法到达目的地，空间不足。</VF_CannotFit>
   <!--EN: Not enough pawns for {0}.-->
-  <VF_CantAssignVehicle>Not enough pawns for {0}.</VF_CantAssignVehicle>
+  <VF_CantAssignVehicle>分配给 {0} 的人物数量不足。</VF_CantAssignVehicle>
   <!--EN: Caravan process has been terminated. No vehicles remain.-->
-  <VF_CaravanTerminatedNoVehicles>Caravan process has been terminated. No vehicles remain.</VF_CaravanTerminatedNoVehicles>
+  <VF_CaravanTerminatedNoVehicles>远行队组建已终止，没有剩余载具。</VF_CaravanTerminatedNoVehicles>
   <!--EN: Maximum nodes for {0}'s flight path has been reached.-->
-  <VF_FlightPathMaxNodes>Maximum nodes for {0}'s flight path has been reached.</VF_FlightPathMaxNodes>
+  <VF_FlightPathMaxNodes>{0} 的飞行航线已达到最大航点数量。</VF_FlightPathMaxNodes>
   <!--EN: Force to Leave-->
-  <VF_ForceLeaveCaravan>Force to Leave</VF_ForceLeaveCaravan>
+  <VF_ForceLeaveCaravan>强制出发</VF_ForceLeaveCaravan>
   <!--EN: Force Vehicle Caravan to leave the map. Will skip loading whatever items are not currently onboard-->
-  <VF_ForceLeaveCaravanDesc>Force Vehicle Caravan to leave the map. Will skip loading whatever items are not currently onboard</VF_ForceLeaveCaravanDesc>
+  <VF_ForceLeaveCaravanDesc>强制载具远行队立即离开地图，跳过尚未装车的物品。</VF_ForceLeaveCaravanDesc>
   <!--EN: Crew is preparing to leave.-->
-  <VF_ForceLeaveConfirmation>Crew is preparing to leave.</VF_ForceLeaveConfirmation>
+  <VF_ForceLeaveConfirmation>乘员正准备出发。</VF_ForceLeaveConfirmation>
   <!--EN: Failed to add {0} to {1}. No more space available.-->
-  <VF_HandlerNotEnoughRoom>Failed to add {0} to {1}. No more space available.</VF_HandlerNotEnoughRoom>
+  <VF_HandlerNotEnoughRoom>无法将 {0} 添加到 {1}，已无可用空间。</VF_HandlerNotEnoughRoom>
   <!--EN: {0} is incapable of fulfilling this role.-->
-  <VF_IncapableStatusForRole>{0} is incapable of fulfilling this role.</VF_IncapableStatusForRole>
+  <VF_IncapableStatusForRole>{0} 无法胜任该岗位。</VF_IncapableStatusForRole>
   <!--EN: Name invalid for Vehicle.-->
-  <VF_InvalidName>Name invalid for Vehicle.</VF_InvalidName>
+  <VF_InvalidName>载具名称无效。</VF_InvalidName>
   <!--EN: Cannot plan route for both Sea and Land vehicles. Paths will not register.-->
-  <VF_LandAndSeaRoutePlannerRestriction>Cannot plan route for both Sea and Land vehicles. Paths will not register.</VF_LandAndSeaRoutePlannerRestriction>
+  <VF_LandAndSeaRoutePlannerRestriction>无法同时为水上载具和陆地载具规划路线，路径将无法生效。</VF_LandAndSeaRoutePlannerRestriction>
   <!--EN: Cannot launch. Out of Fuel.-->
-  <VF_LaunchOutOfFuel>Cannot launch. Out of Fuel.</VF_LaunchOutOfFuel>
+  <VF_LaunchOutOfFuel>燃料耗尽，无法起飞。</VF_LaunchOutOfFuel>
   <!--EN: Are you sure you want to leave Vehicles behind? Vehicles left behind: {0}-->
-  <VF_LeaveVehicleBehindCaravan>Are you sure you want to leave Vehicles behind? Vehicles left behind: {0}</VF_LeaveVehicleBehindCaravan>
+  <VF_LeaveVehicleBehindCaravan>确定要将载具留在原地吗？将留下的载具：{0}</VF_LeaveVehicleBehindCaravan>
   <!--EN: Must assign enough colonists to man vehicle.-->
-  <VF_MustAssignEnoughToVehicle>Must assign enough colonists to man vehicle.</VF_MustAssignEnoughToVehicle>
+  <VF_MustAssignEnoughToVehicle>必须分配足够的殖民者来操作载具。</VF_MustAssignEnoughToVehicle>
   <!--EN: Must have a palette selected to save over.-->
-  <VF_MustSelectColorPalette>Must have a palette selected to save over.</VF_MustSelectColorPalette>
+  <VF_MustSelectColorPalette>必须先选择一个配色板以覆盖保存。</VF_MustSelectColorPalette>
   <!--EN: A landing destination must be chosen.-->
-  <VF_MustTargetLanding>A landing destination must be chosen.</VF_MustTargetLanding>
+  <VF_MustTargetLanding>必须选择一个降落目的地。</VF_MustTargetLanding>
   <!--EN: No ammo available in inventory.-->
-  <VF_NoAmmoAvailable>No ammo available in inventory.</VF_NoAmmoAvailable>
+  <VF_NoAmmoAvailable>货舱中没有可用弹药。</VF_NoAmmoAvailable>
   <!--EN: No ammo loaded.-->
-  <VF_NoAmmoLoadedTurret>No ammo loaded.</VF_NoAmmoLoadedTurret>
+  <VF_NoAmmoLoadedTurret>未装填弹药。</VF_NoAmmoLoadedTurret>
   <!--EN: {0_labelShort} cannot reach destination.-->
-  <VF_NoPathForVehicle>{0_labelShort} cannot reach destination.</VF_NoPathForVehicle>
+  <VF_NoPathForVehicle>{0_labelShort} 无法到达目的地。</VF_NoPathForVehicle>
   <!--EN: Not enough colonists to operate {0_labelShort}.-->
-  <VF_NotEnoughCrew>Not enough colonists to operate {0_labelShort}.</VF_NotEnoughCrew>
+  <VF_NotEnoughCrew>没有足够的殖民者来操作 {0_labelShort}。</VF_NotEnoughCrew>
   <!--EN: Not enough colonists in {0_labelShort} to operate {1}.-->
-  <VF_NotEnoughCrewFor>Not enough colonists in {0_labelShort} to operate {1}.</VF_NotEnoughCrewFor>
+  <VF_NotEnoughCrewFor>{0_labelShort} 中没有足够的殖民者来操作 {1}。</VF_NotEnoughCrewFor>
   <!--EN: Cannot move. Needs more crew in order to operate.-->
-  <VF_NotEnoughToOperate>Cannot move. Needs more crew in order to operate.</VF_NotEnoughToOperate>
+  <VF_NotEnoughToOperate>无法移动，需要更多乘员才能操作。</VF_NotEnoughToOperate>
   <!--EN: No food in {0} with Pawns onboard.-->
-  <VF_OutOfFood>No food in {0} with Pawns onboard.</VF_OutOfFood>
+  <VF_OutOfFood>{0} 内载有人物，但没有食物。</VF_OutOfFood>
   <!--EN: Packing Spot was not found for Vehicle caravan. It is recommended you place a Packing Spot from Misc.-->
-  <VF_PackingSpotNotFound>Packing Spot was not found for Vehicle caravan. It is recommended you place a Packing Spot from Misc.</VF_PackingSpotNotFound>
+  <VF_PackingSpotNotFound>未找到载具远行队的装货点，建议在“杂项”分类中放置一个装货点。</VF_PackingSpotNotFound>
   <!--EN: {0} has boarded the {1} and is ready for departure.-->
-  <VF_PawnBoardedFormingCaravan>{0} has boarded the {1} and is ready for departure.</VF_PawnBoardedFormingCaravan>
+  <VF_PawnBoardedFormingCaravan>{0} 已登乘 {1} 并准备出发。</VF_PawnBoardedFormingCaravan>
   <!--EN: Cannot draft while {0} is upgrading.-->
-  <VF_UpgradeInProgress>Cannot draft while {0} is upgrading.</VF_UpgradeInProgress>
+  <VF_UpgradeInProgress>{0} 正在升级，无法征召。</VF_UpgradeInProgress>
   <!--EN: {0} is no longer able to operate their role for the vehicle caravan.-->
-  <VF_VehicleCaravanMentalBreakMovementRole>{0} is no longer able to operate their role for the vehicle caravan.</VF_VehicleCaravanMentalBreakMovementRole>
+  <VF_VehicleCaravanMentalBreakMovementRole>{0} 已无法继续在载具远行队中履行其岗位职责。</VF_VehicleCaravanMentalBreakMovementRole>
   <!--EN: {0_labelShort} is deployed and unable to move.-->
-  <VF_VehicleImmobileDeployed>{0_labelShort} is deployed and unable to move.</VF_VehicleImmobileDeployed>
+  <VF_VehicleImmobileDeployed>{0_labelShort} 处于部署状态，无法移动。</VF_VehicleImmobileDeployed>
   <!--EN: {0_labelShort} is unable to move.-->
-  <VF_VehicleUnableToMove>{0_labelShort} is unable to move.</VF_VehicleUnableToMove>
+  <VF_VehicleUnableToMove>{0_labelShort} 无法移动。</VF_VehicleUnableToMove>
 </LanguageData>

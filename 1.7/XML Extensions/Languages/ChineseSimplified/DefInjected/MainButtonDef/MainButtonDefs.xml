@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Edit Mod Settings.-->
-  <XmlExtensions_MainButton_ModSettings.description>Edit Mod Settings.</XmlExtensions_MainButton_ModSettings.description>
+  <XmlExtensions_MainButton_ModSettings.description>编辑模组设置。</XmlExtensions_MainButton_ModSettings.description>
   <!--EN: Mod Settings-->
-  <XmlExtensions_MainButton_ModSettings.label>Mod Settings</XmlExtensions_MainButton_ModSettings.label>
+  <XmlExtensions_MainButton_ModSettings.label>模组设置</XmlExtensions_MainButton_ModSettings.label>
 </LanguageData>

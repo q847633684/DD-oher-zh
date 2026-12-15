@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: [NL]Facial Animation-->
-  <NLFaceSelectTab.description>[NL]Facial Animation</NLFaceSelectTab.description>
+  <NLFaceSelectTab.description>[NL] 面部动画</NLFaceSelectTab.description>
   <!--EN: NLFaceSelectTab-->
-  <NLFaceSelectTab.label>NLFaceSelectTab</NLFaceSelectTab.label>
+  <NLFaceSelectTab.label>面部动画</NLFaceSelectTab.label>
 </LanguageData>

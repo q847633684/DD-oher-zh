@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: night ave-->
-  <AA_NightAve.label>night ave</AA_NightAve.label>
+  <AA_NightAve.label>夜行巨鸟</AA_NightAve.label>
   <!--EN: night aves-->
-  <AA_NightAve.labelPlural>night aves</AA_NightAve.labelPlural>
+  <AA_NightAve.labelPlural>夜行巨鸟</AA_NightAve.labelPlural>
   <!--EN: night ave chick-->
-  <AA_NightAve.lifeStages.0.label>night ave chick</AA_NightAve.lifeStages.0.label>
+  <AA_NightAve.lifeStages.0.label>夜行巨鸟雏鸟</AA_NightAve.lifeStages.0.label>
 </LanguageData>

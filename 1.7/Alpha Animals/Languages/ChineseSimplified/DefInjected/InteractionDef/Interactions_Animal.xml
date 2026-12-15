@@ -1,55 +1,55 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: psionic nuzzle-->
-  <AA_PsionicNuzzleInteraction.label>psionic nuzzle</AA_PsionicNuzzleInteraction.label>
+  <AA_PsionicNuzzleInteraction.label>灵能依偎</AA_PsionicNuzzleInteraction.label>
   <AA_PsionicNuzzleInteraction.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(p=2)->[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].-->
-    <li>r_logentry(p=2)-&gt;[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=2)-&gt;[INITIATOR_nameDef][nuzzleadverb][nuzzled][RECIPIENT_nameDef]。</li>
     <!--EN: r_logentry->[INITIATOR_nameDef] [nuzzleadverb] rubbed [INITIATOR_possessive] nose against [RECIPIENT_nameDef]'s [rubbedpart].-->
-    <li>r_logentry-&gt;[INITIATOR_nameDef] [nuzzleadverb] rubbed [INITIATOR_possessive] nose against [RECIPIENT_nameDef]'s [rubbedpart].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef][nuzzleadverb]用[INITIATOR_possessive]鼻子蹭了蹭[RECIPIENT_nameDef]的[rubbedpart]。</li>
     <!--EN: nuzzled(p=2)->psionically nuzzled-->
-    <li>nuzzled(p=2)-&gt;psionically nuzzled</li>
+    <li>nuzzled(p=2)-&gt;灵能依偎着</li>
     <!--EN: nuzzled->psionically snuggled up to-->
-    <li>nuzzled-&gt;psionically snuggled up to</li>
+    <li>nuzzled-&gt;用灵能亲昵地依偎着</li>
     <!--EN: nuzzleadverb(p=4)->-->
     <li>nuzzleadverb(p=4)-&gt;</li>
     <!--EN: nuzzleadverb->gently-->
-    <li>nuzzleadverb-&gt;gently</li>
+    <li>nuzzleadverb-&gt;温柔地</li>
     <!--EN: nuzzleadverb->encouragingly-->
-    <li>nuzzleadverb-&gt;encouragingly</li>
+    <li>nuzzleadverb-&gt;鼓舞地</li>
     <!--EN: nuzzleadverb->happily-->
-    <li>nuzzleadverb-&gt;happily</li>
+    <li>nuzzleadverb-&gt;开心地</li>
     <!--EN: nuzzleadverb->softly-->
-    <li>nuzzleadverb-&gt;softly</li>
+    <li>nuzzleadverb-&gt;轻柔地</li>
     <!--EN: nuzzleadverb->supportively-->
-    <li>nuzzleadverb-&gt;supportively</li>
+    <li>nuzzleadverb-&gt;支持地</li>
     <!--EN: nuzzleadverb->lightly-->
-    <li>nuzzleadverb-&gt;lightly</li>
+    <li>nuzzleadverb-&gt;轻轻地</li>
     <!--EN: nuzzleadverb->warmly-->
-    <li>nuzzleadverb-&gt;warmly</li>
+    <li>nuzzleadverb-&gt;温暖地</li>
     <!--EN: nuzzleadverb->plaintively-->
-    <li>nuzzleadverb-&gt;plaintively</li>
+    <li>nuzzleadverb-&gt;哀怨地</li>
     <!--EN: nuzzleadverb->lovingly-->
-    <li>nuzzleadverb-&gt;lovingly</li>
+    <li>nuzzleadverb-&gt;充满爱意地</li>
     <!--EN: nuzzleadverb->affectionately-->
-    <li>nuzzleadverb-&gt;affectionately</li>
+    <li>nuzzleadverb-&gt;深情地</li>
     <!--EN: rubbedpart->leg-->
-    <li>rubbedpart-&gt;leg</li>
+    <li>rubbedpart-&gt;腿</li>
     <!--EN: rubbedpart->knee-->
-    <li>rubbedpart-&gt;knee</li>
+    <li>rubbedpart-&gt;膝盖</li>
     <!--EN: rubbedpart->foot-->
-    <li>rubbedpart-&gt;foot</li>
+    <li>rubbedpart-&gt;脚</li>
     <!--EN: rubbedpart->elbow-->
-    <li>rubbedpart-&gt;elbow</li>
+    <li>rubbedpart-&gt;手肘</li>
     <!--EN: rubbedpart->hip-->
-    <li>rubbedpart-&gt;hip</li>
+    <li>rubbedpart-&gt;臀部</li>
     <!--EN: rubbedpart->shoulder-->
-    <li>rubbedpart-&gt;shoulder</li>
+    <li>rubbedpart-&gt;肩膀</li>
     <!--EN: rubbedpart->hand-->
-    <li>rubbedpart-&gt;hand</li>
+    <li>rubbedpart-&gt;手</li>
     <!--EN: rubbedpart->side-->
-    <li>rubbedpart-&gt;side</li>
+    <li>rubbedpart-&gt;身侧</li>
     <!--EN: rubbedpart->arm-->
-    <li>rubbedpart-&gt;arm</li>
+    <li>rubbedpart-&gt;手臂</li>
   </AA_PsionicNuzzleInteraction.logRulesInitiator.rulesStrings>
 </LanguageData>

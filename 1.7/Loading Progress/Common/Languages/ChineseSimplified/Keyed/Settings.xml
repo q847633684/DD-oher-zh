@@ -1,115 +1,115 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: - Automatically save startup impact report-->
-  <LoadingProgress.AutoSaveStartupImpactReport>- Automatically save startup impact report</LoadingProgress.AutoSaveStartupImpactReport>
+  <LoadingProgress.AutoSaveStartupImpactReport>- 自动保存启动耗时报告</LoadingProgress.AutoSaveStartupImpactReport>
   <!--EN: When enabled, the startup impact report is automatically saved to StartupImpactData.xml in your RimWorld save data folder after every game startup, without having to open the startup impact window and press Save.\n\nThis lets external tools, such as the RimSort mod manager, show each mod's startup load time.-->
-  <LoadingProgress.AutoSaveStartupImpactReport.Tip>When enabled, the startup impact report is automatically saved to StartupImpactData.xml in your RimWorld save data folder after every game startup, without having to open the startup impact window and press Save.\n\nThis lets external tools, such as the RimSort mod manager, show each mod's startup load time.</LoadingProgress.AutoSaveStartupImpactReport.Tip>
+  <LoadingProgress.AutoSaveStartupImpactReport.Tip>启用后，每次游戏启动完成都会自动将启动耗时报告保存到 RimWorld 存档数据文件夹中的 StartupImpactData.xml，无需手动打开启动耗时窗口并点击保存。\n\n这使得 RimSort 等外部模组管理器可以显示每个模组的启动加载耗时。</LoadingProgress.AutoSaveStartupImpactReport.Tip>
   <!--EN: Bottom-->
-  <LoadingProgress.Bottom>Bottom</LoadingProgress.Bottom>
+  <LoadingProgress.Bottom>底部</LoadingProgress.Bottom>
   <!--EN: Clear estimates when mod list changes-->
-  <LoadingProgress.ClearEstimatesOnModListChange>Clear estimates when mod list changes</LoadingProgress.ClearEstimatesOnModListChange>
+  <LoadingProgress.ClearEstimatesOnModListChange>模组列表变更时清除估算数据</LoadingProgress.ClearEstimatesOnModListChange>
   <!--EN: When enabled, the stored load time history is cleared whenever the mod list changes. This ensures that the estimate always reflects your current mod setup.\n\nDisable this if you want the estimate to persist across mod list changes, for example if you frequently add or remove mods and still want a rough baseline.-->
-  <LoadingProgress.ClearEstimatesOnModListChange.Tip>When enabled, the stored load time history is cleared whenever the mod list changes. This ensures that the estimate always reflects your current mod setup.\n\nDisable this if you want the estimate to persist across mod list changes, for example if you frequently add or remove mods and still want a rough baseline.</LoadingProgress.ClearEstimatesOnModListChange.Tip>
+  <LoadingProgress.ClearEstimatesOnModListChange.Tip>启用后，每当模组列表发生变化时，已保存的加载时间历史记录都会被清除，以确保估算时间始终反映当前模组配置。\n\n如果你希望在模组列表变更后仍保留估算值（例如经常增删模组但仍想要一个大致参考基准），请禁用此选项。</LoadingProgress.ClearEstimatesOnModListChange.Tip>
   <!--EN: Custom-->
-  <LoadingProgress.Custom>Custom</LoadingProgress.Custom>
+  <LoadingProgress.Custom>自定义</LoadingProgress.Custom>
   <!--EN: Drag this window to where you want the loading window to appear, then close it. It can't be dragged off-screen, and its position is kept relative to your screen size, so it stays in the same relative spot if you change resolution.-->
-  <LoadingProgress.CustomPlacementPreview.Tip>Drag this window to where you want the loading window to appear, then close it. It can't be dragged off-screen, and its position is kept relative to your screen size, so it stays in the same relative spot if you change resolution.</LoadingProgress.CustomPlacementPreview.Tip>
+  <LoadingProgress.CustomPlacementPreview.Tip>将此窗口拖动到你希望加载窗口出现的位置，然后关闭它。窗口无法拖出屏幕边界，且其位置会相对于屏幕尺寸保存，因此更改分辨率后仍会保持在相同的相对位置。</LoadingProgress.CustomPlacementPreview.Tip>
   <!--EN: Set custom position...-->
-  <LoadingProgress.EditCustomPlacement>Set custom position...</LoadingProgress.EditCustomPlacement>
+  <LoadingProgress.EditCustomPlacement>设置自定义位置……</LoadingProgress.EditCustomPlacement>
   <!--EN: Repaint the loading window immediately on stage changes and content reload steps-->
-  <LoadingProgress.ForceImmediateRepaints>Repaint the loading window immediately on stage changes and content reload steps</LoadingProgress.ForceImmediateRepaints>
+  <LoadingProgress.ForceImmediateRepaints>在阶段切换和内容重载步骤时立即重绘加载窗口</LoadingProgress.ForceImmediateRepaints>
   <!--EN: When enabled, the loading window is repainted as soon as the loading stage changes and before each step of reloading a mod's content, so the label shown always matches the step that is actually running, even when that step is slow.\n\nThis can slow down loading, since it makes the screen repaint a lot more often while assets are being loaded.\n\nRequires a restart to take effect.-->
-  <LoadingProgress.ForceImmediateRepaints.Tip>When enabled, the loading window is repainted as soon as the loading stage changes and before each step of reloading a mod's content, so the label shown always matches the step that is actually running, even when that step is slow.\n\nThis can slow down loading, since it makes the screen repaint a lot more often while assets are being loaded.\n\nRequires a restart to take effect.</LoadingProgress.ForceImmediateRepaints.Tip>
+  <LoadingProgress.ForceImmediateRepaints.Tip>启用后，每当加载阶段切换以及重载模组内容的每个步骤开始前，加载窗口都会立即重绘，使显示的标签始终与实际正在运行的步骤一致，即使该步骤很慢。\n\n由于在加载资源期间会更频繁地重绘屏幕，这可能会略微减慢加载速度。\n\n需要重启游戏生效。</LoadingProgress.ForceImmediateRepaints.Tip>
   <!--EN: - Keep pinned sessions past that limit-->
-  <LoadingProgress.KeepPinnedSessions>- Keep pinned sessions past that limit</LoadingProgress.KeepPinnedSessions>
+  <LoadingProgress.KeepPinnedSessions>- 超出上限时仍保留置顶的记录</LoadingProgress.KeepPinnedSessions>
   <!--EN: When enabled, a pinned session is never the one dropped when the limit is reached, and does not occupy one of the slots.\n\nTurn this off to have pinned sessions age out like any other, with the pin affecting only where they appear in the list.-->
-  <LoadingProgress.KeepPinnedSessions.Tip>When enabled, a pinned session is never the one dropped when the limit is reached, and does not occupy one of the slots.\n\nTurn this off to have pinned sessions age out like any other, with the pin affecting only where they appear in the list.</LoadingProgress.KeepPinnedSessions.Tip>
+  <LoadingProgress.KeepPinnedSessions.Tip>启用后，达到保留上限时永远不会删除已置顶的记录，且置顶记录不占用配额。\n\n关闭此项后，置顶记录会与其他记录一样随时间被淘汰，置顶仅影响它们在列表中的显示位置。</LoadingProgress.KeepPinnedSessions.Tip>
   <!--EN: - Keep sessions from startups that never finished-->
-  <LoadingProgress.KeepUnfinishedBoots>- Keep sessions from startups that never finished</LoadingProgress.KeepUnfinishedBoots>
+  <LoadingProgress.KeepUnfinishedBoots>- 保留未完成启动的记录</LoadingProgress.KeepUnfinishedBoots>
   <!--EN: A startup that hangs or crashes partway through writes no report at all today, which loses the runs with the most diagnostic value.\n\nWhen enabled, a small marker is kept while the game loads and removed once it finishes. One still present at the next startup becomes a history entry recording when that startup began and which loading stage it reached. There is no per-mod breakdown for such a run, because the game stopped before there was one.-->
-  <LoadingProgress.KeepUnfinishedBoots.Tip>A startup that hangs or crashes partway through writes no report at all today, which loses the runs with the most diagnostic value.\n\nWhen enabled, a small marker is kept while the game loads and removed once it finishes. One still present at the next startup becomes a history entry recording when that startup began and which loading stage it reached. There is no per-mod breakdown for such a run, because the game stopped before there was one.</LoadingProgress.KeepUnfinishedBoots.Tip>
+  <LoadingProgress.KeepUnfinishedBoots.Tip>目前在中途卡死或崩溃的启动不会生成任何报告，从而丢失了最具诊断价值的记录。\n\n启用后，游戏加载期间会保留一个小标记，加载完成后自动移除。如果下次启动时该标记仍存在，则会生成一条历史记录，记录上次启动开始的时间及停留在哪个加载阶段。此类记录不包含按模组划分的耗时明细，因为游戏在生成明细前就已中止。</LoadingProgress.KeepUnfinishedBoots.Tip>
   <!--EN: Show loading time-->
-  <LoadingProgress.LastLoadingTime>Show loading time</LoadingProgress.LastLoadingTime>
+  <LoadingProgress.LastLoadingTime>显示加载时间</LoadingProgress.LastLoadingTime>
   <!--EN: When enabled, the mod will display the time elapsed so far. Once the game has loaded at least once, it will store it for next time, and use it as the estimated loading time for the next loading session.-->
-  <LoadingProgress.LastLoadingTime.Tip>When enabled, the mod will display the time elapsed so far. Once the game has loaded at least once, it will store it for next time, and use it as the estimated loading time for the next loading session.</LoadingProgress.LastLoadingTime.Tip>
+  <LoadingProgress.LastLoadingTime.Tip>启用后，模组会显示目前已耗费的加载时间。游戏至少成功加载一次后，会将其保存供下次使用，并作为下一次启动的预计加载时间。</LoadingProgress.LastLoadingTime.Tip>
   <!--EN: Show loading time in bottom-right corner of the main menu-->
-  <LoadingProgress.LastLoadingTimeInCorner>Show loading time in bottom-right corner of the main menu</LoadingProgress.LastLoadingTimeInCorner>
+  <LoadingProgress.LastLoadingTimeInCorner>在主菜单右下角显示加载时间</LoadingProgress.LastLoadingTimeInCorner>
   <!--EN: When enabled, the mod will show the time it took to load the game in the bottom-right corner of the main menu.-->
-  <LoadingProgress.LastLoadingTimeInCorner.Tip>When enabled, the mod will show the time it took to load the game in the bottom-right corner of the main menu.</LoadingProgress.LastLoadingTimeInCorner.Tip>
+  <LoadingProgress.LastLoadingTimeInCorner.Tip>启用后，模组将在主菜单右下角显示本次加载游戏所耗费的时间。</LoadingProgress.LastLoadingTimeInCorner.Tip>
   <!--EN: - Show loading time progress bar-->
-  <LoadingProgress.LastLoadingTimeProgressBar>- Show loading time progress bar</LoadingProgress.LastLoadingTimeProgressBar>
+  <LoadingProgress.LastLoadingTimeProgressBar>- 显示加载时间进度条</LoadingProgress.LastLoadingTimeProgressBar>
   <!--EN: When enabled, the mod will show a progress bar during loading that indicates how much time has passed since the game started loading compared to the expected time.-->
-  <LoadingProgress.LastLoadingTimeProgressBar.Tip>When enabled, the mod will show a progress bar during loading that indicates how much time has passed since the game started loading compared to the expected time.</LoadingProgress.LastLoadingTimeProgressBar.Tip>
+  <LoadingProgress.LastLoadingTimeProgressBar.Tip>启用后，加载期间将显示一条进度条，直观展示当前已耗时与预计总耗时的对比。</LoadingProgress.LastLoadingTimeProgressBar.Tip>
   <!--EN: Show loading time as countdown-->
-  <LoadingProgress.LoadingTimeAsCountDown>Show loading time as countdown</LoadingProgress.LoadingTimeAsCountDown>
+  <LoadingProgress.LoadingTimeAsCountDown>以倒计时形式显示加载时间</LoadingProgress.LoadingTimeAsCountDown>
   <!--EN: When enabled, the mod will display the loading time as a countdown, starting from the estimated loading time. This is useful to see how much time is left until the game is fully loaded.-->
-  <LoadingProgress.LoadingTimeAsCountDown.Tip>When enabled, the mod will display the loading time as a countdown, starting from the estimated loading time. This is useful to see how much time is left until the game is fully loaded.</LoadingProgress.LoadingTimeAsCountDown.Tip>
+  <LoadingProgress.LoadingTimeAsCountDown.Tip>启用后，模组将从预计加载时间开始倒计时显示，方便查看距离加载完成还剩多久。</LoadingProgress.LoadingTimeAsCountDown.Tip>
   <!--EN: Estimates to store: {0}-->
-  <LoadingProgress.LoadingTimesCapacity>Estimates to store: {0}</LoadingProgress.LoadingTimesCapacity>
+  <LoadingProgress.LoadingTimesCapacity>保留的估算样本数：{0}</LoadingProgress.LoadingTimesCapacity>
   <!--EN: How many previous load times to remember when calculating the estimated loading time.\n\nThe estimate is a weighted average that gives the 10 most recent launches progressively more influence (from 1× for the 10th-most-recent up to 10× for the most recent). Any launches beyond those 10 all receive equal weight (1×), so they are never completely ignored no matter how many you store.\n\nA higher value produces a more stable estimate by smoothing out one-off slow or fast loads.-->
-  <LoadingProgress.LoadingTimesCapacity.Tip>How many previous load times to remember when calculating the estimated loading time.\n\nThe estimate is a weighted average that gives the 10 most recent launches progressively more influence (from 1× for the 10th-most-recent up to 10× for the most recent). Any launches beyond those 10 all receive equal weight (1×), so they are never completely ignored no matter how many you store.\n\nA higher value produces a more stable estimate by smoothing out one-off slow or fast loads.</LoadingProgress.LoadingTimesCapacity.Tip>
+  <LoadingProgress.LoadingTimesCapacity.Tip>计算预计加载时间时记住的历史加载次数。\n\n估算采用加权平均，最近 10 次启动的权重依次递增（从第 10 近的 1× 到最近一次的 10×）。超过 10 次的更早记录均获得相同的 1× 权重，因此无论保存多少条都不会被完全忽略。\n\n数值越高，估算结果越平稳，能更好地平滑偶发的快慢波动。</LoadingProgress.LoadingTimesCapacity.Tip>
   <!--EN: Loading window placement-->
-  <LoadingProgress.LoadingWindowPlacement>Loading window placement</LoadingProgress.LoadingWindowPlacement>
+  <LoadingProgress.LoadingWindowPlacement>加载窗口位置</LoadingProgress.LoadingWindowPlacement>
   <!--EN: Manage saved sessions...-->
-  <LoadingProgress.ManageSessions>Manage saved sessions...</LoadingProgress.ManageSessions>
+  <LoadingProgress.ManageSessions>管理已保存的记录……</LoadingProgress.ManageSessions>
   <!--EN: Middle-->
-  <LoadingProgress.Middle>Middle</LoadingProgress.Middle>
+  <LoadingProgress.Middle>居中</LoadingProgress.Middle>
   <!--EN: Middle (inverted)-->
-  <LoadingProgress.MiddleInverted>Middle (inverted)</LoadingProgress.MiddleInverted>
+  <LoadingProgress.MiddleInverted>居中（反序）</LoadingProgress.MiddleInverted>
   <!--EN: Patch in-game renderer regeneration to keep the loading window responsive-->
-  <LoadingProgress.PatchInGameDeferredRepaint>Patch in-game renderer regeneration to keep the loading window responsive</LoadingProgress.PatchInGameDeferredRepaint>
+  <LoadingProgress.PatchInGameDeferredRepaint>修补游戏内渲染器重建以保持加载窗口响应</LoadingProgress.PatchInGameDeferredRepaint>
   <!--EN: When enabled, the mod also makes the map/world renderer regeneration that happens after generating or loading finishes (part of the process that otherwise freezes the loading window for its whole duration) run in smaller pieces with repaints in between, so the window keeps updating instead of appearing to hang. This applies to new games, loaded saves, settling or generating maps in-play, and world generation.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue.-->
-  <LoadingProgress.PatchInGameDeferredRepaint.Tip>When enabled, the mod also makes the map/world renderer regeneration that happens after generating or loading finishes (part of the process that otherwise freezes the loading window for its whole duration) run in smaller pieces with repaints in between, so the window keeps updating instead of appearing to hang. This applies to new games, loaded saves, settling or generating maps in-play, and world generation.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue.</LoadingProgress.PatchInGameDeferredRepaint.Tip>
+  <LoadingProgress.PatchInGameDeferredRepaint.Tip>启用后，地图/世界生成或读档完成后进行的渲染器重建（原本会在整个过程中冻结加载窗口）会被拆分为更小的块并在间隙重绘界面，使加载窗口持续刷新而不会显得假死。适用于新建游戏、读取存档、游戏内定居或生成地图以及世界生成。\n\n如果使用 Loading Progress 时遇到问题，请尝试禁用此设置。</LoadingProgress.PatchInGameDeferredRepaint.Tip>
   <!--EN: Patch late-loading initialization code to show loading progress-->
-  <LoadingProgress.PatchInitialization>Patch late-loading initialization code to show loading progress</LoadingProgress.PatchInitialization>
+  <LoadingProgress.PatchInitialization>修补后期初始化代码以显示加载进度</LoadingProgress.PatchInitialization>
   <!--EN: When enabled, the mod will patch the part during RimWorld's startup process where the game typically hangs to make it more responsive. This allows the mod to track and display loading progress for each static constructor. This should not cause any problems unless you are running mods that very specifically have targeted this code and is very timing sensitive.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue.-->
-  <LoadingProgress.PatchInitialization.Tip>When enabled, the mod will patch the part during RimWorld's startup process where the game typically hangs to make it more responsive. This allows the mod to track and display loading progress for each static constructor. This should not cause any problems unless you are running mods that very specifically have targeted this code and is very timing sensitive.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue.</LoadingProgress.PatchInitialization.Tip>
+  <LoadingProgress.PatchInitialization.Tip>启用后，模组将修补 RimWorld 启动过程中通常容易卡顿的阶段以提高响应速度，从而追踪并显示每个静态构造函数的加载进度。除非你使用了专门针对该段代码且对时序极其敏感的模组，否则通常不会引发问题。\n\n如果使用 Loading Progress 时遇到问题，请尝试禁用此设置。</LoadingProgress.PatchInitialization.Tip>
   <!--EN: Patch content loading code to show loading progress-->
-  <LoadingProgress.PatchReloadContent>Patch content loading code to show loading progress</LoadingProgress.PatchReloadContent>
+  <LoadingProgress.PatchReloadContent>修补内容加载代码以显示加载进度</LoadingProgress.PatchReloadContent>
   <!--EN: When enabled, the mod will replace the method that loads mod content to track and display loading progress for each content pack being reloaded. This should not cause any problems unless you are running mods that very specifically have targeted this code. The mod will log a warning if it detects any other mods patching this code.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue. Feel free to report any problems you encounter with mods that triggered the warning message.-->
-  <LoadingProgress.PatchReloadContent.Tip>When enabled, the mod will replace the method that loads mod content to track and display loading progress for each content pack being reloaded. This should not cause any problems unless you are running mods that very specifically have targeted this code. The mod will log a warning if it detects any other mods patching this code.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue. Feel free to report any problems you encounter with mods that triggered the warning message.</LoadingProgress.PatchReloadContent.Tip>
+  <LoadingProgress.PatchReloadContent.Tip>启用后，模组将替换加载模组内容的方法，以追踪并显示每个正在重载的内容包的加载进度。除非你使用了专门针对该段代码的模组，否则通常不会引发问题。如果检测到其他模组修补了此代码，模组会在日志中记录警告。\n\n如果使用 Loading Progress 时遇到问题，请尝试禁用此设置。若与触发警告的模组发生冲突，欢迎反馈。</LoadingProgress.PatchReloadContent.Tip>
   <!--EN: Progress bar color-->
-  <LoadingProgress.ProgressBarColor>Progress bar color</LoadingProgress.ProgressBarColor>
+  <LoadingProgress.ProgressBarColor>进度条颜色</LoadingProgress.ProgressBarColor>
   <!--EN: The color of the main progress bar in the loading progress window.-->
-  <LoadingProgress.ProgressBarColor.Tip>The color of the main progress bar in the loading progress window.</LoadingProgress.ProgressBarColor.Tip>
+  <LoadingProgress.ProgressBarColor.Tip>加载进度窗口中主进度条的颜色。</LoadingProgress.ProgressBarColor.Tip>
   <!--EN: Reset-->
-  <LoadingProgress.Reset>Reset</LoadingProgress.Reset>
+  <LoadingProgress.Reset>重置</LoadingProgress.Reset>
   <!--EN: - Sessions to keep: {0}-->
-  <LoadingProgress.SessionsToKeep>- Sessions to keep: {0}</LoadingProgress.SessionsToKeep>
+  <LoadingProgress.SessionsToKeep>- 保留的记录数：{0}</LoadingProgress.SessionsToKeep>
   <!--EN: How many past startup impact sessions to keep on disk.\n\nA session costs roughly 950 bytes per mod, so on a 230-mod list each one is around 220 KB. The oldest session drops off once the limit is reached.\n\nThis is separate from 'Estimates to store' above, which counts loading time samples feeding the estimate rather than sessions on disk.-->
-  <LoadingProgress.SessionsToKeep.Tip>How many past startup impact sessions to keep on disk.\n\nA session costs roughly 950 bytes per mod, so on a 230-mod list each one is around 220 KB. The oldest session drops off once the limit is reached.\n\nThis is separate from 'Estimates to store' above, which counts loading time samples feeding the estimate rather than sessions on disk.</LoadingProgress.SessionsToKeep.Tip>
+  <LoadingProgress.SessionsToKeep.Tip>在磁盘上保留多少次历史启动耗时记录。\n\n每条记录大约占用每个模组 950 字节，因此在 230 个模组的列表中，每条记录约为 220 KB。达到上限后将自动删除最早的记录。\n\n此设置与上方的“保留的估算样本数”相互独立，后者统计的是用于估算时间的加载样本，而非磁盘上的完整记录。</LoadingProgress.SessionsToKeep.Tip>
   <!--EN: - Show base game's background-thread startup impact-->
-  <LoadingProgress.ShowBaseGameOffThreadImpact>- Show base game's background-thread startup impact</LoadingProgress.ShowBaseGameOffThreadImpact>
+  <LoadingProgress.ShowBaseGameOffThreadImpact>- 显示本体后台线程的启动耗时</LoadingProgress.ShowBaseGameOffThreadImpact>
   <!--EN: When enabled, the startup impact window shows a second bar under the base game's impact bar, breaking down the time the base game spent doing work on background threads during startup, separately from its main thread work.\n\nThis is off by default because most people won't find it particularly informative, but it's here if you want the extra detail.-->
-  <LoadingProgress.ShowBaseGameOffThreadImpact.Tip>When enabled, the startup impact window shows a second bar under the base game's impact bar, breaking down the time the base game spent doing work on background threads during startup, separately from its main thread work.\n\nThis is off by default because most people won't find it particularly informative, but it's here if you want the extra detail.</LoadingProgress.ShowBaseGameOffThreadImpact.Tip>
+  <LoadingProgress.ShowBaseGameOffThreadImpact.Tip>启用后，启动耗时窗口会在游戏本体耗时条下方显示第二条进度条，单独列出本体在启动期间于后台线程中花费的时间，与主线程耗时区分开来。\n\n默认关闭，因为对大多数玩家来说参考意义不大，但如需更详细信息可以开启。</LoadingProgress.ShowBaseGameOffThreadImpact.Tip>
   <!--EN: Show Faster Game Loading's early mod content loading progress-->
-  <LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading>Show Faster Game Loading's early mod content loading progress</LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading>
+  <LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading>显示 Faster Game Loading 的早期模组内容加载进度</LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading>
   <!--EN: When enabled, and Faster Game Loading is active, the mod will show an additional loading indicator for mod content that is loaded early during the game startup process.-->
-  <LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip>When enabled, and Faster Game Loading is active, the mod will show an additional loading indicator for mod content that is loaded early during the game startup process.</LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip>
+  <LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip>启用且同时开启 Faster Game Loading 时，模组将为游戏启动早期提前加载的模组内容显示额外的加载指示器。</LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip>
   <!--EN: Show loading progress during in-game generation/loading-->
-  <LoadingProgress.ShowInGameLoadingProgress>Show loading progress during in-game generation/loading</LoadingProgress.ShowInGameLoadingProgress>
+  <LoadingProgress.ShowInGameLoadingProgress>在游戏内生成/加载期间显示加载进度</LoadingProgress.ShowInGameLoadingProgress>
   <!--EN: When enabled, the mod shows a loading window during in-game long operations too, such as generating a new world, generating the map for a new game, and loading a save.-->
-  <LoadingProgress.ShowInGameLoadingProgress.Tip>When enabled, the mod shows a loading window during in-game long operations too, such as generating a new world, generating the map for a new game, and loading a save.</LoadingProgress.ShowInGameLoadingProgress.Tip>
+  <LoadingProgress.ShowInGameLoadingProgress.Tip>启用后，在进行耗时较长的游戏内操作（如生成新世界、生成新游戏地图及读取存档）时也会显示加载进度窗口。</LoadingProgress.ShowInGameLoadingProgress.Tip>
   <!--EN: Show memory usage-->
-  <LoadingProgress.ShowMemoryUsage>Show memory usage</LoadingProgress.ShowMemoryUsage>
+  <LoadingProgress.ShowMemoryUsage>显示内存占用</LoadingProgress.ShowMemoryUsage>
   <!--EN: When enabled, the loading window shows the current managed (Mono) heap size and the game process's total memory usage (working set).\n\nThe process figure is the more useful one for judging overall RAM pressure; the heap figure is a narrower measure of only the .NET-managed portion of memory.-->
-  <LoadingProgress.ShowMemoryUsage.Tip>When enabled, the loading window shows the current managed (Mono) heap size and the game process's total memory usage (working set).\n\nThe process figure is the more useful one for judging overall RAM pressure; the heap figure is a narrower measure of only the .NET-managed portion of memory.</LoadingProgress.ShowMemoryUsage.Tip>
+  <LoadingProgress.ShowMemoryUsage.Tip>启用后，加载窗口会显示当前托管（Mono）堆内存大小以及游戏进程的总内存占用（工作集）。\n\n进程内存数值更适合用于判断整体内存压力；堆内存数值仅反映 .NET 托管部分的内存使用情况。</LoadingProgress.ShowMemoryUsage.Tip>
   <!--EN: - Show startup impact times in seconds and milliseconds only-->
-  <LoadingProgress.ShowStartupImpactTimesInSecondsOnly>- Show startup impact times in seconds and milliseconds only</LoadingProgress.ShowStartupImpactTimesInSecondsOnly>
+  <LoadingProgress.ShowStartupImpactTimesInSecondsOnly>- 仅以秒和毫秒显示启动耗时</LoadingProgress.ShowStartupImpactTimesInSecondsOnly>
   <!--EN: When enabled, the startup impact window and exported reports show every time in seconds or milliseconds, such as 324.3 s.\n\nWhen disabled, times of a minute or longer also include minutes, and hours from an hour up, such as 5:24.3 or 1:02:05.4.-->
-  <LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip>When enabled, the startup impact window and exported reports show every time in seconds or milliseconds, such as 324.3 s.\n\nWhen disabled, times of a minute or longer also include minutes, and hours from an hour up, such as 5:24.3 or 1:02:05.4.</LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip>
+  <LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip>启用后，启动耗时窗口和导出的报告中的所有时间均仅以秒或毫秒显示，例如 324.3 s。\n\n禁用时，超过一分钟的时间会以分秒显示，超过一小时会包含小时，例如 5:24.3 或 1:02:05.4。</LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip>
   <!--EN: Progress bar sub-stage color-->
-  <LoadingProgress.SmallBarColor>Progress bar sub-stage color</LoadingProgress.SmallBarColor>
+  <LoadingProgress.SmallBarColor>子阶段进度条颜色</LoadingProgress.SmallBarColor>
   <!--EN: The color of the sub-stage indicator on the main progress bar in the loading progress window.-->
-  <LoadingProgress.SmallBarColor.Tip>The color of the sub-stage indicator on the main progress bar in the loading progress window.</LoadingProgress.SmallBarColor.Tip>
+  <LoadingProgress.SmallBarColor.Tip>加载进度窗口中主进度条上子阶段指示器的颜色。</LoadingProgress.SmallBarColor.Tip>
   <!--EN: - Time other mods' Harmony patches separately-->
-  <LoadingProgress.TimeHarmonyHooks>- Time other mods' Harmony patches separately</LoadingProgress.TimeHarmonyHooks>
+  <LoadingProgress.TimeHarmonyHooks>- 单独统计其他模组的 Harmony 补丁耗时</LoadingProgress.TimeHarmonyHooks>
   <!--EN: When enabled, the time each Harmony patch takes while the game loads is credited to the mod the patch belongs to, under 'Harmony hooks on' and the patched method's name. When disabled, a patch's time goes to whatever step was running when it ran.\n\nOn some setups, having this on has kept saved games from loading, so it is off by default. If your saves don't load with it on, turn it off and leave it off. It takes effect at the next startup.-->
-  <LoadingProgress.TimeHarmonyHooks.Tip>When enabled, the time each Harmony patch takes while the game loads is credited to the mod the patch belongs to, under 'Harmony hooks on' and the patched method's name. When disabled, a patch's time goes to whatever step was running when it ran.\n\nOn some setups, having this on has kept saved games from loading, so it is off by default. If your saves don't load with it on, turn it off and leave it off. It takes effect at the next startup.</LoadingProgress.TimeHarmonyHooks.Tip>
+  <LoadingProgress.TimeHarmonyHooks.Tip>启用后，游戏加载期间每个 Harmony 补丁消耗的时间会计入该补丁所属的模组，归类在“Harmony 钩子”及被修补的方法名下。禁用时，补丁耗时将计入其运行时所处的加载步骤。\n\n在部分配置下，开启此项可能导致存档无法加载，因此默认关闭。如果开启后存档无法加载，请将其保持关闭。下次启动时生效。</LoadingProgress.TimeHarmonyHooks.Tip>
   <!--EN: Top-->
-  <LoadingProgress.Top>Top</LoadingProgress.Top>
+  <LoadingProgress.Top>顶部</LoadingProgress.Top>
   <!--EN: Track startup loading impact-->
-  <LoadingProgress.TrackStartupLoadingImpact>Track startup loading impact</LoadingProgress.TrackStartupLoadingImpact>
+  <LoadingProgress.TrackStartupLoadingImpact>追踪启动加载耗时</LoadingProgress.TrackStartupLoadingImpact>
   <!--EN: When enabled, the mod will track the impact of startup loading impact from mods and the base game allowing you to see a detailed breakdown of what is causing the biggest delays during the loading process.-->
-  <LoadingProgress.TrackStartupLoadingImpact.Tip>When enabled, the mod will track the impact of startup loading impact from mods and the base game allowing you to see a detailed breakdown of what is causing the biggest delays during the loading process.</LoadingProgress.TrackStartupLoadingImpact.Tip>
+  <LoadingProgress.TrackStartupLoadingImpact.Tip>启用后，模组将追踪各个模组及游戏本体的启动加载耗时，方便你查看详细分解，找出造成加载延迟的最大元凶。</LoadingProgress.TrackStartupLoadingImpact.Tip>
 </LanguageData>

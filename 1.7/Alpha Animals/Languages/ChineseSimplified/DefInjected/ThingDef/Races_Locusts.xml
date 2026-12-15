@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A locust swarm. If left unchecked they will devour all yellow grass in the area.-->
-  <AA_Locusts.description>A locust swarm. If left unchecked they will devour all yellow grass in the area.</AA_Locusts.description>
+  <AA_Locusts.description>一群蝗虫。若放任不管，它们会吞噬该区域内所有的黄草。</AA_Locusts.description>
   <!--EN: locusts-->
-  <AA_Locusts.label>locusts</AA_Locusts.label>
+  <AA_Locusts.label>蝗虫群</AA_Locusts.label>
   <!--EN: mandibles-->
-  <AA_Locusts.tools.0.label>mandibles</AA_Locusts.tools.0.label>
+  <AA_Locusts.tools.0.label>上颚</AA_Locusts.tools.0.label>
 </LanguageData>

@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: An advanced artificial bladder. A chemical recycling system breaks down waste products from the body into molecules which are recycled with the remainder released as gas, the downside of this being that it gives the user gas.-->
-  <BionicBladder.description>An advanced artificial bladder. A chemical recycling system breaks down waste products from the body into molecules which are recycled with the remainder released as gas, the downside of this being that it gives the user gas.</BionicBladder.description>
+  <BionicBladder.description>一种先进的人造膀胱。内置的化学循环系统可将体内代谢废物分解为分子加以回收，剩余部分则以气体排出——缺点是会让使用者容易胀气。</BionicBladder.description>
   <!--EN: bionic bladder-->
-  <BionicBladder.label>bionic bladder</BionicBladder.label>
+  <BionicBladder.label>仿生膀胱</BionicBladder.label>
   <!--EN: Releases mechanites that break down dead skin cells and other detritus on the skin and hair releasing it harmlessly into the air.-->
-  <HygieneEnhancer.description>Releases mechanites that break down dead skin cells and other detritus on the skin and hair releasing it harmlessly into the air.</HygieneEnhancer.description>
+  <HygieneEnhancer.description>释放纳米机械微粒，分解皮肤与毛发上的死皮细胞和其他污垢，并将其无害地散发到空气中。</HygieneEnhancer.description>
   <!--EN: hygiene enhancer-->
-  <HygieneEnhancer.label>hygiene enhancer</HygieneEnhancer.label>
+  <HygieneEnhancer.label>卫生增强器</HygieneEnhancer.label>
 </LanguageData>

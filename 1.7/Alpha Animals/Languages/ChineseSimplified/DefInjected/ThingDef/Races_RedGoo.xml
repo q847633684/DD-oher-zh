@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This blob of bubbling organic matter seems to be an extension of the terrain itself, a disfigured excrescence given a semblance of life.\n\nThe red goo seem to thrive in the strangely bizarre environment of the ocular forest, nibbling on the aberrant vegetation and periodically cloning themselves. NOTE: due to gameplay constraints, red goo will only self-replicate until the map holds 15 creatures, because I don't want to fry your computers. Note that asexual creatures can't be sterilized.-->
-  <AA_RedGoo.description>This blob of bubbling organic matter seems to be an extension of the terrain itself, a disfigured excrescence given a semblance of life.\n\nThe red goo seem to thrive in the strangely bizarre environment of the ocular forest, nibbling on the aberrant vegetation and periodically cloning themselves. NOTE: due to gameplay constraints, red goo will only self-replicate until the map holds 15 creatures, because I don't want to fry your computers. Note that asexual creatures can't be sterilized.</AA_RedGoo.description>
+  <AA_RedGoo.description>这团翻涌冒泡的有机物似乎是地形本身的延伸，一块被赋予了生命表象的畸形赘生物。\n\n红色粘液怪似乎在眼球森林怪诞离奇的环境中如鱼得水，啃食着畸变植被并定期自我克隆。注意：出于游戏性能考虑，当本地图已有 15 只红色粘液怪时它们会停止自我复制，毕竟我可不想烧坏你的电脑。另注：无性繁殖生物无法进行绝育手术。</AA_RedGoo.description>
   <!--EN: red goo-->
-  <AA_RedGoo.label>red goo</AA_RedGoo.label>
+  <AA_RedGoo.label>红色粘液怪</AA_RedGoo.label>
   <!--EN: tentacles-->
-  <AA_RedGoo.tools.0.label>tentacles</AA_RedGoo.tools.0.label>
+  <AA_RedGoo.tools.0.label>触手</AA_RedGoo.tools.0.label>
 </LanguageData>

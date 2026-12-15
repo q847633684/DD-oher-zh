@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: - "O, His Excellency, Most High Royal Geneticist: I have laboured hard to complete your latest assignment, and it pleases me to say that I finally have results to show you."\n\n- "Excellent, and just in time. The King is eagerly awaiting this specimen  for his menagerie. Show me."\n\n- "Lo and behold! A magical creature most astounding!"\n\n- "What the HELL is that!?\n\n- "Uh... it's... uh... the creature you... requested... uh, Sir."\n\n- "You drooling moron! I said a FLAMING PHOENIX!"\n\n\n\nThe Flamingo Phoenix is a failed genetic creation that will erupt in a flaming conflagration when it dies, leaving a fire-resistant egg behind. This egg will soon hatch into a new specimen. The only way to get rid of a Flamingo Phoenix is to destroy these eggs before they hatch. Sometimes two eggs will be produced, this being the only viable way of reproduction the species has.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_FlamingoPhoenix.description>- "O, His Excellency, Most High Royal Geneticist: I have laboured hard to complete your latest assignment, and it pleases me to say that I finally have results to show you."\n\n- "Excellent, and just in time. The King is eagerly awaiting this specimen  for his menagerie. Show me."\n\n- "Lo and behold! A magical creature most astounding!"\n\n- "What the HELL is that!?\n\n- "Uh... it's... uh... the creature you... requested... uh, Sir."\n\n- "You drooling moron! I said a FLAMING PHOENIX!"\n\n\n\nThe Flamingo Phoenix is a failed genetic creation that will erupt in a flaming conflagration when it dies, leaving a fire-resistant egg behind. This egg will soon hatch into a new specimen. The only way to get rid of a Flamingo Phoenix is to destroy these eggs before they hatch. Sometimes two eggs will be produced, this being the only viable way of reproduction the species has.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_FlamingoPhoenix.description>
+  <AA_FlamingoPhoenix.description>- “尊敬的皇家首席基因学家阁下：我兢兢业业完成了您最新交代的任务，很高兴向您汇报，终于有了成果可以展示。”\n\n- “太好了，正是时候。国王正热切期盼着这只珍兽充实他的皇家动物园。快呈上来。”\n\n- “请看！一只令人惊叹的神奇生物！”\n\n- “这他妈是什么鬼东西！？\n\n- “呃……它……呃……就是您……要求的生物啊……呃，长官。”\n\n- “你这个流口水的蠢货！我要的是烈焰凤凰（Flaming Phoenix），不是火烈鸟凤凰（Flamingo Phoenix）！”\n\n\n\n火烈凤凰是基因工程的失败造物，死亡时会爆发出熊熊烈焰，留下一枚防火的蛋。这枚蛋很快会孵化出新的个体。彻底消灭火烈凤凰的唯一方法，就是在蛋孵化前将其摧毁。有时它会留下两枚蛋，这也是该物种唯一可行的繁殖方式。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_FlamingoPhoenix.description>
   <!--EN: flamingo phoenix-->
-  <AA_FlamingoPhoenix.label>flamingo phoenix</AA_FlamingoPhoenix.label>
+  <AA_FlamingoPhoenix.label>火烈凤凰</AA_FlamingoPhoenix.label>
   <!--EN: claws-->
-  <AA_FlamingoPhoenix.tools.0.label>claws</AA_FlamingoPhoenix.tools.0.label>
+  <AA_FlamingoPhoenix.tools.0.label>利爪</AA_FlamingoPhoenix.tools.0.label>
   <!--EN: beak-->
-  <AA_FlamingoPhoenix.tools.1.label>beak</AA_FlamingoPhoenix.tools.1.label>
+  <AA_FlamingoPhoenix.tools.1.label>喙</AA_FlamingoPhoenix.tools.1.label>
   <!--EN: head-->
-  <AA_FlamingoPhoenix.tools.2.label>head</AA_FlamingoPhoenix.tools.2.label>
+  <AA_FlamingoPhoenix.tools.2.label>头部</AA_FlamingoPhoenix.tools.2.label>
 </LanguageData>

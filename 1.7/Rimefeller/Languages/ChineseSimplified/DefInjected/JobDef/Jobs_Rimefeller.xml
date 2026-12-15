@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: clean oil.-->
-  <CleanOil.reportString>clean oil.</CleanOil.reportString>
+  <CleanOil.reportString>正在清理油污。</CleanOil.reportString>
   <!--EN: Emptying Autoclave.-->
-  <EmptyAutoclave.reportString>Emptying Autoclave.</EmptyAutoclave.reportString>
+  <EmptyAutoclave.reportString>正在清空高压釜。</EmptyAutoclave.reportString>
   <!--EN: Filling Autoclave.-->
-  <FillAutoclave.reportString>Filling Autoclave.</FillAutoclave.reportString>
+  <FillAutoclave.reportString>正在装填高压釜。</FillAutoclave.reportString>
   <!--EN: operating TargetA.-->
-  <OperateResourceConsole.reportString>operating TargetA.</OperateResourceConsole.reportString>
+  <OperateResourceConsole.reportString>正在操作TargetA。</OperateResourceConsole.reportString>
   <!--EN: Supervising drilling operation.-->
-  <SuperviseDrilling.reportString>Supervising drilling operation.</SuperviseDrilling.reportString>
+  <SuperviseDrilling.reportString>正在监督钻井作业。</SuperviseDrilling.reportString>
 </LanguageData>

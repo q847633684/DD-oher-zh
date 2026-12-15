@@ -1,33 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: cleaning up oil-->
-  <CleanOil.gerund>cleaning up oil</CleanOil.gerund>
+  <CleanOil.gerund>正在清理油污</CleanOil.gerund>
   <!--EN: clean oil-->
-  <CleanOil.label>clean oil</CleanOil.label>
+  <CleanOil.label>清理油污</CleanOil.label>
   <!--EN: cleanup oil-->
-  <CleanOil.verb>cleanup oil</CleanOil.verb>
+  <CleanOil.verb>清理油污</CleanOil.verb>
   <!--EN: Emptying autoclave-->
-  <EmptyAutoclave.gerund>Emptying autoclave</EmptyAutoclave.gerund>
+  <EmptyAutoclave.gerund>正在清空高压釜</EmptyAutoclave.gerund>
   <!--EN: empty autoclave-->
-  <EmptyAutoclave.label>empty autoclave</EmptyAutoclave.label>
+  <EmptyAutoclave.label>清空高压釜</EmptyAutoclave.label>
   <!--EN: Empty autoclave-->
-  <EmptyAutoclave.verb>Empty autoclave</EmptyAutoclave.verb>
+  <EmptyAutoclave.verb>清空高压釜</EmptyAutoclave.verb>
   <!--EN: Filling autoclave-->
-  <FillAutoclave.gerund>Filling autoclave</FillAutoclave.gerund>
+  <FillAutoclave.gerund>正在装填高压釜</FillAutoclave.gerund>
   <!--EN: fill autoclave-->
-  <FillAutoclave.label>fill autoclave</FillAutoclave.label>
+  <FillAutoclave.label>装填高压釜</FillAutoclave.label>
   <!--EN: Fill autoclave-->
-  <FillAutoclave.verb>Fill autoclave</FillAutoclave.verb>
+  <FillAutoclave.verb>装填高压釜</FillAutoclave.verb>
   <!--EN: operating-->
-  <OperateResourceConsole.gerund>operating</OperateResourceConsole.gerund>
+  <OperateResourceConsole.gerund>正在操作</OperateResourceConsole.gerund>
   <!--EN: operate resource console-->
-  <OperateResourceConsole.label>operate resource console</OperateResourceConsole.label>
+  <OperateResourceConsole.label>操作资源控制台</OperateResourceConsole.label>
   <!--EN: operate-->
-  <OperateResourceConsole.verb>operate</OperateResourceConsole.verb>
+  <OperateResourceConsole.verb>操作</OperateResourceConsole.verb>
   <!--EN: supervising-->
-  <SuperviseDrilling.gerund>supervising</SuperviseDrilling.gerund>
+  <SuperviseDrilling.gerund>正在监督</SuperviseDrilling.gerund>
   <!--EN: supervise drilling-->
-  <SuperviseDrilling.label>supervise drilling</SuperviseDrilling.label>
+  <SuperviseDrilling.label>监督钻井</SuperviseDrilling.label>
   <!--EN: supervise-->
-  <SuperviseDrilling.verb>supervise</SuperviseDrilling.verb>
+  <SuperviseDrilling.verb>监督</SuperviseDrilling.verb>
 </LanguageData>

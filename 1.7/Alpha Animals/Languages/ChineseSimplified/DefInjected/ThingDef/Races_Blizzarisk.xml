@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Someone once thought that creating supersized spiders for hyperweave-webs production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Blizzarisk is a mutant variation of the Feralisk that has adapted to extremely cold climates.\n\nBlizzarisks attack by throwing spider webs at their prey. These huge webs both stun and freeze anyone they touch, allowing the Blizzarisk to close in and finish the kill with their fearsome venom laced fangs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_Blizzarisk.description>Someone once thought that creating supersized spiders for hyperweave-webs production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Blizzarisk is a mutant variation of the Feralisk that has adapted to extremely cold climates.\n\nBlizzarisks attack by throwing spider webs at their prey. These huge webs both stun and freeze anyone they touch, allowing the Blizzarisk to close in and finish the kill with their fearsome venom laced fangs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Blizzarisk.description>
+  <AA_Blizzarisk.description>曾有人觉得制造巨型蜘蛛来生产超织物蛛网是个好主意。如今他们的母星已沦为死寂的弹珠世界——一颗被原子烈火彻底净化的星球。暴雪蛛是狂野蛛的变异种，适应了极寒气候。\n\n暴雪蛛会向猎物喷吐蛛网进行攻击。这些巨大的蛛网会同时击晕并冻结任何触碰到的目标，让暴雪蛛得以逼近并用骇人的毒牙终结猎物。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_Blizzarisk.description>
   <!--EN: blizzarisk-->
-  <AA_Blizzarisk.label>blizzarisk</AA_Blizzarisk.label>
+  <AA_Blizzarisk.label>暴雪蛛</AA_Blizzarisk.label>
   <!--EN: left first leg-->
-  <AA_Blizzarisk.tools.0.label>left first leg</AA_Blizzarisk.tools.0.label>
+  <AA_Blizzarisk.tools.0.label>左前肢</AA_Blizzarisk.tools.0.label>
   <!--EN: right first leg-->
-  <AA_Blizzarisk.tools.1.label>right first leg</AA_Blizzarisk.tools.1.label>
+  <AA_Blizzarisk.tools.1.label>右前肢</AA_Blizzarisk.tools.1.label>
   <!--EN: head-->
-  <AA_Blizzarisk.tools.3.label>head</AA_Blizzarisk.tools.3.label>
+  <AA_Blizzarisk.tools.3.label>头部</AA_Blizzarisk.tools.3.label>
   <!--EN: AA_ClutchmotherNotTameable-->
   <AA_BlizzariskClutchMother.comps.1.message>AA_ClutchmotherNotTameable</AA_BlizzariskClutchMother.comps.1.message>
   <!--EN: Someone once thought that creating supersized spiders for hyperweave-webs production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Blizzarisk is a mutant variation of the Feralisk that has adapted to extremely cold climates\n\nBlizzarisks attack by throwing spider webs at their prey. These huge webs both stun and freeze anyone they touch, allowing the Blizzarisk to close in and finish the kill with their fearsome venom laced fangs.\n\nThis Blizzarisk seems to be of much larger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_BlizzariskClutchMother.description>Someone once thought that creating supersized spiders for hyperweave-webs production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Blizzarisk is a mutant variation of the Feralisk that has adapted to extremely cold climates\n\nBlizzarisks attack by throwing spider webs at their prey. These huge webs both stun and freeze anyone they touch, allowing the Blizzarisk to close in and finish the kill with their fearsome venom laced fangs.\n\nThis Blizzarisk seems to be of much larger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_BlizzariskClutchMother.description>
+  <AA_BlizzariskClutchMother.description>曾有人觉得制造巨型蜘蛛来生产超织物蛛网是个好主意。如今他们的母星已沦为死寂的弹珠世界——一颗被原子烈火彻底净化的星球。暴雪蛛是狂野蛛的变异种，适应了极寒气候。\n\n暴雪蛛会向猎物喷吐蛛网进行攻击。这些巨大的蛛网会同时击晕并冻结任何触碰到的目标，让暴雪蛛得以逼近并用骇人的毒牙终结猎物。\n\n这只暴雪蛛的体型远超寻常，背上还驮着一窝蛛卵。若不迅速处理，必将酿成大祸。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_BlizzariskClutchMother.description>
   <!--EN: blizzarisk clutch mother-->
-  <AA_BlizzariskClutchMother.label>blizzarisk clutch mother</AA_BlizzariskClutchMother.label>
+  <AA_BlizzariskClutchMother.label>暴雪蛛母</AA_BlizzariskClutchMother.label>
   <!--EN: left first leg-->
-  <AA_BlizzariskClutchMother.tools.0.label>left first leg</AA_BlizzariskClutchMother.tools.0.label>
+  <AA_BlizzariskClutchMother.tools.0.label>左前肢</AA_BlizzariskClutchMother.tools.0.label>
   <!--EN: right first leg-->
-  <AA_BlizzariskClutchMother.tools.1.label>right first leg</AA_BlizzariskClutchMother.tools.1.label>
+  <AA_BlizzariskClutchMother.tools.1.label>右前肢</AA_BlizzariskClutchMother.tools.1.label>
   <!--EN: head-->
-  <AA_BlizzariskClutchMother.tools.3.label>head</AA_BlizzariskClutchMother.tools.3.label>
+  <AA_BlizzariskClutchMother.tools.3.label>头部</AA_BlizzariskClutchMother.tools.3.label>
 </LanguageData>

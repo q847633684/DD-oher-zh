@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The unwanted result of a genetic experiment gone wrong, fleshbeasts are usually miserable, weak creatures that ooze pus and struggle to keep breathing for longer than a few days. Sometimes, however, a fleshbeast manages to survive, and even thrive. Perhaps it was foolishly released into the wild, where it managed to stabilize and grow. Or perhaps it was stronger than average, and managed to subdue and devour its imprudent creators. In any case, it has now turned into a pulsating, fleshy behemoth with a ravenous appetite.\n\nMature fleshbeasts swallow their prey whole, storing up to 5 creatures on its huge stomach for later consumption. Prey may survive for up to one day, but they'll later be consumed and expelled as skeletized remains.-->
-  <AA_MatureFleshbeast.description>The unwanted result of a genetic experiment gone wrong, fleshbeasts are usually miserable, weak creatures that ooze pus and struggle to keep breathing for longer than a few days. Sometimes, however, a fleshbeast manages to survive, and even thrive. Perhaps it was foolishly released into the wild, where it managed to stabilize and grow. Or perhaps it was stronger than average, and managed to subdue and devour its imprudent creators. In any case, it has now turned into a pulsating, fleshy behemoth with a ravenous appetite.\n\nMature fleshbeasts swallow their prey whole, storing up to 5 creatures on its huge stomach for later consumption. Prey may survive for up to one day, but they'll later be consumed and expelled as skeletized remains.</AA_MatureFleshbeast.description>
+  <AA_MatureFleshbeast.description>作为基因实验失控的副产物，血肉兽通常是凄惨虚弱的生物，浑身渗脓，挣扎着呼吸也难熬过几天。然而偶尔也会有血肉兽侥幸存活甚至茁壮成长——或许是被愚蠢地放归野外后设法稳定发育，或许天生比同类强壮而制服并吞噬了粗心的创造者。无论如何，它如今已化作一头悸动不已、食欲贪婪的血肉巨兽。\n\n成熟血肉兽会将猎物整只吞下，在巨大的胃囊中最多储存 5 个生物留待日后消化。猎物最多可存活一天，随后便会被消化殆尽并吐出白骨残骸。</AA_MatureFleshbeast.description>
   <!--EN: mature fleshbeast-->
-  <AA_MatureFleshbeast.label>mature fleshbeast</AA_MatureFleshbeast.label>
+  <AA_MatureFleshbeast.label>成熟血肉兽</AA_MatureFleshbeast.label>
   <!--EN: head-->
-  <AA_MatureFleshbeast.tools.1.label>head</AA_MatureFleshbeast.tools.1.label>
+  <AA_MatureFleshbeast.tools.1.label>头部</AA_MatureFleshbeast.tools.1.label>
 </LanguageData>

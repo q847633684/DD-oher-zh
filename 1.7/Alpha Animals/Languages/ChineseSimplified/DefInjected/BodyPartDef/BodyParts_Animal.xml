@@ -1,109 +1,109 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: abdomen-->
-  <AA_Abdomen.label>abdomen</AA_Abdomen.label>
+  <AA_Abdomen.label>腹部</AA_Abdomen.label>
   <!--EN: body-->
-  <AA_BoatBody.label>body</AA_BoatBody.label>
+  <AA_BoatBody.label>躯体</AA_BoatBody.label>
   <!--EN: eye-->
-  <AA_BoatEye.label>eye</AA_BoatEye.label>
+  <AA_BoatEye.label>眼</AA_BoatEye.label>
   <!--EN: head-->
-  <AA_BoatHead.label>head</AA_BoatHead.label>
+  <AA_BoatHead.label>头部</AA_BoatHead.label>
   <!--EN: hydrogen sac-->
-  <AA_BoatHydrogenSac.label>hydrogen sac</AA_BoatHydrogenSac.label>
+  <AA_BoatHydrogenSac.label>氢气囊</AA_BoatHydrogenSac.label>
   <!--EN: metallic carapace-->
-  <AA_Carapace.label>metallic carapace</AA_Carapace.label>
+  <AA_Carapace.label>金属甲壳</AA_Carapace.label>
   <!--EN: conical shell-->
-  <AA_ConicalShell.label>conical shell</AA_ConicalShell.label>
+  <AA_ConicalShell.label>锥形壳</AA_ConicalShell.label>
   <!--EN: huge jaws-->
-  <AA_CrocodileJaw.label>huge jaws</AA_CrocodileJaw.label>
+  <AA_CrocodileJaw.label>巨颚</AA_CrocodileJaw.label>
   <!--EN: echolocation organ-->
-  <AA_EcholocationOrgan.label>echolocation organ</AA_EcholocationOrgan.label>
+  <AA_EcholocationOrgan.label>回声定位器官</AA_EcholocationOrgan.label>
   <!--EN: eye-->
-  <AA_EyeBody.label>eye</AA_EyeBody.label>
+  <AA_EyeBody.label>眼球</AA_EyeBody.label>
   <!--EN: first body segment-->
-  <AA_FirstWormSegment.label>first body segment</AA_FirstWormSegment.label>
+  <AA_FirstWormSegment.label>第一体节</AA_FirstWormSegment.label>
   <!--EN: fourth body segment-->
-  <AA_FourthWormSegment.label>fourth body segment</AA_FourthWormSegment.label>
+  <AA_FourthWormSegment.label>第四体节</AA_FourthWormSegment.label>
   <!--EN: front claw-->
-  <AA_FrontClaw.label>front claw</AA_FrontClaw.label>
+  <AA_FrontClaw.label>前爪</AA_FrontClaw.label>
   <!--EN: claw-->
-  <AA_FrontClaw.labelShort>claw</AA_FrontClaw.labelShort>
+  <AA_FrontClaw.labelShort>爪</AA_FrontClaw.labelShort>
   <!--EN: hover engine nozzle-->
-  <AA_HoverEngineNozzle.label>hover engine nozzle</AA_HoverEngineNozzle.label>
+  <AA_HoverEngineNozzle.label>悬浮引擎喷口</AA_HoverEngineNozzle.label>
   <!--EN: hydrogen sac-->
-  <AA_HydrogenSac.label>hydrogen sac</AA_HydrogenSac.label>
+  <AA_HydrogenSac.label>氢气囊</AA_HydrogenSac.label>
   <!--EN: mouth-->
-  <AA_InsectMouth.label>mouth</AA_InsectMouth.label>
+  <AA_InsectMouth.label>口器</AA_InsectMouth.label>
   <!--EN: stinger-->
-  <AA_InsectSting.label>stinger</AA_InsectSting.label>
+  <AA_InsectSting.label>毒刺</AA_InsectSting.label>
   <!--EN: tail-->
-  <AA_InsectTail.label>tail</AA_InsectTail.label>
+  <AA_InsectTail.label>尾部</AA_InsectTail.label>
   <!--EN: wing-->
-  <AA_InsectWing.label>wing</AA_InsectWing.label>
+  <AA_InsectWing.label>翅翼</AA_InsectWing.label>
   <!--EN: hood-->
-  <AA_JellyfishMainBody.label>hood</AA_JellyfishMainBody.label>
+  <AA_JellyfishMainBody.label>伞部</AA_JellyfishMainBody.label>
   <!--EN: tentacle-->
-  <AA_JellyfishTentacle.label>tentacle</AA_JellyfishTentacle.label>
+  <AA_JellyfishTentacle.label>触手</AA_JellyfishTentacle.label>
   <!--EN: jellyfish tentacles-->
-  <AA_JellyfishTentacles.label>jellyfish tentacles</AA_JellyfishTentacles.label>
+  <AA_JellyfishTentacles.label>水母触手</AA_JellyfishTentacles.label>
   <!--EN: left blade-->
-  <AA_LeftCreatureBlade.label>left blade</AA_LeftCreatureBlade.label>
+  <AA_LeftCreatureBlade.label>左刃</AA_LeftCreatureBlade.label>
   <!--EN: left limb-->
-  <AA_LeftCreatureLimb.label>left limb</AA_LeftCreatureLimb.label>
+  <AA_LeftCreatureLimb.label>左肢</AA_LeftCreatureLimb.label>
   <!--EN: left pincer-->
-  <AA_LeftPincer.label>left pincer</AA_LeftPincer.label>
+  <AA_LeftPincer.label>左螯钳</AA_LeftPincer.label>
   <!--EN: locust-->
-  <AA_Locusts.label>locust</AA_Locusts.label>
+  <AA_Locusts.label>蝗虫</AA_Locusts.label>
   <!--EN: plant tentacle-->
-  <AA_ManTrapTentacle.label>plant tentacle</AA_ManTrapTentacle.label>
+  <AA_ManTrapTentacle.label>植物触须</AA_ManTrapTentacle.label>
   <!--EN: mast-->
-  <AA_Mast.label>mast</AA_Mast.label>
+  <AA_Mast.label>桅杆</AA_Mast.label>
   <!--EN: metal carapace-->
-  <AA_MechanicalBodyCarapace.label>metal carapace</AA_MechanicalBodyCarapace.label>
+  <AA_MechanicalBodyCarapace.label>金属甲壳</AA_MechanicalBodyCarapace.label>
   <!--EN: nautiloid shell-->
-  <AA_NautilusShell.label>nautiloid shell</AA_NautilusShell.label>
+  <AA_NautilusShell.label>鹦鹉螺壳</AA_NautilusShell.label>
   <!--EN: nautiloid tentacles-->
-  <AA_NautilusTentacles.label>nautiloid tentacles</AA_NautilusTentacles.label>
+  <AA_NautilusTentacles.label>鹦鹉螺触手</AA_NautilusTentacles.label>
   <!--EN: nucleus-->
-  <AA_Nucleus.label>nucleus</AA_Nucleus.label>
+  <AA_Nucleus.label>细胞核</AA_Nucleus.label>
   <!--EN: plant phloem-->
-  <AA_PlantPhloem.label>plant phloem</AA_PlantPhloem.label>
+  <AA_PlantPhloem.label>植物韧皮部</AA_PlantPhloem.label>
   <!--EN: plant vibration sensors-->
-  <AA_PlantVibrationSensor.label>plant vibration sensors</AA_PlantVibrationSensor.label>
+  <AA_PlantVibrationSensor.label>植物振动感受器</AA_PlantVibrationSensor.label>
   <!--EN: protoplasm-->
-  <AA_Protoplasm.label>protoplasm</AA_Protoplasm.label>
+  <AA_Protoplasm.label>原生质</AA_Protoplasm.label>
   <!--EN: wing-->
-  <AA_ReptileWing.label>wing</AA_ReptileWing.label>
+  <AA_ReptileWing.label>翼</AA_ReptileWing.label>
   <!--EN: right blade-->
-  <AA_RightCreatureBlade.label>right blade</AA_RightCreatureBlade.label>
+  <AA_RightCreatureBlade.label>右刃</AA_RightCreatureBlade.label>
   <!--EN: right limb-->
-  <AA_RightCreatureLimb.label>right limb</AA_RightCreatureLimb.label>
+  <AA_RightCreatureLimb.label>右肢</AA_RightCreatureLimb.label>
   <!--EN: right pincer-->
-  <AA_RightPincer.label>right pincer</AA_RightPincer.label>
+  <AA_RightPincer.label>右螯钳</AA_RightPincer.label>
   <!--EN: second body segment-->
-  <AA_SecondWormSegment.label>second body segment</AA_SecondWormSegment.label>
+  <AA_SecondWormSegment.label>第二体节</AA_SecondWormSegment.label>
   <!--EN: sentient plant body-->
-  <AA_SentientPlantBody.label>sentient plant body</AA_SentientPlantBody.label>
+  <AA_SentientPlantBody.label>智能植物躯干</AA_SentientPlantBody.label>
   <!--EN: sentient plant head-->
-  <AA_SentientPlantHead.label>sentient plant head</AA_SentientPlantHead.label>
+  <AA_SentientPlantHead.label>智能植物头部</AA_SentientPlantHead.label>
   <!--EN: sentient plant mouth-->
-  <AA_SentientPlantMouth.label>sentient plant mouth</AA_SentientPlantMouth.label>
+  <AA_SentientPlantMouth.label>智能植物口器</AA_SentientPlantMouth.label>
   <!--EN: slug body-->
-  <AA_SlugBody.label>slug body</AA_SlugBody.label>
+  <AA_SlugBody.label>蛞蝓躯体</AA_SlugBody.label>
   <!--EN: butterfly-->
-  <AA_SmallButterfly.label>butterfly</AA_SmallButterfly.label>
+  <AA_SmallButterfly.label>蝴蝶</AA_SmallButterfly.label>
   <!--EN: small leg-->
-  <AA_SmallInsectLeg.label>small leg</AA_SmallInsectLeg.label>
+  <AA_SmallInsectLeg.label>小腿</AA_SmallInsectLeg.label>
   <!--EN: eyestalk-->
-  <AA_SnailEyeStalk.label>eyestalk</AA_SnailEyeStalk.label>
+  <AA_SnailEyeStalk.label>眼柄</AA_SnailEyeStalk.label>
   <!--EN: squid body-->
-  <AA_SquidBody.label>squid body</AA_SquidBody.label>
+  <AA_SquidBody.label>鱿鱼躯体</AA_SquidBody.label>
   <!--EN: tentacle-->
-  <AA_SquidTentacle.label>tentacle</AA_SquidTentacle.label>
+  <AA_SquidTentacle.label>触手</AA_SquidTentacle.label>
   <!--EN: third body segment-->
-  <AA_ThirdWormSegment.label>third body segment</AA_ThirdWormSegment.label>
+  <AA_ThirdWormSegment.label>第三体节</AA_ThirdWormSegment.label>
   <!--EN: thorax-->
-  <AA_Thorax.label>thorax</AA_Thorax.label>
+  <AA_Thorax.label>胸部</AA_Thorax.label>
   <!--EN: vibration receptor-->
-  <AA_VibrationReceptor.label>vibration receptor</AA_VibrationReceptor.label>
+  <AA_VibrationReceptor.label>振动感受器</AA_VibrationReceptor.label>
 </LanguageData>

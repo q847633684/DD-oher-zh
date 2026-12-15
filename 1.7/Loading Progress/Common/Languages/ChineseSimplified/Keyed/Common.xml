@@ -1,39 +1,39 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This game launch may take longer as the game is caching new textures. Subsequent launches will be faster.-->
-  <LoadingProgress.CachingTextures>This game launch may take longer as the game is caching new textures. Subsequent launches will be faster.</LoadingProgress.CachingTextures>
+  <LoadingProgress.CachingTextures>本次启动可能耗时较长，因为游戏正在缓存新贴图。后续启动将会更快。</LoadingProgress.CachingTextures>
   <!--EN: Loading progress: Calling all static constructors-->
-  <LoadingProgress.CallAll>Loading progress: Calling all static constructors</LoadingProgress.CallAll>
+  <LoadingProgress.CallAll>加载进度：正在调用所有静态构造函数</LoadingProgress.CallAll>
   <!--EN: estimate based on {0} previous game launches-->
-  <LoadingProgress.EstimateBasedOn>estimate based on {0} previous game launches</LoadingProgress.EstimateBasedOn>
+  <LoadingProgress.EstimateBasedOn>基于最近 {0} 次启动估算</LoadingProgress.EstimateBasedOn>
   <!--EN: estimate based on previous game launch-->
-  <LoadingProgress.EstimateBasedOnSingle>estimate based on previous game launch</LoadingProgress.EstimateBasedOnSingle>
+  <LoadingProgress.EstimateBasedOnSingle>基于上次启动估算</LoadingProgress.EstimateBasedOnSingle>
   <!--EN: Loading progress: Executing delayed initialization tasks-->
-  <LoadingProgress.ExecuteToExecuteWhenFinished>Loading progress: Executing delayed initialization tasks</LoadingProgress.ExecuteToExecuteWhenFinished>
+  <LoadingProgress.ExecuteToExecuteWhenFinished>加载进度：正在执行延迟初始化任务</LoadingProgress.ExecuteToExecuteWhenFinished>
   <!--EN: Loading progress — Faster Game Loading Early Mod Content Loading-->
-  <LoadingProgress.FasterGameLoadingEarlyModContentLoading>Loading progress — Faster Game Loading Early Mod Content Loading</LoadingProgress.FasterGameLoadingEarlyModContentLoading>
+  <LoadingProgress.FasterGameLoadingEarlyModContentLoading>加载进度 — Faster Game Loading 早期模组内容加载</LoadingProgress.FasterGameLoadingEarlyModContentLoading>
   <!--EN: Faster Game Loading is early loading content for <i>{0}</i>...-->
-  <LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod>Faster Game Loading is early loading content for &lt;i&gt;{0}&lt;/i&gt;...</LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod>
+  <LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod>Faster Game Loading 正在提前加载 &lt;i&gt;{0}&lt;/i&gt; 的内容……</LoadingProgress.FasterGameLoadingEarlyModContentLoading.ForMod>
   <!--EN: Finishing up-->
-  <LoadingProgress.FinishingUp>Finishing up</LoadingProgress.FinishingUp>
+  <LoadingProgress.FinishingUp>正在收尾</LoadingProgress.FinishingUp>
   <!--EN: Loading progress: Regenerating renderer-->
-  <LoadingProgress.InGameExecuteToExecuteWhenFinished>Loading progress: Regenerating renderer</LoadingProgress.InGameExecuteToExecuteWhenFinished>
+  <LoadingProgress.InGameExecuteToExecuteWhenFinished>加载进度：正在重建渲染器</LoadingProgress.InGameExecuteToExecuteWhenFinished>
   <!--EN: Game took {0} to load-->
-  <LoadingProgress.LoadingTime>Game took {0} to load</LoadingProgress.LoadingTime>
+  <LoadingProgress.LoadingTime>游戏加载耗时 {0}</LoadingProgress.LoadingTime>
   <!--EN: Click to see loading time broken down in detail.-->
-  <LoadingProgress.LoadingTime.Tip>Click to see loading time broken down in detail.</LoadingProgress.LoadingTime.Tip>
+  <LoadingProgress.LoadingTime.Tip>点击查看详细的加载耗时分解。</LoadingProgress.LoadingTime.Tip>
   <!--EN: Loading time-->
-  <LoadingProgress.LoadingTimeLabel>Loading time</LoadingProgress.LoadingTimeLabel>
+  <LoadingProgress.LoadingTimeLabel>加载时间</LoadingProgress.LoadingTimeLabel>
   <!--EN: Loading time not recorded-->
-  <LoadingProgress.LoadingTimeNotRecorded>Loading time not recorded</LoadingProgress.LoadingTimeNotRecorded>
+  <LoadingProgress.LoadingTimeNotRecorded>未记录加载时间</LoadingProgress.LoadingTimeNotRecorded>
   <!--EN: Heap: {0}  ·  Process: {1}-->
-  <LoadingProgress.MemoryUsage>Heap: {0}  ·  Process: {1}</LoadingProgress.MemoryUsage>
+  <LoadingProgress.MemoryUsage>堆内存：{0}  ·  进程：{1}</LoadingProgress.MemoryUsage>
   <!--EN: (Mod list has changed since last game start; estimate may be inaccurate.)-->
-  <LoadingProgress.ModHashChanged>(Mod list has changed since last game start; estimate may be inaccurate.)</LoadingProgress.ModHashChanged>
+  <LoadingProgress.ModHashChanged>（自上次启动后模组列表已变更，估算时间可能不准确。）</LoadingProgress.ModHashChanged>
   <!--EN: {0} over {1}-->
-  <LoadingProgress.TimeOverEstimate>{0} over {1}</LoadingProgress.TimeOverEstimate>
+  <LoadingProgress.TimeOverEstimate>超出 {1} {0}</LoadingProgress.TimeOverEstimate>
   <!--EN: {0} left of {1}-->
-  <LoadingProgress.TimeRemaining>{0} left of {1}</LoadingProgress.TimeRemaining>
+  <LoadingProgress.TimeRemaining>剩余 {0} / 共 {1}</LoadingProgress.TimeRemaining>
   <!--EN: Loading progress-->
-  <LoadingProgress.Title>Loading progress</LoadingProgress.Title>
+  <LoadingProgress.Title>加载进度</LoadingProgress.Title>
 </LanguageData>

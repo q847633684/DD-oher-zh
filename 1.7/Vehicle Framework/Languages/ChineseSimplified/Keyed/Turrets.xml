@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: AutoTargeting is not allowed for this turret.-->
-  <VF_AutoTargetingDisabled>AutoTargeting is not allowed for this turret.</VF_AutoTargetingDisabled>
+  <VF_AutoTargetingDisabled>该炮塔不允许自动瞄准。</VF_AutoTargetingDisabled>
   <!--EN: Reload-->
-  <VF_ReloadVehicleTurret>Reload</VF_ReloadVehicleTurret>
+  <VF_ReloadVehicleTurret>重新装填</VF_ReloadVehicleTurret>
   <!--EN: Set auto-reloading level for to {0}.-->
-  <VF_SetReloadLevel>Set auto-reloading level for to {0}.</VF_SetReloadLevel>
+  <VF_SetReloadLevel>将自动装填阈值设为 {0}。</VF_SetReloadLevel>
   <!--EN: Configure Ammo Level-->
-  <VF_SetReloadLevelTooltip>Configure Ammo Level</VF_SetReloadLevelTooltip>
+  <VF_SetReloadLevelTooltip>设置弹药阈值</VF_SetReloadLevelTooltip>
   <!--EN: Toggle automatic targeting-->
-  <VF_ToggleAutoTargeting>Toggle automatic targeting</VF_ToggleAutoTargeting>
+  <VF_ToggleAutoTargeting>切换自动瞄准</VF_ToggleAutoTargeting>
   <!--EN: This determines whether the turret will automatically target enemies.  If enabled, any enemies within range will be engaged.
 
 Automatic targeting is currently {0}.-->
-  <VF_ToggleAutoTargetingDesc>This determines whether the turret will automatically target enemies.  If enabled, any enemies within range will be engaged.
+  <VF_ToggleAutoTargetingDesc>决定该炮塔是否会自动瞄准敌人。启用后，将自动攻击射程内的任何敌人。
 
-Automatic targeting is currently {0}.</VF_ToggleAutoTargetingDesc>
+当前自动瞄准状态：{0}。</VF_ToggleAutoTargetingDesc>
   <!--EN: No usable ammo.-->
-  <VF_VehicleTurrets_NoAmmoToReload>No usable ammo.</VF_VehicleTurrets_NoAmmoToReload>
+  <VF_VehicleTurrets_NoAmmoToReload>没有可用弹药。</VF_VehicleTurrets_NoAmmoToReload>
 </LanguageData>

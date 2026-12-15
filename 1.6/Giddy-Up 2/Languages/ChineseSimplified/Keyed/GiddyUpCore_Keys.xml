@@ -33,7 +33,7 @@
   <GUC_Mount>坐上</GUC_Mount>
   <GUC_Mount_GodMode>坐上 (上帝模式)</GUC_Mount_GodMode>
   <GUC_Dismount>翻下</GUC_Dismount>
-  <GUC_DismountWithoutHitching>翻下 (不使用栓绳)</GUC_DismountWithoutHitching>
+  <GUC_DismountWithoutHitching>翻下（不使用拴绳）</GUC_DismountWithoutHitching>
   <GUC_SwitchMount>切换</GUC_SwitchMount>
   
   <GUC_Mountable_Tab>可骑乘</GUC_Mountable_Tab>
@@ -43,16 +43,16 @@
   <GUC_Core_Tab>基础骑乘</GUC_Core_Tab>
   <GUC_RnR_Tab>工作骑乘</GUC_RnR_Tab>
   <GUC_BattleMounts_Tab>突袭骑乘</GUC_BattleMounts_Tab>
-  <GUC_Caravans_Tab>旅队骑乘</GUC_Caravans_Tab>
+  <GUC_Caravans_Tab>远行队骑乘</GUC_Caravans_Tab>
   
   <GU_Enable_RnR>启用工作骑乘</GU_Enable_RnR>
   <GU_Enable_RnR_Description>禁用此模块，将移除殖民者出于方便或工作需要使用坐骑移动的相关功能。更改此设置需要重新启动。</GU_Enable_RnR_Description>
 
   <GU_Enable_BattleMounts>启用战斗骑乘</GU_Enable_BattleMounts>
-  <GU_Enable_BattleMounts_Description>禁用此模块，将移除让小人(殖民者和敌人)骑乘动物进行战斗的相关功能。更改此设置需要重新启动。</GU_Enable_BattleMounts_Description>
+  <GU_Enable_BattleMounts_Description>禁用此模块，将移除让人物（殖民者和敌人）骑乘动物进行战斗的相关功能。更改此设置需要重新启动。</GU_Enable_BattleMounts_Description>
 
-  <GU_Enable_Caravans>启用旅队骑乘</GU_Enable_Caravans>
-  <GU_Enable_Caravans_Description>禁用此模块，将移除小人(殖民者和友军)出入地图时骑乘动物的相关功能。更改此设置需要重新启动。</GU_Enable_Caravans_Description>
+  <GU_Enable_Caravans>启用远行队骑乘</GU_Enable_Caravans>
+  <GU_Enable_Caravans_Description>禁用此模块，将移除人物（殖民者和友军）出入地图时骑乘动物的相关功能。更改此设置需要重新启动。</GU_Enable_Caravans_Description>
 
   <GU_Reset_Cache>重置</GU_Reset_Cache>
 

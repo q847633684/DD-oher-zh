@@ -1,97 +1,97 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: DevMode-->
-  <VF_DevMode>DevMode</VF_DevMode>
+  <VF_DevMode>开发者模式</VF_DevMode>
   <!--EN: Draft Any Vehicle-->
-  <VF_DevMode_DebugDraftAnyVehicle>Draft Any Vehicle</VF_DevMode_DebugDraftAnyVehicle>
+  <VF_DevMode_DebugDraftAnyVehicle>征召任意载具</VF_DevMode_DebugDraftAnyVehicle>
   <!--EN: Be able to draft and move any vehicle regardless of passengers. Useful for empty boats in deep water or if you want to expedite testing.-->
-  <VF_DevMode_DebugDraftAnyVehicleTooltip>Be able to draft and move any vehicle regardless of passengers. Useful for empty boats in deep water or if you want to expedite testing.</VF_DevMode_DebugDraftAnyVehicleTooltip>
+  <VF_DevMode_DebugDraftAnyVehicleTooltip>无论是否有乘员，均可征召并移动任意载具。适合处理深水中的空船或加快测试。</VF_DevMode_DebugDraftAnyVehicleTooltip>
   <!--EN: Draw Vehicle Bumpers-->
-  <VF_DevMode_DebugDrawBumpers>Draw Vehicle Bumpers</VF_DevMode_DebugDrawBumpers>
+  <VF_DevMode_DebugDrawBumpers>绘制载具碰撞缓冲格</VF_DevMode_DebugDrawBumpers>
   <!--EN: Draw cells immediately in front of vehicle that will indicate when the vehicle "bumps" into something and halts pathing.-->
-  <VF_DevMode_DebugDrawBumpersTooltip>Draw cells immediately in front of vehicle that will indicate when the vehicle "bumps" into something and halts pathing.</VF_DevMode_DebugDrawBumpersTooltip>
+  <VF_DevMode_DebugDrawBumpersTooltip>绘制载具正前方的格子，用于指示载具何时“撞上”障碍物并停止寻路。</VF_DevMode_DebugDrawBumpersTooltip>
   <!--EN: Draw Flee Points-->
-  <VF_DevMode_DebugDrawFleePoints>Draw Flee Points</VF_DevMode_DebugDrawFleePoints>
+  <VF_DevMode_DebugDrawFleePoints>绘制躲避点</VF_DevMode_DebugDrawFleePoints>
   <!--EN: Draw pawns' attempts to flee from incoming vehicle collisions.-->
-  <VF_DevMode_DebugDrawFleePointsTooltip>Draw pawns' attempts to flee from incoming vehicle collisions.</VF_DevMode_DebugDrawFleePointsTooltip>
+  <VF_DevMode_DebugDrawFleePointsTooltip>绘制人物尝试躲避驶来载具碰撞的目标点。</VF_DevMode_DebugDrawFleePointsTooltip>
   <!--EN: Draw Debug Grid-->
-  <VF_DevMode_DebugDrawGrid>Draw Debug Grid</VF_DevMode_DebugDrawGrid>
+  <VF_DevMode_DebugDrawGrid>绘制调试网格</VF_DevMode_DebugDrawGrid>
   <!--EN: Draws debug grid values for the selected type.-->
-  <VF_DevMode_DebugDrawGridTooltip>Draws debug grid values for the selected type.</VF_DevMode_DebugDrawGridTooltip>
+  <VF_DevMode_DebugDrawGridTooltip>绘制所选类型的调试网格数值。</VF_DevMode_DebugDrawGridTooltip>
   <!--EN: Draw Hitbox-->
-  <VF_DevMode_DebugDrawHitbox>Draw Hitbox</VF_DevMode_DebugDrawHitbox>
+  <VF_DevMode_DebugDrawHitbox>绘制碰撞箱</VF_DevMode_DebugDrawHitbox>
   <!--EN: Draw vehicle's hitbox by highlighting the map cells the vehicle occupies.-->
-  <VF_DevMode_DebugDrawHitboxTooltip>Draw vehicle's hitbox by highlighting the map cells the vehicle occupies.</VF_DevMode_DebugDrawHitboxTooltip>
+  <VF_DevMode_DebugDrawHitboxTooltip>通过高亮载具所占的地图格来绘制载具的碰撞箱。</VF_DevMode_DebugDrawHitboxTooltip>
   <!--EN: Draw Lord Meeting Point-->
-  <VF_DevMode_DebugDrawLordMeetingPoint>Draw Lord Meeting Point</VF_DevMode_DebugDrawLordMeetingPoint>
+  <VF_DevMode_DebugDrawLordMeetingPoint>绘制集结点</VF_DevMode_DebugDrawLordMeetingPoint>
   <!--EN: Highlights the cell where the Form Vehicle Caravan meeting point has been set.-->
-  <VF_DevMode_DebugDrawLordMeetingPointTooltip>Highlights the cell where the Form Vehicle Caravan meeting point has been set.</VF_DevMode_DebugDrawLordMeetingPointTooltip>
+  <VF_DevMode_DebugDrawLordMeetingPointTooltip>高亮显示组建载具远行队时设置的集结点位置。</VF_DevMode_DebugDrawLordMeetingPointTooltip>
   <!--EN: Draw Pathfinder Search-->
-  <VF_DevMode_DebugDrawPathfinderSearch>Draw Pathfinder Search</VF_DevMode_DebugDrawPathfinderSearch>
+  <VF_DevMode_DebugDrawPathfinderSearch>绘制寻路搜索过程</VF_DevMode_DebugDrawPathfinderSearch>
   <!--EN: Draws Pathfinder search as it opens and closes nodes searching for a path.  Will also show chunk search if Hierarchal Pathfinding is enabled. Pathfinder is intentionally slowed down in order to clearly show the process, as the async search is too fast in most cases to view.-->
-  <VF_DevMode_DebugDrawPathfinderSearchTooltip>Draws Pathfinder search as it opens and closes nodes searching for a path.  Will also show chunk search if Hierarchal Pathfinding is enabled. Pathfinder is intentionally slowed down in order to clearly show the process, as the async search is too fast in most cases to view.</VF_DevMode_DebugDrawPathfinderSearchTooltip>
+  <VF_DevMode_DebugDrawPathfinderSearchTooltip>在寻路器展开和关闭节点时实时绘制搜索过程。若启用了分层寻路，还会显示区块搜索。为清晰展示过程，寻路速度会被刻意放慢，因为异步搜索通常过快而难以观察。</VF_DevMode_DebugDrawPathfinderSearchTooltip>
   <!--EN: Draw UpgradeTree Grid-->
-  <VF_DevMode_DebugDrawUpgradeNodeGrid>Draw UpgradeTree Grid</VF_DevMode_DebugDrawUpgradeNodeGrid>
+  <VF_DevMode_DebugDrawUpgradeNodeGrid>绘制升级树网格</VF_DevMode_DebugDrawUpgradeNodeGrid>
   <!--EN: Draw UpgradeTree grid for placement on (x,y) axis.-->
-  <VF_DevMode_DebugDrawUpgradeNodeGridTooltip>Draw UpgradeTree grid for placement on (x,y) axis.</VF_DevMode_DebugDrawUpgradeNodeGridTooltip>
+  <VF_DevMode_DebugDrawUpgradeNodeGridTooltip>绘制升级树的 (x,y) 坐标网格以辅助节点排布。</VF_DevMode_DebugDrawUpgradeNodeGridTooltip>
   <!--EN: Draw Path Costs-->
-  <VF_DevMode_DebugDrawVehiclePathingCosts>Draw Path Costs</VF_DevMode_DebugDrawVehiclePathingCosts>
+  <VF_DevMode_DebugDrawVehiclePathingCosts>绘制寻路消耗</VF_DevMode_DebugDrawVehiclePathingCosts>
   <!--EN: Draw costs per cell/tile calculated from pathfinder. Shows accumulated path cost.-->
-  <VF_DevMode_DebugDrawVehiclePathingCostsTooltip>Draw costs per cell/tile calculated from pathfinder. Shows accumulated path cost.</VF_DevMode_DebugDrawVehiclePathingCostsTooltip>
+  <VF_DevMode_DebugDrawVehiclePathingCostsTooltip>绘制寻路器计算的每格移动消耗，显示累计路径成本。</VF_DevMode_DebugDrawVehiclePathingCostsTooltip>
   <!--EN: Draw VehicleTracks-->
-  <VF_DevMode_DebugDrawVehicleTracks>Draw VehicleTracks</VF_DevMode_DebugDrawVehicleTracks>
+  <VF_DevMode_DebugDrawVehicleTracks>绘制车辙轨迹格</VF_DevMode_DebugDrawVehicleTracks>
   <!--EN: Draw cells occupied by vehicle's "VehicleTracks" which mark what cells will end up being damaged per move action.-->
-  <VF_DevMode_DebugDrawVehicleTracksTooltip>Draw cells occupied by vehicle's "VehicleTracks" which mark what cells will end up being damaged per move action.</VF_DevMode_DebugDrawVehicleTracksTooltip>
+  <VF_DevMode_DebugDrawVehicleTracksTooltip>绘制载具“车辙”所占的格子，标记每次移动时会被碾压受损的格子。</VF_DevMode_DebugDrawVehicleTracksTooltip>
   <!--EN: Instant Aerial Launch-->
-  <VF_DevMode_DebugInstantSendOff>Instant Aerial Launch</VF_DevMode_DebugInstantSendOff>
+  <VF_DevMode_DebugInstantSendOff>飞行载具瞬间起降</VF_DevMode_DebugInstantSendOff>
   <!--EN: Instantly send aerial vehicles to the map, skipping animations and any other misc. wait time.-->
-  <VF_DevMode_DebugInstantSendOffTooltip>Instantly send aerial vehicles to the map, skipping animations and any other misc. wait time.</VF_DevMode_DebugInstantSendOffTooltip>
+  <VF_DevMode_DebugInstantSendOffTooltip>瞬间将飞行载具发送至地图，跳过动画及其他等待时间。</VF_DevMode_DebugInstantSendOffTooltip>
   <!--EN: Log debug information.-->
-  <VF_DevMode_DebugLogging>Log debug information.</VF_DevMode_DebugLogging>
+  <VF_DevMode_DebugLogging>记录调试信息</VF_DevMode_DebugLogging>
   <!--EN: Enable message logging to output specific values and pieces of information useful for debugging Vehicles. Use only if you're making a Vehicle add-on.-->
-  <VF_DevMode_DebugLoggingTooltip>Enable message logging to output specific values and pieces of information useful for debugging Vehicles. Use only if you're making a Vehicle add-on.</VF_DevMode_DebugLoggingTooltip>
+  <VF_DevMode_DebugLoggingTooltip>启用消息日志记录，输出有助于调试载具的具体数值与信息。仅在制作载具扩展模组时使用。</VF_DevMode_DebugLoggingTooltip>
   <!--EN: Local Pathing-->
-  <VF_DevMode_DebugPathfinderDebugging>Local Pathing</VF_DevMode_DebugPathfinderDebugging>
+  <VF_DevMode_DebugPathfinderDebugging>本地寻路</VF_DevMode_DebugPathfinderDebugging>
   <!--EN: Open menu for debugging various outputs of pathfinding (both cell based and region based)-->
-  <VF_DevMode_DebugPathfinderDebuggingTooltip>Open menu for debugging various outputs of pathfinding (both cell based and region based)</VF_DevMode_DebugPathfinderDebuggingTooltip>
+  <VF_DevMode_DebugPathfinderDebuggingTooltip>打开用于调试各类本地寻路输出（包括基于格子与基于区域）的菜单。</VF_DevMode_DebugPathfinderDebuggingTooltip>
   <!--EN: Shoot Any Turret-->
-  <VF_DevMode_DebugShootAnyTurret>Shoot Any Turret</VF_DevMode_DebugShootAnyTurret>
+  <VF_DevMode_DebugShootAnyTurret>任意炮塔开火</VF_DevMode_DebugShootAnyTurret>
   <!--EN: Be able to shoot any turret regardless if the turret is being operated.-->
-  <VF_DevMode_DebugShootAnyTurretTooltip>Be able to shoot any turret regardless if the turret is being operated.</VF_DevMode_DebugShootAnyTurretTooltip>
+  <VF_DevMode_DebugShootAnyTurretTooltip>无论炮塔是否有人操作，均可令任意炮塔开火。</VF_DevMode_DebugShootAnyTurretTooltip>
   <!--EN: Spawn Vehicle Buildings (god mode)-->
-  <VF_DevMode_DebugSpawnVehiclesGodMode>Spawn Vehicle Buildings (god mode)</VF_DevMode_DebugSpawnVehiclesGodMode>
+  <VF_DevMode_DebugSpawnVehiclesGodMode>生成载具建筑（上帝模式）</VF_DevMode_DebugSpawnVehiclesGodMode>
   <!--EN: Vehicle blueprints being placed in godmode will spawn the Building variant as opposed to generating a VehiclePawn for spawning.-->
-  <VF_DevMode_DebugSpawnVehiclesGodModeTooltip>Vehicle blueprints being placed in godmode will spawn the Building variant as opposed to generating a VehiclePawn for spawning.</VF_DevMode_DebugSpawnVehiclesGodModeTooltip>
+  <VF_DevMode_DebugSpawnVehiclesGodModeTooltip>在上帝模式下放置载具蓝图时，将生成其建筑形态而非直接生成载具实体（VehiclePawn）。</VF_DevMode_DebugSpawnVehiclesGodModeTooltip>
   <!--EN: World Pathing-->
-  <VF_DevMode_DebugWorldPathfinderDebugging>World Pathing</VF_DevMode_DebugWorldPathfinderDebugging>
+  <VF_DevMode_DebugWorldPathfinderDebugging>世界寻路</VF_DevMode_DebugWorldPathfinderDebugging>
   <!--EN: Open menu for debugging WorldPathGrid for any VehicleDef.-->
-  <VF_DevMode_DebugWorldPathfinderDebuggingTooltip>Open menu for debugging WorldPathGrid for any VehicleDef.</VF_DevMode_DebugWorldPathfinderDebuggingTooltip>
+  <VF_DevMode_DebugWorldPathfinderDebuggingTooltip>打开用于调试任意载具定义（VehicleDef）的世界寻路网格（WorldPathGrid）菜单。</VF_DevMode_DebugWorldPathfinderDebuggingTooltip>
   <!--EN: Visual Help-->
-  <VF_DevMode_Drawers>Visual Help</VF_DevMode_Drawers>
+  <VF_DevMode_Drawers>视觉辅助</VF_DevMode_Drawers>
   <!--EN: Graph Editor-->
-  <VF_DevMode_GraphEditor>Graph Editor</VF_DevMode_GraphEditor>
+  <VF_DevMode_GraphEditor>图形编辑器</VF_DevMode_GraphEditor>
   <!--EN: Log Thread Activity-->
-  <VF_DevMode_LogThreadActivity>Log Thread Activity</VF_DevMode_LogThreadActivity>
+  <VF_DevMode_LogThreadActivity>记录线程活动</VF_DevMode_LogThreadActivity>
   <!--EN: Log ongoing async actions on the dedicated thread of the current map in view.-->
-  <VF_DevMode_LogThreadActivityTooltip>Log ongoing async actions on the dedicated thread of the current map in view.</VF_DevMode_LogThreadActivityTooltip>
+  <VF_DevMode_LogThreadActivityTooltip>记录当前视野地图专用线程上正在进行的异步操作。</VF_DevMode_LogThreadActivityTooltip>
   <!--EN: Logging-->
-  <VF_DevMode_Logging>Logging</VF_DevMode_Logging>
+  <VF_DevMode_Logging>日志记录</VF_DevMode_Logging>
   <!--EN: Quick Test Menu-->
-  <VF_DevMode_OpenQuickTestSettings>Quick Test Menu</VF_DevMode_OpenQuickTestSettings>
+  <VF_DevMode_OpenQuickTestSettings>快速测试菜单</VF_DevMode_OpenQuickTestSettings>
   <!--EN: Pathing-->
-  <VF_DevMode_Pathing>Pathing</VF_DevMode_Pathing>
+  <VF_DevMode_Pathing>寻路</VF_DevMode_Pathing>
   <!--EN: Reset All Settings-->
-  <VF_DevMode_ResetAll>Reset All Settings</VF_DevMode_ResetAll>
+  <VF_DevMode_ResetAll>重置所有设置</VF_DevMode_ResetAll>
   <!--EN: Are you sure you want to reset all settings to original values? If you were locked out of the Mod Settings from an exception, you will need to restart after the reset.-->
-  <VF_DevMode_ResetAllConfirmation>Are you sure you want to reset all settings to original values? If you were locked out of the Mod Settings from an exception, you will need to restart after the reset.</VF_DevMode_ResetAllConfirmation>
+  <VF_DevMode_ResetAllConfirmation>确定要将所有设置重置为初始默认值吗？如果你因异常而无法打开模组设置，重置后需要重启游戏。</VF_DevMode_ResetAllConfirmation>
   <!--EN: Reset All Vehicles-->
-  <VF_DevMode_ResetAllVehicles>Reset All Vehicles</VF_DevMode_ResetAllVehicles>
+  <VF_DevMode_ResetAllVehicles>重置所有载具</VF_DevMode_ResetAllVehicles>
   <!--EN: Reset Page-->
-  <VF_DevMode_ResetPage>Reset Page</VF_DevMode_ResetPage>
+  <VF_DevMode_ResetPage>重置当前页</VF_DevMode_ResetPage>
   <!--EN: Reset {0}-->
-  <VF_DevMode_ResetVehicle>Reset {0}</VF_DevMode_ResetVehicle>
+  <VF_DevMode_ResetVehicle>重置 {0}</VF_DevMode_ResetVehicle>
   <!--EN: Show Most Recent News-->
-  <VF_DevMode_ShowRecentNews>Show Most Recent News</VF_DevMode_ShowRecentNews>
+  <VF_DevMode_ShowRecentNews>显示最新资讯</VF_DevMode_ShowRecentNews>
   <!--EN: Troubleshooting-->
-  <VF_DevMode_Troubleshooting>Troubleshooting</VF_DevMode_Troubleshooting>
+  <VF_DevMode_Troubleshooting>故障排查</VF_DevMode_Troubleshooting>
 </LanguageData>

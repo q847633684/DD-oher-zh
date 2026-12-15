@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Remove Canned food from Meals category-->
-  <Davai_RemoveCannedFoodFromMeals_Label>Remove Canned food from Meals category</Davai_RemoveCannedFoodFromMeals_Label>
+  <Davai_RemoveCannedFoodFromMeals_Label>将罐头食品从“餐食”分类中移除</Davai_RemoveCannedFoodFromMeals_Label>
   <!--EN: Canned foods from Vanilla Cooking Expanded mod will remain only in Raw food category.-->
-  <Davai_RemoveCannedFoodFromMeals_Tooltip>Canned foods from Vanilla Cooking Expanded mod will remain only in Raw food category.</Davai_RemoveCannedFoodFromMeals_Tooltip>
+  <Davai_RemoveCannedFoodFromMeals_Tooltip>来自原版烹饪扩展模组的罐头食品将仅保留在“生食”分类中。</Davai_RemoveCannedFoodFromMeals_Tooltip>
   <!--EN: Remove Cheese from Meals category-->
-  <Davai_RemoveCheeseFromMealsCategory_Label>Remove Cheese from Meals category</Davai_RemoveCheeseFromMealsCategory_Label>
+  <Davai_RemoveCheeseFromMealsCategory_Label>将奶酪从“餐食”分类中移除</Davai_RemoveCheeseFromMealsCategory_Label>
   <!--EN: Cheese, including ones from Vanilla Genetics Expanded, will remain only in Animal products category.-->
-  <Davai_RemoveCheeseFromMealsCategory_Tooltip>Cheese, including ones from Vanilla Genetics Expanded, will remain only in Animal products category.</Davai_RemoveCheeseFromMealsCategory_Tooltip>
+  <Davai_RemoveCheeseFromMealsCategory_Tooltip>奶酪（包括原版基因扩展模组中的奶酪）将仅保留在“动物制品”分类中。</Davai_RemoveCheeseFromMealsCategory_Tooltip>
 </LanguageData>

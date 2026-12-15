@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: nucleus-->
-  <AA_RedSporeBody.corePart.parts.0.customLabel>nucleus</AA_RedSporeBody.corePart.parts.0.customLabel>
+  <AA_RedSporeBody.corePart.parts.0.customLabel>细胞核</AA_RedSporeBody.corePart.parts.0.customLabel>
   <!--EN: left hydrogen sac-->
-  <AA_RedSporeBody.corePart.parts.1.customLabel>left hydrogen sac</AA_RedSporeBody.corePart.parts.1.customLabel>
+  <AA_RedSporeBody.corePart.parts.1.customLabel>左氢气囊</AA_RedSporeBody.corePart.parts.1.customLabel>
   <!--EN: right hydrogen sac-->
-  <AA_RedSporeBody.corePart.parts.2.customLabel>right hydrogen sac</AA_RedSporeBody.corePart.parts.2.customLabel>
+  <AA_RedSporeBody.corePart.parts.2.customLabel>右氢气囊</AA_RedSporeBody.corePart.parts.2.customLabel>
   <!--EN: first tentacle-->
-  <AA_RedSporeBody.corePart.parts.3.customLabel>first tentacle</AA_RedSporeBody.corePart.parts.3.customLabel>
+  <AA_RedSporeBody.corePart.parts.3.customLabel>第一触手</AA_RedSporeBody.corePart.parts.3.customLabel>
   <!--EN: second tentacle-->
-  <AA_RedSporeBody.corePart.parts.4.customLabel>second tentacle</AA_RedSporeBody.corePart.parts.4.customLabel>
+  <AA_RedSporeBody.corePart.parts.4.customLabel>第二触手</AA_RedSporeBody.corePart.parts.4.customLabel>
   <!--EN: third tentacle-->
-  <AA_RedSporeBody.corePart.parts.5.customLabel>third tentacle</AA_RedSporeBody.corePart.parts.5.customLabel>
+  <AA_RedSporeBody.corePart.parts.5.customLabel>第三触手</AA_RedSporeBody.corePart.parts.5.customLabel>
   <!--EN: fourth tentacle-->
-  <AA_RedSporeBody.corePart.parts.6.customLabel>fourth tentacle</AA_RedSporeBody.corePart.parts.6.customLabel>
+  <AA_RedSporeBody.corePart.parts.6.customLabel>第四触手</AA_RedSporeBody.corePart.parts.6.customLabel>
   <!--EN: red spore-->
-  <AA_RedSporeBody.label>red spore</AA_RedSporeBody.label>
+  <AA_RedSporeBody.label>红色孢子</AA_RedSporeBody.label>
 </LanguageData>

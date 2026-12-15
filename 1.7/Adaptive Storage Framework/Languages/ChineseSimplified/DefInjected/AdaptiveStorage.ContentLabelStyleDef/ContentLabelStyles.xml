@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Automatically choose between item names getting displayed with their count when hidden and count only when having visible contents, either directly or through the building only accepting one kind-->
-  <Automatic.description>自动选择显示模式：当存储内容隐藏或建筑仅接受一种物品时，显示带有计数的物品名称；当存储内容可见时，仅显示数量。</Automatic.description>
+  <Automatic.description>自动选择显示模式：当存储内容隐藏时，显示物品名称及数量；当存储内容可见（直接可见或因建筑仅接受一种物品）时，仅显示数量。</Automatic.description>
   <!--EN: Automatic-->
   <Automatic.label>自动</Automatic.label>
   <!--EN: Display names of stored items, one entry per line-->

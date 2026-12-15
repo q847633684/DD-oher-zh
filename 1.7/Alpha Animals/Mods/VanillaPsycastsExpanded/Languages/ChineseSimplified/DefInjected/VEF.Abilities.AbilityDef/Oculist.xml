@@ -1,31 +1,34 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Channels a wave of psychic power to rip the flesh of the target and connect it to an extradimensional realm of pure madness. Bloated, malevolent looking eyes will tear through the skin in random places, causing an extreme amount of pain and suffering.\nThese eyes will however provide the afflicted with extra sight, making using this psycast on a friendly target a risky, but potentially very useful strategy, assuming they can be treated and removed afterwards.-->
-  <AAVPE_EyeEruption.description>Channels a wave of psychic power to rip the flesh of the target and connect it to an extradimensional realm of pure madness. Bloated, malevolent looking eyes will tear through the skin in random places, causing an extreme amount of pain and suffering.\nThese eyes will however provide the afflicted with extra sight, making using this psycast on a friendly target a risky, but potentially very useful strategy, assuming they can be treated and removed afterwards.</AAVPE_EyeEruption.description>
+  <AAVPE_EyeEruption.description>引导一股灵能波撕裂目标血肉，将其与纯然疯狂的异次元领域相连。肿胀而充满恶意的眼睛会从皮肤各处破体而出，带来极度的剧痛与折磨。
+不过这些眼睛会为患者提供额外的视力，因此对友方目标施放此灵能虽有风险，但若事后能妥善治疗切除，或许会成为极具价值的策略。</AAVPE_EyeEruption.description>
   <!--EN: ocular eruption-->
-  <AAVPE_EyeEruption.label>ocular eruption</AAVPE_EyeEruption.label>
+  <AAVPE_EyeEruption.label>眼球喷发</AAVPE_EyeEruption.label>
   <!--EN: Creates a wound in reality to skip an elder ocular tree from a trans-dimensional realm of pure madness. This tree will convert the land into an ocular nightmare (if Alpha Biomes is installed, it will convert terrain, as well as flora, and 30% each day it will cause red fog weather).\n\n<color=#b51509>Warning:</color> This is a cool but laggy thing, as much as defoliator ship parts in the base game.-->
-  <AAVPE_GreaterOcularSprout.description>Creates a wound in reality to skip an elder ocular tree from a trans-dimensional realm of pure madness. This tree will convert the land into an ocular nightmare (if Alpha Biomes is installed, it will convert terrain, as well as flora, and 30% each day it will cause red fog weather).\n\n&lt;color=#b51509&gt;Warning:&lt;/color&gt; This is a cool but laggy thing, as much as defoliator ship parts in the base game.</AAVPE_GreaterOcularSprout.description>
+  <AAVPE_GreaterOcularSprout.description>在现实中撕开一道裂口，从纯然疯狂的跨维度领域折跃一棵古神眼球树。这棵树会将土地转化为眼球噩梦（若安装了 Alpha Biomes，它会同时转化地形与植物，且每天有 30% 的概率引发红雾天气）。
+
+&lt;color=#b51509&gt;警告：&lt;/color&gt;这东西很酷但很卡，卡顿程度堪比原版的落叶飞船部件。</AAVPE_GreaterOcularSprout.description>
   <!--EN: greater ocular sprout-->
-  <AAVPE_GreaterOcularSprout.label>greater ocular sprout</AAVPE_GreaterOcularSprout.label>
+  <AAVPE_GreaterOcularSprout.label>高阶视界萌发</AAVPE_GreaterOcularSprout.label>
   <!--EN: Creates a wound in reality to skip several trees from a trans-dimensional realm of pure madness.-->
-  <AAVPE_OcularSprout.description>Creates a wound in reality to skip several trees from a trans-dimensional realm of pure madness.</AAVPE_OcularSprout.description>
+  <AAVPE_OcularSprout.description>在现实中撕开一道裂口，从纯然疯狂的跨维度领域折跃数棵树木。</AAVPE_OcularSprout.description>
   <!--EN: ocular sprout-->
-  <AAVPE_OcularSprout.label>ocular sprout</AAVPE_OcularSprout.label>
+  <AAVPE_OcularSprout.label>视界萌发</AAVPE_OcularSprout.label>
   <!--EN: Psychically causes the vitreous humour inside the target's eyes to heat to a boiling point, destroying them and leaving the poor victim forever blind.-->
-  <AAVPE_StrikeEyes.description>Psychically causes the vitreous humour inside the target's eyes to heat to a boiling point, destroying them and leaving the poor victim forever blind.</AAVPE_StrikeEyes.description>
+  <AAVPE_StrikeEyes.description>用灵能将目标眼球内的玻璃体加热至沸点，彻底摧毁其双眼，令可怜的受害者永久失明。</AAVPE_StrikeEyes.description>
   <!--EN: destroy eyes-->
-  <AAVPE_StrikeEyes.label>destroy eyes</AAVPE_StrikeEyes.label>
+  <AAVPE_StrikeEyes.label>摧毁双眼</AAVPE_StrikeEyes.label>
   <!--EN: Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping one of its inhabitants into our universe. This eyeling will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
-  <AAVPE_SummonEyeling.description>Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping one of its inhabitants into our universe. This eyeling will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonEyeling.description>
+  <AAVPE_SummonEyeling.description>动用灵能潜能在现实与纯然疯狂的跨维度领域之间撕开一道裂隙，将其中一只居民折跃至我们的宇宙。这只眼球幼体会停留一天后消失，并对殖民地之外的所有敌人保持敌对。</AAVPE_SummonEyeling.description>
   <!--EN: summon eyeling-->
-  <AAVPE_SummonEyeling.label>summon eyeling</AAVPE_SummonEyeling.label>
+  <AAVPE_SummonEyeling.label>召唤眼球幼体</AAVPE_SummonEyeling.label>
   <!--EN: Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping several of its inhabitants into our universe. These eyelings will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
-  <AAVPE_SummonEyelingHorde.description>Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping several of its inhabitants into our universe. These eyelings will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonEyelingHorde.description>
+  <AAVPE_SummonEyelingHorde.description>动用灵能潜能在现实与纯然疯狂的跨维度领域之间撕开一道裂隙，将其中数只居民折跃至我们的宇宙。这些眼球幼体会停留一天后消失，并对殖民地之外的所有敌人保持敌对。</AAVPE_SummonEyelingHorde.description>
   <!--EN: summon eyeling horde-->
-  <AAVPE_SummonEyelingHorde.label>summon eyeling horde</AAVPE_SummonEyelingHorde.label>
+  <AAVPE_SummonEyelingHorde.label>召唤眼球幼体群</AAVPE_SummonEyelingHorde.label>
   <!--EN: Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping a terrifying ocular originator into our universe. The originator is not hostile, and will need to be penned by the colonists. Only one ocular originator can be on a single map. It will produce helpful eye implants every 40 days.-->
-  <AAVPE_SummonOcularOriginator.description>Uses psychic potential to rend a gaping hole between our reality and a trans-dimensional realm of pure madness, skipping a terrifying ocular originator into our universe. The originator is not hostile, and will need to be penned by the colonists. Only one ocular originator can be on a single map. It will produce helpful eye implants every 40 days.</AAVPE_SummonOcularOriginator.description>
+  <AAVPE_SummonOcularOriginator.description>动用灵能潜能在现实与纯然疯狂的跨维度领域之间撕开一道裂隙，将一只恐怖的视界起源者折跃至我们的宇宙。起源者并无敌意，需要由殖民者圈养。每张地图只能存在一只视界起源者，它每 40 天会产出一枚有用的眼部植入物。</AAVPE_SummonOcularOriginator.description>
   <!--EN: summon ocular originator-->
-  <AAVPE_SummonOcularOriginator.label>summon ocular originator</AAVPE_SummonOcularOriginator.label>
+  <AAVPE_SummonOcularOriginator.label>召唤视界起源者</AAVPE_SummonOcularOriginator.label>
 </LanguageData>

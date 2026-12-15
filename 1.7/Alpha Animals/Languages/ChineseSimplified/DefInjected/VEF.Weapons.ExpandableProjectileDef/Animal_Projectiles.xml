@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: acidic vomit-->
-  <AA_AcidicVomit.label>acidic vomit</AA_AcidicVomit.label>
+  <AA_AcidicVomit.label>酸液呕吐物</AA_AcidicVomit.label>
   <!--EN: melting gaze-->
-  <AA_GazeAttack.label>melting gaze</AA_GazeAttack.label>
+  <AA_GazeAttack.label>熔解凝视</AA_GazeAttack.label>
   <!--EN: laser-->
-  <AA_LaserBullet.label>laser</AA_LaserBullet.label>
+  <AA_LaserBullet.label>激光</AA_LaserBullet.label>
   <!--EN: flame breath-->
-  <FF_FlameBreathAnimated.label>flame breath</FF_FlameBreathAnimated.label>
+  <FF_FlameBreathAnimated.label>烈焰吐息</FF_FlameBreathAnimated.label>
 </LanguageData>

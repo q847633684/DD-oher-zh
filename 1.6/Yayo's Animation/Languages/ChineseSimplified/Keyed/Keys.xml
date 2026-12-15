@@ -55,7 +55,7 @@
   <!--EN: Disable weapon twirling for weapons over specific mass-->
   <YayoAnim_TwirlWeaponMaxMassEnabled>对超过特定质量的武器禁用挥舞动画</YayoAnim_TwirlWeaponMaxMassEnabled>
   <!--EN: Update frequency (in ticks)-->
-  <YayoAnim_UpdateFrequency>更新频率（ ticks）</YayoAnim_UpdateFrequency>
+  <YayoAnim_UpdateFrequency>更新频率（ticks）</YayoAnim_UpdateFrequency>
   <!--EN: Walking animations-->
   <YayoAnim_Walk>行走动画</YayoAnim_Walk>
   <!--EN: Walking motion angle-->

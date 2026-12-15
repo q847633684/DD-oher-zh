@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A larvae cocoon of the Black Hive.-->
-  <AA_BlackCocoon.description>A larvae cocoon of the Black Hive.</AA_BlackCocoon.description>
+  <AA_BlackCocoon.description>黑巢虫族的幼虫茧。</AA_BlackCocoon.description>
   <!--EN: black cocoon-->
-  <AA_BlackCocoon.label>black cocoon</AA_BlackCocoon.label>
+  <AA_BlackCocoon.label>黑巢虫茧</AA_BlackCocoon.label>
   <!--EN: A hive of giant insects. This mound was used by the Black Hive to tunnel to this territory. This hive entrance will produce black larva periodically, which will mature into random black hive insects. These are not temporary and the colonists can tame them as normal animals. Your colony can only have one hive entrance, and no more than four insects will be present at the same time.-->
-  <AA_HiveEntrance.description>A hive of giant insects. This mound was used by the Black Hive to tunnel to this territory. This hive entrance will produce black larva periodically, which will mature into random black hive insects. These are not temporary and the colonists can tame them as normal animals. Your colony can only have one hive entrance, and no more than four insects will be present at the same time.</AA_HiveEntrance.description>
+  <AA_HiveEntrance.description>巨型昆虫的巢穴。黑巢曾利用这座土丘掘地抵达这片区域。此虫巢入口会定期产出黑巢幼虫，成熟后将蜕变为随机的黑巢虫族。这些虫族并非临时召唤物，殖民者可以像普通动物一样驯服它们。你的殖民地只能拥有一个虫巢入口，且同时存在的虫族不得超过四只。</AA_HiveEntrance.description>
   <!--EN: black hive entrance-->
-  <AA_HiveEntrance.label>black hive entrance</AA_HiveEntrance.label>
+  <AA_HiveEntrance.label>黑巢入口</AA_HiveEntrance.label>
 </LanguageData>

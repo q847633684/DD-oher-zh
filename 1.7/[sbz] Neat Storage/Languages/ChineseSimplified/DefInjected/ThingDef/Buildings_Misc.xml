@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A spot for piling up to 12 corpses.-->
-  <sbz_CorpseSpot.description>A spot for piling up to 12 corpses.</sbz_CorpseSpot.description>
+  <sbz_CorpseSpot.description>可堆放最多 12 具尸体的堆放点。</sbz_CorpseSpot.description>
   <!--EN: corpse dump spot-->
-  <sbz_CorpseSpot.label>corpse dump spot</sbz_CorpseSpot.label>
+  <sbz_CorpseSpot.label>尸体堆放点</sbz_CorpseSpot.label>
   <!--EN: A drum that can hold up to 6 stacks of various items.-->
-  <sbz_Drum.description>A drum that can hold up to 6 stacks of various items.</sbz_Drum.description>
+  <sbz_Drum.description>可容纳最多 6 组各类物品的圆桶。</sbz_Drum.description>
   <!--EN: drum-->
-  <sbz_Drum.label>drum</sbz_Drum.label>
+  <sbz_Drum.label>圆桶</sbz_Drum.label>
   <!--EN: A meat hook that can hang up to 12 stacks of corpses or meat.-->
-  <sbz_MeatHook.description>A meat hook that can hang up to 12 stacks of corpses or meat.</sbz_MeatHook.description>
+  <sbz_MeatHook.description>可悬挂最多 12 组尸体或肉类的肉钩。</sbz_MeatHook.description>
   <!--EN: meat hook-->
-  <sbz_MeatHook.label>meat hook</sbz_MeatHook.label>
+  <sbz_MeatHook.label>肉钩</sbz_MeatHook.label>
   <!--EN: A safe that can store up to 6 stacks of various items.-->
-  <sbz_Safe.description>A safe that can store up to 6 stacks of various items.</sbz_Safe.description>
+  <sbz_Safe.description>可存放最多 6 组各类物品的保险箱。</sbz_Safe.description>
   <!--EN: safe-->
-  <sbz_Safe.label>safe</sbz_Safe.label>
+  <sbz_Safe.label>保险箱</sbz_Safe.label>
   <!--EN: A textile rack that can hold up to 6 stacks of various textiles.-->
-  <sbz_TextileRack.description>A textile rack that can hold up to 6 stacks of various textiles.</sbz_TextileRack.description>
+  <sbz_TextileRack.description>可容纳最多 6 组各类纺织品的布料架。</sbz_TextileRack.description>
   <!--EN: textile rack-->
-  <sbz_TextileRack.label>textile rack</sbz_TextileRack.label>
+  <sbz_TextileRack.label>布料架</sbz_TextileRack.label>
 </LanguageData>

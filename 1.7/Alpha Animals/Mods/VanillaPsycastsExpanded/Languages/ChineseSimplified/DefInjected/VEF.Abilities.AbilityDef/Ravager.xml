@@ -1,47 +1,51 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Channels the wild energy of felines to perform a psychic jump that charges into the target, furiously striking it twice.-->
-  <AAVPE_Charge.description>Channels the wild energy of felines to perform a psychic jump that charges into the target, furiously striking it twice.</AAVPE_Charge.description>
+  <AAVPE_Charge.description>引导猫科动物的狂野能量进行一次灵能飞跃，冲锋撞向目标并狂暴地连续攻击两次。</AAVPE_Charge.description>
   <!--EN: leaping charge-->
-  <AAVPE_Charge.label>leaping charge</AAVPE_Charge.label>
+  <AAVPE_Charge.label>飞跃冲锋</AAVPE_Charge.label>
   <!--EN: Charges the caster's weapon with an obscene amount of energy, and then performs a psychic jump that charges into the target, furiously striking it twice and skewering it straight through the torso, dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.-->
-  <AAVPE_ChargeAndSkewer.description>Charges the caster's weapon with an obscene amount of energy, and then performs a psychic jump that charges into the target, furiously striking it twice and skewering it straight through the torso, dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.</AAVPE_ChargeAndSkewer.description>
+  <AAVPE_ChargeAndSkewer.description>为施放者的武器注入海量能量，随后进行一次灵能飞跃冲向目标，狂暴地连续攻击两次并直接刺穿其躯干，造成巨额伤害。
+
+请注意，此灵能对动物无效，因为动物在机制上被视为没有躯干。</AAVPE_ChargeAndSkewer.description>
   <!--EN: charge and skewer-->
-  <AAVPE_ChargeAndSkewer.label>charge and skewer</AAVPE_ChargeAndSkewer.label>
+  <AAVPE_ChargeAndSkewer.label>冲锋穿刺</AAVPE_ChargeAndSkewer.label>
   <!--EN: Envelopes the caster's melee weapon on terrifyingly sharp psychic claws, striking the target with three consecutive ferocious attacks. Only usable on melee range.-->
-  <AAVPE_ClawFrenzy.description>Envelopes the caster's melee weapon on terrifyingly sharp psychic claws, striking the target with three consecutive ferocious attacks. Only usable on melee range.</AAVPE_ClawFrenzy.description>
+  <AAVPE_ClawFrenzy.description>用骇人锋利的灵能利爪包裹施放者的近战武器，对目标发动三次连续的凶猛攻击。仅可在近战范围内使用。</AAVPE_ClawFrenzy.description>
   <!--EN: claw frenzy-->
-  <AAVPE_ClawFrenzy.label>claw frenzy</AAVPE_ClawFrenzy.label>
+  <AAVPE_ClawFrenzy.label>狂乱爪击</AAVPE_ClawFrenzy.label>
   <!--EN: Psychically charges the hilt of the caster's weapon to strike with it, in an attempt to disable the target for capture. Ineffective against armour.-->
-  <AAVPE_DisablingStrike.description>Psychically charges the hilt of the caster's weapon to strike with it, in an attempt to disable the target for capture. Ineffective against armour.</AAVPE_DisablingStrike.description>
+  <AAVPE_DisablingStrike.description>用灵能为施放者的武器剑柄充能并发动打击，试图制服目标以便俘虏。对护甲无效。</AAVPE_DisablingStrike.description>
   <!--EN: disabling strike-->
-  <AAVPE_DisablingStrike.label>disabling strike</AAVPE_DisablingStrike.label>
+  <AAVPE_DisablingStrike.label>致残打击</AAVPE_DisablingStrike.label>
   <!--EN: Strike the target with such powerful psychic energy that it sends an electromagnetic pulse through their body. Mechanoids will adapt after one blow.-->
-  <AAVPE_EmpBlow.description>Strike the target with such powerful psychic energy that it sends an electromagnetic pulse through their body. Mechanoids will adapt after one blow.</AAVPE_EmpBlow.description>
+  <AAVPE_EmpBlow.description>以极其强大的灵能打击目标，令一股电磁脉冲贯穿其身躯。机械族在承受一次打击后会适应此效果。</AAVPE_EmpBlow.description>
   <!--EN: EMP blow-->
-  <AAVPE_EmpBlow.label>EMP blow</AAVPE_EmpBlow.label>
+  <AAVPE_EmpBlow.label>电磁重击</AAVPE_EmpBlow.label>
   <!--EN: Calling upon the latent psychic potentials of wild animals, the caster analyzes their target to find their weakest point, striking it mercilessly and killing them on the spot.-->
-  <AAVPE_FatalBlow.description>Calling upon the latent psychic potentials of wild animals, the caster analyzes their target to find their weakest point, striking it mercilessly and killing them on the spot.</AAVPE_FatalBlow.description>
+  <AAVPE_FatalBlow.description>唤起野生动物潜藏的灵能潜力，施放者剖析目标以找出其最致命的弱点，毫不留情地一击必杀。</AAVPE_FatalBlow.description>
   <!--EN: fatal blow-->
-  <AAVPE_FatalBlow.label>fatal blow</AAVPE_FatalBlow.label>
+  <AAVPE_FatalBlow.label>致命一击</AAVPE_FatalBlow.label>
   <!--EN: Imbues the caster's melee weapon with an overcharged pulse of psychic energy that will knock the target unconscious, with the goal of leaving no lasting damage.-->
-  <AAVPE_KO.description>Imbues the caster's melee weapon with an overcharged pulse of psychic energy that will knock the target unconscious, with the goal of leaving no lasting damage.</AAVPE_KO.description>
+  <AAVPE_KO.description>为施放者的近战武器灌注过载的灵能脉冲，将目标击晕且力求不留下永久性损伤。</AAVPE_KO.description>
   <!--EN: KO-->
-  <AAVPE_KO.label>KO</AAVPE_KO.label>
+  <AAVPE_KO.label>击倒</AAVPE_KO.label>
   <!--EN: Charging their weapon with psychic energy, the caster teleports besides the target and mercilessly strikes at their legs, instantly destroying them. Likely -but not always- fatal.-->
-  <AAVPE_LegSkip.description>Charging their weapon with psychic energy, the caster teleports besides the target and mercilessly strikes at their legs, instantly destroying them. Likely -but not always- fatal.</AAVPE_LegSkip.description>
+  <AAVPE_LegSkip.description>用灵能为武器充能后，施放者瞬移至目标身旁并冷酷地斩击其双腿，瞬间将其摧毁。很可能致命，但并非绝对。</AAVPE_LegSkip.description>
   <!--EN: leg skip-->
-  <AAVPE_LegSkip.label>leg skip</AAVPE_LegSkip.label>
+  <AAVPE_LegSkip.label>斩腿折跃</AAVPE_LegSkip.label>
   <!--EN: Psychically charges the caster's weapon with an obscene amount of energy, skewering the target straight through the torso and dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.-->
-  <AAVPE_Skewer.description>Psychically charges the caster's weapon with an obscene amount of energy, skewering the target straight through the torso and dealing immense damage.\n\nBear in mind this psycast won't work on animals, as they are considered to lack a torso.</AAVPE_Skewer.description>
+  <AAVPE_Skewer.description>用灵能为施放者的武器注入海量能量，直接刺穿目标躯干并造成巨额伤害。
+
+请注意，此灵能对动物无效，因为动物在机制上被视为没有躯干。</AAVPE_Skewer.description>
   <!--EN: skewer-->
-  <AAVPE_Skewer.label>skewer</AAVPE_Skewer.label>
+  <AAVPE_Skewer.label>穿刺</AAVPE_Skewer.label>
   <!--EN: Teleport a short distance to a target and slice a random body part.-->
-  <AAVPE_Slice.description>Teleport a short distance to a target and slice a random body part.</AAVPE_Slice.description>
+  <AAVPE_Slice.description>短距离瞬移至目标处并斩切其随机身体部位。</AAVPE_Slice.description>
   <!--EN: savage psychic slice-->
-  <AAVPE_Slice.label>savage psychic slice</AAVPE_Slice.label>
+  <AAVPE_Slice.label>狂野灵能斩</AAVPE_Slice.label>
   <!--EN: The caster skips a short distance and spins their melee weapon around, cutting anyone adjacent to the original target.-->
-  <AAVPE_SpinCut.description>The caster skips a short distance and spins their melee weapon around, cutting anyone adjacent to the original target.</AAVPE_SpinCut.description>
+  <AAVPE_SpinCut.description>施放者短距离折跃并挥舞近战武器旋转斩击，砍伤原始目标周围的所有相邻单位。</AAVPE_SpinCut.description>
   <!--EN: spin cut-->
-  <AAVPE_SpinCut.label>spin cut</AAVPE_SpinCut.label>
+  <AAVPE_SpinCut.label>回旋斩</AAVPE_SpinCut.label>
 </LanguageData>

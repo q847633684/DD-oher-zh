@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Oil on the ground.-->
-  <FilthOil.description>Oil on the ground.</FilthOil.description>
+  <FilthOil.description>地面上的油污。</FilthOil.description>
   <!--EN: oil-->
-  <FilthOil.label>oil</FilthOil.label>
+  <FilthOil.label>油污</FilthOil.label>
 </LanguageData>

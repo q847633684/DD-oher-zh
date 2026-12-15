@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Raw honey to Sweets category-->
-  <DSC_VFactionsEMedieval_MoveRawHoneyToSweetsCategory.condition.caseFalse.description>Move Raw honey to Sweets category</DSC_VFactionsEMedieval_MoveRawHoneyToSweetsCategory.condition.caseFalse.description>
+  <DSC_VFactionsEMedieval_MoveRawHoneyToSweetsCategory.condition.caseFalse.description>将原蜜移动至“甜食”分类</DSC_VFactionsEMedieval_MoveRawHoneyToSweetsCategory.condition.caseFalse.description>
   <!--EN: Move Sweetroll to Sweets category-->
-  <DSC_VFactionsEMedieval_MoveSweetrollToSweetsCategory.description>Move Sweetroll to Sweets category</DSC_VFactionsEMedieval_MoveSweetrollToSweetsCategory.description>
+  <DSC_VFactionsEMedieval_MoveSweetrollToSweetsCategory.description>将甜卷移动至“甜食”分类</DSC_VFactionsEMedieval_MoveSweetrollToSweetsCategory.description>
   <!--EN: Move Grape must to Semi-manufactures category-->
-  <DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseFalse.condition.caseTrue.description>Move Grape must to Semi-manufactures category</DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseFalse.condition.caseTrue.description>
+  <DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseFalse.condition.caseTrue.description>将葡萄浆移动至“半成品”分类</DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseFalse.condition.caseTrue.description>
   <!--EN: Move Grape must to Musts and syrups category-->
-  <DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseTrue.description>Move Grape must to Musts and syrups category</DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseTrue.description>
+  <DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseTrue.description>将葡萄浆移动至“果浆与糖浆”分类</DSC_VFactionsEMedieval_VFEM2_Must.condition.caseTrue.condition.caseTrue.description>
 </LanguageData>

@@ -1,35 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Creates an aura of psychic power around a Black Hive insect, making it more proficient in combat.-->
-  <AAVPE_StrengthenInsect.description>Creates an aura of psychic power around a Black Hive insect, making it more proficient in combat.</AAVPE_StrengthenInsect.description>
+  <AAVPE_StrengthenInsect.description>在黑巢虫族周围形成一道灵能光环，使其在战斗中更加勇猛。</AAVPE_StrengthenInsect.description>
   <!--EN: strengthen insect-->
-  <AAVPE_StrengthenInsect.label>strengthen insect</AAVPE_StrengthenInsect.label>
+  <AAVPE_StrengthenInsect.label>强化虫族</AAVPE_StrengthenInsect.label>
   <!--EN: Psychically skips a black queen to help defend the colony. The black queen will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
-  <AAVPE_SummonBlackQueen.description>Psychically skips a black queen to help defend the colony. The black queen will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonBlackQueen.description>
+  <AAVPE_SummonBlackQueen.description>通过灵能折跃召唤一只黑巢虫后协助保卫殖民地。黑巢虫后会停留一天后消失，并对殖民地之外的所有敌人保持敌对。</AAVPE_SummonBlackQueen.description>
   <!--EN: summon black queen-->
-  <AAVPE_SummonBlackQueen.label>summon black queen</AAVPE_SummonBlackQueen.label>
+  <AAVPE_SummonBlackQueen.label>召唤黑巢虫后</AAVPE_SummonBlackQueen.label>
   <!--EN: Psychically skips a black scarab to help defend the colony. The black scarab will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
-  <AAVPE_SummonBlackScarab.description>Psychically skips a black scarab to help defend the colony. The black scarab will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonBlackScarab.description>
+  <AAVPE_SummonBlackScarab.description>通过灵能折跃召唤一只黑圣甲虫协助保卫殖民地。黑圣甲虫会停留一天后消失，并对殖民地之外的所有敌人保持敌对。</AAVPE_SummonBlackScarab.description>
   <!--EN: summon black scarab-->
-  <AAVPE_SummonBlackScarab.label>summon black scarab</AAVPE_SummonBlackScarab.label>
+  <AAVPE_SummonBlackScarab.label>召唤黑圣甲虫</AAVPE_SummonBlackScarab.label>
   <!--EN: Psychically skips a black spelopede to help defend the colony. The black spelopede will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
-  <AAVPE_SummonBlackSpelopede.description>Psychically skips a black spelopede to help defend the colony. The black spelopede will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonBlackSpelopede.description>
+  <AAVPE_SummonBlackSpelopede.description>通过灵能折跃召唤一只黑洞穴蜈蚣协助保卫殖民地。黑洞穴蜈蚣会停留一天后消失，并对殖民地之外的所有敌人保持敌对。</AAVPE_SummonBlackSpelopede.description>
   <!--EN: summon black spelopede-->
-  <AAVPE_SummonBlackSpelopede.label>summon black spelopede</AAVPE_SummonBlackSpelopede.label>
+  <AAVPE_SummonBlackSpelopede.label>召唤黑洞穴蜈蚣</AAVPE_SummonBlackSpelopede.label>
   <!--EN: Psychically skips a black spider to help defend the colony. The black spider will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
-  <AAVPE_SummonBlackSpider.description>Psychically skips a black spider to help defend the colony. The black spider will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonBlackSpider.description>
+  <AAVPE_SummonBlackSpider.description>通过灵能折跃召唤一只黑巨蛛协助保卫殖民地。黑巨蛛会停留一天后消失，并对殖民地之外的所有敌人保持敌对。</AAVPE_SummonBlackSpider.description>
   <!--EN: summon black spider-->
-  <AAVPE_SummonBlackSpider.label>summon black spider</AAVPE_SummonBlackSpider.label>
+  <AAVPE_SummonBlackSpider.label>召唤黑巨蛛</AAVPE_SummonBlackSpider.label>
   <!--EN: Psychically forces a black hive insect to open a connection to the deep underground tunnels of the black hive. This hive entrance will produce black larva periodically, which will mature into random black hive insects. These are not temporary and the colonists can tame them as normal animals. Your colony can only have one hive entrance, and no more than four insects will be present at the same time.-->
-  <AAVPE_SummonHive.description>Psychically forces a black hive insect to open a connection to the deep underground tunnels of the black hive. This hive entrance will produce black larva periodically, which will mature into random black hive insects. These are not temporary and the colonists can tame them as normal animals. Your colony can only have one hive entrance, and no more than four insects will be present at the same time.</AAVPE_SummonHive.description>
+  <AAVPE_SummonHive.description>用灵能迫使一只黑巢虫族开启通往黑巢地下深层隧道的连接。此虫巢入口会定期产出黑巢幼虫，成熟后将蜕变为随机的黑巢虫族。这些虫族并非临时召唤物，殖民者可以像普通动物一样驯服它们。你的殖民地只能拥有一个虫巢入口，且同时存在的虫族不得超过四只。</AAVPE_SummonHive.description>
   <!--EN: summon entrance to the hive-->
-  <AAVPE_SummonHive.label>summon entrance to the hive</AAVPE_SummonHive.label>
+  <AAVPE_SummonHive.label>召唤虫巢入口</AAVPE_SummonHive.label>
   <!--EN: Psychically skips a mammoth worm to help defend the colony. The mammoth worm will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.-->
-  <AAVPE_SummonMammothWorm.description>Psychically skips a mammoth worm to help defend the colony. The mammoth worm will stay around for a day before vanishing, and will be hostile to any enemy from outside the colony.</AAVPE_SummonMammothWorm.description>
+  <AAVPE_SummonMammothWorm.description>通过灵能折跃召唤一只猛犸蠕虫协助保卫殖民地。猛犸蠕虫会停留一天后消失，并对殖民地之外的所有敌人保持敌对。</AAVPE_SummonMammothWorm.description>
   <!--EN: summon mammoth worm-->
-  <AAVPE_SummonMammothWorm.label>summon mammoth worm</AAVPE_SummonMammothWorm.label>
+  <AAVPE_SummonMammothWorm.label>召唤猛犸蠕虫</AAVPE_SummonMammothWorm.label>
   <!--EN: Generates a small blob of caustic liquid by linking a microscopic skipgate to an underground reservoir of acid. This blob is then psychically charged and accelerated in the desired direction.-->
-  <AAVPE_VenomSpit.description>Generates a small blob of caustic liquid by linking a microscopic skipgate to an underground reservoir of acid. This blob is then psychically charged and accelerated in the desired direction.</AAVPE_VenomSpit.description>
+  <AAVPE_VenomSpit.description>通过将微型折跃门连接至地下酸液池生成一小团腐蚀性液体，随后用灵能为其充能并朝指定方向高速射出。</AAVPE_VenomSpit.description>
   <!--EN: venom spit-->
-  <AAVPE_VenomSpit.label>venom spit</AAVPE_VenomSpit.label>
+  <AAVPE_VenomSpit.label>毒液喷吐</AAVPE_VenomSpit.label>
 </LanguageData>

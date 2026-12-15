@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This amorphous, flesh coloured, translucent creature seems to lack everything but the most basic instincts, moving around slowly and sometimes devouring any plant it comes in contact with, incorporating it into its cytoplasm. There are some chunks of seemingly normal flesh floating inside it.\n\nTeratogenic Originators are basically an enormous clonal colony of pluripotent stem cells, capable of differentiating into different tissues. They were engineered by a group of unethical scientists as a cheap way to create lab-grown limbs suitable for transplants, but the end results is less than ideal. These strange mutant limbs can be periodically excised from the creature and used at will. Note that asexual creatures can't be sterilized.-->
-  <AA_TeratogenicOriginator.description>This amorphous, flesh coloured, translucent creature seems to lack everything but the most basic instincts, moving around slowly and sometimes devouring any plant it comes in contact with, incorporating it into its cytoplasm. There are some chunks of seemingly normal flesh floating inside it.\n\nTeratogenic Originators are basically an enormous clonal colony of pluripotent stem cells, capable of differentiating into different tissues. They were engineered by a group of unethical scientists as a cheap way to create lab-grown limbs suitable for transplants, but the end results is less than ideal. These strange mutant limbs can be periodically excised from the creature and used at will. Note that asexual creatures can't be sterilized.</AA_TeratogenicOriginator.description>
+  <AA_TeratogenicOriginator.description>这只无定形、肉色半透明的生物似乎除最基本的本能外一无所有，只会缓缓蠕动，偶尔吞噬碰到的植物并将其融入细胞质中。它体内漂浮着一些看似正常的血肉块。\n\n致畸原体本质上是一个庞大的多能干细胞克隆群落，能够分化成不同组织。它由一群毫无伦理底线的科学家改造而成，旨在廉价培育可供移植的实验室肢体，但最终成品实在差强人意。这些怪异的变异肢体可以定期从它身上切除并随意使用。注意：无性繁殖生物无法进行绝育手术。</AA_TeratogenicOriginator.description>
   <!--EN: teratogenic originator-->
-  <AA_TeratogenicOriginator.label>teratogenic originator</AA_TeratogenicOriginator.label>
+  <AA_TeratogenicOriginator.label>致畸原体</AA_TeratogenicOriginator.label>
   <!--EN: tentacles-->
-  <AA_TeratogenicOriginator.tools.0.label>tentacles</AA_TeratogenicOriginator.tools.0.label>
+  <AA_TeratogenicOriginator.tools.0.label>触手</AA_TeratogenicOriginator.tools.0.label>
 </LanguageData>

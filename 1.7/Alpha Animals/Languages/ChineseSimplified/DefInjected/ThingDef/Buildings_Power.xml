@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Can store more electricity than regular batteries thanks to the energetic make-up of blue gel. As a downside, they are highly flammable. Charged blue gel batteries explode when exposed to rain or fire.-->
-  <AA_BlueGelBattery.description>Can store more electricity than regular batteries thanks to the energetic make-up of blue gel. As a downside, they are highly flammable. Charged blue gel batteries explode when exposed to rain or fire.</AA_BlueGelBattery.description>
+  <AA_BlueGelBattery.description>得益于蓝色凝胶的高能特性，它能比普通蓄电池储存更多电力。缺点是极度易燃。充能状态的蓝色凝胶蓄电池一旦淋雨或遇火就会爆炸。</AA_BlueGelBattery.description>
   <!--EN: blue gel battery-->
-  <AA_BlueGelBattery.label>blue gel battery</AA_BlueGelBattery.label>
+  <AA_BlueGelBattery.label>蓝色凝胶蓄电池</AA_BlueGelBattery.label>
   <!--EN: Can store more electricity than blue gel batteries. As a downside, they are highly flammable, and they will violently explode if destroyed. Charged hexagel batteries explode when exposed to rain or fire.-->
-  <AA_HexaGelBattery.description>Can store more electricity than blue gel batteries. As a downside, they are highly flammable, and they will violently explode if destroyed. Charged hexagel batteries explode when exposed to rain or fire.</AA_HexaGelBattery.description>
+  <AA_HexaGelBattery.description>能比蓝色凝胶蓄电池储存更多电力。缺点是极度易燃，且被摧毁时会剧烈爆炸。充能状态的六角凝胶蓄电池一旦淋雨或遇火就会爆炸。</AA_HexaGelBattery.description>
   <!--EN: hexagel battery-->
-  <AA_HexaGelBattery.label>hexagel battery</AA_HexaGelBattery.label>
+  <AA_HexaGelBattery.label>六角凝胶蓄电池</AA_HexaGelBattery.label>
   <!--EN: Produces electricity from energy stored inside hexagel cores.-->
-  <AA_HexagelCoreReactor.description>Produces electricity from energy stored inside hexagel cores.</AA_HexagelCoreReactor.description>
+  <AA_HexagelCoreReactor.description>利用六角凝胶核心中储存的能量发电。</AA_HexagelCoreReactor.description>
   <!--EN: hexagel core reactor-->
-  <AA_HexagelCoreReactor.label>hexagel core reactor</AA_HexagelCoreReactor.label>
+  <AA_HexagelCoreReactor.label>六角凝胶核心反应堆</AA_HexagelCoreReactor.label>
 </LanguageData>

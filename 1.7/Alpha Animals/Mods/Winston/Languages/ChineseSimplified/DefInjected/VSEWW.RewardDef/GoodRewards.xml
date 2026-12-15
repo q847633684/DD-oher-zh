@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Cargo pod summons 10 tamed Aerofleet-->
-  <AA_GoodFleetDrop.description>Cargo pod summons 10 tamed Aerofleet</AA_GoodFleetDrop.description>
+  <AA_GoodFleetDrop.description>空投舱召唤 10 只驯服的浮空水母</AA_GoodFleetDrop.description>
   <!--EN: Call fleet support-->
-  <AA_GoodFleetDrop.label>Call fleet support</AA_GoodFleetDrop.label>
+  <AA_GoodFleetDrop.label>呼叫水母舰队支援</AA_GoodFleetDrop.label>
   <!--EN: Cargo pod summons 5 tamed 'lisks-->
-  <AA_GoodLiskSquad.description>Cargo pod summons 5 tamed 'lisks</AA_GoodLiskSquad.description>
+  <AA_GoodLiskSquad.description>空投舱召唤 5 只驯服的狂野蛛</AA_GoodLiskSquad.description>
   <!--EN: Call lisk squad-->
-  <AA_GoodLiskSquad.label>Call lisk squad</AA_GoodLiskSquad.label>
+  <AA_GoodLiskSquad.label>呼叫狂野蛛小队</AA_GoodLiskSquad.label>
 </LanguageData>

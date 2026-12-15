@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A large genetically modified creature, its origins unknown. They are known to make homes in tropical regions, instilling fear among the local inhabitants as those who pass through its territory are often reported to go missing; their bodies never found.\n\nThe few that survived an encounter with these monsters report bullets being shrugged off, limbs of their companions being torn apart, and the statement "The grass has eyes".\n\nRaptor shrimps have impressive regenerative capabilities, and shouldn't be considered dead until they absolutely, unmistakably, are.\n\nArt by prayogaardip, courtesy of Oskar Potocki.-->
-  <AA_RaptorShrimp.description>A large genetically modified creature, its origins unknown. They are known to make homes in tropical regions, instilling fear among the local inhabitants as those who pass through its territory are often reported to go missing; their bodies never found.\n\nThe few that survived an encounter with these monsters report bullets being shrugged off, limbs of their companions being torn apart, and the statement "The grass has eyes".\n\nRaptor shrimps have impressive regenerative capabilities, and shouldn't be considered dead until they absolutely, unmistakably, are.\n\nArt by prayogaardip, courtesy of Oskar Potocki.</AA_RaptorShrimp.description>
+  <AA_RaptorShrimp.description>一种来历不明的大型基因改造生物。它们常栖息于热带地区，令当地居民闻风丧胆——穿越其领地的人屡屡失踪，尸骨无存。\n\n极少数从这些怪物手中侥幸生还的人回忆称，子弹打在它们身上毫无作用，同伴的四肢被瞬间撕碎，他们口中只反复念叨着一句话：“草丛里有眼睛。”\n\n迅猛虾拥有惊人的再生能力，在彻底确认它毫无疑问已经死透之前，绝不可掉以轻心。\n\n美术：prayogaardip，由 Oskar Potocki 提供。</AA_RaptorShrimp.description>
   <!--EN: raptor shrimp-->
-  <AA_RaptorShrimp.label>raptor shrimp</AA_RaptorShrimp.label>
+  <AA_RaptorShrimp.label>迅猛虾</AA_RaptorShrimp.label>
   <!--EN: head-->
-  <AA_RaptorShrimp.tools.0.label>head</AA_RaptorShrimp.tools.0.label>
+  <AA_RaptorShrimp.tools.0.label>头部</AA_RaptorShrimp.tools.0.label>
   <!--EN: left blade-->
-  <AA_RaptorShrimp.tools.2.label>left blade</AA_RaptorShrimp.tools.2.label>
+  <AA_RaptorShrimp.tools.2.label>左刃</AA_RaptorShrimp.tools.2.label>
   <!--EN: right blade-->
-  <AA_RaptorShrimp.tools.3.label>right blade</AA_RaptorShrimp.tools.3.label>
+  <AA_RaptorShrimp.tools.3.label>右刃</AA_RaptorShrimp.tools.3.label>
 </LanguageData>

@@ -1,37 +1,37 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Ignite-->
-  <Filth_NapalmTrail.comps.0.useLabel>Ignite</Filth_NapalmTrail.comps.0.useLabel>
+  <Filth_NapalmTrail.comps.0.useLabel>点燃</Filth_NapalmTrail.comps.0.useLabel>
   <!--EN: A trail of napalm.-->
-  <Filth_NapalmTrail.description>A trail of napalm.</Filth_NapalmTrail.description>
+  <Filth_NapalmTrail.description>一道凝固汽油痕迹。</Filth_NapalmTrail.description>
   <!--EN: napalm trail-->
-  <Filth_NapalmTrail.label>napalm trail</Filth_NapalmTrail.label>
+  <Filth_NapalmTrail.label>凝固汽油痕</Filth_NapalmTrail.label>
   <!--EN: Ignite-->
-  <Filth_OilSlick.comps.0.useLabel>Ignite</Filth_OilSlick.comps.0.useLabel>
+  <Filth_OilSlick.comps.0.useLabel>点燃</Filth_OilSlick.comps.0.useLabel>
   <!--EN: A puddle of flammable oil.-->
-  <Filth_OilSlick.description>A puddle of flammable oil.</Filth_OilSlick.description>
+  <Filth_OilSlick.description>一滩易燃的原油。</Filth_OilSlick.description>
   <!--EN: oil slick-->
-  <Filth_OilSlick.label>oil slick</Filth_OilSlick.label>
+  <Filth_OilSlick.label>原油滩</Filth_OilSlick.label>
   <!--EN: Ignite-->
-  <NapalmBomb.comps.0.useLabel>Ignite</NapalmBomb.comps.0.useLabel>
+  <NapalmBomb.comps.0.useLabel>引爆</NapalmBomb.comps.0.useLabel>
   <!--EN: A powerful explosive device filled with napalm.-->
-  <NapalmBomb.description>A powerful explosive device filled with napalm.</NapalmBomb.description>
+  <NapalmBomb.description>装满凝固汽油的强力爆炸装置。</NapalmBomb.description>
   <!--EN: napalm bomb-->
-  <NapalmBomb.label>napalm bomb</NapalmBomb.label>
+  <NapalmBomb.label>凝固汽油炸弹</NapalmBomb.label>
   <!--EN: Plumbing for connecting oil-related structures.-->
-  <OilPipeline.description>Plumbing for connecting oil-related structures.</OilPipeline.description>
+  <OilPipeline.description>用于连接石油相关设施的管道。</OilPipeline.description>
   <!--EN: oil pipeline-->
-  <OilPipeline.label>oil pipeline</OilPipeline.label>
+  <OilPipeline.label>输油管道</OilPipeline.label>
   <!--EN: Plumbing for connecting oil-related structures. Invisible when built.-->
-  <OilPipelineHidden.description>Plumbing for connecting oil-related structures. Invisible when built.</OilPipelineHidden.description>
+  <OilPipelineHidden.description>用于连接石油相关设施的管道，建成后不可见。</OilPipelineHidden.description>
   <!--EN: oil pipeline (hidden)-->
-  <OilPipelineHidden.label>oil pipeline (hidden)</OilPipelineHidden.label>
+  <OilPipelineHidden.label>隐蔽输油管道</OilPipelineHidden.label>
   <!--EN: Ignites flammable things such as napalm when powered.-->
-  <SparkGrid.description>Ignites flammable things such as napalm when powered.</SparkGrid.description>
+  <SparkGrid.description>通电后可点燃凝固汽油等易燃物。</SparkGrid.description>
   <!--EN: spark grid-->
-  <SparkGrid.label>spark grid</SparkGrid.label>
+  <SparkGrid.label>电火花点火网</SparkGrid.label>
   <!--EN: Opens or closes connections between pipelines.-->
-  <pipelineValve.description>Opens or closes connections between pipelines.</pipelineValve.description>
+  <pipelineValve.description>开启或关闭管道之间的连接。</pipelineValve.description>
   <!--EN: pipeline valve-->
-  <pipelineValve.label>pipeline valve</pipelineValve.label>
+  <pipelineValve.label>管道阀门</pipelineValve.label>
 </LanguageData>

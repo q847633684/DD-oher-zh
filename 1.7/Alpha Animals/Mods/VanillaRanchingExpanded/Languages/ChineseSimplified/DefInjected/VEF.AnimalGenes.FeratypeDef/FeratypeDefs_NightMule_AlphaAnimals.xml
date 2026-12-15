@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A hardy pack beast, used for transporting loads or doing other heavy work. Nightmules originate from a RimWorld orbiting a very faint star -the native planet of an elusive race know as the Forsaken- so they have adapted to environments with low sunlight.-->
-  <AA_NightMule.description>A hardy pack beast, used for transporting loads or doing other heavy work. Nightmules originate from a RimWorld orbiting a very faint star -the native planet of an elusive race know as the Forsaken- so they have adapted to environments with low sunlight.</AA_NightMule.description>
+  <AA_NightMule.description>一种强壮耐劳的驮兽，用于运输货物或从事其他重体力劳动。夜骡起源于一颗环绕微弱恒星的边缘世界——神秘种族“遗弃者”的母星——因此它们适应了低光照环境。</AA_NightMule.description>
   <!--EN: night mule-->
-  <AA_NightMule.label>night mule</AA_NightMule.label>
+  <AA_NightMule.label>夜骡</AA_NightMule.label>
 </LanguageData>

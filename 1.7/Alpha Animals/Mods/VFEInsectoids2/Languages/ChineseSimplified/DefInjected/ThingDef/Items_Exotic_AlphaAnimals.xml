@@ -1,7 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A pheromone controlling micro-organ. It is necessary to construct certain types of insectoid hives. Pherocores have been embedded deep into the brains of geneline leaders which allowed ancient civilizations to control the hives.\n\nThis pherocore belongs to the mechanoid hunting geneline known as the Black Hive.-->
-  <VFEI2_PherocoreBlack.description>A pheromone controlling micro-organ. It is necessary to construct certain types of insectoid hives. Pherocores have been embedded deep into the brains of geneline leaders which allowed ancient civilizations to control the hives.\n\nThis pherocore belongs to the mechanoid hunting geneline known as the Black Hive.</VFEI2_PherocoreBlack.description>
+  <VFEI2_PherocoreBlack.description>一种控制信息素的微型器官，是建造特定类型虫族巢穴的必需品。信息素核心曾被深植于基因谱系首领的大脑中，使古代文明得以控制虫巢。
+
+这枚信息素核心属于以猎杀机械族著称的黑巢基因谱系。</VFEI2_PherocoreBlack.description>
   <!--EN: black pherocore-->
-  <VFEI2_PherocoreBlack.label>black pherocore</VFEI2_PherocoreBlack.label>
+  <VFEI2_PherocoreBlack.label>黑巢信息素核心</VFEI2_PherocoreBlack.label>
 </LanguageData>

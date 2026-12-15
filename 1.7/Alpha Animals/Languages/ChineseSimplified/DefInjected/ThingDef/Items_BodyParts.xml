@@ -1,43 +1,43 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This arm twitches and bends in strange unnatural ways, as if it had a mind of its own. Something seems... off about it, as if it wasn't a completely natural creation.-->
-  <AA_MutantArm.description>This arm twitches and bends in strange unnatural ways, as if it had a mind of its own. Something seems... off about it, as if it wasn't a completely natural creation.</AA_MutantArm.description>
+  <AA_MutantArm.description>这条手臂会以诡异而不自然的方式抽搐弯曲，仿佛拥有自主意识。它透着某种说不出的违和感，不像是完全自然的造物。</AA_MutantArm.description>
   <!--EN: mutant arm-->
-  <AA_MutantArm.label>mutant arm</AA_MutantArm.label>
+  <AA_MutantArm.label>变异手臂</AA_MutantArm.label>
   <!--EN: This eye constantly blinks on its own, like a nervous tic, and a second set of vertical eyelids seems to be present behind the normal, human ones. Something seems... off about it, as if it wasn't a completely natural creation.-->
-  <AA_MutantEye.description>This eye constantly blinks on its own, like a nervous tic, and a second set of vertical eyelids seems to be present behind the normal, human ones. Something seems... off about it, as if it wasn't a completely natural creation.</AA_MutantEye.description>
+  <AA_MutantEye.description>这只眼睛会像神经抽搐般不停自主眨动，在正常人类眼睑后方似乎还藏着第二层垂直眼睑。它透着某种说不出的违和感，不像是完全自然的造物。</AA_MutantEye.description>
   <!--EN: mutant eye-->
-  <AA_MutantEye.label>mutant eye</AA_MutantEye.label>
+  <AA_MutantEye.label>变异眼睛</AA_MutantEye.label>
   <!--EN: This leg seems to be covered in a slick secretion that constantly drips from every pore. Something seems... off about it, as if it wasn't a completely natural creation.-->
-  <AA_MutantLeg.description>This leg seems to be covered in a slick secretion that constantly drips from every pore. Something seems... off about it, as if it wasn't a completely natural creation.</AA_MutantLeg.description>
+  <AA_MutantLeg.description>这条腿表面覆盖着一层滑腻分泌物，正不断从每个毛孔中渗出。它透着某种说不出的违和感，不像是完全自然的造物。</AA_MutantLeg.description>
   <!--EN: mutant leg-->
-  <AA_MutantLeg.label>mutant leg</AA_MutantLeg.label>
+  <AA_MutantLeg.label>变异腿</AA_MutantLeg.label>
   <!--EN: This eye analyzes its surroundings with carefully planned discipline, missing no details.-->
-  <AA_TheHeuristicEye.description>This eye analyzes its surroundings with carefully planned discipline, missing no details.</AA_TheHeuristicEye.description>
+  <AA_TheHeuristicEye.description>这只眼睛以严谨缜密的纪律审视周遭环境，绝不放过任何细节。</AA_TheHeuristicEye.description>
   <!--EN: the heuristic eye-->
-  <AA_TheHeuristicEye.label>the heuristic eye</AA_TheHeuristicEye.label>
+  <AA_TheHeuristicEye.label>启发之眼</AA_TheHeuristicEye.label>
   <!--EN: This gaudy looking eye seems to have a life of its own, trying to catch the attention of other people with carefully directed winks and furtive, sultry glances that beckon with a false allure. It allows its host to recover quicker from psychic exhaustion.-->
-  <AA_TheMeretriciousEye.description>This gaudy looking eye seems to have a life of its own, trying to catch the attention of other people with carefully directed winks and furtive, sultry glances that beckon with a false allure. It allows its host to recover quicker from psychic exhaustion.</AA_TheMeretriciousEye.description>
+  <AA_TheMeretriciousEye.description>这只浮华诡艳的眼睛仿佛自有生命，总试图用精心瞄准的眨眼与暗送秋波的魅惑眼神吸引他人注意。它能让宿主更快从心灵疲惫中恢复。</AA_TheMeretriciousEye.description>
   <!--EN: the meretricious eye-->
-  <AA_TheMeretriciousEye.label>the meretricious eye</AA_TheMeretriciousEye.label>
+  <AA_TheMeretriciousEye.label>魅惑之眼</AA_TheMeretriciousEye.label>
   <!--EN: This strange mutant eye is covered by dense plates of bone instead of a normal fleshy eyelid, and seems to be almost impervious to pain.-->
-  <AA_TheNumbingEye.description>This strange mutant eye is covered by dense plates of bone instead of a normal fleshy eyelid, and seems to be almost impervious to pain.</AA_TheNumbingEye.description>
+  <AA_TheNumbingEye.description>这只怪异的变异眼睛没有普通肉质眼睑，而是覆以致密的骨板，似乎几乎感受不到疼痛。</AA_TheNumbingEye.description>
   <!--EN: the numbing eye-->
-  <AA_TheNumbingEye.label>the numbing eye</AA_TheNumbingEye.label>
+  <AA_TheNumbingEye.label>麻木之眼</AA_TheNumbingEye.label>
   <!--EN: A bloodshot eye with a triangular pupil. This horrible mutant eye confers the gift of an improved psychic sight.-->
-  <AA_TheOmniscientEye.description>A bloodshot eye with a triangular pupil. This horrible mutant eye confers the gift of an improved psychic sight.</AA_TheOmniscientEye.description>
+  <AA_TheOmniscientEye.description>一只布满血丝、瞳孔呈三角形的眼睛。这只骇人的变异眼睛赋予了宿主更强的心灵视界。</AA_TheOmniscientEye.description>
   <!--EN: the omniscient eye-->
-  <AA_TheOmniscientEye.label>the omniscient eye</AA_TheOmniscientEye.label>
+  <AA_TheOmniscientEye.label>全知之眼</AA_TheOmniscientEye.label>
   <!--EN: An eye that never blinks, keeping itself moist by unknown means. It pervades its host with a sense of preternatural calmness.-->
-  <AA_TheQuiescentEye.description>An eye that never blinks, keeping itself moist by unknown means. It pervades its host with a sense of preternatural calmness.</AA_TheQuiescentEye.description>
+  <AA_TheQuiescentEye.description>一只永不眨动、以未知方式保持湿润的眼睛。它让宿主笼罩在一种超乎寻常的平静之中。</AA_TheQuiescentEye.description>
   <!--EN: the quiescent eye-->
-  <AA_TheQuiescentEye.label>the quiescent eye</AA_TheQuiescentEye.label>
+  <AA_TheQuiescentEye.label>静谧之眼</AA_TheQuiescentEye.label>
   <!--EN: A weird mutant eye that is never fully open, being most of the time partially covered by a sickly looking eyelid. Strangely enough, it provides normal sight while at the same time protecting its host from psychic attacks.-->
-  <AA_TheRecalcitrantEye.description>A weird mutant eye that is never fully open, being most of the time partially covered by a sickly looking eyelid. Strangely enough, it provides normal sight while at the same time protecting its host from psychic attacks.</AA_TheRecalcitrantEye.description>
+  <AA_TheRecalcitrantEye.description>一只从未完全睁开的怪异变异眼睛，大部分时间都被病态的眼睑半掩着。奇怪的是，它既能提供正常视力，又能保护宿主免受心灵攻击。</AA_TheRecalcitrantEye.description>
   <!--EN: the recalcitrant eye-->
-  <AA_TheRecalcitrantEye.label>the recalcitrant eye</AA_TheRecalcitrantEye.label>
+  <AA_TheRecalcitrantEye.label>桀骜之眼</AA_TheRecalcitrantEye.label>
   <!--EN: An eye that can't stop blinking uncontrollably. While extremely distracting and disconcerting, it allows its host to cast more psychic powers before exhaustion.-->
-  <AA_TheSpasmodicEye.description>An eye that can't stop blinking uncontrollably. While extremely distracting and disconcerting, it allows its host to cast more psychic powers before exhaustion.</AA_TheSpasmodicEye.description>
+  <AA_TheSpasmodicEye.description>一只无法控制地疯狂眨动的眼睛。尽管极其令人分心且毛骨悚然，但它能让宿主在力竭前施放更多心灵能力。</AA_TheSpasmodicEye.description>
   <!--EN: the spasmodic eye-->
-  <AA_TheSpasmodicEye.label>the spasmodic eye</AA_TheSpasmodicEye.label>
+  <AA_TheSpasmodicEye.label>痉挛之眼</AA_TheSpasmodicEye.label>
 </LanguageData>

@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A display case that can showcase a single item. Colonists can admire it like a work of art.-->
-  <sbz_DisplayTable.description>A display case that can showcase a single item. Colonists can admire it like a work of art.</sbz_DisplayTable.description>
+  <sbz_DisplayTable.description>可展示单件物品的展柜。殖民者可以像欣赏艺术品一样观赏它。</sbz_DisplayTable.description>
   <!--EN: display case-->
-  <sbz_DisplayTable.label>display case</sbz_DisplayTable.label>
+  <sbz_DisplayTable.label>展示柜</sbz_DisplayTable.label>
   <!--EN: A round pedestal that can showcase a single item. Colonists can admire it like a work of art.-->
-  <sbz_RoundPedestal.description>A round pedestal that can showcase a single item. Colonists can admire it like a work of art.</sbz_RoundPedestal.description>
+  <sbz_RoundPedestal.description>可展示单件物品的圆形展台。殖民者可以像欣赏艺术品一样观赏它。</sbz_RoundPedestal.description>
   <!--EN: round pedestal-->
-  <sbz_RoundPedestal.label>round pedestal</sbz_RoundPedestal.label>
+  <sbz_RoundPedestal.label>圆形展台</sbz_RoundPedestal.label>
 </LanguageData>

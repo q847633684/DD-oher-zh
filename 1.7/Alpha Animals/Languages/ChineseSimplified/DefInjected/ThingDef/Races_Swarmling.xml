@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Human space colonization slowly disseminated the Old Earth genelines across the stars, with all kinds of terran animals being used to populate and terraform the strange new worlds. Some of these animals, however, were pests, hitching a ride inside spaceships and multiplying at the expense of humanity. Swarmlings were one of such pests. Historians of the Ordo Historia theorize that Swarmlings were one of humanity's first successful genetic engineering creations, bred to enrich the biosphere of Mars, until they hitched a ride aboard an interstellar-bound colony ship.\n\nSwarmlings are not very dangerous on their own, but... they are never on their own. They are an asexual species with a weird reproduction cycle: once they attack another creature, they implant larvae on it, and they hatch once the creature has died.-->
-  <AA_Swarmling.description>Human space colonization slowly disseminated the Old Earth genelines across the stars, with all kinds of terran animals being used to populate and terraform the strange new worlds. Some of these animals, however, were pests, hitching a ride inside spaceships and multiplying at the expense of humanity. Swarmlings were one of such pests. Historians of the Ordo Historia theorize that Swarmlings were one of humanity's first successful genetic engineering creations, bred to enrich the biosphere of Mars, until they hitched a ride aboard an interstellar-bound colony ship.\n\nSwarmlings are not very dangerous on their own, but... they are never on their own. They are an asexual species with a weird reproduction cycle: once they attack another creature, they implant larvae on it, and they hatch once the creature has died.</AA_Swarmling.description>
+  <AA_Swarmling.description>人类的太空殖民将古地球基因系缓缓播撒至群星之间，各类地球动物被用来填充并改造陌生的新世界。然而其中一些动物沦为了害虫，搭着飞船顺风车在人类的庇护下疯狂繁衍。虫群幼体便是此类害虫之一。历史学派的史学家推测，虫群幼体是人类最早成功的基因工程造物之一，原本旨在丰富火星生态圈，直到它们偷渡上了一艘驶向星际的殖民船。\n\n单只虫群幼体并不算特别危险，但是……它们从来不会单独行动。它们是一种拥有诡异繁殖周期的无性物种：一旦攻击其他生物，便会在其体内植入幼虫，待宿主死后幼虫便会破体孵化。</AA_Swarmling.description>
   <!--EN: swarmling-->
-  <AA_Swarmling.label>swarmling</AA_Swarmling.label>
+  <AA_Swarmling.label>虫群幼体</AA_Swarmling.label>
   <!--EN: left claw-->
-  <AA_Swarmling.tools.0.label>left claw</AA_Swarmling.tools.0.label>
+  <AA_Swarmling.tools.0.label>左爪</AA_Swarmling.tools.0.label>
   <!--EN: right claw-->
-  <AA_Swarmling.tools.1.label>right claw</AA_Swarmling.tools.1.label>
+  <AA_Swarmling.tools.1.label>右爪</AA_Swarmling.tools.1.label>
   <!--EN: head-->
-  <AA_Swarmling.tools.3.label>head</AA_Swarmling.tools.3.label>
+  <AA_Swarmling.tools.3.label>头部</AA_Swarmling.tools.3.label>
 </LanguageData>

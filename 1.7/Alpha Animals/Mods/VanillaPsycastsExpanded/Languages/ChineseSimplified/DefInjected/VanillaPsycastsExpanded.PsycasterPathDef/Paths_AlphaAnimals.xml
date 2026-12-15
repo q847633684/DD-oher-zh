@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A cultist that attunes his psycasts to these dangerous, mechanoid-fighting insects.-->
-  <AAVPE_HeraldOfTheBlackHive.description>A cultist that attunes his psycasts to these dangerous, mechanoid-fighting insects.</AAVPE_HeraldOfTheBlackHive.description>
+  <AAVPE_HeraldOfTheBlackHive.description>将自身灵能与这些危险的反机械虫族相调谐的狂热信徒。</AAVPE_HeraldOfTheBlackHive.description>
   <!--EN: herald of the black hive-->
-  <AAVPE_HeraldOfTheBlackHive.label>herald of the black hive</AAVPE_HeraldOfTheBlackHive.label>
+  <AAVPE_HeraldOfTheBlackHive.label>黑巢先驱</AAVPE_HeraldOfTheBlackHive.label>
   <!--EN: The Black Hive was created as the ultimate mechanoid killers. A hive of highly intelligent and specialized insectoids with an intense hatred for mechanical creations. A herald of the Black Hive venerates these insects and has honed his psychic skills to acquire some of their power for his own.-->
-  <AAVPE_HeraldOfTheBlackHive.tooltip>The Black Hive was created as the ultimate mechanoid killers. A hive of highly intelligent and specialized insectoids with an intense hatred for mechanical creations. A herald of the Black Hive venerates these insects and has honed his psychic skills to acquire some of their power for his own.</AAVPE_HeraldOfTheBlackHive.tooltip>
+  <AAVPE_HeraldOfTheBlackHive.tooltip>黑巢是被创造出来的终极机械族杀手——一个高度智慧、高度特化且对机械造物怀有强烈憎恨的虫群。黑巢先驱崇拜这些虫族，并磨砺自身灵能技艺，以将它们的部分力量化为己用。</AAVPE_HeraldOfTheBlackHive.tooltip>
   <!--EN: A disciple of the All Seeing Eye that lies beyond the veil of madness.-->
-  <AAVPE_Oculist.description>A disciple of the All Seeing Eye that lies beyond the veil of madness.</AAVPE_Oculist.description>
+  <AAVPE_Oculist.description>潜藏于疯狂帷幕彼端的全知之眼的门徒。</AAVPE_Oculist.description>
   <!--EN: oculist-->
-  <AAVPE_Oculist.label>oculist</AAVPE_Oculist.label>
+  <AAVPE_Oculist.label>视界学者</AAVPE_Oculist.label>
   <!--EN: A blasphemous, hellish darkness made of equal parts madness and iniquity awaits us beyond the veil. By tapping into this obscene extradimensional power oculists acquire powers beyond imagining.-->
-  <AAVPE_Oculist.tooltip>A blasphemous, hellish darkness made of equal parts madness and iniquity awaits us beyond the veil. By tapping into this obscene extradimensional power oculists acquire powers beyond imagining.</AAVPE_Oculist.tooltip>
+  <AAVPE_Oculist.tooltip>在帷幕彼端，由同等份量的疯狂与邪恶构成的亵渎地狱黑暗正等待着我们。通过汲取这种淫邪的异次元力量，视界学者获得了超乎想象的威能。</AAVPE_Oculist.tooltip>
   <!--EN: An animalistic berserker that invokes the rage of the wild to strike his enemies in brutal, close quarters combat.-->
-  <AAVPE_Ravager.description>An animalistic berserker that invokes the rage of the wild to strike his enemies in brutal, close quarters combat.</AAVPE_Ravager.description>
+  <AAVPE_Ravager.description>唤起荒野之怒、在残酷近战中痛击敌人的野性狂战士。</AAVPE_Ravager.description>
   <!--EN: ravager-->
-  <AAVPE_Ravager.label>ravager</AAVPE_Ravager.label>
+  <AAVPE_Ravager.label>掠夺者</AAVPE_Ravager.label>
   <!--EN: Warriors of great strength, ravager user their psychic abilities to attune themselves to animal spirits, acquiring their power to fight in a trance-like fury where they leave their humanity behind.-->
-  <AAVPE_Ravager.tooltip>Warriors of great strength, ravager user their psychic abilities to attune themselves to animal spirits, acquiring their power to fight in a trance-like fury where they leave their humanity behind.</AAVPE_Ravager.tooltip>
+  <AAVPE_Ravager.tooltip>拥有强大力量的战士，掠夺者运用灵能与兽灵共鸣，借取它们的力量，在舍弃人性的恍惚狂怒中投入战斗。</AAVPE_Ravager.tooltip>
   <!--EN: A psychic exo-biologist specialized in tapping into the strange abilities of genetically modified fauna.-->
-  <AAVPE_Xenoseer.description>A psychic exo-biologist specialized in tapping into the strange abilities of genetically modified fauna.</AAVPE_Xenoseer.description>
+  <AAVPE_Xenoseer.description>专精于借用基因改造生物奇异能力的灵能外星生物学家。</AAVPE_Xenoseer.description>
   <!--EN: xeno-seer-->
-  <AAVPE_Xenoseer.label>xeno-seer</AAVPE_Xenoseer.label>
+  <AAVPE_Xenoseer.label>异兽先知</AAVPE_Xenoseer.label>
   <!--EN: Equal parts psycaster and scientist, the xeno-seer dedicates their entire willpower to meditating and studying the intricate survival abilities developed and engineered on the strange creatures that populate the Rim.-->
-  <AAVPE_Xenoseer.tooltip>Equal parts psycaster and scientist, the xeno-seer dedicates their entire willpower to meditating and studying the intricate survival abilities developed and engineered on the strange creatures that populate the Rim.</AAVPE_Xenoseer.tooltip>
+  <AAVPE_Xenoseer.tooltip>集灵能者与科学家于一身，异兽先知将全部意志力倾注于冥想与研究，探寻边缘世界奇异生物身上演化并改造出的精妙生存能力。</AAVPE_Xenoseer.tooltip>
 </LanguageData>

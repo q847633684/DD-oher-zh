@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: left eye-->
-  <AA_NautiloidBody.corePart.parts.0.parts.0.customLabel>left eye</AA_NautiloidBody.corePart.parts.0.parts.0.customLabel>
+  <AA_NautiloidBody.corePart.parts.0.parts.0.customLabel>左眼</AA_NautiloidBody.corePart.parts.0.parts.0.customLabel>
   <!--EN: right eye-->
-  <AA_NautiloidBody.corePart.parts.0.parts.1.customLabel>right eye</AA_NautiloidBody.corePart.parts.0.parts.1.customLabel>
+  <AA_NautiloidBody.corePart.parts.0.parts.1.customLabel>右眼</AA_NautiloidBody.corePart.parts.0.parts.1.customLabel>
   <!--EN: first mast-->
-  <AA_NautiloidBody.corePart.parts.1.customLabel>first mast</AA_NautiloidBody.corePart.parts.1.customLabel>
+  <AA_NautiloidBody.corePart.parts.1.customLabel>第一桅杆</AA_NautiloidBody.corePart.parts.1.customLabel>
   <!--EN: second mast-->
-  <AA_NautiloidBody.corePart.parts.2.customLabel>second mast</AA_NautiloidBody.corePart.parts.2.customLabel>
+  <AA_NautiloidBody.corePart.parts.2.customLabel>第二桅杆</AA_NautiloidBody.corePart.parts.2.customLabel>
   <!--EN: third mast-->
-  <AA_NautiloidBody.corePart.parts.3.customLabel>third mast</AA_NautiloidBody.corePart.parts.3.customLabel>
+  <AA_NautiloidBody.corePart.parts.3.customLabel>第三桅杆</AA_NautiloidBody.corePart.parts.3.customLabel>
   <!--EN: nautiloid body-->
-  <AA_NautiloidBody.label>nautiloid body</AA_NautiloidBody.label>
+  <AA_NautiloidBody.label>鹦鹉螺躯体</AA_NautiloidBody.label>
 </LanguageData>

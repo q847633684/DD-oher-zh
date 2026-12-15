@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Intense burning pain in the skin from an active denial system beam. It causes no real injury and fades within a few hours.-->
-  <ADSPain.description>Intense burning pain in the skin from an active denial system beam. It causes no real injury and fades within a few hours.</ADSPain.description>
+  <ADSPain.description>主动拒止系统（ADS）光束导致的皮肤剧烈灼痛。不会造成实际损伤，数小时内消退。</ADSPain.description>
   <!--EN: active denial burn-->
-  <ADSPain.label>active denial burn</ADSPain.label>
+  <ADSPain.label>主动拒止灼痛</ADSPain.label>
   <!--EN: minor-->
-  <ADSPain.stages.0.label>minor</ADSPain.stages.0.label>
+  <ADSPain.stages.0.label>轻微</ADSPain.stages.0.label>
   <!--EN: moderate-->
-  <ADSPain.stages.1.label>moderate</ADSPain.stages.1.label>
+  <ADSPain.stages.1.label>中度</ADSPain.stages.1.label>
   <!--EN: serious-->
-  <ADSPain.stages.2.label>serious</ADSPain.stages.2.label>
+  <ADSPain.stages.2.label>严重</ADSPain.stages.2.label>
   <!--EN: extreme-->
-  <ADSPain.stages.3.label>extreme</ADSPain.stages.3.label>
+  <ADSPain.stages.3.label>剧烈</ADSPain.stages.3.label>
   <!--EN: exsanguination-->
   <Exsanguination.description>失血</Exsanguination.description>
   <!--EN: exsanguination-->

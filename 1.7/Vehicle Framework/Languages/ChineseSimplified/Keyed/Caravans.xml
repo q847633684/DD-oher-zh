@@ -1,63 +1,63 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Cannot merge aerial vehicles.-->
-  <VF_CantMergeAerialVehicle>Cannot merge aerial vehicles.</VF_CantMergeAerialVehicle>
+  <VF_CantMergeAerialVehicle>无法合并飞行载具。</VF_CantMergeAerialVehicle>
   <!--EN: Unable to move.-->
-  <VF_CaravanCantMove>Unable to move.</VF_CaravanCantMove>
+  <VF_CaravanCantMove>无法移动。</VF_CaravanCantMove>
   <!--EN: Unable to reach map edge.-->
-  <VF_CaravanCantReachExit>Unable to reach map edge.</VF_CaravanCantReachExit>
+  <VF_CaravanCantReachExit>无法到达地图边缘。</VF_CaravanCantReachExit>
   <!--EN: Caravaning disabled.-->
-  <VF_CaravanDisabled>Caravaning disabled.</VF_CaravanDisabled>
+  <VF_CaravanDisabled>远行队功能已禁用。</VF_CaravanDisabled>
   <!--EN: Must have at least 1 vehicle selected in order to choose a route.-->
-  <VF_CaravanMustHaveAtLeastOneVehicle>Must have at least 1 vehicle selected in order to choose a route.</VF_CaravanMustHaveAtLeastOneVehicle>
+  <VF_CaravanMustHaveAtLeastOneVehicle>必须至少选择1辆载具才能规划路线。</VF_CaravanMustHaveAtLeastOneVehicle>
   <!--EN: Not enough Pawns selected to set sail. Need {0}-->
-  <VF_CaravanMustHaveEnoughPawnsToOperate>Not enough Pawns selected to set sail. Need {0}</VF_CaravanMustHaveEnoughPawnsToOperate>
+  <VF_CaravanMustHaveEnoughPawnsToOperate>所选殖民者数量不足，无法起航。需要 {0} 人</VF_CaravanMustHaveEnoughPawnsToOperate>
   <!--EN: Not enough space on ships to house all pawns.-->
-  <VF_CaravanMustHaveEnoughSpaceOnShip>Not enough space on ships to house all pawns.</VF_CaravanMustHaveEnoughSpaceOnShip>
+  <VF_CaravanMustHaveEnoughSpaceOnShip>船只空间不足，无法容纳所有人物。</VF_CaravanMustHaveEnoughSpaceOnShip>
   <!--EN: Cargo-->
-  <VF_Caravan_Cargo>Cargo</VF_Caravan_Cargo>
+  <VF_Caravan_Cargo>货舱</VF_Caravan_Cargo>
   <!--EN: Dismounted-->
-  <VF_Caravan_Dismounted>Dismounted</VF_Caravan_Dismounted>
+  <VF_Caravan_Dismounted>已下车</VF_Caravan_Dismounted>
   <!--EN: Amount of tiles traveled in 1 day.-->
-  <VF_Caravan_MoveSpeed>Amount of tiles traveled in 1 day.</VF_Caravan_MoveSpeed>
+  <VF_Caravan_MoveSpeed>每天移动的世界地图格数。</VF_Caravan_MoveSpeed>
   <!--EN: Cannot attack {0} while docked.-->
-  <VF_CommandAttackDockDisable>Cannot attack {0} while docked.</VF_CommandAttackDockDisable>
+  <VF_CommandAttackDockDisable>停泊状态下无法攻击 {0}。</VF_CommandAttackDockDisable>
   <!--EN: Stash vehicles-->
-  <VF_CommandDisembark>Stash vehicles</VF_CommandDisembark>
+  <VF_CommandDisembark>暂存载具</VF_CommandDisembark>
   <!--EN: Leave all vehicles behind and go on foot.  Vehicles will remain on the world map for up to 20-30 days.-->
-  <VF_CommandDisembarkDesc>Leave all vehicles behind and go on foot.  Vehicles will remain on the world map for up to 20-30 days.</VF_CommandDisembarkDesc>
+  <VF_CommandDisembarkDesc>将所有载具留在原地并改为步行前进。载具将在世界地图上保留最多20至30天。</VF_CommandDisembarkDesc>
   <!--EN: Cannot disembark, tile is impassable for colonists.-->
-  <VF_CommandDisembarkImpassableBiome>Cannot disembark, tile is impassable for colonists.</VF_CommandDisembarkImpassableBiome>
+  <VF_CommandDisembarkImpassableBiome>无法下车，该地形对殖民者不可通行。</VF_CommandDisembarkImpassableBiome>
   <!--EN: Form Vehicle Caravan-->
-  <VF_CommandFormVehicleCaravan>Form Vehicle Caravan</VF_CommandFormVehicleCaravan>
+  <VF_CommandFormVehicleCaravan>组建载具远行队</VF_CommandFormVehicleCaravan>
   <!--EN: Form caravan with vehicles included.-->
-  <VF_CommandFormVehicleCaravanDesc>Form caravan with vehicles included.</VF_CommandFormVehicleCaravanDesc>
+  <VF_CommandFormVehicleCaravanDesc>组建包含载具的远行队。</VF_CommandFormVehicleCaravanDesc>
   <!--EN: Reform Vehicle Caravan-->
-  <VF_CommandReformVehicleCaravan>Reform Vehicle Caravan</VF_CommandReformVehicleCaravan>
+  <VF_CommandReformVehicleCaravan>重组载具远行队</VF_CommandReformVehicleCaravan>
   <!--EN: Reform vehicle caravan with vehicles selected.-->
-  <VF_CommandReformVehicleCaravanDesc>Reform vehicle caravan with vehicles selected.</VF_CommandReformVehicleCaravanDesc>
+  <VF_CommandReformVehicleCaravanDesc>使用所选载具重组载具远行队。</VF_CommandReformVehicleCaravanDesc>
   <!--EN: Cannot trade with {0}. Must dock boat first-->
-  <VF_CommandTradeDockDisable>Cannot trade with {0}. Must dock boat first</VF_CommandTradeDockDisable>
+  <VF_CommandTradeDockDisable>无法与 {0} 交易，必须先停靠船只。</VF_CommandTradeDockDisable>
   <!--EN: Items to Take-->
-  <VF_DockToCaravan>Items to Take</VF_DockToCaravan>
+  <VF_DockToCaravan>携带物品</VF_DockToCaravan>
   <!--EN: Biome impassable for this vehicle.-->
-  <VF_ImpassableBiome>Biome impassable for this vehicle.</VF_ImpassableBiome>
+  <VF_ImpassableBiome>该载具无法通行此生态区。</VF_ImpassableBiome>
   <!--EN: Multiplier from off road: {0}-->
-  <VF_MultiplierFromOffRoad>Multiplier from off road: {0}</VF_MultiplierFromOffRoad>
+  <VF_MultiplierFromOffRoad>越野移速倍率：{0}</VF_MultiplierFromOffRoad>
   <!--EN: Multiplier from road: {0}-->
-  <VF_MultiplierFromRoad>Multiplier from road: {0}</VF_MultiplierFromRoad>
+  <VF_MultiplierFromRoad>道路移速倍率：{0}</VF_MultiplierFromRoad>
   <!--EN: Recover vehicles-->
-  <VF_RecoverVehicles>Recover vehicles</VF_RecoverVehicles>
+  <VF_RecoverVehicles>回收载具</VF_RecoverVehicles>
   <!--EN: VehicleDefs-->
-  <VF_RoutePlannerToggleVehicleDefs>VehicleDefs</VF_RoutePlannerToggleVehicleDefs>
+  <VF_RoutePlannerToggleVehicleDefs>载具类型</VF_RoutePlannerToggleVehicleDefs>
   <!--EN: Vehicles-->
-  <VF_RoutePlannerToggleVehicles>Vehicles</VF_RoutePlannerToggleVehicles>
+  <VF_RoutePlannerToggleVehicles>载具</VF_RoutePlannerToggleVehicles>
   <!--EN: Sailing-->
-  <VF_Sailing>Sailing</VF_Sailing>
+  <VF_Sailing>航行中</VF_Sailing>
   <!--EN: Show Properties-->
-  <VF_ShowVehicleProperties>Show Properties</VF_ShowVehicleProperties>
+  <VF_ShowVehicleProperties>显示属性</VF_ShowVehicleProperties>
   <!--EN: Repair Vehicles-->
-  <VF_ToggleRepairVehicle>Repair Vehicles</VF_ToggleRepairVehicle>
+  <VF_ToggleRepairVehicle>修理载具</VF_ToggleRepairVehicle>
   <!--EN: Rest and perform repairs on vehicles inside the caravan-->
-  <VF_ToggleRepairVehicleDesc>Rest and perform repairs on vehicles inside the caravan</VF_ToggleRepairVehicleDesc>
+  <VF_ToggleRepairVehicleDesc>原地休整并修理远行队中的载具</VF_ToggleRepairVehicleDesc>
 </LanguageData>

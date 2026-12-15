@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Someone once thought that creating supersized spiders for synthread-web production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire.\n\nFeralisks attack by throwing spider webs at their prey. These huge webs stun anyone they touch, allowing the Feralisk to close in and finish the kill with their fearsome venom laced fangs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_Feralisk.description>Someone once thought that creating supersized spiders for synthread-web production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire.\n\nFeralisks attack by throwing spider webs at their prey. These huge webs stun anyone they touch, allowing the Feralisk to close in and finish the kill with their fearsome venom laced fangs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Feralisk.description>
+  <AA_Feralisk.description>曾有人觉得制造巨型蜘蛛来生产合成纤维蛛网是个好主意。如今他们的母星已沦为死寂的弹珠世界——一颗被原子烈火彻底净化的星球。\n\n狂野蛛会向猎物喷吐蛛网进行攻击。这些巨大的蛛网会击晕任何触碰到的目标，让狂野蛛得以逼近并用骇人的毒牙终结猎物。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_Feralisk.description>
   <!--EN: feralisk-->
-  <AA_Feralisk.label>feralisk</AA_Feralisk.label>
+  <AA_Feralisk.label>狂野蛛</AA_Feralisk.label>
   <!--EN: left first leg-->
-  <AA_Feralisk.tools.0.label>left first leg</AA_Feralisk.tools.0.label>
+  <AA_Feralisk.tools.0.label>左前肢</AA_Feralisk.tools.0.label>
   <!--EN: right first leg-->
-  <AA_Feralisk.tools.1.label>right first leg</AA_Feralisk.tools.1.label>
+  <AA_Feralisk.tools.1.label>右前肢</AA_Feralisk.tools.1.label>
   <!--EN: head-->
-  <AA_Feralisk.tools.3.label>head</AA_Feralisk.tools.3.label>
+  <AA_Feralisk.tools.3.label>头部</AA_Feralisk.tools.3.label>
   <!--EN: AA_ClutchmotherNotTameable-->
   <AA_FeraliskClutchMother.comps.1.message>AA_ClutchmotherNotTameable</AA_FeraliskClutchMother.comps.1.message>
   <!--EN: Someone once thought that creating supersized spiders for synthread-web production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire.\n\nFeralisks attack by throwing spider webs at their prey. These huge webs stun anyone they touch, allowing the Feralisk to close in and finish the kill with their fearsome venom laced fangs.\n\nThis Feralisk seems to be of much larger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_FeraliskClutchMother.description>Someone once thought that creating supersized spiders for synthread-web production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire.\n\nFeralisks attack by throwing spider webs at their prey. These huge webs stun anyone they touch, allowing the Feralisk to close in and finish the kill with their fearsome venom laced fangs.\n\nThis Feralisk seems to be of much larger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_FeraliskClutchMother.description>
+  <AA_FeraliskClutchMother.description>曾有人觉得制造巨型蜘蛛来生产合成纤维蛛网是个好主意。如今他们的母星已沦为死寂的弹珠世界——一颗被原子烈火彻底净化的星球。\n\n狂野蛛会向猎物喷吐蛛网进行攻击。这些巨大的蛛网会击晕任何触碰到的目标，让狂野蛛得以逼近并用骇人的毒牙终结猎物。\n\n这只狂野蛛的体型远超寻常，背上还驮着一窝蛛卵。若不迅速处理，必将酿成大祸。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_FeraliskClutchMother.description>
   <!--EN: feralisk clutch mother-->
-  <AA_FeraliskClutchMother.label>feralisk clutch mother</AA_FeraliskClutchMother.label>
+  <AA_FeraliskClutchMother.label>狂野蛛母</AA_FeraliskClutchMother.label>
   <!--EN: left first leg-->
-  <AA_FeraliskClutchMother.tools.0.label>left first leg</AA_FeraliskClutchMother.tools.0.label>
+  <AA_FeraliskClutchMother.tools.0.label>左前肢</AA_FeraliskClutchMother.tools.0.label>
   <!--EN: right first leg-->
-  <AA_FeraliskClutchMother.tools.1.label>right first leg</AA_FeraliskClutchMother.tools.1.label>
+  <AA_FeraliskClutchMother.tools.1.label>右前肢</AA_FeraliskClutchMother.tools.1.label>
   <!--EN: head-->
-  <AA_FeraliskClutchMother.tools.3.label>head</AA_FeraliskClutchMother.tools.3.label>
+  <AA_FeraliskClutchMother.tools.3.label>头部</AA_FeraliskClutchMother.tools.3.label>
 </LanguageData>

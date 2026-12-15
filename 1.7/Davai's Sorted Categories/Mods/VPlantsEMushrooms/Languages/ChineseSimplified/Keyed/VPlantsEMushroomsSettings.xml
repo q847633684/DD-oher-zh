@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Change Mycothread category-->
-  <Davai_ChangeMycothreadCategory_Label>Change Mycothread category</Davai_ChangeMycothreadCategory_Label>
+  <Davai_ChangeMycothreadCategory_Label>更改菌丝线分类</Davai_ChangeMycothreadCategory_Label>
   <!--EN: Mycothread is a plant product added by Vanilla Plants Expanded - Mushrooms mod that is both vegetarian food and textile.-->
-  <Davai_ChangeMycothreadCategory_Tooltip>Mycothread is a plant product added by Vanilla Plants Expanded - Mushrooms mod that is both vegetarian food and textile.</Davai_ChangeMycothreadCategory_Tooltip>
+  <Davai_ChangeMycothreadCategory_Tooltip>菌丝线是原版植物扩展-蘑菇模组添加的植物产物，同时属于素食和纺织品。</Davai_ChangeMycothreadCategory_Tooltip>
   <!--EN: Keep only Textiles category-->
-  <Davai_MycothreadCategoryOnlyTextiles_Label>Keep only Textiles category</Davai_MycothreadCategoryOnlyTextiles_Label>
+  <Davai_MycothreadCategoryOnlyTextiles_Label>仅保留“纺织品”分类</Davai_MycothreadCategoryOnlyTextiles_Label>
   <!--EN: Keep only Vegetarian category-->
-  <Davai_MycothreadCategoryOnlyVegetarian_Label>Keep only Vegetarian category</Davai_MycothreadCategoryOnlyVegetarian_Label>
+  <Davai_MycothreadCategoryOnlyVegetarian_Label>仅保留“素食”分类</Davai_MycothreadCategoryOnlyVegetarian_Label>
 </LanguageData>

@@ -1,83 +1,83 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This beetle produces an exceptional number of eggs, rapidly expanding its population when allowed to breed.-->
-  <VRE_AbundantBeetleEggYield.description>This beetle produces an exceptional number of eggs, rapidly expanding its population when allowed to breed.</VRE_AbundantBeetleEggYield.description>
+  <VRE_AbundantBeetleEggYield.description>这种甲虫的产卵量极为惊人，允许繁殖时种群数量会迅速扩张。</VRE_AbundantBeetleEggYield.description>
   <!--EN: abundant beetle egg yield-->
-  <VRE_AbundantBeetleEggYield.label>abundant beetle egg yield</VRE_AbundantBeetleEggYield.label>
+  <VRE_AbundantBeetleEggYield.label>甲虫产卵极丰</VRE_AbundantBeetleEggYield.label>
   <!--EN: This beetle lays an average number of eggs.-->
-  <VRE_AverageBeetleEggYield.description>This beetle lays an average number of eggs.</VRE_AverageBeetleEggYield.description>
+  <VRE_AverageBeetleEggYield.description>这种甲虫的产卵量处于平均水平。</VRE_AverageBeetleEggYield.description>
   <!--EN: average beetle egg yield-->
-  <VRE_AverageBeetleEggYield.label>average beetle egg yield</VRE_AverageBeetleEggYield.label>
+  <VRE_AverageBeetleEggYield.label>甲虫产卵一般</VRE_AverageBeetleEggYield.label>
   <!--EN: This creature has an ordinary carrying capacity, suitable for routine caravan travel.-->
-  <VRE_AverageCarryingCapacity.description>This creature has an ordinary carrying capacity, suitable for routine caravan travel.</VRE_AverageCarryingCapacity.description>
+  <VRE_AverageCarryingCapacity.description>这种生物拥有普通的负重能力，适合常规的远行队出行。</VRE_AverageCarryingCapacity.description>
   <!--EN: normal carrying capacity-->
-  <VRE_AverageCarryingCapacity.label>normal carrying capacity</VRE_AverageCarryingCapacity.label>
+  <VRE_AverageCarryingCapacity.label>普通负重能力</VRE_AverageCarryingCapacity.label>
   <!--EN: Carrier of this gene can carry only a little extra weight, making it a poor hauler and caravan animal.-->
-  <VRE_AwfulBulkCarry.description>Carrier of this gene can carry only a little extra weight, making it a poor hauler and caravan animal.</VRE_AwfulBulkCarry.description>
+  <VRE_AwfulBulkCarry.description>携带此基因的生物只能背负极少额外重量，作为搬运工和远行队驮兽表现很差。</VRE_AwfulBulkCarry.description>
   <!--EN: awful bulk carry-->
-  <VRE_AwfulBulkCarry.label>awful bulk carry</VRE_AwfulBulkCarry.label>
+  <VRE_AwfulBulkCarry.label>极差重载能力</VRE_AwfulBulkCarry.label>
   <!--EN: This beetle produces eggs only rarely, making it poorly suited for breeding.-->
-  <VRE_BarrenBeetleEggYield.description>This beetle produces eggs only rarely, making it poorly suited for breeding.</VRE_BarrenBeetleEggYield.description>
+  <VRE_BarrenBeetleEggYield.description>这种甲虫极少产卵，不适合用于繁殖。</VRE_BarrenBeetleEggYield.description>
   <!--EN: barren beetle egg yield-->
-  <VRE_BarrenBeetleEggYield.label>barren beetle egg yield</VRE_BarrenBeetleEggYield.label>
+  <VRE_BarrenBeetleEggYield.label>甲虫产卵匮乏</VRE_BarrenBeetleEggYield.label>
   <!--EN: Carrier of this gene can carry a substantial amount of extra weight, making it an excellent hauler and caravan animal.-->
-  <VRE_ExcellentBulkCarry.description>Carrier of this gene can carry a substantial amount of extra weight, making it an excellent hauler and caravan animal.</VRE_ExcellentBulkCarry.description>
+  <VRE_ExcellentBulkCarry.description>携带此基因的生物能背负大量额外重量，是极为出色的搬运工和远行队驮兽。</VRE_ExcellentBulkCarry.description>
   <!--EN: excellent bulk carry-->
-  <VRE_ExcellentBulkCarry.label>excellent bulk carry</VRE_ExcellentBulkCarry.label>
+  <VRE_ExcellentBulkCarry.label>极佳重载能力</VRE_ExcellentBulkCarry.label>
   <!--EN: Carrier of this gene can carry an enormous amount of extra weight, both while hauling and on caravans, barely slowing under burdens that would overwhelm other creatures.-->
-  <VRE_LegendaryBulkCarry.description>Carrier of this gene can carry an enormous amount of extra weight, both while hauling and on caravans, barely slowing under burdens that would overwhelm other creatures.</VRE_LegendaryBulkCarry.description>
+  <VRE_LegendaryBulkCarry.description>携带此基因的生物在搬运和远行队出行时都能背负惊人的额外重量，即便背负足以压垮其他生物的重担也几乎不会减速。</VRE_LegendaryBulkCarry.description>
   <!--EN: legendary bulk carry-->
-  <VRE_LegendaryBulkCarry.label>legendary bulk carry</VRE_LegendaryBulkCarry.label>
+  <VRE_LegendaryBulkCarry.label>传奇重载能力</VRE_LegendaryBulkCarry.label>
   <!--EN: This creature has a limited carrying capacity, restricting how much it can transport.-->
-  <VRE_Lightbacked.description>This creature has a limited carrying capacity, restricting how much it can transport.</VRE_Lightbacked.description>
+  <VRE_Lightbacked.description>这种生物的负重能力有限，限制了它能运输的物资量。</VRE_Lightbacked.description>
   <!--EN: lightbacked-->
-  <VRE_Lightbacked.label>lightbacked</VRE_Lightbacked.label>
+  <VRE_Lightbacked.label>轻背</VRE_Lightbacked.label>
   <!--EN: Carrier of this gene requires somewhat less sleep than other animals.-->
-  <VRE_MildlyEfficientSleeper.description>Carrier of this gene requires somewhat less sleep than other animals.</VRE_MildlyEfficientSleeper.description>
+  <VRE_MildlyEfficientSleeper.description>携带此基因的生物比其他动物所需的睡眠略少。</VRE_MildlyEfficientSleeper.description>
   <!--EN: mildly efficient sleeper-->
-  <VRE_MildlyEfficientSleeper.label>mildly efficient sleeper</VRE_MildlyEfficientSleeper.label>
+  <VRE_MildlyEfficientSleeper.label>轻度高效睡眠</VRE_MildlyEfficientSleeper.label>
   <!--EN: Carrier of this gene can carry a reasonable amount of extra weight both while hauling and on caravans.-->
-  <VRE_NormalBulkCarry.description>Carrier of this gene can carry a reasonable amount of extra weight both while hauling and on caravans.</VRE_NormalBulkCarry.description>
+  <VRE_NormalBulkCarry.description>携带此基因的生物在搬运和远行队出行时都能背负相当数量的额外重量。</VRE_NormalBulkCarry.description>
   <!--EN: normal bulk carry-->
-  <VRE_NormalBulkCarry.label>normal bulk carry</VRE_NormalBulkCarry.label>
+  <VRE_NormalBulkCarry.label>一般重载能力</VRE_NormalBulkCarry.label>
   <!--EN: Carrier of this gene has the normal need for sleep.-->
-  <VRE_NormalSleeper.description>Carrier of this gene has the normal need for sleep.</VRE_NormalSleeper.description>
+  <VRE_NormalSleeper.description>携带此基因的生物拥有正常的睡眠需求。</VRE_NormalSleeper.description>
   <!--EN: normal sleeper-->
-  <VRE_NormalSleeper.label>normal sleeper</VRE_NormalSleeper.label>
+  <VRE_NormalSleeper.label>正常睡眠</VRE_NormalSleeper.label>
   <!--EN: This creature possesses an exceptional carrying capacity, allowing it to haul enormous loads on caravans.-->
-  <VRE_Packbeast.description>This creature possesses an exceptional carrying capacity, allowing it to haul enormous loads on caravans.</VRE_Packbeast.description>
+  <VRE_Packbeast.description>这种生物拥有非凡的负重能力，能够在远行队中驮运海量物资。</VRE_Packbeast.description>
   <!--EN: packbeast-->
-  <VRE_Packbeast.label>packbeast</VRE_Packbeast.label>
+  <VRE_Packbeast.label>天生驮兽</VRE_Packbeast.label>
   <!--EN: Carrier of this gene can carry a modest amount of extra weight, but is easily burdened by heavy loads.-->
-  <VRE_PoorBulkCarry.description>Carrier of this gene can carry a modest amount of extra weight, but is easily burdened by heavy loads.</VRE_PoorBulkCarry.description>
+  <VRE_PoorBulkCarry.description>携带此基因的生物能背负少量额外重量，但面对重物很容易不堪重负。</VRE_PoorBulkCarry.description>
   <!--EN: poor bulk carry-->
-  <VRE_PoorBulkCarry.label>poor bulk carry</VRE_PoorBulkCarry.label>
+  <VRE_PoorBulkCarry.label>较差重载能力</VRE_PoorBulkCarry.label>
   <!--EN: This beetle lays eggs more frequently than normal, producing clutches in shorter intervals.-->
-  <VRE_ProlificBeetleEggYield.description>This beetle lays eggs more frequently than normal, producing clutches in shorter intervals.</VRE_ProlificBeetleEggYield.description>
+  <VRE_ProlificBeetleEggYield.description>这种甲虫产卵比平时更频繁，间隔更短就能产下一窝卵。</VRE_ProlificBeetleEggYield.description>
   <!--EN: prolific beetle egg yield-->
-  <VRE_ProlificBeetleEggYield.label>prolific beetle egg yield</VRE_ProlificBeetleEggYield.label>
+  <VRE_ProlificBeetleEggYield.label>甲虫产卵丰沛</VRE_ProlificBeetleEggYield.label>
   <!--EN: Carrier of this gene requires less sleep than most animals.-->
-  <VRE_ReducedRestRate.description>Carrier of this gene requires less sleep than most animals.</VRE_ReducedRestRate.description>
+  <VRE_ReducedRestRate.description>携带此基因的生物比大多数动物需要的睡眠更少。</VRE_ReducedRestRate.description>
   <!--EN: reduced sleep need-->
-  <VRE_ReducedRestRate.label>reduced sleep need</VRE_ReducedRestRate.label>
+  <VRE_ReducedRestRate.label>减少睡眠需求</VRE_ReducedRestRate.label>
   <!--EN: Carrier of this gene requires considerably less sleep than other animals.-->
-  <VRE_Sleepless.description>Carrier of this gene requires considerably less sleep than other animals.</VRE_Sleepless.description>
+  <VRE_Sleepless.description>携带此基因的生物比其他动物所需的睡眠大幅减少。</VRE_Sleepless.description>
   <!--EN: sleepless-->
-  <VRE_Sleepless.label>sleepless</VRE_Sleepless.label>
+  <VRE_Sleepless.label>少眠</VRE_Sleepless.label>
   <!--EN: This beetle lays eggs less frequently than normal.-->
-  <VRE_SparseBeetleEggYield.description>This beetle lays eggs less frequently than normal.</VRE_SparseBeetleEggYield.description>
+  <VRE_SparseBeetleEggYield.description>这种甲虫的产卵频率低于正常水平。</VRE_SparseBeetleEggYield.description>
   <!--EN: sparse beetle egg yield-->
-  <VRE_SparseBeetleEggYield.label>sparse beetle egg yield</VRE_SparseBeetleEggYield.label>
+  <VRE_SparseBeetleEggYield.label>甲虫产卵稀疏</VRE_SparseBeetleEggYield.label>
   <!--EN: This creature can carry a substantial amount of weight, making it highly useful for transporting supplies on caravans.-->
-  <VRE_Strongbacked.description>This creature can carry a substantial amount of weight, making it highly useful for transporting supplies on caravans.</VRE_Strongbacked.description>
+  <VRE_Strongbacked.description>这种生物能背负大量重量，非常适合在远行队中运输物资。</VRE_Strongbacked.description>
   <!--EN: strongbacked-->
-  <VRE_Strongbacked.label>strongbacked</VRE_Strongbacked.label>
+  <VRE_Strongbacked.label>强背</VRE_Strongbacked.label>
   <!--EN: Carrier of this gene requires almost no sleep compared to other animals.-->
-  <VRE_Tireless.description>Carrier of this gene requires almost no sleep compared to other animals.</VRE_Tireless.description>
+  <VRE_Tireless.description>与其他动物相比，携带此基因的生物几乎不需要睡眠。</VRE_Tireless.description>
   <!--EN: tireless-->
-  <VRE_Tireless.label>tireless</VRE_Tireless.label>
+  <VRE_Tireless.label>不知疲倦</VRE_Tireless.label>
   <!--EN: This creature can carry very little weight, making it poorly suited for carrying supplies on caravans.-->
-  <VRE_Weakbacked.description>This creature can carry very little weight, making it poorly suited for carrying supplies on caravans.</VRE_Weakbacked.description>
+  <VRE_Weakbacked.description>这种生物能背负的重量极少，不适合在远行队中运输物资。</VRE_Weakbacked.description>
   <!--EN: weakbacked-->
-  <VRE_Weakbacked.label>weakbacked</VRE_Weakbacked.label>
+  <VRE_Weakbacked.label>弱背</VRE_Weakbacked.label>
 </LanguageData>

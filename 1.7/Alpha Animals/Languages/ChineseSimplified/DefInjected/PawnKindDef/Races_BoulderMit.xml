@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: bouldermit-->
-  <AA_BoulderMit.label>bouldermit</AA_BoulderMit.label>
+  <AA_BoulderMit.label>巨岩寄居蟹</AA_BoulderMit.label>
   <!--EN: bouldermit-->
-  <AA_BoulderMit.lifeStages.0.label>bouldermit</AA_BoulderMit.lifeStages.0.label>
+  <AA_BoulderMit.lifeStages.0.label>巨岩寄居蟹</AA_BoulderMit.lifeStages.0.label>
   <!--EN: bouldermit-->
-  <AA_BoulderMit.lifeStages.1.label>bouldermit</AA_BoulderMit.lifeStages.1.label>
+  <AA_BoulderMit.lifeStages.1.label>巨岩寄居蟹</AA_BoulderMit.lifeStages.1.label>
   <!--EN: summit crab-->
-  <AA_SummitCrab.label>summit crab</AA_SummitCrab.label>
+  <AA_SummitCrab.label>峰顶巨蟹</AA_SummitCrab.label>
   <!--EN: summit crab-->
-  <AA_SummitCrab.lifeStages.0.label>summit crab</AA_SummitCrab.lifeStages.0.label>
+  <AA_SummitCrab.lifeStages.0.label>峰顶巨蟹</AA_SummitCrab.lifeStages.0.label>
   <!--EN: summit crab-->
-  <AA_SummitCrab.lifeStages.1.label>summit crab</AA_SummitCrab.lifeStages.1.label>
+  <AA_SummitCrab.lifeStages.1.label>峰顶巨蟹</AA_SummitCrab.lifeStages.1.label>
 </LanguageData>

@@ -1,55 +1,55 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: acid spit-->
-  <AA_Acid.label>acid spit</AA_Acid.label>
+  <AA_Acid.label>酸液喷吐</AA_Acid.label>
   <!--EN: burning bite-->
-  <AA_BurningAndFeedingBite.label>burning bite</AA_BurningAndFeedingBite.label>
+  <AA_BurningAndFeedingBite.label>灼热噬咬</AA_BurningAndFeedingBite.label>
   <!--EN: burning bite-->
-  <AA_BurningBite.label>burning bite</AA_BurningBite.label>
+  <AA_BurningBite.label>灼热噬咬</AA_BurningBite.label>
   <!--EN: EMP blunt-->
-  <AA_EMPBlunt.label>EMP blunt</AA_EMPBlunt.label>
+  <AA_EMPBlunt.label>电磁钝击</AA_EMPBlunt.label>
   <!--EN: EMP slash-->
-  <AA_EMPSlash.label>EMP slash</AA_EMPSlash.label>
+  <AA_EMPSlash.label>电磁劈砍</AA_EMPSlash.label>
   <!--EN: electric shock-->
-  <AA_Electric.label>electric shock</AA_Electric.label>
+  <AA_Electric.label>电击</AA_Electric.label>
   <!--EN: rending claws-->
-  <AA_ExtraDamageInsectoidsClaws.label>rending claws</AA_ExtraDamageInsectoidsClaws.label>
+  <AA_ExtraDamageInsectoidsClaws.label>撕裂爪击</AA_ExtraDamageInsectoidsClaws.label>
   <!--EN: bite-->
-  <AA_ExtraDamageMechanoidsBite.label>bite</AA_ExtraDamageMechanoidsBite.label>
+  <AA_ExtraDamageMechanoidsBite.label>撕咬</AA_ExtraDamageMechanoidsBite.label>
   <!--EN: rending claws-->
-  <AA_ExtraDamageMechanoidsClaws.label>rending claws</AA_ExtraDamageMechanoidsClaws.label>
+  <AA_ExtraDamageMechanoidsClaws.label>撕裂爪击</AA_ExtraDamageMechanoidsClaws.label>
   <!--EN: tusk-->
-  <AA_ExtraDamageMechanoidsTusk.label>tusk</AA_ExtraDamageMechanoidsTusk.label>
+  <AA_ExtraDamageMechanoidsTusk.label>獠牙顶撞</AA_ExtraDamageMechanoidsTusk.label>
   <!--EN: frost bite-->
-  <AA_FrostBite.label>frost bite</AA_FrostBite.label>
+  <AA_FrostBite.label>冰霜撕咬</AA_FrostBite.label>
   <!--EN: frost claws-->
-  <AA_FrostClaws.label>frost claws</AA_FrostClaws.label>
+  <AA_FrostClaws.label>冰霜爪击</AA_FrostClaws.label>
   <!--EN: fungal claws-->
-  <AA_FungalClaws.label>fungal claws</AA_FungalClaws.label>
+  <AA_FungalClaws.label>真菌爪击</AA_FungalClaws.label>
   <!--EN: infected claws-->
-  <AA_InfectedClaws.label>infected claws</AA_InfectedClaws.label>
+  <AA_InfectedClaws.label>感染爪击</AA_InfectedClaws.label>
   <!--EN: lockjaw bite-->
-  <AA_LockJawDamage.label>lockjaw bite</AA_LockJawDamage.label>
+  <AA_LockJawDamage.label>锁颚撕咬</AA_LockJawDamage.label>
   <!--EN: paralysing bite-->
-  <AA_ParalysingBite.label>paralysing bite</AA_ParalysingBite.label>
+  <AA_ParalysingBite.label>麻痹撕咬</AA_ParalysingBite.label>
   <!--EN: piercing-->
-  <AA_Pierce.label>piercing</AA_Pierce.label>
+  <AA_Pierce.label>穿刺</AA_Pierce.label>
   <!--EN: regenerative pierce-->
-  <AA_RegenerativePierce.label>regenerative pierce</AA_RegenerativePierce.label>
+  <AA_RegenerativePierce.label>再生穿刺</AA_RegenerativePierce.label>
   <!--EN: siege crush-->
-  <AA_SiegeBlunt.label>siege crush</AA_SiegeBlunt.label>
+  <AA_SiegeBlunt.label>攻城碾压</AA_SiegeBlunt.label>
   <!--EN: swallow whole-->
-  <AA_SwallowWhole.label>swallow whole</AA_SwallowWhole.label>
+  <AA_SwallowWhole.label>整吞</AA_SwallowWhole.label>
   <!--EN: swarmling claws-->
-  <AA_SwarmlingClaws.label>swarmling claws</AA_SwarmlingClaws.label>
+  <AA_SwarmlingClaws.label>虫群幼体爪击</AA_SwarmlingClaws.label>
   <!--EN: toxic bite-->
-  <AA_ToxicBite.label>toxic bite</AA_ToxicBite.label>
+  <AA_ToxicBite.label>剧毒撕咬</AA_ToxicBite.label>
   <!--EN: toxic stinging-->
-  <AA_ToxicSting.label>toxic stinging</AA_ToxicSting.label>
+  <AA_ToxicSting.label>剧毒蛰刺</AA_ToxicSting.label>
   <!--EN: very toxic stinging-->
-  <AA_VeryToxicSting.label>very toxic stinging</AA_VeryToxicSting.label>
+  <AA_VeryToxicSting.label>强效剧毒蛰刺</AA_VeryToxicSting.label>
   <!--EN: crushing-->
-  <BodyCrush.label>crushing</BodyCrush.label>
+  <BodyCrush.label>碾压</BodyCrush.label>
   <!--EN: plagued bite-->
-  <FO_PlaguedBite.label>plagued bite</FO_PlaguedBite.label>
+  <FO_PlaguedBite.label>瘟疫撕咬</FO_PlaguedBite.label>
 </LanguageData>

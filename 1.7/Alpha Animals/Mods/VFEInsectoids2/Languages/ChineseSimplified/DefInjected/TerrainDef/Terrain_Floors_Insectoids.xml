@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A unique form of cracked soil, devoid of any minerals and nutrition, created around the insectoid infested areas. Supports insectoid structures and significantly hinders non-insectoid movement.-->
-  <AA_BlackCreep.description>A unique form of cracked soil, devoid of any minerals and nutrition, created around the insectoid infested areas. Supports insectoid structures and significantly hinders non-insectoid movement.</AA_BlackCreep.description>
+  <AA_BlackCreep.description>在虫族盘踞区域周围形成的一种独特龟裂土壤，不含任何矿物质与养分。可支撑虫族建筑，并大幅阻碍非虫族单位的移动。</AA_BlackCreep.description>
   <!--EN: black creep-->
-  <AA_BlackCreep.label>black creep</AA_BlackCreep.label>
+  <AA_BlackCreep.label>黑色菌毯</AA_BlackCreep.label>
 </LanguageData>

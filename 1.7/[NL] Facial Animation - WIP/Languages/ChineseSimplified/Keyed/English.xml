@@ -1,135 +1,135 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Animation Settings-->
-  <NL_FA_Animation_Settings>Animation Settings</NL_FA_Animation_Settings>
+  <NL_FA_Animation_Settings>动画设置</NL_FA_Animation_Settings>
   <!--EN: Gene-parts Settings-->
-  <NL_FA_Core_GeneSettings>Gene-parts Settings</NL_FA_Core_GeneSettings>
+  <NL_FA_Core_GeneSettings>基因部件设置</NL_FA_Core_GeneSettings>
   <!--EN: General Settings-->
-  <NL_FA_Core_GeneralSettings>General Settings</NL_FA_Core_GeneralSettings>
+  <NL_FA_Core_GeneralSettings>常规设置</NL_FA_Core_GeneralSettings>
   <!--EN: Select a race-->
-  <NL_FA_Core_RaceSelector>Select a race</NL_FA_Core_RaceSelector>
+  <NL_FA_Core_RaceSelector>选择种族</NL_FA_Core_RaceSelector>
   <!--EN: If disabled, facial animation is no longer applied to the races + xenotype combination.-->
-  <NL_FA_Core_RaceSelector_Hint>If disabled, facial animation is no longer applied to the races + xenotype combination.</NL_FA_Core_RaceSelector_Hint>
+  <NL_FA_Core_RaceSelector_Hint>禁用后，面部动画将不再应用于该种族与异种类型的组合。</NL_FA_Core_RaceSelector_Hint>
   <!--EN: Race and Xenotype Settings-->
-  <NL_FA_Core_RaceSettings>Race and Xenotype Settings</NL_FA_Core_RaceSettings>
+  <NL_FA_Core_RaceSettings>种族与异种类型设置</NL_FA_Core_RaceSettings>
   <!--EN: For users who wish to partially disable FA-enabled functions.-->
-  <NL_FA_Core_RaceSettings_Hint>For users who wish to partially disable FA-enabled functions.</NL_FA_Core_RaceSettings_Hint>
+  <NL_FA_Core_RaceSettings_Hint>适用于希望部分禁用面部动画功能的玩家。</NL_FA_Core_RaceSettings_Hint>
   <!--EN: Hide Vanilla Eye Textures-->
-  <NL_FA_Disable_Eye_Attachment>Hide Vanilla Eye Textures</NL_FA_Disable_Eye_Attachment>
+  <NL_FA_Disable_Eye_Attachment>隐藏原版眼部贴图</NL_FA_Disable_Eye_Attachment>
   <!--EN: Hides textures that cover the FA's eyes.-->
-  <NL_FA_Disable_Eye_Attachment_Hint>Hides textures that cover the FA's eyes.</NL_FA_Disable_Eye_Attachment_Hint>
+  <NL_FA_Disable_Eye_Attachment_Hint>隐藏覆盖在面部动画眼睛上的贴图。</NL_FA_Disable_Eye_Attachment_Hint>
   <!--EN: Draw Settings-->
-  <NL_FA_Draw_Settings>Draw Settings</NL_FA_Draw_Settings>
+  <NL_FA_Draw_Settings>绘制设置</NL_FA_Draw_Settings>
   <!--EN: Enable Special Gene Face Parts-->
-  <NL_FA_Draw_face_type_for_genes>Enable Special Gene Face Parts</NL_FA_Draw_face_type_for_genes>
+  <NL_FA_Draw_face_type_for_genes>启用特殊基因面部部件</NL_FA_Draw_face_type_for_genes>
   <!--EN: When enabled, special facial parts for specific genes will be added.-->
-  <NL_FA_Draw_face_type_for_genes_Hint>When enabled, special facial parts for specific genes will be added.</NL_FA_Draw_face_type_for_genes_Hint>
+  <NL_FA_Draw_face_type_for_genes_Hint>启用后，将为特定基因添加专属面部部件。</NL_FA_Draw_face_type_for_genes_Hint>
   <!--EN: Ears-->
-  <NL_FA_Draw_the_Ears_parts>Ears</NL_FA_Draw_the_Ears_parts>
+  <NL_FA_Draw_the_Ears_parts>耳朵</NL_FA_Draw_the_Ears_parts>
   <!--EN: Draw gene-parts (experimental)-->
-  <NL_FA_Draw_the_Ears_parts_Hint>Draw gene-parts (experimental)</NL_FA_Draw_the_Ears_parts_Hint>
+  <NL_FA_Draw_the_Ears_parts_Hint>绘制基因部件（实验性）</NL_FA_Draw_the_Ears_parts_Hint>
   <!--EN: Eyes-->
-  <NL_FA_Draw_the_Eyes_parts>Eyes</NL_FA_Draw_the_Eyes_parts>
+  <NL_FA_Draw_the_Eyes_parts>眼睛</NL_FA_Draw_the_Eyes_parts>
   <!--EN: Draw gene-parts (experimental)-->
-  <NL_FA_Draw_the_Eyes_parts_Hint>Draw gene-parts (experimental)</NL_FA_Draw_the_Eyes_parts_Hint>
+  <NL_FA_Draw_the_Eyes_parts_Hint>绘制基因部件（实验性）</NL_FA_Draw_the_Eyes_parts_Hint>
   <!--EN: Headbone-->
-  <NL_FA_Draw_the_Headbone_parts>Headbone</NL_FA_Draw_the_Headbone_parts>
+  <NL_FA_Draw_the_Headbone_parts>头骨/角</NL_FA_Draw_the_Headbone_parts>
   <!--EN: Draw gene-parts (experimental)-->
-  <NL_FA_Draw_the_Headbone_parts_Hint>Draw gene-parts (experimental)</NL_FA_Draw_the_Headbone_parts_Hint>
+  <NL_FA_Draw_the_Headbone_parts_Hint>绘制基因部件（实验性）</NL_FA_Draw_the_Headbone_parts_Hint>
   <!--EN: Nose-->
-  <NL_FA_Draw_the_Nose_parts>Nose</NL_FA_Draw_the_Nose_parts>
+  <NL_FA_Draw_the_Nose_parts>鼻子</NL_FA_Draw_the_Nose_parts>
   <!--EN: Draw gene-parts (experimental)-->
-  <NL_FA_Draw_the_Nose_parts_Hint>Draw gene-parts (experimental)</NL_FA_Draw_the_Nose_parts_Hint>
+  <NL_FA_Draw_the_Nose_parts_Hint>绘制基因部件（实验性）</NL_FA_Draw_the_Nose_parts_Hint>
   <!--EN: Draw the eyebrows above the hat.-->
-  <NL_FA_Draw_the_eyebrows_above_the_hat>Draw the eyebrows above the hat.</NL_FA_Draw_the_eyebrows_above_the_hat>
+  <NL_FA_Draw_the_eyebrows_above_the_hat>在帽子上方绘制眉毛。</NL_FA_Draw_the_eyebrows_above_the_hat>
   <!--EN: Draw the eyebrows above the hat.-->
-  <NL_FA_Draw_the_eyebrows_above_the_hat_Hint>Draw the eyebrows above the hat.</NL_FA_Draw_the_eyebrows_above_the_hat_Hint>
+  <NL_FA_Draw_the_eyebrows_above_the_hat_Hint>在帽子上方绘制眉毛。</NL_FA_Draw_the_eyebrows_above_the_hat_Hint>
   <!--EN: Draw Vanilla gene-parts (experimental)-->
-  <NL_FA_Draw_the_gene_parts>Draw Vanilla gene-parts (experimental)</NL_FA_Draw_the_gene_parts>
+  <NL_FA_Draw_the_gene_parts>绘制原版基因部件（实验性）</NL_FA_Draw_the_gene_parts>
   <!--EN: Draw gene-parts (experimental)-->
-  <NL_FA_Draw_the_gene_parts_Hint>Draw gene-parts (experimental)</NL_FA_Draw_the_gene_parts_Hint>
+  <NL_FA_Draw_the_gene_parts_Hint>绘制基因部件（实验性）</NL_FA_Draw_the_gene_parts_Hint>
   <!--EN: Enable Facial Animation for All Pawns-->
-  <NL_FA_Enable_Facial_Animation_For_All_Pawns>Enable Facial Animation for All Pawns</NL_FA_Enable_Facial_Animation_For_All_Pawns>
+  <NL_FA_Enable_Facial_Animation_For_All_Pawns>为所有人物启用面部动画</NL_FA_Enable_Facial_Animation_For_All_Pawns>
   <!--EN: If disabled, it stop to apply all animations. significantly reducing computational load. For players who only enjoy changing facial parts.-->
-  <NL_FA_Enable_Facial_Animation_For_All_Pawns_Hint>If disabled, it stop to apply all animations. significantly reducing computational load. For players who only enjoy changing facial parts.</NL_FA_Enable_Facial_Animation_For_All_Pawns_Hint>
+  <NL_FA_Enable_Facial_Animation_For_All_Pawns_Hint>禁用后将停止应用所有动画，大幅降低计算开销。适合只想更换面部部件的玩家。</NL_FA_Enable_Facial_Animation_For_All_Pawns_Hint>
   <!--EN: Enable Facial Animation for Non-Colonists.-->
-  <NL_FA_Enable_Facial_Animation_For_Non_Colonists>Enable Facial Animation for Non-Colonists.</NL_FA_Enable_Facial_Animation_For_Non_Colonists>
+  <NL_FA_Enable_Facial_Animation_For_Non_Colonists>为非殖民者启用面部动画。</NL_FA_Enable_Facial_Animation_For_Non_Colonists>
   <!--EN: If disabled, it stop to apply non-colonists's animations. It will reduce the load on the facial animation's load.-->
-  <NL_FA_Enable_Facial_Animation_For_Non_Colonists_Hint>If disabled, it stop to apply non-colonists's animations. It will reduce the load on the facial animation's load.</NL_FA_Enable_Facial_Animation_For_Non_Colonists_Hint>
+  <NL_FA_Enable_Facial_Animation_For_Non_Colonists_Hint>禁用后将停止为非殖民者播放动画，从而降低面部动画的性能开销。</NL_FA_Enable_Facial_Animation_For_Non_Colonists_Hint>
   <!--EN: Enable Facial Animation in Portraits-->
-  <NL_FA_Enable_Facial_Animation_in_Portraits>Enable Facial Animation in Portraits</NL_FA_Enable_Facial_Animation_in_Portraits>
+  <NL_FA_Enable_Facial_Animation_in_Portraits>在肖像中启用面部动画</NL_FA_Enable_Facial_Animation_in_Portraits>
   <!--EN: If your game is slow, please increase the update interval or disable this feature.-->
-  <NL_FA_Enable_Facial_Animation_in_Portraits_Hint>If your game is slow, please increase the update interval or disable this feature.</NL_FA_Enable_Facial_Animation_in_Portraits_Hint>
+  <NL_FA_Enable_Facial_Animation_in_Portraits_Hint>如果游戏运行缓慢，请增大更新间隔或禁用此功能。</NL_FA_Enable_Facial_Animation_in_Portraits_Hint>
   <!--EN: Apply Facial Animation's Heads to Females-->
-  <NL_FA_Enable_Female_Drawing>Apply Facial Animation's Heads to Females</NL_FA_Enable_Female_Drawing>
+  <NL_FA_Enable_Female_Drawing>对女性应用面部动画头部</NL_FA_Enable_Female_Drawing>
   <!--EN: Apply Facial Animation's Heads to Females-->
-  <NL_FA_Enable_Female_Drawing_Hint>Apply Facial Animation's Heads to Females</NL_FA_Enable_Female_Drawing_Hint>
+  <NL_FA_Enable_Female_Drawing_Hint>对女性应用面部动画头部</NL_FA_Enable_Female_Drawing_Hint>
   <!--EN: Enable MainTab-->
-  <NL_FA_Enable_MainTab>Enable MainTab</NL_FA_Enable_MainTab>
+  <NL_FA_Enable_MainTab>启用主标签页</NL_FA_Enable_MainTab>
   <!--EN: If disabled, the UI on the main tab will be hidden-->
-  <NL_FA_Enable_MainTab_Hint>If disabled, the UI on the main tab will be hidden</NL_FA_Enable_MainTab_Hint>
+  <NL_FA_Enable_MainTab_Hint>禁用后，主界面底部的标签页按钮将被隐藏</NL_FA_Enable_MainTab_Hint>
   <!--EN: Apply Facial Animation's Heads to Males-->
-  <NL_FA_Enable_Male_Drawing>Apply Facial Animation's Heads to Males</NL_FA_Enable_Male_Drawing>
+  <NL_FA_Enable_Male_Drawing>对男性应用面部动画头部</NL_FA_Enable_Male_Drawing>
   <!--EN: Apply Facial Animation's Heads to Males-->
-  <NL_FA_Enable_Male_Drawing_Hint>Apply Facial Animation's Heads to Males</NL_FA_Enable_Male_Drawing_Hint>
+  <NL_FA_Enable_Male_Drawing_Hint>对男性应用面部动画头部</NL_FA_Enable_Male_Drawing_Hint>
   <!--EN: Apply Facial Animation's Heads to Non-binary Races-->
-  <NL_FA_Enable_Neither_Drawing>Apply Facial Animation's Heads to Non-binary Races</NL_FA_Enable_Neither_Drawing>
+  <NL_FA_Enable_Neither_Drawing>对无性别种族应用面部动画头部</NL_FA_Enable_Neither_Drawing>
   <!--EN: Apply Facial Animation's Heads to Non-binary Races-->
-  <NL_FA_Enable_Neither_Drawing_Hint>Apply Facial Animation's Heads to Non-binary Races</NL_FA_Enable_Neither_Drawing_Hint>
+  <NL_FA_Enable_Neither_Drawing_Hint>对无性别种族应用面部动画头部</NL_FA_Enable_Neither_Drawing_Hint>
   <!--EN: Enable Red Tint Correction for Low-Brightness Skin-->
-  <NL_FA_Enable_dark_skin_shader>Enable Red Tint Correction for Low-Brightness Skin</NL_FA_Enable_dark_skin_shader>
+  <NL_FA_Enable_dark_skin_shader>启用低亮度肤色偏红校正</NL_FA_Enable_dark_skin_shader>
   <!--EN: The vanilla skin shading has an issue where darker skin tones appear reddish. Enabling this option will change the processing of darker skin tones to be the same as Xenohumans. A reload is required.-->
-  <NL_FA_Enable_dark_skin_shader_Hint>The vanilla skin shading has an issue where darker skin tones appear reddish. Enabling this option will change the processing of darker skin tones to be the same as Xenohumans. A reload is required.</NL_FA_Enable_dark_skin_shader_Hint>
+  <NL_FA_Enable_dark_skin_shader_Hint>原版肤色着色器存在深肤色偏红的问题。启用此选项后，深肤色的渲染方式将与异种人一致。需要重新加载存档生效。</NL_FA_Enable_dark_skin_shader_Hint>
   <!--EN: Force No-Cache-->
-  <NL_FA_Force_No-Cache>Force No-Cache</NL_FA_Force_No-Cache>
+  <NL_FA_Force_No-Cache>强制禁用缓存</NL_FA_Force_No-Cache>
   <!--EN: When Conflicting other forced update mods, please disable this feature.-->
-  <NL_FA_Force_No-Cache_Hint>When Conflicting other forced update mods, please disable this feature.</NL_FA_Force_No-Cache_Hint>
+  <NL_FA_Force_No-Cache_Hint>与其他强制刷新模组冲突时，请禁用此功能。</NL_FA_Force_No-Cache_Hint>
   <!--EN: Fix beard misalignment issues (experimental)-->
-  <NL_FA_Ignore_beard_mesh_and_offset>Fix beard misalignment issues (experimental)</NL_FA_Ignore_beard_mesh_and_offset>
+  <NL_FA_Ignore_beard_mesh_and_offset>修复胡须错位问题（实验性）</NL_FA_Ignore_beard_mesh_and_offset>
   <!--EN: When enabled, ignore beard mesh size and offset params-->
-  <NL_FA_Ignore_beard_mesh_and_offset_Hint>When enabled, ignore beard mesh size and offset params</NL_FA_Ignore_beard_mesh_and_offset_Hint>
+  <NL_FA_Ignore_beard_mesh_and_offset_Hint>启用后，忽略胡须网格尺寸和偏移参数</NL_FA_Ignore_beard_mesh_and_offset_Hint>
   <!--EN: Fix hair misalignment issues (experimental)-->
-  <NL_FA_Ignore_hair_mesh>Fix hair misalignment issues (experimental)</NL_FA_Ignore_hair_mesh>
+  <NL_FA_Ignore_hair_mesh>修复头发错位问题（实验性）</NL_FA_Ignore_hair_mesh>
   <!--EN: When enabled, ignore hair mesh size params-->
-  <NL_FA_Ignore_hair_mesh_Hint>When enabled, ignore hair mesh size params</NL_FA_Ignore_hair_mesh_Hint>
+  <NL_FA_Ignore_hair_mesh_Hint>启用后，忽略头发网格尺寸参数</NL_FA_Ignore_hair_mesh_Hint>
   <!--EN: Odd eye probability: {0} %-->
-  <NL_FA_Odd_Eye_Probability>Odd eye probability: {0} %</NL_FA_Odd_Eye_Probability>
+  <NL_FA_Odd_Eye_Probability>异色瞳概率：{0}%</NL_FA_Odd_Eye_Probability>
   <!--EN: Remove all images above eyes.-->
-  <NL_FA_Remove_Eye_Hediff_Graphic>Remove all images above eyes.</NL_FA_Remove_Eye_Hediff_Graphic>
+  <NL_FA_Remove_Eye_Hediff_Graphic>移除眼睛上方的所有贴图。</NL_FA_Remove_Eye_Hediff_Graphic>
   <!--EN: When enabled, nothing will be displayed when blindness, eye sensors or Alcotech eyes are worn.-->
-  <NL_FA_Remove_Eye_Hediff_Graphic_Hint>When enabled, nothing will be displayed when blindness, eye sensors or Alcotech eyes are worn.</NL_FA_Remove_Eye_Hediff_Graphic_Hint>
+  <NL_FA_Remove_Eye_Hediff_Graphic_Hint>启用后，失明、眼部传感器或远古科技义眼等状态将不再显示覆盖贴图。</NL_FA_Remove_Eye_Hediff_Graphic_Hint>
   <!--EN: Switch Left And Right Eyes-->
-  <NL_FA_Switch_Left_And_Right_Eyes>Switch Left And Right Eyes</NL_FA_Switch_Left_And_Right_Eyes>
+  <NL_FA_Switch_Left_And_Right_Eyes>交换左右眼</NL_FA_Switch_Left_And_Right_Eyes>
   <!--EN: Fix an issue where the left and right eye scars are swapped.-->
-  <NL_FA_Switch_Left_And_Right_Eyes_Hint>Fix an issue where the left and right eye scars are swapped.</NL_FA_Switch_Left_And_Right_Eyes_Hint>
+  <NL_FA_Switch_Left_And_Right_Eyes_Hint>修复左右眼伤疤左右颠倒的问题。</NL_FA_Switch_Left_And_Right_Eyes_Hint>
   <!--EN: Animation Control-->
-  <NL_FA_UI_AnimationController_Label>Animation Control</NL_FA_UI_AnimationController_Label>
+  <NL_FA_UI_AnimationController_Label>动画控制</NL_FA_UI_AnimationController_Label>
   <!--EN: BodyType-->
-  <NL_FA_UI_BodyType_Label>BodyType</NL_FA_UI_BodyType_Label>
+  <NL_FA_UI_BodyType_Label>体型</NL_FA_UI_BodyType_Label>
   <!--EN: Brow-->
-  <NL_FA_UI_Brow_Label>Brow</NL_FA_UI_Brow_Label>
+  <NL_FA_UI_Brow_Label>眉毛</NL_FA_UI_Brow_Label>
   <!--EN: Eye-->
-  <NL_FA_UI_Eyeball_Label>Eye</NL_FA_UI_Eyeball_Label>
+  <NL_FA_UI_Eyeball_Label>眼睛</NL_FA_UI_Eyeball_Label>
   <!--EN: Hair-->
-  <NL_FA_UI_HairType_Label>Hair</NL_FA_UI_HairType_Label>
+  <NL_FA_UI_HairType_Label>发型</NL_FA_UI_HairType_Label>
   <!--EN: HeadType-->
-  <NL_FA_UI_HeadType_Label>HeadType</NL_FA_UI_HeadType_Label>
+  <NL_FA_UI_HeadType_Label>头型</NL_FA_UI_HeadType_Label>
   <!--EN: Head-->
-  <NL_FA_UI_Head_Label>Head</NL_FA_UI_Head_Label>
+  <NL_FA_UI_Head_Label>头部</NL_FA_UI_Head_Label>
   <!--EN: Lid-->
-  <NL_FA_UI_Lid_Label>Lid</NL_FA_UI_Lid_Label>
+  <NL_FA_UI_Lid_Label>眼睑</NL_FA_UI_Lid_Label>
   <!--EN: Mouth-->
-  <NL_FA_UI_Mouth_Label>Mouth</NL_FA_UI_Mouth_Label>
+  <NL_FA_UI_Mouth_Label>嘴巴</NL_FA_UI_Mouth_Label>
   <!--EN: Not Supported-->
-  <NL_FA_UI_Not_Support_Label>Not Supported</NL_FA_UI_Not_Support_Label>
+  <NL_FA_UI_Not_Support_Label>不支持</NL_FA_UI_Not_Support_Label>
   <!--EN: Skin-->
-  <NL_FA_UI_Skin_Label>Skin</NL_FA_UI_Skin_Label>
+  <NL_FA_UI_Skin_Label>皮肤</NL_FA_UI_Skin_Label>
   <!--EN: Status Simulation-->
-  <NL_FA_UI_Status_Simulation_Label>Status Simulation</NL_FA_UI_Status_Simulation_Label>
+  <NL_FA_UI_Status_Simulation_Label>状态模拟</NL_FA_UI_Status_Simulation_Label>
   <!--EN: Supported-->
-  <NL_FA_UI_Support_Label>Supported</NL_FA_UI_Support_Label>
+  <NL_FA_UI_Support_Label>支持</NL_FA_UI_Support_Label>
   <!--EN: Update Interval:{0} Ticks-->
-  <NL_FA_Update_Interval>Update Interval:{0} Ticks</NL_FA_Update_Interval>
+  <NL_FA_Update_Interval>更新间隔：{0} 刻</NL_FA_Update_Interval>
   <!--EN: Brightness threshold: {0} %-->
-  <NL_FA_dark_skin_threshold>Brightness threshold: {0} %</NL_FA_dark_skin_threshold>
+  <NL_FA_dark_skin_threshold>亮度阈值：{0}%</NL_FA_dark_skin_threshold>
 </LanguageData>

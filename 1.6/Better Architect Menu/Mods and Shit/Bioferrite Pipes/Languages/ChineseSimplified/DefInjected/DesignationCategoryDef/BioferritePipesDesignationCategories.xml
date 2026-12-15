@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Manage bioferrite.-->
-  <Ferny_BioferriteNetwork.description>Manage bioferrite.</Ferny_BioferriteNetwork.description>
+  <Ferny_BioferriteNetwork.description>管理活铁。</Ferny_BioferriteNetwork.description>
   <!--EN: Bioferrite-->
-  <Ferny_BioferriteNetwork.label>Bioferrite</Ferny_BioferriteNetwork.label>
+  <Ferny_BioferriteNetwork.label>活铁</Ferny_BioferriteNetwork.label>
 </LanguageData>

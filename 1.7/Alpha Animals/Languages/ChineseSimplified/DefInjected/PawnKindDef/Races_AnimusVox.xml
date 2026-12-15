@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: animus vox-->
-  <AA_AnimusVox.label>animus vox</AA_AnimusVox.label>
+  <AA_AnimusVox.label>灵语犬</AA_AnimusVox.label>
   <!--EN: animus voxes-->
-  <AA_AnimusVox.labelPlural>animus voxes</AA_AnimusVox.labelPlural>
+  <AA_AnimusVox.labelPlural>灵语犬</AA_AnimusVox.labelPlural>
   <!--EN: animus vox puppy-->
-  <AA_AnimusVox.lifeStages.0.label>animus vox puppy</AA_AnimusVox.lifeStages.0.label>
+  <AA_AnimusVox.lifeStages.0.label>灵语幼犬</AA_AnimusVox.lifeStages.0.label>
   <!--EN: animus vox puppies-->
-  <AA_AnimusVox.lifeStages.0.labelPlural>animus vox puppies</AA_AnimusVox.lifeStages.0.labelPlural>
+  <AA_AnimusVox.lifeStages.0.labelPlural>灵语幼犬</AA_AnimusVox.lifeStages.0.labelPlural>
 </LanguageData>

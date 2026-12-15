@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Inaccessible, disabled from other upgrade.-->
-  <VF_DisabledFromOtherNode>Inaccessible, disabled from other upgrade.</VF_DisabledFromOtherNode>
+  <VF_DisabledFromOtherNode>无法选择，已被其他升级禁用。</VF_DisabledFromOtherNode>
   <!--EN: Missing prerequisites.-->
-  <VF_MissingPrerequisiteUpgrade>Missing prerequisites.</VF_MissingPrerequisiteUpgrade>
+  <VF_MissingPrerequisiteUpgrade>缺少前置升级。</VF_MissingPrerequisiteUpgrade>
   <!--EN: Remove-->
-  <VF_RemoveUpgrade>Remove</VF_RemoveUpgrade>
+  <VF_RemoveUpgrade>移除</VF_RemoveUpgrade>
   <!--EN: Upgrade-->
-  <VF_Upgrade>Upgrade</VF_Upgrade>
+  <VF_Upgrade>升级</VF_Upgrade>
 </LanguageData>

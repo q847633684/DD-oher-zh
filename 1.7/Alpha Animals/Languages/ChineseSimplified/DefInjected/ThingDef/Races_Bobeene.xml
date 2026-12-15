@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The cheekily named bobeene is a huge insect created specifically to feed on the gigantic flowers of an utopìan Idyllic Meadow. Although based on an obviously insectoid geneline, they have been carefully designed to produce meat that is virtually indistinguishable from beef.\n\nBobeenes are peaceful, unintelligent beasts that are content with buzzing around the meadows, and make for excellent dairy cattle and pack animals. They hover over terrain, thus ignoring movement costs.\n\nBased on concept art by Talenshi: https://www.deviantart.com/talenshi/art/Cow-Bee-588372740-->
-  <AA_Bobeene.description>The cheekily named bobeene is a huge insect created specifically to feed on the gigantic flowers of an utopìan Idyllic Meadow. Although based on an obviously insectoid geneline, they have been carefully designed to produce meat that is virtually indistinguishable from beef.\n\nBobeenes are peaceful, unintelligent beasts that are content with buzzing around the meadows, and make for excellent dairy cattle and pack animals. They hover over terrain, thus ignoring movement costs.\n\nBased on concept art by Talenshi: https://www.deviantart.com/talenshi/art/Cow-Bee-588372740</AA_Bobeene.description>
+  <AA_Bobeene.description>名字起得颇为俏皮的蜂牛是一种巨型昆虫，专门培育出来啃食乌托邦般田园草甸上的巨型花朵。尽管它们显然源自虫族基因系，但经过精心设计，其肉质几乎与牛肉别无二致。\n\n蜂牛性情温顺、头脑简单，满足于在草甸上嗡嗡盘旋，是极佳的奶牛与驮兽。它们悬浮于地面之上，因此无视地形移动消耗。\n\n原型概念图：Talenshi（https://www.deviantart.com/talenshi/art/Cow-Bee-588372740）。</AA_Bobeene.description>
   <!--EN: bobeene-->
-  <AA_Bobeene.label>bobeene</AA_Bobeene.label>
+  <AA_Bobeene.label>蜂牛</AA_Bobeene.label>
   <!--EN: head-->
-  <AA_Bobeene.tools.1.label>head</AA_Bobeene.tools.1.label>
+  <AA_Bobeene.tools.1.label>头部</AA_Bobeene.tools.1.label>
   <!--EN: left hoof-->
-  <AA_Bobeene.tools.2.label>left hoof</AA_Bobeene.tools.2.label>
+  <AA_Bobeene.tools.2.label>左蹄</AA_Bobeene.tools.2.label>
   <!--EN: right hoof-->
-  <AA_Bobeene.tools.3.label>right hoof</AA_Bobeene.tools.3.label>
+  <AA_Bobeene.tools.3.label>右蹄</AA_Bobeene.tools.3.label>
 </LanguageData>

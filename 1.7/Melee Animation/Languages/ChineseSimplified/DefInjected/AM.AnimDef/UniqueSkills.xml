@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Execution: Gáe Bulg-->
-  <AM_Execution_GaeBulg.label>Execution: Gáe Bulg</AM_Execution_GaeBulg.label>
+  <AM_Execution_GaeBulg.label>处决：刺穿死棘之枪</AM_Execution_GaeBulg.label>
   <!--EN: Execution: You insulted m'lady-->
-  <AM_Execution_Weebstick.label>Execution: You insulted m'lady</AM_Execution_Weebstick.label>
+  <AM_Execution_Weebstick.label>处决：竟敢冒犯吾主</AM_Execution_Weebstick.label>
   <!--EN: Casting unique skill: mystic weapon summon-->
-  <AM_GilgameshVictim.description>Casting unique skill: mystic weapon summon</AM_GilgameshVictim.description>
+  <AM_GilgameshVictim.description>正在施放专属技能：秘宝召唤</AM_GilgameshVictim.description>
   <!--EN: Uh oh...-->
-  <AM_GilgameshVictim.jobString>Uh oh...</AM_GilgameshVictim.jobString>
+  <AM_GilgameshVictim.jobString>大事不妙……</AM_GilgameshVictim.jobString>
   <!--EN: Execution: Mystic Weapon Summon-->
-  <AM_GilgameshVictim.label>Execution: Mystic Weapon Summon</AM_GilgameshVictim.label>
+  <AM_GilgameshVictim.label>处决：秘宝召唤</AM_GilgameshVictim.label>
 </LanguageData>

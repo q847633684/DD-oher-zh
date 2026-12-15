@@ -30,17 +30,17 @@
   <!--EN: septic tank-->
   <SewageSepticTank.label>化粪池</SewageSepticTank.label>
   <!--EN: Slowly cleans sewage over time. If it reaches full capacity then excess sewage is sent directly to sewage outlets without treatment.-->
-  <SewageTreatment.description>Slowly cleans sewage over time. If it reaches full capacity then excess sewage is sent directly to sewage outlets without treatment.</SewageTreatment.description>
+  <SewageTreatment.description>随时间缓慢净化污水。若储量达到上限，多余的污水将未经处理直接排往排污口。</SewageTreatment.description>
   <!--EN: sewage treatment-->
-  <SewageTreatment.label>sewage treatment</SewageTreatment.label>
+  <SewageTreatment.label>污水处理厂</SewageTreatment.label>
   <!--EN: A compact high-efficiency recycling node that recovers and reuses water from showers and sinks.-->
   <SpacerWaterRecoverySystem.description>紧凑型高效回收节点，可回收和再利用淋浴间和水槽中的水。</SpacerWaterRecoverySystem.description>
   <!--EN: water recovery system-->
   <SpacerWaterRecoverySystem.label>水回收系统</SpacerWaterRecoverySystem.label>
   <!--EN: A pipe laid into open fresh water, facing the water, which can be pumped by water pumps like a well. Rivers provide the most water, then lakes; marsh water provides the least and is stagnant, contaminating the water it is pumped into. Sea water can't be used. It can travel with a gravship and starts drawing water again wherever it lands next to water.-->
-  <SurfaceWaterInlet.description>A pipe laid into open fresh water, facing the water, which can be pumped by water pumps like a well. Rivers provide the most water, then lakes; marsh water provides the least and is stagnant, contaminating the water it is pumped into. Sea water can't be used. It can travel with a gravship and starts drawing water again wherever it lands next to water.</SurfaceWaterInlet.description>
+  <SurfaceWaterInlet.description>伸入露天淡水中的进水管（需朝向水域），可像水井一样由水泵抽水。河流供水量最大，其次是湖泊；沼泽供水量最少且为死水，会污染抽入的水源。海水不可使用。它可随重力飞船一同迁移，并在降落到水域旁时重新开始抽水。</SurfaceWaterInlet.description>
   <!--EN: surface water intake-->
-  <SurfaceWaterInlet.label>surface water intake</SurfaceWaterInlet.label>
+  <SurfaceWaterInlet.label>地表水进水口</SurfaceWaterInlet.label>
   <!--EN: Stores water for use by plumbed fixtures. Slowly fills when raining. The water must be drained if it becomes contaminated. Capacity: 100.-->
   <WaterButt.description>储存水以供管道装置使用。下雨时慢慢充满。如果水被污染，必须将其排出。容量：100。</WaterButt.description>
   <!--EN: water butt-->

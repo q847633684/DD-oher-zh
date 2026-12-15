@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Raw honey to Sweets category-->
-  <Davai_MoveRawHoneyToSweetsCategory_Label>Move Raw honey to Sweets category</Davai_MoveRawHoneyToSweetsCategory_Label>
+  <Davai_MoveRawHoneyToSweetsCategory_Label>将原蜜移动至“甜食”分类</Davai_MoveRawHoneyToSweetsCategory_Label>
   <!--EN: Move Sweetroll to Sweets category-->
-  <Davai_MoveSweetrollToSweetsCategory_Label>Move Sweetroll to Sweets category</Davai_MoveSweetrollToSweetsCategory_Label>
+  <Davai_MoveSweetrollToSweetsCategory_Label>将甜卷移动至“甜食”分类</Davai_MoveSweetrollToSweetsCategory_Label>
 </LanguageData>

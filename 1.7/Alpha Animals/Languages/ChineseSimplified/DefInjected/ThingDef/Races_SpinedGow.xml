@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Spined Gows are farm animals with cow and goat characteristics, bred to survive in extreme environments.\n\nSpined Gows are herbivorous, happy to graze in any grassy meadow. However, their neural spine sails provide a different and additional type of sustenance: when the creature is near a geologically active terrain, such as liquid lava, the sail absorbs part of the intense radiating heat and converts it into chemical energy.\n\nSpìned Gows provide a very nutritious milk.\n\n<color=#E5E54C>Gameplay effect:</color> The part about the sail absorbing heat is just fluff text, there is no real gameplay effect. Many people have tried to look for the code controlling that, when it's just some bullshit lore I cooked up in a couple of minutes XD-->
-  <AA_SpinedGow.description>Spined Gows are farm animals with cow and goat characteristics, bred to survive in extreme environments.\n\nSpined Gows are herbivorous, happy to graze in any grassy meadow. However, their neural spine sails provide a different and additional type of sustenance: when the creature is near a geologically active terrain, such as liquid lava, the sail absorbs part of the intense radiating heat and converts it into chemical energy.\n\nSpìned Gows provide a very nutritious milk.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; The part about the sail absorbing heat is just fluff text, there is no real gameplay effect. Many people have tried to look for the code controlling that, when it's just some bullshit lore I cooked up in a couple of minutes XD</AA_SpinedGow.description>
+  <AA_SpinedGow.description>脊刺牛羊是兼具牛与山羊特征的农场牲畜，专为在极端环境中生存而培育。\n\n脊刺牛羊是草食动物，乐于在任何草地上吃草。不过，它们的神经脊帆还提供另一种额外的能量来源：当它靠近熔岩等地质活跃地形时，脊帆能吸收部分炽热的辐射热并将其转化为化学能。\n\n脊刺牛羊能产出营养极其丰富的奶。\n\n&lt;color=#E5E54C&gt;游戏机制效果：&lt;/color&gt;关于脊帆吸热的那段纯属背景设定胡诌，游戏里并没有实际效果。好多人都试图去翻控制那段效果的代码，其实那只是我花两分钟瞎编的背景故事 XD</AA_SpinedGow.description>
   <!--EN: spined gow-->
-  <AA_SpinedGow.label>spined gow</AA_SpinedGow.label>
+  <AA_SpinedGow.label>脊刺牛羊</AA_SpinedGow.label>
   <!--EN: head-->
-  <AA_SpinedGow.tools.0.label>head</AA_SpinedGow.tools.0.label>
+  <AA_SpinedGow.tools.0.label>头部</AA_SpinedGow.tools.0.label>
   <!--EN: left hoof-->
-  <AA_SpinedGow.tools.1.label>left hoof</AA_SpinedGow.tools.1.label>
+  <AA_SpinedGow.tools.1.label>左蹄</AA_SpinedGow.tools.1.label>
   <!--EN: right hoof-->
-  <AA_SpinedGow.tools.2.label>right hoof</AA_SpinedGow.tools.2.label>
+  <AA_SpinedGow.tools.2.label>右蹄</AA_SpinedGow.tools.2.label>
 </LanguageData>

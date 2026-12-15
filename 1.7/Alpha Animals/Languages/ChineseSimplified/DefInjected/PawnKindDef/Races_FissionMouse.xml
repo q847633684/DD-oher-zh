@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: fission mouse-->
-  <AA_FissionMouse.label>fission mouse</AA_FissionMouse.label>
+  <AA_FissionMouse.label>裂变鼠</AA_FissionMouse.label>
   <!--EN: fission mice-->
-  <AA_FissionMouse.labelPlural>fission mice</AA_FissionMouse.labelPlural>
+  <AA_FissionMouse.labelPlural>裂变鼠</AA_FissionMouse.labelPlural>
   <!--EN: fission mouse, second generation-->
-  <AA_FissionMouseSecond.label>fission mouse, second generation</AA_FissionMouseSecond.label>
+  <AA_FissionMouseSecond.label>二代裂变鼠</AA_FissionMouseSecond.label>
   <!--EN: fission mice, second generation-->
-  <AA_FissionMouseSecond.labelPlural>fission mice, second generation</AA_FissionMouseSecond.labelPlural>
+  <AA_FissionMouseSecond.labelPlural>二代裂变鼠</AA_FissionMouseSecond.labelPlural>
   <!--EN: fission mouse, third generation-->
-  <AA_FissionMouseThird.label>fission mouse, third generation</AA_FissionMouseThird.label>
+  <AA_FissionMouseThird.label>三代裂变鼠</AA_FissionMouseThird.label>
   <!--EN: fission mice, third generation-->
-  <AA_FissionMouseThird.labelPlural>fission mice, third generation</AA_FissionMouseThird.labelPlural>
+  <AA_FissionMouseThird.labelPlural>三代裂变鼠</AA_FissionMouseThird.labelPlural>
 </LanguageData>

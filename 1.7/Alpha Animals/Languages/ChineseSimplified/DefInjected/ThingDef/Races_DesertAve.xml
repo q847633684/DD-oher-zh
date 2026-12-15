@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Desert Ave is a large flightless bird adapted to living in very arid terrains. Large bony plates cover its neck, giving it a much-needed defense both from predators and from the scalding heat of the desert sun. Compared to their more common Meadow Ave relatives, Desert Aves are less temperamental, but their slightly smaller size makes them less useful as pack animals.\n\nDesert Aves are amazing mounts, much faster than horses, and if properly trained they can be ridden into battle at incredible speeds (this interaction needs the Giddy-Up, combat mounts mod, and it will make the Desert Aves move 50% faster when used as mounts).\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_DesertAve.description>The Desert Ave is a large flightless bird adapted to living in very arid terrains. Large bony plates cover its neck, giving it a much-needed defense both from predators and from the scalding heat of the desert sun. Compared to their more common Meadow Ave relatives, Desert Aves are less temperamental, but their slightly smaller size makes them less useful as pack animals.\n\nDesert Aves are amazing mounts, much faster than horses, and if properly trained they can be ridden into battle at incredible speeds (this interaction needs the Giddy-Up, combat mounts mod, and it will make the Desert Aves move 50% faster when used as mounts).\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_DesertAve.description>
+  <AA_DesertAve.description>沙漠巨鸟是一种适应了极度干旱地形的大型不会飞的鸟类。宽大的骨板覆盖着它的脖颈，既能抵御掠食者，也能遮挡沙漠烈日的炙烤。相比更常见的近亲草原巨鸟，沙漠巨鸟脾气没那么暴躁，但略小的体型使它作为驮兽的实用性稍逊一筹。\n\n沙漠巨鸟是极佳的坐骑，速度远胜马匹，若经过妥善训练还能以惊人速度骑乘冲阵（此交互需要 Giddy-Up 战斗坐骑模组，作为坐骑时沙漠巨鸟移速提升 50%）。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_DesertAve.description>
   <!--EN: desert ave-->
-  <AA_DesertAve.label>desert ave</AA_DesertAve.label>
+  <AA_DesertAve.label>沙漠巨鸟</AA_DesertAve.label>
   <!--EN: claws-->
-  <AA_DesertAve.tools.0.label>claws</AA_DesertAve.tools.0.label>
+  <AA_DesertAve.tools.0.label>利爪</AA_DesertAve.tools.0.label>
   <!--EN: head-->
-  <AA_DesertAve.tools.2.label>head</AA_DesertAve.tools.2.label>
+  <AA_DesertAve.tools.2.label>头部</AA_DesertAve.tools.2.label>
 </LanguageData>

@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A display cabinet that can hold up to 8 stacks of various items.-->
-  <sbz_DisplayCabinet.description>A display cabinet that can hold up to 8 stacks of various items.</sbz_DisplayCabinet.description>
+  <sbz_DisplayCabinet.description>可容纳最多 8 组各类物品的展示橱柜。</sbz_DisplayCabinet.description>
   <!--EN: display cabinet-->
-  <sbz_DisplayCabinet.label>display cabinet</sbz_DisplayCabinet.label>
+  <sbz_DisplayCabinet.label>展示橱柜</sbz_DisplayCabinet.label>
   <!--EN: A narrow display cabinet that can hold up to 4 stacks of various items.-->
-  <sbz_NarrowDisplayCabinet.description>A narrow display cabinet that can hold up to 4 stacks of various items.</sbz_NarrowDisplayCabinet.description>
+  <sbz_NarrowDisplayCabinet.description>可容纳最多 4 组各类物品的窄型展示橱柜。</sbz_NarrowDisplayCabinet.description>
   <!--EN: narrow display cabinet-->
-  <sbz_NarrowDisplayCabinet.label>narrow display cabinet</sbz_NarrowDisplayCabinet.label>
+  <sbz_NarrowDisplayCabinet.label>窄型展示橱柜</sbz_NarrowDisplayCabinet.label>
 </LanguageData>

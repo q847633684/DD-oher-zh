@@ -1,55 +1,55 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Add a main button for opening the XML Extensions mod settings menu?-->
-  <XmlExtensions_AddMainButton>Add a main button for opening the XML Extensions mod settings menu?</XmlExtensions_AddMainButton>
+  <XmlExtensions_AddMainButton>是否添加一个主按钮来打开 XML Extensions 模组设置菜单？</XmlExtensions_AddMainButton>
   <!--EN: Adds a main button that opens this alternate mod settings menu-->
-  <XmlExtensions_AddMainButtonTip>Adds a main button that opens this alternate mod settings menu</XmlExtensions_AddMainButtonTip>
+  <XmlExtensions_AddMainButtonTip>添加一个主按钮，用于打开此替代模组设置菜单</XmlExtensions_AddMainButtonTip>
   <!--EN: Apply-->
-  <XmlExtensions_Apply>Apply</XmlExtensions_Apply>
+  <XmlExtensions_Apply>应用</XmlExtensions_Apply>
   <!--EN: B-->
   <XmlExtensions_B>B</XmlExtensions_B>
   <!--EN: Are you sure you want to delete all unused keys from every mod?-->
-  <XmlExtensions_ConfirmResetAll>Are you sure you want to delete all unused keys from every mod?</XmlExtensions_ConfirmResetAll>
+  <XmlExtensions_ConfirmResetAll>确定要删除所有模组中全部未使用的键吗？</XmlExtensions_ConfirmResetAll>
   <!--EN: Are you sure?-->
-  <XmlExtensions_Confirmation>Are you sure?</XmlExtensions_Confirmation>
+  <XmlExtensions_Confirmation>确定吗？</XmlExtensions_Confirmation>
   <!--EN: Are you sure you want to delete every unused key of the current mod?-->
-  <XmlExtensions_ConfirmationResetMod>Are you sure you want to delete every unused key of the current mod?</XmlExtensions_ConfirmationResetMod>
+  <XmlExtensions_ConfirmationResetMod>确定要删除当前模组中所有未使用的键吗？</XmlExtensions_ConfirmationResetMod>
   <!--EN: Delete-->
-  <XmlExtensions_Delete>Delete</XmlExtensions_Delete>
+  <XmlExtensions_Delete>删除</XmlExtensions_Delete>
   <!--EN: Delete all {0} unused keys-->
-  <XmlExtensions_DeleteAllUnusedKeys>Delete all {0} unused keys</XmlExtensions_DeleteAllUnusedKeys>
+  <XmlExtensions_DeleteAllUnusedKeys>删除全部 {0} 个未使用的键</XmlExtensions_DeleteAllUnusedKeys>
   <!--EN: Delete {0} keys-->
-  <XmlExtensions_DeleteKeys>Delete {0} keys</XmlExtensions_DeleteKeys>
+  <XmlExtensions_DeleteKeys>删除 {0} 个键</XmlExtensions_DeleteKeys>
   <!--EN: G-->
   <XmlExtensions_G>G</XmlExtensions_G>
   <!--EN: Right-click a mod to pin it-->
-  <XmlExtensions_HowToPin>Right-click a mod to pin it</XmlExtensions_HowToPin>
+  <XmlExtensions_HowToPin>右键点击模组以置顶</XmlExtensions_HowToPin>
   <!--EN: Currently inactive mods:-->
-  <XmlExtensions_InactiveMods>Currently inactive mods:</XmlExtensions_InactiveMods>
+  <XmlExtensions_InactiveMods>当前未启用的模组：</XmlExtensions_InactiveMods>
   <!--EN: XML Extensions-->
   <XmlExtensions_Label>XML Extensions</XmlExtensions_Label>
   <!--EN: Mod settings for-->
-  <XmlExtensions_ModSettingsFor>Mod settings for</XmlExtensions_ModSettingsFor>
+  <XmlExtensions_ModSettingsFor>模组设置：</XmlExtensions_ModSettingsFor>
   <!--EN: No extra settings at the moment-->
-  <XmlExtensions_NoExtraSettings>No extra settings at the moment</XmlExtensions_NoExtraSettings>
+  <XmlExtensions_NoExtraSettings>目前没有额外设置</XmlExtensions_NoExtraSettings>
   <!--EN: Open-->
-  <XmlExtensions_Open>Open</XmlExtensions_Open>
+  <XmlExtensions_Open>打开</XmlExtensions_Open>
   <!--EN: Pin mod-->
-  <XmlExtensions_Pin>Pin mod</XmlExtensions_Pin>
+  <XmlExtensions_Pin>置顶模组</XmlExtensions_Pin>
   <!--EN: R-->
   <XmlExtensions_R>R</XmlExtensions_R>
   <!--EN: Reset Settings-->
-  <XmlExtensions_ResetSettings>Reset Settings</XmlExtensions_ResetSettings>
+  <XmlExtensions_ResetSettings>重置设置</XmlExtensions_ResetSettings>
   <!--EN: {0} Result(s)-->
-  <XmlExtensions_SearchResults>{0} Result(s)</XmlExtensions_SearchResults>
+  <XmlExtensions_SearchResults>{0} 个结果</XmlExtensions_SearchResults>
   <!--EN: Selected mod's unused keys:-->
-  <XmlExtensions_SelectedModUnusedKeys>Selected mod's unused keys:</XmlExtensions_SelectedModUnusedKeys>
+  <XmlExtensions_SelectedModUnusedKeys>所选模组未使用的键：</XmlExtensions_SelectedModUnusedKeys>
   <!--EN: Add "+" button to open the XML Extensions mod settings menu?-->
-  <XmlExtensions_ShowSettingsButton>Add "+" button to open the XML Extensions mod settings menu?</XmlExtensions_ShowSettingsButton>
+  <XmlExtensions_ShowSettingsButton>是否添加“+”按钮来打开 XML Extensions 模组设置菜单？</XmlExtensions_ShowSettingsButton>
   <!--EN: If enabled, a small "+" button will appear next to the vanilla Mod options button which will quickly open this alternate mod settings menu-->
-  <XmlExtensions_ShowSettingsButtonTip>If enabled, a small "+" button will appear next to the vanilla Mod options button which will quickly open this alternate mod settings menu</XmlExtensions_ShowSettingsButtonTip>
+  <XmlExtensions_ShowSettingsButtonTip>启用后，原版模组选项按钮旁会出现一个小“+”按钮，可快速打开此替代模组设置菜单</XmlExtensions_ShowSettingsButtonTip>
   <!--EN: Unpin mod-->
-  <XmlExtensions_Unpin>Unpin mod</XmlExtensions_Unpin>
+  <XmlExtensions_Unpin>取消置顶模组</XmlExtensions_Unpin>
   <!--EN: View unused settings-->
-  <XmlExtensions_ViewUnusedSettings>View unused settings</XmlExtensions_ViewUnusedSettings>
+  <XmlExtensions_ViewUnusedSettings>查看未使用的设置</XmlExtensions_ViewUnusedSettings>
 </LanguageData>

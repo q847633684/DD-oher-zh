@@ -1,59 +1,59 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Produce artificial flooring from synthylene-->
-  <ArtificialFloors.description>Produce artificial flooring from synthylene</ArtificialFloors.description>
+  <ArtificialFloors.description>使用合成烯制造人造地板。</ArtificialFloors.description>
   <!--EN: artificial flooring-->
-  <ArtificialFloors.label>artificial flooring</ArtificialFloors.label>
+  <ArtificialFloors.label>人造地板</ArtificialFloors.label>
   <!--EN: Refine crude oil into chemfuel to be stored in chemfuel tanks.-->
-  <ChemfuelRefining.description>Refine crude oil into chemfuel to be stored in chemfuel tanks.</ChemfuelRefining.description>
+  <ChemfuelRefining.description>将原油精炼为化合燃料并储存于化合燃料储罐中。</ChemfuelRefining.description>
   <!--EN: chemfuel refining-->
-  <ChemfuelRefining.label>chemfuel refining</ChemfuelRefining.label>
+  <ChemfuelRefining.label>化合燃料精炼</ChemfuelRefining.label>
   <!--EN: Drill deeper wells to access new larger oil reservoirs.-->
-  <DeepOilWells.description>Drill deeper wells to access new larger oil reservoirs.</DeepOilWells.description>
+  <DeepOilWells.description>钻探更深的油井，以开采储量更大的深层油藏。</DeepOilWells.description>
   <!--EN: deep wells-->
-  <DeepOilWells.label>deep wells</DeepOilWells.label>
+  <DeepOilWells.label>深层油井</DeepOilWells.label>
   <!--EN: Discover the secrets of making Hyperweave-->
-  <HyperweaveProduction.description>Discover the secrets of making Hyperweave</HyperweaveProduction.description>
+  <HyperweaveProduction.description>掌握超织物的制造奥秘。</HyperweaveProduction.description>
   <!--EN: hyperweave-->
-  <HyperweaveProduction.label>hyperweave</HyperweaveProduction.label>
+  <HyperweaveProduction.label>超织物生产</HyperweaveProduction.label>
   <!--EN: Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene-->
-  <Napalm.description>Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene</Napalm.description>
+  <Napalm.description>一种用于燃烧弹的极易燃黏性凝胶，由化合燃料与合成烯增稠混合而成。</Napalm.description>
   <!--EN: napalm-->
-  <Napalm.label>napalm</Napalm.label>
+  <Napalm.label>凝固汽油</Napalm.label>
   <!--EN: Produce neutroamine from stored chemfuel, used for making medicine-->
-  <NeutroamineProduction.description>Produce neutroamine from stored chemfuel, used for making medicine</NeutroamineProduction.description>
+  <NeutroamineProduction.description>利用储存的化合燃料生产中性胺，用于制造医药。</NeutroamineProduction.description>
   <!--EN: neutroamine-->
-  <NeutroamineProduction.label>neutroamine</NeutroamineProduction.label>
+  <NeutroamineProduction.label>中性胺生产</NeutroamineProduction.label>
   <!--EN: Oil Drilling.-->
-  <OilDrilling.description>Oil Drilling.</OilDrilling.description>
+  <OilDrilling.description>开采地下石油资源。</OilDrilling.description>
   <!--EN: drill for oil-->
-  <OilDrilling.label>drill for oil</OilDrilling.label>
+  <OilDrilling.label>石油钻探</OilDrilling.label>
   <!--EN: Discover the secrets of making Plasteel-->
-  <PlasteelProduction.description>Discover the secrets of making Plasteel</PlasteelProduction.description>
+  <PlasteelProduction.description>掌握玻璃钢的制造奥秘。</PlasteelProduction.description>
   <!--EN: plasteel-->
-  <PlasteelProduction.label>plasteel</PlasteelProduction.label>
+  <PlasteelProduction.label>玻璃钢生产</PlasteelProduction.label>
   <!--EN: Produce synthamide composite, a high strength light weight fire resistant spacer tech composite material, made of a synthylene matrix reinforced with synthamide fibres-->
-  <SynthamideCompositeProduction.description>Produce synthamide composite, a high strength light weight fire resistant spacer tech composite material, made of a synthylene matrix reinforced with synthamide fibres</SynthamideCompositeProduction.description>
+  <SynthamideCompositeProduction.description>生产合成酰胺复合材料——一种高强度、轻量化、防火的太空科技复合材料，由合成酰胺纤维增强的合成烯基体构成。</SynthamideCompositeProduction.description>
   <!--EN: synthamide composite-->
-  <SynthamideCompositeProduction.label>synthamide composite</SynthamideCompositeProduction.label>
+  <SynthamideCompositeProduction.label>合成酰胺复合材料</SynthamideCompositeProduction.label>
   <!--EN: Produce synthamide. Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing.-->
-  <SynthamideProduction.description>Produce synthamide. Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing.</SynthamideProduction.description>
+  <SynthamideProduction.description>生产合成酰胺。合成酰胺纤维是耐热且坚韧的合成纤维，可用于制作极为耐用的衣物。</SynthamideProduction.description>
   <!--EN: synthamide-->
-  <SynthamideProduction.label>synthamide</SynthamideProduction.label>
+  <SynthamideProduction.label>合成酰胺生产</SynthamideProduction.label>
   <!--EN: Produce synthread from stored chemfuel-->
-  <SynthreadProduction.description>Produce synthread from stored chemfuel</SynthreadProduction.description>
+  <SynthreadProduction.description>利用储存的化合燃料生产合成纤维。</SynthreadProduction.description>
   <!--EN: synthread-->
-  <SynthreadProduction.label>synthread</SynthreadProduction.label>
+  <SynthreadProduction.label>合成纤维生产</SynthreadProduction.label>
   <!--EN: Stretch out your steel reserves by making advanced components using synthylene-->
-  <SynthyleneAdvComponents.description>Stretch out your steel reserves by making advanced components using synthylene</SynthyleneAdvComponents.description>
+  <SynthyleneAdvComponents.description>使用合成烯制作高级零部件，以节省钢铁储备。</SynthyleneAdvComponents.description>
   <!--EN: advanced synthylene components-->
-  <SynthyleneAdvComponents.label>advanced synthylene components</SynthyleneAdvComponents.label>
+  <SynthyleneAdvComponents.label>高级合成烯零部件</SynthyleneAdvComponents.label>
   <!--EN: Stretch out your steel reserves by making components using synthylene and steel-->
-  <SynthyleneComponents.description>Stretch out your steel reserves by making components using synthylene and steel</SynthyleneComponents.description>
+  <SynthyleneComponents.description>使用合成烯与钢铁制作零部件，以节省钢铁储备。</SynthyleneComponents.description>
   <!--EN: synthylene components-->
-  <SynthyleneComponents.label>synthylene components</SynthyleneComponents.label>
+  <SynthyleneComponents.label>合成烯零部件</SynthyleneComponents.label>
   <!--EN: Produce the generic building material synthylene from stored chemfuel-->
-  <SynthyleneProduction.description>Produce the generic building material synthylene from stored chemfuel</SynthyleneProduction.description>
+  <SynthyleneProduction.description>利用储存的化合燃料生产通用建筑材料合成烯。</SynthyleneProduction.description>
   <!--EN: synthylene-->
-  <SynthyleneProduction.label>synthylene</SynthyleneProduction.label>
+  <SynthyleneProduction.label>合成烯生产</SynthyleneProduction.label>
 </LanguageData>

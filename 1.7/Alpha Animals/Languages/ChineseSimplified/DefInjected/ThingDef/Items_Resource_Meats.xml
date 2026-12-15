@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Raw meat from an aerofleet.\n\nChewy, gelatinous and insipid. Similar in texture to a jellyfish.-->
-  <AA_AerofleetMeat.description>Raw meat from an aerofleet.\n\nChewy, gelatinous and insipid. Similar in texture to a jellyfish.</AA_AerofleetMeat.description>
+  <AA_AerofleetMeat.description>浮空水母的生肉。\n\n有嚼劲、呈凝胶状且淡而无味，口感类似于水母。</AA_AerofleetMeat.description>
   <!--EN: aerofleet meat-->
-  <AA_AerofleetMeat.label>aerofleet meat</AA_AerofleetMeat.label>
+  <AA_AerofleetMeat.label>浮空水母肉</AA_AerofleetMeat.label>
   <!--EN: Jelly stored and used as food by oversized insects. It is smooth, rich, and fulfills the recreation need of those who consume it. Because of its unique biological properties, it can nourish almost any creature and never rots. This particular insect jelly is pitch black in colour and seems to be more nutritive than usual.-->
-  <AA_BlackInsectJelly.description>Jelly stored and used as food by oversized insects. It is smooth, rich, and fulfills the recreation need of those who consume it. Because of its unique biological properties, it can nourish almost any creature and never rots. This particular insect jelly is pitch black in colour and seems to be more nutritive than usual.</AA_BlackInsectJelly.description>
+  <AA_BlackInsectJelly.description>巨型虫族储存并作为食物的果冻。口感顺滑浓郁，食用后还能满足娱乐需求。由于独特的生物学特性，它几乎能为所有生物提供营养且永不腐烂。这种特殊的虫胶漆黑如墨，营养价值似乎比普通虫胶更高。</AA_BlackInsectJelly.description>
   <!--EN: black hive insect jelly-->
-  <AA_BlackInsectJelly.label>black hive insect jelly</AA_BlackInsectJelly.label>
+  <AA_BlackInsectJelly.label>黑巢虫胶</AA_BlackInsectJelly.label>
   <!--EN: This strange meat is part vegetable, part animal. Confusing, to say the least.-->
-  <AA_CactusMeat.description>This strange meat is part vegetable, part animal. Confusing, to say the least.</AA_CactusMeat.description>
+  <AA_CactusMeat.description>这种奇怪的肉一半像蔬菜，一半像动物肉。说得客气点，真是令人困惑。</AA_CactusMeat.description>
   <!--EN: plant meat-->
-  <AA_CactusMeat.label>plant meat</AA_CactusMeat.label>
+  <AA_CactusMeat.label>植物肉</AA_CactusMeat.label>
   <!--EN: Raw meat from an ocular jelly.\n\nChewy, gelatinous and insipid. Similar in texture to a jellyfish.-->
-  <AA_OcularJellyMeat.description>Raw meat from an ocular jelly.\n\nChewy, gelatinous and insipid. Similar in texture to a jellyfish.</AA_OcularJellyMeat.description>
+  <AA_OcularJellyMeat.description>眼球果冻兽的生肉。\n\n有嚼劲、呈凝胶状且淡而无味，口感类似于水母。</AA_OcularJellyMeat.description>
   <!--EN: ocular jelly meat-->
-  <AA_OcularJellyMeat.label>ocular jelly meat</AA_OcularJellyMeat.label>
+  <AA_OcularJellyMeat.label>眼球果冻兽肉</AA_OcularJellyMeat.label>
   <!--EN: Raw red slime. This thing is edible. Barely.-->
-  <AB_RawRedSlime.description>Raw red slime. This thing is edible. Barely.</AB_RawRedSlime.description>
+  <AB_RawRedSlime.description>生红色粘液。这东西能吃，勉强算能吃吧。</AB_RawRedSlime.description>
   <!--EN: raw red slime-->
-  <AB_RawRedSlime.label>raw red slime</AB_RawRedSlime.label>
+  <AB_RawRedSlime.label>生红色粘液</AB_RawRedSlime.label>
 </LanguageData>

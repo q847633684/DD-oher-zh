@@ -38,11 +38,11 @@
     <!--EN: bad_opinion-&gt;[stop], [RECIPIENT_nameDef] — [no_chance]!-->
     <li>bad_opinion-&gt;* 眩光 *</li>
     <!--EN: stop-&gt;stop that-->
-    <li>bad_opinion-&gt;[停止],[RECIPIENT_nameDef]X[no_chance]不!</li>
+    <li>bad_opinion-&gt;[stop]，[RECIPIENT_nameDef]——[no_chance]！</li>
     <!--EN: stop-&gt;cut it out-->
-    <li>停止-&gt;停止那个</li>
+    <li>stop-&gt;别这样了</li>
     <!--EN: no_chance-&gt;you have no chance with me-->
-    <li>停止-&gt;将其切除</li>
+    <li>stop-&gt;适可而止吧</li>
     <!--EN: no_chance-&gt;you're wasting your time-->
     <li>no_chance-&gt;你没有机会和我在一起</li>
     <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->

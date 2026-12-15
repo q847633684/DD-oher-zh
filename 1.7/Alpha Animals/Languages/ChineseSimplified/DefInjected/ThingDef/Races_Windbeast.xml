@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The windbeast is a mechanoid-infused variant of the thunderbeast, in which the bioelectric organs have been removed and replaced with fleshy tentacles housing a distributed net of weather-affecting mechanites.\n\nThese deployable mechanite swarms have the ability to affect the weather in a localized manner, creating pressure gradients that may evolve into full-blown hurricane winds. This effect is used offensively by the creature, and is specially dangerous if it is killed, as the large sudden release of all mechanites can cause a tornado. Thankfully, predators usually give them a wide berth and they are quite rare.-->
-  <AA_WindBeast.description>The windbeast is a mechanoid-infused variant of the thunderbeast, in which the bioelectric organs have been removed and replaced with fleshy tentacles housing a distributed net of weather-affecting mechanites.\n\nThese deployable mechanite swarms have the ability to affect the weather in a localized manner, creating pressure gradients that may evolve into full-blown hurricane winds. This effect is used offensively by the creature, and is specially dangerous if it is killed, as the large sudden release of all mechanites can cause a tornado. Thankfully, predators usually give them a wide berth and they are quite rare.</AA_WindBeast.description>
+  <AA_WindBeast.description>飓风兽是融合了机械族技术的雷霆兽变种，其生物发电器官已被移除，取而代之的是装有分布式气象干扰纳米体网络的肉质触手。\n\n这些可部署的纳米体群能够局部影响天气，制造出可能演变为狂暴飓风的气压梯度。这种能力会被它用于进攻；若将其击杀更是极其危险，因为体内所有纳米体瞬间大量释放可能会引发龙卷风。幸好掠食者通常都会对它们敬而远之，且它们本身相当稀有。</AA_WindBeast.description>
   <!--EN: windbeast-->
-  <AA_WindBeast.label>windbeast</AA_WindBeast.label>
+  <AA_WindBeast.label>飓风兽</AA_WindBeast.label>
   <!--EN: horn-->
-  <AA_WindBeast.tools.0.label>horn</AA_WindBeast.tools.0.label>
+  <AA_WindBeast.tools.0.label>尖角</AA_WindBeast.tools.0.label>
   <!--EN: head-->
-  <AA_WindBeast.tools.2.label>head</AA_WindBeast.tools.2.label>
+  <AA_WindBeast.tools.2.label>头部</AA_WindBeast.tools.2.label>
 </LanguageData>

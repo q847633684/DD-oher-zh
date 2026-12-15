@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A sleek predatory beast with rows of quills on its back. The Nightling is a purely nocturnal hunter, hence its name, and isn't at all shy to prey on much larger animals, or people, than itself. Apart from its strong jaws, nightlings can throw the quills on their backs to overpower their prey.\n\nArt by Gon (check more at https://twitter.com/GON_again).-->
-  <AA_Nightling.description>A sleek predatory beast with rows of quills on its back. The Nightling is a purely nocturnal hunter, hence its name, and isn't at all shy to prey on much larger animals, or people, than itself. Apart from its strong jaws, nightlings can throw the quills on their backs to overpower their prey.\n\nArt by Gon (check more at https://twitter.com/GON_again).</AA_Nightling.description>
+  <AA_Nightling.description>一种身姿矫健、背脊长满成排棘刺的掠食猛兽。夜行兽是纯粹的夜间猎手，也因此得名，毫不畏惧捕食体型远大于自己的动物甚至人类。除了强有力的下颚，夜行兽还能射出背部的棘刺来压制猎物。\n\n美术：Gon（更多作品请访问 https://twitter.com/GON_again）。</AA_Nightling.description>
   <!--EN: nightling-->
-  <AA_Nightling.label>nightling</AA_Nightling.label>
+  <AA_Nightling.label>夜行兽</AA_Nightling.label>
   <!--EN: left claw-->
-  <AA_Nightling.tools.0.label>left claw</AA_Nightling.tools.0.label>
+  <AA_Nightling.tools.0.label>左爪</AA_Nightling.tools.0.label>
   <!--EN: right claw-->
-  <AA_Nightling.tools.1.label>right claw</AA_Nightling.tools.1.label>
+  <AA_Nightling.tools.1.label>右爪</AA_Nightling.tools.1.label>
   <!--EN: head-->
-  <AA_Nightling.tools.3.label>head</AA_Nightling.tools.3.label>
+  <AA_Nightling.tools.3.label>头部</AA_Nightling.tools.3.label>
 </LanguageData>

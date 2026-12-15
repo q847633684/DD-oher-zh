@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Remove Jerky from Raw meat category-->
-  <Davai_RemoveJerkyFromRawMeatCategory_Label>Remove Jerky from Raw meat category</Davai_RemoveJerkyFromRawMeatCategory_Label>
+  <Davai_RemoveJerkyFromRawMeatCategory_Label>将肉干从“生肉”分类中移除</Davai_RemoveJerkyFromRawMeatCategory_Label>
   <!--EN: Jerky will remain only in Caravan food category.-->
-  <Davai_RemoveJerkyFromRawMeatCategory_Tooltip>Jerky will remain only in Caravan food category.</Davai_RemoveJerkyFromRawMeatCategory_Tooltip>
+  <Davai_RemoveJerkyFromRawMeatCategory_Tooltip>肉干将仅保留在“远行队食物”分类中。</Davai_RemoveJerkyFromRawMeatCategory_Tooltip>
 </LanguageData>

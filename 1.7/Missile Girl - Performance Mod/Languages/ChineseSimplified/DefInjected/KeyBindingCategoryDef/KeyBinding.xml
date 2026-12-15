@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Disable/Enable MissileGirl features from anywhere using KeyBinds.-->
-  <RocketKeyBindingCategory.description>Disable/Enable MissileGirl features from anywhere using KeyBinds.</RocketKeyBindingCategory.description>
+  <RocketKeyBindingCategory.description>在任意界面使用快捷键启用/禁用 MissileGirl 功能。</RocketKeyBindingCategory.description>
   <!--EN: MissileGirl - Performance Mod-->
-  <RocketKeyBindingCategory.label>MissileGirl - Performance Mod</RocketKeyBindingCategory.label>
+  <RocketKeyBindingCategory.label>MissileGirl - 性能优化模组</RocketKeyBindingCategory.label>
 </LanguageData>

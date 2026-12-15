@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Tablets of potassium iodide are supplied for emergency purposes related to blockade of radioiodine uptake.-->
-  <PotassiumIodide.description>Tablets of potassium iodide are supplied for emergency purposes related to blockade of radioiodine uptake.</PotassiumIodide.description>
+  <PotassiumIodide.description>碘化钾片剂，用于在核辐射紧急情况下阻断甲状腺对放射性碘的吸收。</PotassiumIodide.description>
   <!--EN: Potassium iodide-->
-  <PotassiumIodide.label>Potassium iodide</PotassiumIodide.label>
+  <PotassiumIodide.label>碘化钾</PotassiumIodide.label>
 </LanguageData>

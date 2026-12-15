@@ -1,41 +1,41 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Cracks crude oil into chemfuel which must be stored on connected chemfuel tanks, chemfuel can be pumped to connected chemfuel hoppers.-->
-  <CrudeCracker.description>Cracks crude oil into chemfuel which must be stored on connected chemfuel tanks, chemfuel can be pumped to connected chemfuel hoppers.</CrudeCracker.description>
+  <CrudeCracker.description>将原油裂解为化合燃料并储存至相连的化合燃料储罐中，化合燃料可泵送至相连的化合燃料泵。</CrudeCracker.description>
   <!--EN: crude cracker-->
-  <CrudeCracker.label>crude cracker</CrudeCracker.label>
+  <CrudeCracker.label>原油裂解装置</CrudeCracker.label>
   <!--EN: Extracts oil from deep underground reservoirs. Requires a resource console and ground radar to view the deep oil fields and miners to drill the well.-->
-  <DeepOilWell.description>Extracts oil from deep underground reservoirs. Requires a resource console and ground radar to view the deep oil fields and miners to drill the well.</DeepOilWell.description>
+  <DeepOilWell.description>从地下深层油藏开采原油。需要资源控制台与地质扫描仪来探测深层油田，并需要采矿殖民者钻探油井。</DeepOilWell.description>
   <!--EN: deep oil well-->
-  <DeepOilWell.label>deep oil well</DeepOilWell.label>
+  <DeepOilWell.label>深层油井</DeepOilWell.label>
   <!--EN: deep oil well head-->
-  <DeepOilWellHead.label>deep oil well head</DeepOilWellHead.label>
+  <DeepOilWellHead.label>深层油井井口</DeepOilWellHead.label>
   <!--EN: Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.-->
-  <FuelPowerplant.description>Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.</FuelPowerplant.description>
+  <FuelPowerplant.description>通过消耗化合燃料发电，必须通过管道连接至化合燃料储罐。</FuelPowerplant.description>
   <!--EN: chemfuel powerplant-->
-  <FuelPowerplant.label>chemfuel powerplant</FuelPowerplant.label>
+  <FuelPowerplant.label>化合燃料发电厂</FuelPowerplant.label>
   <!--EN: Stores chemfuel produced by crude crackers. Chemfuel can be pumped to connected chemfuel hoppers.-->
-  <FuelStorage.description>Stores chemfuel produced by crude crackers. Chemfuel can be pumped to connected chemfuel hoppers.</FuelStorage.description>
+  <FuelStorage.description>储存原油裂解装置生产的化合燃料，可泵送至相连的化合燃料泵。</FuelStorage.description>
   <!--EN: chemfuel storage-->
-  <FuelStorage.label>chemfuel storage</FuelStorage.label>
+  <FuelStorage.label>化合燃料储罐</FuelStorage.label>
   <!--EN: Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.-->
-  <LargeFuelPowerplant.description>Produces power by consuming chemfuel. Must be piped into chemfuel storage tanks.</LargeFuelPowerplant.description>
+  <LargeFuelPowerplant.description>通过消耗化合燃料发电，必须通过管道连接至化合燃料储罐。</LargeFuelPowerplant.description>
   <!--EN: large chemfuel powerplant-->
-  <LargeFuelPowerplant.label>large chemfuel powerplant</LargeFuelPowerplant.label>
+  <LargeFuelPowerplant.label>大型化合燃料发电厂</LargeFuelPowerplant.label>
   <!--EN: Stores crude oil from wells.-->
-  <OilStorage.description>Stores crude oil from wells.</OilStorage.description>
+  <OilStorage.description>储存来自油井的原油。</OilStorage.description>
   <!--EN: crude oil storage-->
-  <OilStorage.label>crude oil storage</OilStorage.label>
+  <OilStorage.label>原油储罐</OilStorage.label>
   <!--EN: Extracts oil from underground reservoirs. Requires a resource console to view the oil fields and miners to drill the well.-->
-  <OilWell.description>Extracts oil from underground reservoirs. Requires a resource console to view the oil fields and miners to drill the well.</OilWell.description>
+  <OilWell.description>从地下油藏开采原油。需要资源控制台来探测油田，并需要采矿殖民者钻探油井。</OilWell.description>
   <!--EN: oil well-->
-  <OilWell.label>oil well</OilWell.label>
+  <OilWell.label>油井</OilWell.label>
   <!--EN: Abandoned oil well. When left unused, the pressure will rise back to full over time. Place a derrick directly over the well to continue using it.-->
-  <OilWellHead.description>Abandoned oil well. When left unused, the pressure will rise back to full over time. Place a derrick directly over the well to continue using it.</OilWellHead.description>
+  <OilWellHead.description>废弃的油井。闲置一段时间后，井下压力会逐渐恢复至满值。直接在井口上方建造井架即可重新启用。</OilWellHead.description>
   <!--EN: oil well head-->
-  <OilWellHead.label>oil well head</OilWellHead.label>
+  <OilWellHead.label>油井井口</OilWellHead.label>
   <!--EN: Manned computer console required to operate crude crackers and refineries.-->
-  <ResourceConsole.description>Manned computer console required to operate crude crackers and refineries.</ResourceConsole.description>
+  <ResourceConsole.description>需要人工操作的电脑控制台，用于控制原油裂解装置与各类精炼机。</ResourceConsole.description>
   <!--EN: resource console-->
-  <ResourceConsole.label>resource console</ResourceConsole.label>
+  <ResourceConsole.label>资源控制台</ResourceConsole.label>
 </LanguageData>

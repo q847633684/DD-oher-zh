@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A tall and narrow shelf that can hold up to 6 stacks of various items.-->
-  <sbz_NarrowTallDisplayShelf.description>A tall and narrow shelf that can hold up to 6 stacks of various items.</sbz_NarrowTallDisplayShelf.description>
+  <sbz_NarrowTallDisplayShelf.description>可容纳最多 6 组各类物品的窄高型货架。</sbz_NarrowTallDisplayShelf.description>
   <!--EN: narrow tall shelf-->
-  <sbz_NarrowTallDisplayShelf.label>narrow tall shelf</sbz_NarrowTallDisplayShelf.label>
+  <sbz_NarrowTallDisplayShelf.label>窄高型货架</sbz_NarrowTallDisplayShelf.label>
   <!--EN: A tall shelf that can hold up to 12 stacks of various items.-->
-  <sbz_TallDisplayShelf.description>A tall shelf that can hold up to 12 stacks of various items.</sbz_TallDisplayShelf.description>
+  <sbz_TallDisplayShelf.description>可容纳最多 12 组各类物品的高型货架。</sbz_TallDisplayShelf.description>
   <!--EN: tall shelf-->
-  <sbz_TallDisplayShelf.label>tall shelf</sbz_TallDisplayShelf.label>
+  <sbz_TallDisplayShelf.label>高型货架</sbz_TallDisplayShelf.label>
 </LanguageData>

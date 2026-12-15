@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Artwork created by @No_Tables for the Melee Animation mod.\nThis background is dynamic, with a parallax effect.-->
-  <AM_NoTablesBrawl.description>Artwork created by @No_Tables for the Melee Animation mod.\nThis background is dynamic, with a parallax effect.</AM_NoTablesBrawl.description>
+  <AM_NoTablesBrawl.description>由 @No_Tables 为 Melee Animation 模组创作的艺术图。\n此背景为动态背景，带有视差效果。</AM_NoTablesBrawl.description>
   <!--EN: Melee Animation: Brawl-->
-  <AM_NoTablesBrawl.label>Melee Animation: Brawl</AM_NoTablesBrawl.label>
+  <AM_NoTablesBrawl.label>近战动画：混战</AM_NoTablesBrawl.label>
 </LanguageData>

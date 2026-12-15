@@ -1,39 +1,39 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Creates a very powerful stream of acidic liquid that doesn't hurt the caster. This acid will cause burns on its target, as well as residual damage afterwards.-->
-  <AAVPE_AcidSpit.description>Creates a very powerful stream of acidic liquid that doesn't hurt the caster. This acid will cause burns on its target, as well as residual damage afterwards.</AAVPE_AcidSpit.description>
+  <AAVPE_AcidSpit.description>制造一股不会伤及施放者的强力酸液流。这种酸液会对目标造成灼伤，并在之后持续造成残留伤害。</AAVPE_AcidSpit.description>
   <!--EN: acid spit-->
-  <AAVPE_AcidSpit.label>acid spit</AAVPE_AcidSpit.label>
+  <AAVPE_AcidSpit.label>酸液喷吐</AAVPE_AcidSpit.label>
   <!--EN: Skips small amounts of chemfuel inside the target's skin, carefully covering with a psychic barrier to avoid the target suffering from pain and organ rejection. When the target dies, the chemfuel nodules will explode. This change in the target is permanent.-->
-  <AAVPE_ChemfuelNodules.description>Skips small amounts of chemfuel inside the target's skin, carefully covering with a psychic barrier to avoid the target suffering from pain and organ rejection. When the target dies, the chemfuel nodules will explode. This change in the target is permanent.</AAVPE_ChemfuelNodules.description>
+  <AAVPE_ChemfuelNodules.description>将少量化合燃料折跃植入目标皮下，并小心地以灵能屏障包裹，避免目标遭受疼痛和器官排斥。当目标死亡时，化合燃料结节将会爆炸。此项改造对目标是永久性的。</AAVPE_ChemfuelNodules.description>
   <!--EN: chemfuel nodules-->
-  <AAVPE_ChemfuelNodules.label>chemfuel nodules</AAVPE_ChemfuelNodules.label>
+  <AAVPE_ChemfuelNodules.label>化合燃料结节</AAVPE_ChemfuelNodules.label>
   <!--EN: Creates an intense psychic discharge that fills the target's blood with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change in the target is permanent, and quite traumatic.-->
-  <AAVPE_Electrify.description>Creates an intense psychic discharge that fills the target's blood with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change in the target is permanent, and quite traumatic.</AAVPE_Electrify.description>
+  <AAVPE_Electrify.description>释放一次剧烈的灵能放电，使目标的血液充满逆熵势能，使其仅需靠近蓄电池即可为其充电。此项改造对目标是永久性的，且相当具有创伤性。</AAVPE_Electrify.description>
   <!--EN: electrify-->
-  <AAVPE_Electrify.label>electrify</AAVPE_Electrify.label>
+  <AAVPE_Electrify.label>电荷灌注</AAVPE_Electrify.label>
   <!--EN: Causes several giant fungi to sprout from the target's skin. These fungi cause no pain to the target and provide a considerable amount of natural armor, at the cost of making the target VERY vulnerable to fire.-->
-  <AAVPE_FungalSkin.description>Causes several giant fungi to sprout from the target's skin. These fungi cause no pain to the target and provide a considerable amount of natural armor, at the cost of making the target VERY vulnerable to fire.</AAVPE_FungalSkin.description>
+  <AAVPE_FungalSkin.description>促使目标皮肤上长出数朵巨型真菌。这些真菌不会给目标带来疼痛，并提供可观的天然护甲，但代价是使目标极度畏火。</AAVPE_FungalSkin.description>
   <!--EN: fungal skin-->
-  <AAVPE_FungalSkin.label>fungal skin</AAVPE_FungalSkin.label>
+  <AAVPE_FungalSkin.label>真菌皮肤</AAVPE_FungalSkin.label>
   <!--EN: Confers the ability of limited psychic flight, allowing the target to hop and glide small distances over terrain. The target will ignore terrain movement costs for the duration of the ability.-->
-  <AAVPE_Hover.description>Confers the ability of limited psychic flight, allowing the target to hop and glide small distances over terrain. The target will ignore terrain movement costs for the duration of the ability.</AAVPE_Hover.description>
+  <AAVPE_Hover.description>赋予有限的灵能飞行能力，使目标能够在地形上短距离跳跃滑行。在能力持续期间，目标将无视地形移动消耗。</AAVPE_Hover.description>
   <!--EN: hover-->
-  <AAVPE_Hover.label>hover</AAVPE_Hover.label>
+  <AAVPE_Hover.label>悬浮</AAVPE_Hover.label>
   <!--EN: Psychically redirects sunlight and concentrates it in a brutal laser blast.-->
-  <AAVPE_Laser.description>Psychically redirects sunlight and concentrates it in a brutal laser blast.</AAVPE_Laser.description>
+  <AAVPE_Laser.description>用灵能偏转阳光并将其聚焦为一道凶猛的激光束。</AAVPE_Laser.description>
   <!--EN: concentrated light-->
-  <AAVPE_Laser.label>concentrated light</AAVPE_Laser.label>
+  <AAVPE_Laser.label>聚焦光束</AAVPE_Laser.label>
   <!--EN: Psychically changes the target's skin to be part plant, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change in the target is permanent, and quite traumatic.-->
-  <AAVPE_LightSustenance.description>Psychically changes the target's skin to be part plant, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change in the target is permanent, and quite traumatic.</AAVPE_LightSustenance.description>
+  <AAVPE_LightSustenance.description>用灵能将目标的部分皮肤转化为植物组织，几乎完全消除其进食需求，但需要持续暴露在光照下才能维持生存。此项改造对目标是永久性的，且相当具有创伤性。</AAVPE_LightSustenance.description>
   <!--EN: light sustenance-->
-  <AAVPE_LightSustenance.label>light sustenance</AAVPE_LightSustenance.label>
+  <AAVPE_LightSustenance.label>光合维生</AAVPE_LightSustenance.label>
   <!--EN: Imbues the target with a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.-->
-  <AAVPE_Regeneration.description>Imbues the target with a psychically active field of regeneration, allowing them to heal their wounds much faster than usual.</AAVPE_Regeneration.description>
+  <AAVPE_Regeneration.description>为目标灌注活跃的灵能再生力场，使其伤口愈合速度远快于常人。</AAVPE_Regeneration.description>
   <!--EN: regeneration-->
-  <AAVPE_Regeneration.label>regeneration</AAVPE_Regeneration.label>
+  <AAVPE_Regeneration.label>再生</AAVPE_Regeneration.label>
   <!--EN: Psychically generates strands of pure mental energy in the form of a glowing psy web. These webs will stun and burn the target.-->
-  <AAVPE_WebSlinging.description>Psychically generates strands of pure mental energy in the form of a glowing psy web. These webs will stun and burn the target.</AAVPE_WebSlinging.description>
+  <AAVPE_WebSlinging.description>用灵能生成由纯精神能量构成的发光灵能蛛丝。这些蛛网会击晕并灼烧目标。</AAVPE_WebSlinging.description>
   <!--EN: web slinging-->
-  <AAVPE_WebSlinging.label>web slinging</AAVPE_WebSlinging.label>
+  <AAVPE_WebSlinging.label>灵能吐丝</AAVPE_WebSlinging.label>
 </LanguageData>

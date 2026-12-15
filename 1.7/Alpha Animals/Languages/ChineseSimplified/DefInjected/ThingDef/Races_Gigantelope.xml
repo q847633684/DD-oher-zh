@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Gigantelopes were once designed as bigger, more powerful variants of the muffalo. An ideal pack beast that carries more weight than their body mass would usually allow. While they are mammals, Gigantelopes have pneumatized bones, meaning they have hollow spaces within them: pneumatized bones are strong, dense and sturdy without being heavy.\n\nThe gigantelope has a variable carrying capacity, set by their genome at birth, and colonies around the Rim have been breeding gigantelopes for decades to achieve the perfect specimen.-->
-  <AA_Gigantelope.description>Gigantelopes were once designed as bigger, more powerful variants of the muffalo. An ideal pack beast that carries more weight than their body mass would usually allow. While they are mammals, Gigantelopes have pneumatized bones, meaning they have hollow spaces within them: pneumatized bones are strong, dense and sturdy without being heavy.\n\nThe gigantelope has a variable carrying capacity, set by their genome at birth, and colonies around the Rim have been breeding gigantelopes for decades to achieve the perfect specimen.</AA_Gigantelope.description>
+  <AA_Gigantelope.description>巨型羚羊最初被设计为体型更大、力量更强的雪牛变体——一种能够背负远超自身体重货物的理想驮兽。尽管属于哺乳动物，巨型羚羊却长有含气骨骼，即骨骼内部存在中空腔隙：含气骨骼既坚固致密又轻盈结实。\n\n每只巨型羚羊的负重能力在出生时由基因组决定，边缘星域的殖民地数十年来一直在精心繁育巨型羚羊，力求培育出完美个体。</AA_Gigantelope.description>
   <!--EN: gigantelope-->
-  <AA_Gigantelope.label>gigantelope</AA_Gigantelope.label>
+  <AA_Gigantelope.label>巨型羚羊</AA_Gigantelope.label>
   <!--EN: head-->
-  <AA_Gigantelope.tools.0.label>head</AA_Gigantelope.tools.0.label>
+  <AA_Gigantelope.tools.0.label>头部</AA_Gigantelope.tools.0.label>
   <!--EN: left hoof-->
-  <AA_Gigantelope.tools.1.label>left hoof</AA_Gigantelope.tools.1.label>
+  <AA_Gigantelope.tools.1.label>左蹄</AA_Gigantelope.tools.1.label>
   <!--EN: right hoof-->
-  <AA_Gigantelope.tools.2.label>right hoof</AA_Gigantelope.tools.2.label>
+  <AA_Gigantelope.tools.2.label>右蹄</AA_Gigantelope.tools.2.label>
 </LanguageData>

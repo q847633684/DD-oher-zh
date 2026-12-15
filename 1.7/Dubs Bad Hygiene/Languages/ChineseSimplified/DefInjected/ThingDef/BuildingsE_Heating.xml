@@ -25,7 +25,7 @@
   <!--EN: gas boiler-->
   <GasBoiler.label>燃气锅炉</GasBoiler.label>
   <!--EN: Uses geothermal heat to heat hot water tanks and radiators. 7000 units of heating.-->
-  <GeothermHeater.description>使用地热来加热 性感的 水箱和散热器。供暖3700单位。</GeothermHeater.description>
+  <GeothermHeater.description>利用地热为热水箱和散热器加热。提供 7000 供暖单位。</GeothermHeater.description>
   <!--EN: Geothermal heater-->
   <GeothermHeater.label>地热加热器</GeothermHeater.label>
   <!--EN: Stores hot running water for showers and baths. Connect to any boiler to heat.-->

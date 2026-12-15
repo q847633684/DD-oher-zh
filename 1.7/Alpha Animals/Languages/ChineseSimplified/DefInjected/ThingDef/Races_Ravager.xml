@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This large, genetically-engineered insectoid is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Ravager was conceived as a space-bound bioweapon. Drop pods filled to the brim with Ravagers would be launched towards unsuspecting mechanoid ships, and the fearsome insectoids would rip through the ship's plating and lay waste to any mechanoid inside. Ravagers proved to be too unreliable, though, and the geneline was scrapped.\n\nSeveral Ravagers can be seen today in derelict spaceships, stations and asteroids, as well as aimlessly roaming the countryside throughout the Rim. They are mostly adapted to their solitary life in space.\n\n<color=#E5E54C>Gameplay effect:</color> Causes additional damage when fighting against mechanoids.-->
-  <AA_Ravager.description>This large, genetically-engineered insectoid is part of the Black Hive, an artificial ecosystem of insectoids designed to fight mechanoid invasions. The Ravager was conceived as a space-bound bioweapon. Drop pods filled to the brim with Ravagers would be launched towards unsuspecting mechanoid ships, and the fearsome insectoids would rip through the ship's plating and lay waste to any mechanoid inside. Ravagers proved to be too unreliable, though, and the geneline was scrapped.\n\nSeveral Ravagers can be seen today in derelict spaceships, stations and asteroids, as well as aimlessly roaming the countryside throughout the Rim. They are mostly adapted to their solitary life in space.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; Causes additional damage when fighting against mechanoids.</AA_Ravager.description>
+  <AA_Ravager.description>这种大型基因工程虫族隶属于黑巢——一个专为对抗机械族入侵而设计的人造虫族生态系统。掠夺虫最初被构想为太空生物武器：将塞满掠夺虫的空投舱发射向毫无防备的机械族飞船，由这些骇人的虫族撕开船体装甲并摧毁舱内所有机械族。然而掠夺虫被证明过于难以控制，该基因系最终被废弃。\n\n如今，在废弃飞船、空间站与小行星上都能看到不少掠夺虫的身影，也有一些在边缘星域的荒野中漫无目的地游荡。它们大多已适应了孤独的太空生活。\n\n&lt;color=#E5E54C&gt;游戏机制效果：&lt;/color&gt;对抗机械族时造成额外伤害。</AA_Ravager.description>
   <!--EN: ravager-->
-  <AA_Ravager.label>ravager</AA_Ravager.label>
+  <AA_Ravager.label>掠夺虫</AA_Ravager.label>
   <!--EN: triple maw-->
-  <AA_Ravager.tools.0.label>triple maw</AA_Ravager.tools.0.label>
+  <AA_Ravager.tools.0.label>三重巨颚</AA_Ravager.tools.0.label>
   <!--EN: head-->
-  <AA_Ravager.tools.1.label>head</AA_Ravager.tools.1.label>
+  <AA_Ravager.tools.1.label>头部</AA_Ravager.tools.1.label>
 </LanguageData>

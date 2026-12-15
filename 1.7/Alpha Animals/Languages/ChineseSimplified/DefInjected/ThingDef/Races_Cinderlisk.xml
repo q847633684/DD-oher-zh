@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Probably the most dangerous of the Feralisk variants, the Cinderlisk is a huge spider adapted to living close to the calderas of dormant volcanoes. Originally created to be exploited for their durable and heat-resistant silk, but once they escaped into the wild they began multiplying uncontrollably.\n\nCinderlisks attack by throwing spider webs at their prey. These huge webs stun and burn anyone they touch, allowing the Cinderlisk to close in and finish the kill with their fearsome fangs. Their fangs are also burning-hot, so they tend to light things on fire.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_Cinderlisk.description>Probably the most dangerous of the Feralisk variants, the Cinderlisk is a huge spider adapted to living close to the calderas of dormant volcanoes. Originally created to be exploited for their durable and heat-resistant silk, but once they escaped into the wild they began multiplying uncontrollably.\n\nCinderlisks attack by throwing spider webs at their prey. These huge webs stun and burn anyone they touch, allowing the Cinderlisk to close in and finish the kill with their fearsome fangs. Their fangs are also burning-hot, so they tend to light things on fire.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Cinderlisk.description>
+  <AA_Cinderlisk.description>余烬蛛或许是狂野蛛变种中最危险的一种，是适应了休眠火山口附近环境的巨型蜘蛛。最初被培育出来是为了开采它们坚韧耐热的蛛丝，但一旦逃入野外便开始不受控制地繁衍。\n\n余烬蛛会向猎物喷吐蛛网进行攻击。这些巨大的蛛网会击晕并灼伤任何触碰到的目标，让余烬蛛得以逼近并用骇人的毒牙终结猎物。它们的毒牙同样灼热滚烫，极易引燃周围物体。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_Cinderlisk.description>
   <!--EN: cinderlisk-->
-  <AA_Cinderlisk.label>cinderlisk</AA_Cinderlisk.label>
+  <AA_Cinderlisk.label>余烬蛛</AA_Cinderlisk.label>
   <!--EN: left first leg-->
-  <AA_Cinderlisk.tools.0.label>left first leg</AA_Cinderlisk.tools.0.label>
+  <AA_Cinderlisk.tools.0.label>左前肢</AA_Cinderlisk.tools.0.label>
   <!--EN: right first leg-->
-  <AA_Cinderlisk.tools.1.label>right first leg</AA_Cinderlisk.tools.1.label>
+  <AA_Cinderlisk.tools.1.label>右前肢</AA_Cinderlisk.tools.1.label>
   <!--EN: head-->
-  <AA_Cinderlisk.tools.3.label>head</AA_Cinderlisk.tools.3.label>
+  <AA_Cinderlisk.tools.3.label>头部</AA_Cinderlisk.tools.3.label>
 </LanguageData>

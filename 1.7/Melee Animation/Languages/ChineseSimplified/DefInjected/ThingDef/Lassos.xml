@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A cloth lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.-->
-  <AM_LassoCloth.description>A cloth lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.</AM_LassoCloth.description>
+  <AM_LassoCloth.description>一条布制套索，可将远处的敌人拉入近战范围，或将友方拉离危险区域。</AM_LassoCloth.description>
   <!--EN: Lasso-->
-  <AM_LassoCloth.label>Lasso</AM_LassoCloth.label>
+  <AM_LassoCloth.label>套索</AM_LassoCloth.label>
   <!--EN: A devilstrand lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a regular lasso.-->
-  <AM_LassoDevilstrand.description>A devilstrand lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a regular lasso.</AM_LassoDevilstrand.description>
+  <AM_LassoDevilstrand.description>一条魔菇布套索，可将远处的敌人拉入近战范围，或将友方拉离危险区域。\n与普通套索相比具有更远的投掷距离。</AM_LassoDevilstrand.description>
   <!--EN: Devilstrand Lasso-->
-  <AM_LassoDevilstrand.label>Devilstrand Lasso</AM_LassoDevilstrand.label>
+  <AM_LassoDevilstrand.label>魔菇布套索</AM_LassoDevilstrand.label>
   <!--EN: A hyperweave lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a devilstrand lasso.-->
-  <AM_LassoHyperwave.description>A hyperweave lasso that can drag enemies into melee range from a distance, or pull friendlies out of harm's way.\nAllows increased lasso reach compared to a devilstrand lasso.</AM_LassoHyperwave.description>
+  <AM_LassoHyperwave.description>一条超织物套索，可将远处的敌人拉入近战范围，或将友方拉离危险区域。\n与魔菇布套索相比具有更远的投掷距离。</AM_LassoHyperwave.description>
   <!--EN: Hyperweave Lasso-->
-  <AM_LassoHyperwave.label>Hyperweave Lasso</AM_LassoHyperwave.label>
+  <AM_LassoHyperwave.label>超织物套索</AM_LassoHyperwave.label>
 </LanguageData>

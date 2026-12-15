@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A section of swimming pool. Build any size and shape; touching sections join into one pool with a tiled rim. Pipe water into any section and the whole pool fills.-->
-  <DBHPoolTile.description>A section of swimming pool. Build any size and shape; touching sections join into one pool with a tiled rim. Pipe water into any section and the whole pool fills.</DBHPoolTile.description>
+  <DBHPoolTile.description>泳池地砖模块。可建造为任意大小和形状，相邻的模块会自动连成一整座带瓷砖池沿的泳池。只需向任意一块模块通入水管即可注满整座泳池。</DBHPoolTile.description>
   <!--EN: pool tile-->
-  <DBHPoolTile.label>pool tile</DBHPoolTile.label>
+  <DBHPoolTile.label>泳池地砖</DBHPoolTile.label>
   <!--EN: A heater designed specifically for creating a sauna room, using a sauna regularly reduces the risk of heart attacks, heats a room to 60c.-->
   <DBHSaunaHeaterElec.description>专为创建桑拿房而设计的加热器，定期使用桑拿房可降低心脏病发作的风险，将房间加热至 60 摄氏度。</DBHSaunaHeaterElec.description>
   <!--EN: Electric Sauna Heater-->

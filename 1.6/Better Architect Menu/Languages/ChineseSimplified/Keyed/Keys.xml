@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Add buildable-->
-  <BA.AddBuildable>添加可构建的</BA.AddBuildable>
+  <BA.AddBuildable>添加可建造项</BA.AddBuildable>
   <!--EN: Add Buildable-->
-  <BA.AddBuildableTitle>添加可构建</BA.AddBuildableTitle>
+  <BA.AddBuildableTitle>添加可建造项</BA.AddBuildableTitle>
   <!--EN: Add special designator-->
-  <BA.AddSpecialDesignator>添加特殊指示符</BA.AddSpecialDesignator>
+  <BA.AddSpecialDesignator>添加特殊指令</BA.AddSpecialDesignator>
   <!--EN: Add Special Designator-->
-  <BA.AddSpecialDesignatorTitle>添加特殊指示符</BA.AddSpecialDesignatorTitle>
+  <BA.AddSpecialDesignatorTitle>添加特殊指令</BA.AddSpecialDesignatorTitle>
   <!--EN: Background transparency-->
   <BA.BackgroundAlpha>背景透明度</BA.BackgroundAlpha>
   <!--EN: Beauty-->
@@ -43,7 +43,7 @@
   <!--EN: Label-->
   <BA.Label>标签</BA.Label>
   <!--EN: Loading Better Architect ...-->
-  <BA.LoadingLabel>正在加载更好的架构师...</BA.LoadingLabel>
+  <BA.LoadingLabel>正在加载 Better Architect...</BA.LoadingLabel>
   <!--EN: Max power output-->
   <BA.MaxPowerOutput>最大功率输出</BA.MaxPowerOutput>
   <!--EN: Menu height-->
@@ -53,11 +53,11 @@
   <!--EN: Move speed-->
   <BA.MoveSpeed>移动速度</BA.MoveSpeed>
   <!--EN: No categories available-->
-  <BA.NoCategoriesAvailable>没有可用的类别</BA.NoCategoriesAvailable>
+  <BA.NoCategoriesAvailable>没有可用的分类</BA.NoCategoriesAvailable>
   <!--EN: There is nothing available to build yet.-->
   <BA.NothingAvailableToBuild>尚无可用建造项目</BA.NothingAvailableToBuild>
   <!--EN: Edit parent category visibility-->
-  <BA.OpenParentVisibility>编辑父类别可见性</BA.OpenParentVisibility>
+  <BA.OpenParentVisibility>编辑父分类可见性</BA.OpenParentVisibility>
   <!--EN: Power consumption-->
   <BA.PowerConsumption>电力消耗</BA.PowerConsumption>
   <!--EN: Recreation power-->
@@ -73,25 +73,25 @@
   <!--EN: Showing {0} / {1}-->
   <BA.SearchShowing>显示 {0} / {1}</BA.SearchShowing>
   <!--EN: Optional edit-mode tools for customizing parent/child categories and designator layout.-->
-  <BA.SettingsIntro>用于自定义父/子类别和指示符布局的可选编辑模式工具。</BA.SettingsIntro>
+  <BA.SettingsIntro>用于自定义父/子分类和指令布局的可选编辑模式工具。</BA.SettingsIntro>
   <!--EN: Skill required-->
   <BA.SkillRequired>所需技能</BA.SkillRequired>
   <!--EN: Checked parent categories are visible. Uncheck to hide from Architect tabs.-->
-  <BA.SkipParentCategoriesDesc>选中的父类别可见。取消选中可从 Architect 选项卡中隐藏。</BA.SkipParentCategoriesDesc>
+  <BA.SkipParentCategoriesDesc>选中的父分类可见。取消选中可从建筑选项卡中隐藏。</BA.SkipParentCategoriesDesc>
   <!--EN: Parent Category Rendering-->
-  <BA.SkipParentCategoriesTitle>父类别渲染</BA.SkipParentCategoriesTitle>
+  <BA.SkipParentCategoriesTitle>父分类渲染</BA.SkipParentCategoriesTitle>
   <!--EN: Add buildable or special designator-->
-  <BA.TooltipAddBuildableOrSpecialDesignator>添加可构建或特殊指示符</BA.TooltipAddBuildableOrSpecialDesignator>
+  <BA.TooltipAddBuildableOrSpecialDesignator>添加可建造项或特殊指令</BA.TooltipAddBuildableOrSpecialDesignator>
   <!--EN: Add category to this parent-->
-  <BA.TooltipAddCategoryToParent>向该父级添加类别</BA.TooltipAddCategoryToParent>
+  <BA.TooltipAddCategoryToParent>向该父级添加分类</BA.TooltipAddCategoryToParent>
   <!--EN: Remove designator-->
-  <BA.TooltipRemoveDesignator>删除指示符</BA.TooltipRemoveDesignator>
+  <BA.TooltipRemoveDesignator>移除指令</BA.TooltipRemoveDesignator>
   <!--EN: Remove selected child category-->
-  <BA.TooltipRemoveSelectedChildCategory>删除选定的子类别</BA.TooltipRemoveSelectedChildCategory>
+  <BA.TooltipRemoveSelectedChildCategory>移除所选子分类</BA.TooltipRemoveSelectedChildCategory>
   <!--EN: Reset categories for this parent-->
-  <BA.TooltipResetCategoriesForParent>重置该父级的类别</BA.TooltipResetCategoriesForParent>
+  <BA.TooltipResetCategoriesForParent>重置该父级的分类</BA.TooltipResetCategoriesForParent>
   <!--EN: Reset designator overrides for selected category-->
-  <BA.TooltipResetDesignatorsForSelectedCategory>重置所选类别的指示符覆盖</BA.TooltipResetDesignatorsForSelectedCategory>
+  <BA.TooltipResetDesignatorsForSelectedCategory>重置所选分类的指令覆盖</BA.TooltipResetDesignatorsForSelectedCategory>
   <!--EN: Total storage capacity-->
   <BA.TotalStorageCapacity>总存储容量</BA.TotalStorageCapacity>
   <!--EN: Use custom floor menu-->

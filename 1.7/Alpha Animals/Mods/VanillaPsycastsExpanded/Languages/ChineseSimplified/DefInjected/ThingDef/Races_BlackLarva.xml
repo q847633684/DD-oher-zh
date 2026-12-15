@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The juvenile form of a black hive insectoid, larva are harmless, slow and easy to kill. After some time has passed, it undergoes a metamorphosis, turning into an adult black hive insectoid. There is no way to tell what kind of insect will crawl out of its cocoon.-->
-  <AA_BlackLarvae.description>The juvenile form of a black hive insectoid, larva are harmless, slow and easy to kill. After some time has passed, it undergoes a metamorphosis, turning into an adult black hive insectoid. There is no way to tell what kind of insect will crawl out of its cocoon.</AA_BlackLarvae.description>
+  <AA_BlackLarvae.description>黑巢虫族的幼虫形态。幼虫无害、行动迟缓且容易击杀。经过一段时间后，它会经历蜕变，成长为一只成年黑巢虫族。谁也无法预料茧里会爬出哪一种虫族。</AA_BlackLarvae.description>
   <!--EN: black larvae-->
-  <AA_BlackLarvae.label>black larvae</AA_BlackLarvae.label>
+  <AA_BlackLarvae.label>黑巢幼虫</AA_BlackLarvae.label>
   <!--EN: head claw-->
-  <AA_BlackLarvae.tools.0.label>head claw</AA_BlackLarvae.tools.0.label>
+  <AA_BlackLarvae.tools.0.label>头螯</AA_BlackLarvae.tools.0.label>
 </LanguageData>

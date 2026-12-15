@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: claw-->
-  <AA_MechanicalClaw.label>claw</AA_MechanicalClaw.label>
+  <AA_MechanicalClaw.label>机械爪</AA_MechanicalClaw.label>
   <!--EN: wing blade-->
-  <AA_MechanoidWing.label>wing blade</AA_MechanoidWing.label>
+  <AA_MechanoidWing.label>翼刃</AA_MechanoidWing.label>
   <!--EN: rear metallic plating-->
-  <AA_TankPlateFifth.label>rear metallic plating</AA_TankPlateFifth.label>
+  <AA_TankPlateFifth.label>后部金属装甲板</AA_TankPlateFifth.label>
   <!--EN: frontal metallic plating-->
-  <AA_TankPlateFirst.label>frontal metallic plating</AA_TankPlateFirst.label>
+  <AA_TankPlateFirst.label>前部金属装甲板</AA_TankPlateFirst.label>
   <!--EN: auxiliary central metallic plating-->
-  <AA_TankPlateFourth.label>auxiliary central metallic plating</AA_TankPlateFourth.label>
+  <AA_TankPlateFourth.label>中部辅助金属装甲板</AA_TankPlateFourth.label>
   <!--EN: auxiliary frontal metallic plating-->
-  <AA_TankPlateSecond.label>auxiliary frontal metallic plating</AA_TankPlateSecond.label>
+  <AA_TankPlateSecond.label>前部辅助金属装甲板</AA_TankPlateSecond.label>
   <!--EN: auxiliary rear metallic plating-->
-  <AA_TankPlateSixth.label>auxiliary rear metallic plating</AA_TankPlateSixth.label>
+  <AA_TankPlateSixth.label>后部辅助金属装甲板</AA_TankPlateSixth.label>
   <!--EN: central metallic plating-->
-  <AA_TankPlateThird.label>central metallic plating</AA_TankPlateThird.label>
+  <AA_TankPlateThird.label>中部金属装甲板</AA_TankPlateThird.label>
   <!--EN: turret-->
-  <AA_TankTurret.label>turret</AA_TankTurret.label>
+  <AA_TankTurret.label>炮塔</AA_TankTurret.label>
 </LanguageData>

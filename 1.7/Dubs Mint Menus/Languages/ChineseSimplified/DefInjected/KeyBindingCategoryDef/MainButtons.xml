@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Keybinds for Dubs Mint Menus.-->
-  <MintMenus.description>Keybinds for Dubs Mint Menus.</MintMenus.description>
+  <MintMenus.description>Dubs Mint 菜单的快捷键。</MintMenus.description>
   <!--EN: Mint Menus-->
-  <MintMenus.label>Mint Menus</MintMenus.label>
+  <MintMenus.label>Mint 菜单</MintMenus.label>
 </LanguageData>

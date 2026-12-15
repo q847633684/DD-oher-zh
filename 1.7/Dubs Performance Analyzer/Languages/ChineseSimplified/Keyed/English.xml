@@ -3,31 +3,31 @@
   <!--EN: Fix Everything-->
   <FixEverything>修复一切</FixEverything>
   <!--EN: Profile-->
-  <devoptions.heading>轮廓</devoptions.heading>
+  <devoptions.heading>性能分析</devoptions.heading>
   <!--EN: Assembly-->
-  <devoptions.input.assembly>集会</devoptions.input.assembly>
+  <devoptions.input.assembly>程序集</devoptions.input.assembly>
   <!--EN: Method-->
   <devoptions.input.method>方法</devoptions.input.method>
   <!--EN: Method Harmony-->
-  <devoptions.input.methodharmony>方法和谐</devoptions.input.methodharmony>
+  <devoptions.input.methodharmony>方法 Harmony 补丁</devoptions.input.methodharmony>
   <!--EN: Method Internals-->
   <devoptions.input.methodinternal>方法内部结构</devoptions.input.methodinternal>
   <!--EN: Subclass of Type-->
   <devoptions.input.subclasses>类型的子类</devoptions.input.subclasses>
   <!--EN: Type Harmony-->
-  <devoptions.input.typeharmony>类型和谐</devoptions.input.typeharmony>
+  <devoptions.input.typeharmony>类型 Harmony 补丁</devoptions.input.typeharmony>
   <!--EN: Tick-->
-  <devoptions.patchtype.tick>打钩</devoptions.patchtype.tick>
+  <devoptions.patchtype.tick>Tick</devoptions.patchtype.tick>
   <!--EN: Update-->
   <devoptions.patchtype.update>更新</devoptions.patchtype.update>
   <!--EN: Frame-->
-  <dpa.frame>框架</dpa.frame>
+  <dpa.frame>帧</dpa.frame>
   <!--EN: Colonist Bar OnGUI-->
-  <entry.gui.colonistbar>殖民者酒吧 OnGUI</entry.gui.colonistbar>
+  <entry.gui.colonistbar>殖民者栏 OnGUI</entry.gui.colonistbar>
   <!--EN: The colonist bar along the top of the screen-->
   <entry.gui.colonistbar.tooltip>屏幕顶部的殖民者栏</entry.gui.colonistbar.tooltip>
   <!--EN: Do Tabs-->
-  <entry.gui.dotabs>做标签</entry.gui.dotabs>
+  <entry.gui.dotabs>检查标签页 (DoTabs)</entry.gui.dotabs>
   <!--EN: The inspect pane which opens up upon selecting a thing-->
   <entry.gui.dotabs.tooltip>选择某事物后打开的检查窗格</entry.gui.dotabs.tooltip>
   <!--EN: Game Component OnGUI-->
@@ -35,13 +35,13 @@
   <!--EN: The GUI methods for each gamecomponent-->
   <entry.gui.gamecomponent.tooltip>每个游戏组件的 GUI 方法</entry.gui.gamecomponent.tooltip>
   <!--EN: Resource Readout OnGUI-->
-  <entry.gui.resourcereadout>GUI 上的资源读出</entry.gui.resourcereadout>
+  <entry.gui.resourcereadout>资源列表 OnGUI</entry.gui.resourcereadout>
   <!--EN: The UI function for the resource readout on the left of the screen-->
-  <entry.gui.resourcereadout.tooltip>屏幕左侧资源读出的 UI 功能</entry.gui.resourcereadout.tooltip>
+  <entry.gui.resourcereadout.tooltip>屏幕左侧资源列表的 UI 绘制函数</entry.gui.resourcereadout.tooltip>
   <!--EN: ThingOverlayONGUI-->
-  <entry.gui.thingoverlay.ongui>ThingOverlayONGUI</entry.gui.thingoverlay.ongui>
+  <entry.gui.thingoverlay.ongui>物品覆盖层 OnGUI</entry.gui.thingoverlay.ongui>
   <!--EN: Thing overlay ONGUI-->
-  <entry.gui.thingoverlay.ongui.tooltip>事物覆盖ONGUI</entry.gui.thingoverlay.ongui.tooltip>
+  <entry.gui.thingoverlay.ongui.tooltip>物品覆盖层 OnGUI</entry.gui.thingoverlay.ongui.tooltip>
   <!--EN: UI Root OnGUI-->
   <entry.gui.uiroot>UI 根 OnGUI</entry.gui.uiroot>
   <!--EN: A variety of OnGUI methods for various types, including; UIRoot_Play, WindowStack, AlertsReadout, MainButtonsRoot-->
@@ -51,27 +51,27 @@
   <!--EN: The OnGUI method for the window stack, should show profiling for all active windows-->
   <entry.gui.windowstack.tooltip>窗口堆栈的 OnGUI 方法应显示所有活动窗口的分析</entry.gui.windowstack.tooltip>
   <!--EN: Custom Tick-->
-  <entry.tick.custom>自定义刻度</entry.tick.custom>
+  <entry.tick.custom>自定义 Tick</entry.tick.custom>
   <!--EN: Custom Profiled methods in the tick category-->
-  <entry.tick.custom.tooltip>勾选类别中的自定义分析方法</entry.tick.custom.tooltip>
+  <entry.tick.custom.tooltip>Tick 分类中的自定义分析方法</entry.tick.custom.tooltip>
   <!--EN: Game Component Tick-->
-  <entry.tick.gamecomponent>游戏组件勾选</entry.tick.gamecomponent>
+  <entry.tick.gamecomponent>游戏组件 Tick</entry.tick.gamecomponent>
   <!--EN: The Tick methods for each gamecomponent-->
   <entry.tick.gamecomponent.tooltip>每个游戏组件的 Tick 方法</entry.tick.gamecomponent.tooltip>
   <!--EN: Job Drivers-->
-  <entry.tick.jobdriver>工作驱动因素</entry.tick.jobdriver>
+  <entry.tick.jobdriver>工作驱动 (JobDriver)</entry.tick.jobdriver>
   <!--EN: A breakdown of what is occuring in each job as it is being executed by a pawn-->
-  <entry.tick.jobdriver.tooltip>每个作业由 pawn 执行时发生的情况的详细信息</entry.tick.jobdriver.tooltip>
+  <entry.tick.jobdriver.tooltip>人物执行各项工作任务时的详细耗时分解</entry.tick.jobdriver.tooltip>
   <!--EN: Job Giver-->
-  <entry.tick.jobgiver>工作给予者</entry.tick.jobgiver>
+  <entry.tick.jobgiver>工作分配器 (JobGiver)</entry.tick.jobgiver>
   <!--EN: All jobs which are manually looked for in the pawns thinktree, this includes work like satisfying needs, fleeing from danger, improving worn apparel etc-->
-  <entry.tick.jobgiver.tooltip>所有在棋子思维树中手动寻找的工作，包括满足需求、逃离危险、改进磨损的服装等工作</entry.tick.jobgiver.tooltip>
+  <entry.tick.jobgiver.tooltip>人物思维树中手动查找的所有任务，包括满足需求、逃离危险、更换更佳衣物等</entry.tick.jobgiver.tooltip>
   <!--EN: Lords-->
-  <entry.tick.lord>上议院</entry.tick.lord>
+  <entry.tick.lord>群体 AI (Lords)</entry.tick.lord>
   <!--EN: Lords are used for group AI, like weddings, raids, traders etc-->
-  <entry.tick.lord.tooltip>领主用于群体人工智能，如婚礼、突袭、商人等</entry.tick.lord.tooltip>
+  <entry.tick.lord.tooltip>Lord 用于群体 AI，如婚礼、袭击、商队等</entry.tick.lord.tooltip>
   <!--EN: Map Component Tick-->
-  <entry.tick.mapcomponent>地图组件勾选</entry.tick.mapcomponent>
+  <entry.tick.mapcomponent>地图组件 Tick</entry.tick.mapcomponent>
   <!--EN: The Tick method for Map Components-->
   <entry.tick.mapcomponent.tooltip>地图组件的 Tick 方法</entry.tick.mapcomponent.tooltip>
   <!--EN: Needs-->
@@ -83,49 +83,49 @@
   <!--EN: Shows a variety of methods which are used in pathfinding-->
   <entry.tick.pathfinder.tooltip>显示寻路中使用的各种方法</entry.tick.pathfinder.tooltip>
   <!--EN: Pawn Tick-->
-  <entry.tick.pawn>典当蜱虫</entry.tick.pawn>
+  <entry.tick.pawn>人物 Tick 耗时</entry.tick.pawn>
   <!--EN: The variety of methods which are called on Pawn:Tick, including a variety of trackers-->
   <entry.tick.pawn.tooltip>Pawn:Tick 上调用的各种方法，包括各种跟踪器</entry.tick.pawn.tooltip>
   <!--EN: Pawn Generation-->
-  <entry.tick.pawngen>典当一代</entry.tick.pawngen>
+  <entry.tick.pawngen>人物生成</entry.tick.pawngen>
   <!--EN: Shows methods around PawnGen and generation of pawns for raids-->
-  <entry.tick.pawngen.tooltip>展示有关 PawnGen 的方法以及用于袭击的 pawn 生成</entry.tick.pawngen.tooltip>
+  <entry.tick.pawngen.tooltip>显示与 PawnGen 及袭击人物生成相关的方法</entry.tick.pawngen.tooltip>
   <!--EN: Rooms-->
-  <entry.tick.room>客房</entry.tick.room>
+  <entry.tick.room>房间</entry.tick.room>
   <!--EN: The method which is responsible for the updating of room stats-->
   <entry.tick.room.tooltip>负责更新房间统计信息的方法</entry.tick.room.tooltip>
   <!--EN: Single Tick-->
-  <entry.tick.single>单勾</entry.tick.single>
+  <entry.tick.single>单次 Tick</entry.tick.single>
   <!--EN: A variety of tick methods, including; World, History, FilthMonitor, Storyteller-->
-  <entry.tick.single.tooltip>多种勾选方法，包括；世界、历史、FilthMonitor、讲故事的人</entry.tick.single.tooltip>
+  <entry.tick.single.tooltip>多种 Tick 方法，包括 World、History、FilthMonitor、故事叙述者</entry.tick.single.tooltip>
   <!--EN: Statistics-->
   <entry.tick.stats>统计数据</entry.tick.stats>
   <!--EN: A variety of methods which are used to calculate and looking up stat-based values-->
   <entry.tick.stats.tooltip>多种用于计算和查找基于统计的值的方法</entry.tick.stats.tooltip>
   <!--EN: Storyteller and Incidents-->
-  <entry.tick.storyteller>讲故事的人和事件</entry.tick.storyteller>
+  <entry.tick.storyteller>故事叙述者与事件</entry.tick.storyteller>
   <!--EN: A variety of methods relating to both incident and quest generation-->
   <entry.tick.storyteller.tooltip>与事件和任务生成相关的多种方法</entry.tick.storyteller.tooltip>
   <!--EN: Thing Comps-->
-  <entry.tick.thingcomp>事物比较</entry.tick.thingcomp>
+  <entry.tick.thingcomp>物品组件 (ThingComps)</entry.tick.thingcomp>
   <!--EN: Thing comps, these can be added to any ThingWithComp, this collects them all into one category-->
-  <entry.tick.thingcomp.tooltip>事物组合，这些可以添加到任何 ThingWithComp，这会将它们全部收集到一个类别中</entry.tick.thingcomp.tooltip>
+  <entry.tick.thingcomp.tooltip>可附加到任意 ThingWithComp 的物品组件，全部归集于此分类</entry.tick.thingcomp.tooltip>
   <!--EN: Tick Things-->
-  <entry.tick.things>勾选事物</entry.tick.things>
+  <entry.tick.things>物品 Tick</entry.tick.things>
   <!--EN: Profiles the ticking methods of various things on the map-->
-  <entry.tick.things.tooltip>描述地图上各种事物的勾选方法</entry.tick.things.tooltip>
+  <entry.tick.things.tooltip>分析地图上各类物品的 Tick 方法</entry.tick.things.tooltip>
   <!--EN: ThinkNodes-->
   <entry.tick.thinknodes>思考节点</entry.tick.thinknodes>
   <!--EN: ThinkNodes are basically sets of general job givers filtered in an ai tree, like satisfying needs, optimizing apparel, fleeing, work is all combined in a single JobGiver_Work which can be individually profiled by looking at the Work Giver profiler tab-->
   <entry.tick.thinknodes.tooltip>ThinkNode 基本上是在 ai 树中过滤的一般工作提供者的集合，例如满足需求、优化服装、逃离，工作全部组合在单个 JobGiver_Work 中，可以通过查看“工作提供者分析器”选项卡来单独分析该工作提供者</entry.tick.thinknodes.tooltip>
   <!--EN: Work Giver-->
-  <entry.tick.workgiver>工作给予者</entry.tick.workgiver>
+  <entry.tick.workgiver>工作分配器 (WorkGiver)</entry.tick.workgiver>
   <!--EN: Work Giver is only jobs done for work, that means all the jobs listed in the Work tab, this does not include jobs run by the ai for things like satisfying needs or optimizing apparel, those can be found in the ThinkNodes profile tab-->
   <entry.tick.workgiver.tooltip>Work Giver 仅是为工作而完成的工作，这意味着“工作”选项卡中列出的所有工作，这不包括人工智能为满足需求或优化服装等而运行的工作，这些工作可以在 ThinkNodes 配置文件选项卡中找到</entry.tick.workgiver.tooltip>
   <!--EN: World Tick-->
-  <entry.tick.world>世界蜱虫</entry.tick.world>
+  <entry.tick.world>世界 Tick</entry.tick.world>
   <!--EN: Tick methods for various world entries, such as; WorldPawns, Factions, Caravans-->
-  <entry.tick.world.tooltip>各种世界条目的勾选方法，例如； WorldPawns、派系、商队</entry.tick.world.tooltip>
+  <entry.tick.world.tooltip>各类世界条目的 Tick 方法，例如 WorldPawns、派系、远行队</entry.tick.world.tooltip>
   <!--EN: Alerts-->
   <entry.update.alert>警报</entry.update.alert>
   <!--EN: The recalculate and draw methods for Alerts-->
@@ -147,11 +147,11 @@
   <!--EN: The Update method for each gamecomponent-->
   <entry.update.gamecomponent.tooltip>每个游戏组件的 Update 方法</entry.update.gamecomponent.tooltip>
   <!--EN: Harmony Patches-->
-  <entry.update.harmonypatches>和谐补丁</entry.update.harmonypatches>
+  <entry.update.harmonypatches>Harmony 补丁</entry.update.harmonypatches>
   <!--EN: Harmony patches added by mods (Prefixes and Postfixes only)-->
   <entry.update.harmonypatches.tooltip>mod 添加的 Harmony 补丁（仅限前缀和后缀）</entry.update.harmonypatches.tooltip>
   <!--EN: Harmony Transpilers-->
-  <entry.update.harmonytranspilers>和谐转译器</entry.update.harmonytranspilers>
+  <entry.update.harmonytranspilers>Harmony 转译器</entry.update.harmonytranspilers>
   <!--EN: Shows a semi-accurate profiling of all Harmony Transpilers, there is a writeup in the Wiki going into detail about it-->
   <entry.update.harmonytranspilers.tooltip>显示所有 Harmony Transpilers 的半准确分析，Wiki 中有一篇文章详细介绍了它</entry.update.harmonytranspilers.tooltip>
   <!--EN: Info Card-->
@@ -163,27 +163,27 @@
   <!--EN: The Update method for Map Components-->
   <entry.update.mapcomponent.tooltip>地图组件的Update方法</entry.update.mapcomponent.tooltip>
   <!--EN: MapDrawer-->
-  <entry.update.mapdrawer>地图抽屉</entry.update.mapdrawer>
+  <entry.update.mapdrawer>地图绘制器 (MapDrawer)</entry.update.mapdrawer>
   <!--EN: Draw method on each map section layer-->
   <entry.update.mapdrawer.tooltip>每个地图剖面图层上的绘制方法</entry.update.mapdrawer.tooltip>
   <!--EN: Pawn Renderer-->
-  <entry.update.pawnrenderer>Pawn 渲染器</entry.update.pawnrenderer>
+  <entry.update.pawnrenderer>人物渲染器 (PawnRenderer)</entry.update.pawnrenderer>
   <!--EN: Shows the pawnrenderer function, which is responsible for the renderering of pawns and apparel-->
-  <entry.update.pawnrenderer.tooltip>显示 pawnrenderer 函数，该函数负责 pawn 和服装的渲染</entry.update.pawnrenderer.tooltip>
+  <entry.update.pawnrenderer.tooltip>显示 PawnRenderer 函数，负责渲染人物和衣物</entry.update.pawnrenderer.tooltip>
   <!--EN: Root-->
   <entry.update.root>根</entry.update.root>
   <!--EN: Various root methods-->
   <entry.update.root.tooltip>多种root方法</entry.update.root.tooltip>
   <!--EN: Draw Printed Things-->
-  <entry.update.sectionlayer.thingsdrawlayer>绘制印刷物</entry.update.sectionlayer.thingsdrawlayer>
+  <entry.update.sectionlayer.thingsdrawlayer>绘制静态网格物品</entry.update.sectionlayer.thingsdrawlayer>
   <!--EN: Profile how long each thing takes to print-->
-  <entry.update.sectionlayer.thingsdrawlayer.tooltip>描述每件事情的打印时间</entry.update.sectionlayer.thingsdrawlayer.tooltip>
+  <entry.update.sectionlayer.thingsdrawlayer.tooltip>分析每个物品写入地图静态网格的耗时</entry.update.sectionlayer.thingsdrawlayer.tooltip>
   <!--EN: Section Layer Things-->
-  <entry.update.sectionlayerthings>剖面层事物</entry.update.sectionlayerthings>
+  <entry.update.sectionlayerthings>区块图层物品</entry.update.sectionlayerthings>
   <!--EN: More in-depth profiling of Section layers, including mesh creation and the TakePrintFrom function-->
   <entry.update.sectionlayerthings.tooltip>对剖面层进行更深入的分析，包括网格创建和 TakePrintFrom 函数</entry.update.sectionlayerthings.tooltip>
   <!--EN: Sections-->
-  <entry.update.sections>部分</entry.update.sections>
+  <entry.update.sections>地图区块</entry.update.sections>
   <!--EN: Shows the regenerate method for SectionLayers (sectionlayers are things like Snow, SunShadows, Zones)-->
   <entry.update.sections.tooltip>显示SectionLayers的重新生成方法（SectionLayers是诸如Snow、SunShadows、Zones之类的东西）</entry.update.sections.tooltip>
   <!--EN: Shooting and Combat-->
@@ -191,9 +191,9 @@
   <!--EN: Shows a variety of methods related to combat and shooting, including verbs, turrets, projectiles etc-->
   <entry.update.shooting.tooltip>展示了多种与战斗和射击相关的方法，包括动词、炮塔、投射物等</entry.update.shooting.tooltip>
   <!--EN: Thought Workers-->
-  <entry.update.thoughtworker>思想工作者</entry.update.thoughtworker>
+  <entry.update.thoughtworker>想法计算器 (ThoughtWorkers)</entry.update.thoughtworker>
   <!--EN: Thought Workers, these drive the updates of pawns thoughts-->
-  <entry.update.thoughtworker.tooltip>思想工作者，这些推动棋子思想的更新</entry.update.thoughtworker.tooltip>
+  <entry.update.thoughtworker.tooltip>ThoughtWorker，负责驱动人物想法与心情的更新</entry.update.thoughtworker.tooltip>
   <!--EN: Harmony Transpiled Methods-->
   <entry.update.transpilermethods>Harmony 转译方法</entry.update.transpilermethods>
   <!--EN: Profiles entire methods that have transpiler patches, doesn't show the impact of individual changes, only the whole method, a transpiler might change how often some code in a method runs, not just call extra methods, use to compare how a method runs before and after adding a mod that patches it-->
@@ -201,7 +201,7 @@
   <!--EN: UI Root Update-->
   <entry.update.uiroot>用户界面根更新</entry.update.uiroot>
   <!--EN: A variety of update methods for GUI-related functionality, such as; AlertsReadout, Messages, Tutor-->
-  <entry.update.uiroot.tooltip>GUI相关功能的多种更新方法，例如；警报读出、消息、导师</entry.update.uiroot.tooltip>
+  <entry.update.uiroot.tooltip>与 GUI 相关的各类更新方法，例如 AlertsReadout、Messages、Tutor</entry.update.uiroot.tooltip>
   <!--EN: Fix missing mod factions-->
   <fix.faction>修复缺失的模组派系</fix.faction>
   <!--EN: Removes all references to deleted factions in world objects. This will solve issues when removing factions mid-save-->
@@ -211,54 +211,54 @@
   <!--EN: This fixes the area manager trying to loop through null area classes from missing mods-->
   <fix.fixmodremoval.tooltip>这修复了区域管理器尝试循环遍历缺失模组中的空区域类的问题</fix.fixmodremoval.tooltip>
   <!--EN: Average-->
-  <logs.av>平均的</logs.av>
+  <logs.av>平均</logs.av>
   <!--EN: Sort the rows by the average (MS) the method is reaching-->
   <!--EN: Average time per tick or frame, in milliseconds, over the samples shown at the top. Includes the profiled methods it calls.-->
-  <logs.av.desc>按方法达到的平均值 (MS) 对行进行排序</logs.av.desc>
+  <logs.av.desc>按上方所示样本统计的每 Tick 或每帧平均耗时（毫秒），包含其调用的已分析方法。</logs.av.desc>
   <!--EN: Av Per Call-->
   <!--EN: Per Call-->
-  <logs.avpc>按每次通话</logs.avpc>
+  <logs.avpc>单次调用</logs.avpc>
   <!--EN: Sort the rows by the average per call (MS)-->
   <!--EN: Average time of a single call, in microseconds (us).-->
-  <logs.avpc.desc>按每次调用的平均值 (MS) 对行进行排序</logs.avpc.desc>
+  <logs.avpc.desc>单次调用的平均耗时（微秒，us）。</logs.avpc.desc>
   <!--EN: Average Per {0}-->
   <!--EN: Avg-->
-  <logs.avpu>平均 每 {0}</logs.avpu>
+  <logs.avpu>平均</logs.avpu>
   <!--EN: Calls-->
   <!--EN: Total Calls-->
-  <logs.calls>通话</logs.calls>
+  <logs.calls>总调用数</logs.calls>
   <!--EN: Sort the rows by total amount of calls-->
   <!--EN: Total number of calls over the samples shown at the top.-->
-  <logs.calls.desc>按调用总数对行进行排序</logs.calls.desc>
+  <logs.calls.desc>上方所示样本内的调用总次数。</logs.calls.desc>
   <!--EN: Av Calls Per {0}-->
   <!--EN: Calls-->
-  <logs.callspu>按 {0} 调用</logs.callspu>
+  <logs.callspu>调用数</logs.callspu>
   <!--EN: Sort the rows by average calls per {0}-->
   <!--EN: Average number of calls per {0}.-->
-  <logs.callspu.desc>按每个 {0} 的平均调用次数对行进行排序</logs.callspu.desc>
+  <logs.callspu.desc>每 {0} 的平均调用次数。</logs.callspu.desc>
   <!--EN: Max-->
-  <logs.max>最大限度</logs.max>
+  <logs.max>最大</logs.max>
   <!--EN: Sort the rows by the maximum (MS) peak the method has reached-->
   <!--EN: The most time the method took in a single tick or frame, in milliseconds, within the samples shown at the top.-->
-  <logs.max.desc>按方法已达到的最大 (MS) 峰值对行进行排序</logs.max.desc>
+  <logs.max.desc>上方所示样本内，该方法在单个 Tick 或单帧中的最高耗时（毫秒）。</logs.max.desc>
   <!--EN: Max For {0}-->
   <!--EN: Max-->
-  <logs.maxpu>最大值 {0}</logs.maxpu>
+  <logs.maxpu>最大</logs.maxpu>
   <!--EN: Name-->
-  <logs.name>姓名</logs.name>
+  <logs.name>名称</logs.name>
   <!--EN: Sort the rows in alphabetical order-->
   <!--EN: The profiled method. A small square before the name is a spike flag; hover the name to see what it means.-->
-  <logs.name.desc>按字母顺序对行进行排序</logs.name.desc>
+  <logs.name.desc>被分析的方法。名称前的小方块为峰值标记；悬停在名称上可查看其含义。</logs.name.desc>
   <!--EN: Percent-->
   <logs.percent>百分比</logs.percent>
   <!--EN: Sort the rows by relative percent in the category-->
   <!--EN: The method's share of the root shown at the top, averaged over the same samples. Includes the profiled methods it calls. The bar under each row shows its own time solid and the rest faded, in the same colour as the bar at the top.-->
-  <logs.percent.desc>按类别中的相对百分比对行进行排序</logs.percent.desc>
+  <logs.percent.desc>该方法在上方所示根节点中的耗时占比（按相同样本平均），包含其调用的已分析方法。每行下方的色条中，实色部分为其自身耗时，浅色部分为子调用耗时，颜色与顶部色条一致。</logs.percent.desc>
   <!--EN: Total-->
-  <logs.total>全部的</logs.total>
+  <logs.total>总计</logs.total>
   <!--EN: Sort the rows by total (MS) impact-->
   <!--EN: Total time over all the samples shown at the top, in milliseconds.-->
-  <logs.total.desc>按总 (MS) 影响对行进行排序</logs.total.desc>
+  <logs.total.desc>上方所示全部样本的总耗时（毫秒）。</logs.total.desc>
   <!--EN: Mod Name-->
   <panel.mod.name>模组名称</panel.mod.name>
   <!--EN: Open in Dnspy (requires the local path to be set)-->
@@ -280,11 +280,11 @@
   <!--EN: Optimize deep drills-->
   <performance.compdeepdrill>优化深钻</performance.compdeepdrill>
   <!--EN: Skips a check for the 'correct' stone under a drill, improves performance of drills when using pawns with high mining-->
-  <performance.compdeepdrill.tooltip>跳过对钻头下“正确”石头的检查，在使用高采矿量的 pawn 时提高钻头的性能</performance.compdeepdrill.tooltip>
+  <performance.compdeepdrill.tooltip>跳过深钻井下方对“正确”石材的检查，在使用高采矿技能殖民者时提升深钻井性能</performance.compdeepdrill.tooltip>
   <!--EN: Optimize pawn labels-->
-  <performance.drawlabelsfix>优化 pawn 标签</performance.drawlabelsfix>
+  <performance.drawlabelsfix>优化人物标签</performance.drawlabelsfix>
   <!--EN: Optimize the drawing of pawn and animal names in-map-->
-  <performance.drawlabelsfix.tooltip>优化地图中pawn和动物名称的绘制</performance.drawlabelsfix.tooltip>
+  <performance.drawlabelsfix.tooltip>优化地图中人物和动物名称标签的绘制</performance.drawlabelsfix.tooltip>
   <!--EN: Disable in-game music-->
   <performance.killaudio>禁用游戏内音乐</performance.killaudio>
   <!--EN: Prevent music player bugs by destructively prefixing the 'MusicManagerPlay:MusicUpdate' function-->
@@ -292,9 +292,9 @@
   <!--EN: Remove some stutters for raid AI-->
   <performance.lordnotifydamage>消除 Raid AI 的一些卡顿</performance.lordnotifydamage>
   <!--EN: Removes a redundant damage-notification check from the Lord toils 'LordToil_AssaultColony' and 'LordToil_AssaultColonySappers'-->
-  <performance.lordnotifydamage.tooltip>从领主劳作“LordToil_AssaultColony”和“LordToil_AssaultColonySappers”中删除了多余的损坏通知检查</performance.lordnotifydamage.tooltip>
+  <performance.lordnotifydamage.tooltip>从群体任务 LordToil_AssaultColony 和 LordToil_AssaultColonySappers 中移除多余的受伤通知检查</performance.lordnotifydamage.tooltip>
   <!--EN: Optimize roof jobgiver-->
-  <performance.roof>优化屋顶作业者</performance.roof>
+  <performance.roof>优化屋顶工作分配器</performance.roof>
   <!--EN: Caches when roofs are removed / need replacing, and preventing the jobgiver from running when no state has changed-->
   <performance.roof.tooltip>当屋顶被移除/需要更换时进行缓存，并在状态没有改变时阻止 jobgiver 运行</performance.roof.tooltip>
   <!--EN: Improve the speed of rendering for snow-->
@@ -304,7 +304,7 @@
   <!--EN: Cache ComfortableTemperatureRange-->
   <performance.tempcache>缓存舒适温度范围</performance.tempcache>
   <!--EN: Caches safe temperature range once per tick, reducing excess cpu load from spamming it for things like pathfinding-->
-  <performance.tempcache.tooltip>每个时钟周期缓存一次安全温度范围，减少因寻路等问题而产生的过多 CPU 负载</performance.tempcache.tooltip>
+  <performance.tempcache.tooltip>每 Tick 缓存一次安全温度范围，减少寻路等频繁查询造成的过高 CPU 负载</performance.tempcache.tooltip>
   <!--EN: Optimize drawing for walls and conduits-->
   <performance.wallsnconduits>优化墙壁和管道的绘图</performance.wallsnconduits>
   <!--EN: Set the mesh draw type for walls and conduits to 'MapMeshOnly'-->
@@ -330,7 +330,7 @@
   <!--EN: Disable FPS and TPS Counter-->
   <settings.disable.tps.counter>禁用 FPS 和 TPS 计数器</settings.disable.tps.counter>
   <!--EN: Dubs Discord-->
-  <settings.discord>配音不和谐</settings.discord>
+  <settings.discord>Dubs Discord</settings.discord>
   <!--EN: Path to Dnspy (Including the Exe)-->
   <settings.dnspy>Dnspy 路径（包括 Exe）</settings.dnspy>
   <!--EN: Enable log without debug mode-->
@@ -346,13 +346,13 @@
   <!--EN: Stat updates per second-->
   <settings.ups>每秒更新统计数据</settings.ups>
   <!--EN: Analyzer Wiki-->
-  <settings.wiki>分析器维基</settings.wiki>
+  <settings.wiki>分析器 Wiki</settings.wiki>
   <!--EN: GUI-->
-  <tab.gui>图形用户界面</tab.gui>
+  <tab.gui>GUI</tab.gui>
   <!--EN: Methods which are run on gui-->
   <tab.gui.desc>在 gui 上运行的方法</tab.gui.desc>
   <!--EN: Modder-->
-  <tab.modder>泥</tab.modder>
+  <tab.modder>模组作者</tab.modder>
   <!--EN: Methods which have been added by modders via Analyzer.xml-->
   <tab.modder.desc>模组作者通过Analyzer.xml 添加的方法</tab.modder.desc>
   <!--EN: Settings-->
@@ -360,9 +360,9 @@
   <!--EN: Enable and disable optional settings which effect which information is displayed-->
   <tab.settings.desc>启用和禁用影响显示信息的可选设置</tab.settings.desc>
   <!--EN: Tick-->
-  <tab.tick>打钩</tab.tick>
+  <tab.tick>Tick</tab.tick>
   <!--EN: Methods which are tick based-->
-  <tab.tick.desc>基于刻度的方法</tab.tick.desc>
+  <tab.tick.desc>基于 Tick 的方法</tab.tick.desc>
   <!--EN: Update-->
   <tab.update>更新</tab.update>
   <!--EN: Methods which are update based-->
@@ -382,185 +382,193 @@
   <!--EN: Search by name or time to filter which entries show-->
   <top.search>按名称或时间搜索以过滤显示的条目</top.search>
   <!--EN: This will show your ticks per second, ticks are the metric the game uses to quantiy time passing, multiple ticks can happen per second, the game aims to reach 60tps at 1x-->
-  <top.tps.tip>这将显示每秒的滴答数，滴答数是游戏用来量化时间流逝的指标，每秒可能会发生多个滴答数，游戏的目标是在 1x 下达到 60tps</top.tps.tip>
+  <top.tps.tip>显示每秒 Tick 数（TPS）。Tick 是游戏用于衡量时间流逝的单位，一秒内可执行多次 Tick，1 倍速下游戏目标为 60 TPS</top.tps.tip>
   <!--EN: Frame map: where the work in this tab happens inside one average frame of {0} ms ({1} fps, last {2} frames)-->
-  <frame.heading>Frame map: where the work in this tab happens inside one average frame of {0} ms ({1} fps, last {2} frames)</frame.heading>
+  <frame.heading>帧视图：当前选项卡的工作在一个平均帧（{0} ms，{1} fps，最近 {2} 帧）中的分布</frame.heading>
   <!--EN: A flame graph of one average frame, all on the same scale. The top bar is the engine's own breakdown: PollEvents, GameUpdate, CaptureFrame, other engine work, and waiting for the next frame. Under the part where this tab's root runs is the root itself, and under that the rows of this list, each by its own time. So the widths show how much of the whole frame what you are looking at really costs.-->
-  <frame.heading.tip>A flame graph of one average frame, all on the same scale. The top bar is the engine's own breakdown: PollEvents, GameUpdate, CaptureFrame, other engine work, and waiting for the next frame. Under the part where this tab's root runs is the root itself, and under that the rows of this list, each by its own time. So the widths show how much of the whole frame what you are looking at really costs.</frame.heading.tip>
+  <frame.heading.tip>单个平均帧的火焰图，所有部分采用同一比例尺。顶部色条为引擎自身的耗时分解：PollEvents、GameUpdate、CaptureFrame、其他引擎工作以及等待下一帧。在本选项卡根节点运行的位置下方是根节点本身，其下方则是此列表中的各行（按各自自身耗时排列）。因此，色条宽度直观反映了当前查看内容占整帧的真实开销。</frame.heading.tip>
   <!--EN: This tab-->
-  <frame.label.tab>This tab</frame.label.tab>
+  <frame.label.tab>当前选项卡</frame.label.tab>
   <!--EN: Game ticks-->
-  <frame.label.ticks>Game ticks</frame.label.ticks>
+  <frame.label.ticks>游戏 Tick</frame.label.ticks>
   <!--EN: Frame update-->
-  <frame.label.update>Frame update</frame.label.update>
+  <frame.label.update>帧更新</frame.label.update>
   <!--EN: Whole frame-->
-  <frame.label.whole>Whole frame</frame.label.whole>
+  <frame.label.whole>整帧</frame.label.whole>
   <!--EN: {0}: {1} ms per {2}{3} = {4} ms per frame, {5} of the frame. It runs inside GameUpdate.-->
-  <frame.root.tip>{0}: {1} ms per {2}{3} = {4} ms per frame, {5} of the frame. It runs inside GameUpdate.</frame.root.tip>
+  <frame.root.tip>{0}：每 {2} {1} ms{3} = 每帧 {4} ms，占整帧的 {5}。运行于 GameUpdate 内部。</frame.root.tip>
   <!--EN: {0}\n{1} ms per {2} of its own time{3} = {4} ms per frame.\n{5} of the {6}, {7} of the whole frame.-->
-  <frame.row.tip>{0}\n{1} ms per {2} of its own time{3} = {4} ms per frame.\n{5} of the {6}, {7} of the whole frame.</frame.row.tip>
+  <frame.row.tip>{0}
+自身耗时：每 {2} {1} ms{3} = 每帧 {4} ms。
+占 {6} 的 {5}，占整帧的 {7}。</frame.row.tip>
   <!--EN: {0}\n{1} ms per frame, {2} of the frame-->
-  <frame.segment.tip>{0}\n{1} ms per frame, {2} of the frame</frame.segment.tip>
+  <frame.segment.tip>{0}
+每帧 {1} ms，占整帧的 {2}</frame.segment.tip>
   <!--EN: This tab: {0}, {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6})-->
-  <frame.tab.heading>This tab: {0}, {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6})</frame.tab.heading>
+  <frame.tab.heading>当前选项卡：{0}，每 {2} {1} ms（最近 {3} {4} 平均）。各行合计：{5} ms ({6})</frame.tab.heading>
   <!--EN: Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once. The bar under each row uses the same colour as its part of the flame graph above.-->
-  <frame.tab.heading.tip>Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once. The bar under each row uses the same colour as its part of the flame graph above.</frame.tab.heading.tip>
+  <frame.tab.heading.tip>此选项卡中的所有数值均为最近 {0} {1}（最多 2,000）的平均值，且仅统计 {2} 内部的调用。在其外部发生的调用不计入此处。
+
+下方各行共占用了其中的 {3} ms（每行仅计入自身耗时一次）。每行下方的色条颜色与上方火焰图中对应的部分一致。</frame.tab.heading.tip>
   <!--EN: x {0} ticks per frame-->
-  <frame.ticksperframe>x {0} ticks per frame</frame.ticksperframe>
+  <frame.ticksperframe>x 每帧 {0} 个 Tick</frame.ticksperframe>
   <!--EN: CaptureFrame: building the frame to draw, including the map, the world and the interface (OnGUI).-->
-  <frame.tip.capture>CaptureFrame: building the frame to draw, including the map, the world and the interface (OnGUI).</frame.tip.capture>
+  <frame.tip.capture>CaptureFrame：构建待绘制的帧，包括地图、世界和界面（OnGUI）。</frame.tip.capture>
   <!--EN: Other engine work: everything else the engine does each frame, such as GPU memory and render queue work.-->
-  <frame.tip.other>Other engine work: everything else the engine does each frame, such as GPU memory and render queue work.</frame.tip.other>
+  <frame.tip.other>其他引擎工作：引擎每帧执行的其余任务，例如显存管理和渲染队列处理。</frame.tip.other>
   <!--EN: PollEvents: the engine reading window, mouse and keyboard events.-->
-  <frame.tip.poll>PollEvents: the engine reading window, mouse and keyboard events.</frame.tip.poll>
+  <frame.tip.poll>PollEvents：引擎读取窗口、鼠标和键盘事件。</frame.tip.poll>
   <!--EN: GameUpdate: the game's update. Root_Play.Update and every game tick run in here.-->
-  <frame.tip.update>GameUpdate: the game's update. Root_Play.Update and every game tick run in here.</frame.tip.update>
+  <frame.tip.update>GameUpdate：游戏主更新。Root_Play.Update 与所有游戏 Tick 均在此运行。</frame.tip.update>
   <!--EN: Waiting for the next frame: the main thread is idle, held back by vsync or the frame rate cap. This is not a cost; it is the headroom left before the game would drop below that rate.-->
-  <frame.tip.waiting>Waiting for the next frame: the main thread is idle, held back by vsync or the frame rate cap. This is not a cost; it is the headroom left before the game would drop below that rate.</frame.tip.waiting>
+  <frame.tip.waiting>等待下一帧：主线程处于空闲状态，受垂直同步或帧率上限限制。这并非性能开销，而是游戏掉帧前的剩余性能余量。</frame.tip.waiting>
   <!--EN: waiting for next frame-->
-  <frame.waiting>waiting for next frame</frame.waiting>
+  <frame.waiting>等待下一帧</frame.waiting>
   <!--EN: Frame Profiler-->
-  <frameprofiler.button>Frame Profiler</frameprofiler.button>
+  <frameprofiler.button>帧分析器</frameprofiler.button>
   <!--EN: Open the game's built-in Frame Profiler. Turn on "Mirror timings to the vanilla Frame Profiler" in Settings to see Analyzer's timings in it too.-->
-  <frameprofiler.button.tip>Open the game's built-in Frame Profiler. Turn on "Mirror timings to the vanilla Frame Profiler" in Settings to see Analyzer's timings in it too.</frameprofiler.button.tip>
+  <frameprofiler.button.tip>打开游戏内置的帧分析器。在设置中开启“将耗时镜像至原版帧分析器”，即可在其中同时查看本分析器的耗时数据。</frameprofiler.button.tip>
   <!--EN: Open the Frame Profiler-->
-  <frameprofiler.open>Open the Frame Profiler</frameprofiler.open>
+  <frameprofiler.open>打开帧分析器</frameprofiler.open>
   <!--EN: {0}  ({1})-->
   <group.heading>{0}  ({1})</group.heading>
   <!--EN: All of this mod's rows. The values are the totals of its rows, and the groups follow the column you sort by. Click to collapse or expand.-->
-  <group.tip>All of this mod's rows. The values are the totals of its rows, and the groups follow the column you sort by. Click to collapse or expand.</group.tip>
+  <group.tip>此模组的所有条目。数值为其下各行的总计，分组排序跟随当前排序列。点击可折叠或展开。</group.tip>
   <!--EN: Unknown mod-->
-  <group.unknown>Unknown mod</group.unknown>
+  <group.unknown>未知模组</group.unknown>
   <!--EN: Click to sort by this column.-->
-  <logs.header.clicktosort>Click to sort by this column.</logs.header.clicktosort>
+  <logs.header.clicktosort>点击按此列排序。</logs.header.clicktosort>
   <!--EN: Rows shown add up to {0} ms at their highest.-->
-  <logs.header.maxtotal>Rows shown add up to {0} ms at their highest.</logs.header.maxtotal>
+  <logs.header.maxtotal>当前显示各行的峰值总计为 {0} ms。</logs.header.maxtotal>
   <!--EN: Rows shown add up to {0} ms.-->
-  <logs.header.mstotal>Rows shown add up to {0} ms.</logs.header.mstotal>
+  <logs.header.mstotal>当前显示各行总计为 {0} ms。</logs.header.mstotal>
   <!--EN: Rows shown use {0} of the root, counting each row's own time once.-->
-  <logs.header.percenttotal>Rows shown use {0} of the root, counting each row's own time once.</logs.header.percenttotal>
+  <logs.header.percenttotal>当前显示各行共占根节点的 {0}（每行仅计入自身耗时一次）。</logs.header.percenttotal>
   <!--EN: Sorted by this column. Click again for the default order.-->
-  <logs.header.sorted>Sorted by this column. Click again for the default order.</logs.header.sorted>
+  <logs.header.sorted>当前按此列排序。再次点击恢复默认顺序。</logs.header.sorted>
   <!--EN: Solid: {0} ms of its own time ({1} of the root). Faded: {2} ms including the profiled methods it calls ({3}). Averages over {4} samples, on the same scale as the bar at the top.-->
-  <logs.rowbar.tip>Solid: {0} ms of its own time ({1} of the root). Faded: {2} ms including the profiled methods it calls ({3}). Averages over {4} samples, on the same scale as the bar at the top.</logs.rowbar.tip>
+  <logs.rowbar.tip>实色：自身耗时 {0} ms（占根节点的 {1}）。浅色：含所调用已分析方法的总耗时 {2} ms（{3}）。取自 {4} 个样本的平均值，与顶部色条同比例尺。</logs.rowbar.tip>
   <!--EN: Spikes-->
-  <logs.spikes>Spikes</logs.spikes>
+  <logs.spikes>峰值</logs.spikes>
   <!--EN: How many runs in the samples shown at the top were spikes: over 1 ms and over 5 times the method's usual run. Hover a row's count for the details, including methods that run on a steady interval.-->
-  <logs.spikes.desc>How many runs in the samples shown at the top were spikes: over 1 ms and over 5 times the method's usual run. Hover a row's count for the details, including methods that run on a steady interval.</logs.spikes.desc>
+  <logs.spikes.desc>上方所示样本中出现峰值的运行次数（单次超过 1 ms 且超过该方法常规耗时的 5 倍）。悬停在某行的计数上可查看详情，包括按固定间隔运行的方法。</logs.spikes.desc>
   <!--EN: interface-->
-  <phase.interface>interface</phase.interface>
+  <phase.interface>界面</phase.interface>
   <!--EN: outside the game loop-->
-  <phase.none>outside the game loop</phase.none>
+  <phase.none>游戏循环之外</phase.none>
   <!--EN: other threads-->
-  <phase.threads>other threads</phase.threads>
+  <phase.threads>其他线程</phase.threads>
   <!--EN: tick-->
-  <phase.tick>tick</phase.tick>
+  <phase.tick>Tick</phase.tick>
   <!--EN: update-->
-  <phase.update>update</phase.update>
+  <phase.update>帧更新</phase.update>
   <!--EN: frame-->
-  <root.frame.noun>frame</root.frame.noun>
+  <root.frame.noun>帧</root.frame.noun>
   <!--EN: Whole frame-->
-  <root.frame.title>Whole frame</root.frame.title>
+  <root.frame.title>整帧</root.frame.title>
   <!--EN: {0}: {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6})-->
-  <root.heading>{0}: {1} ms per {2}, avg of last {3} {4}. Rows: {5} ms ({6})</root.heading>
+  <root.heading>{0}：每 {2} {1} ms（最近 {3} {4} 平均）。各行合计：{5} ms ({6})</root.heading>
   <!--EN: Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once.-->
-  <root.heading.tip>Every number in this tab is an average over the last {0} {1} (up to 2,000), measured inside the {2} only. Calls made outside it are not counted here.\n\nThe rows below use {3} ms of it, counting each row's own time once.</root.heading.tip>
+  <root.heading.tip>此选项卡中的所有数值均为最近 {0} {1}（最多 2,000）的平均值，且仅统计 {2} 内部的调用。在其外部发生的调用不计入此处。
+
+下方各行共占用了其中的 {3} ms（每行仅计入自身耗时一次）。</root.heading.tip>
   <!--EN: {0} other rows-->
-  <root.otherrows>{0} other rows</root.otherrows>
+  <root.otherrows>其余 {0} 行</root.otherrows>
   <!--EN: The whole bar is the {0}. Each coloured part is one row's own time, not counting other rows inside it, so nested rows are only counted once. The bar under each row uses the same colour and scale. This dark part is time this list doesn't cover.-->
-  <root.rest.tip>The whole bar is the {0}. Each coloured part is one row's own time, not counting other rows inside it, so nested rows are only counted once. The bar under each row uses the same colour and scale. This dark part is time this list doesn't cover.</root.rest.tip>
+  <root.rest.tip>整条色条代表 {0}。每个彩色分段代表某一行的自身耗时，不重复计算其内部嵌套的其他行。每行下方的色条使用相同颜色和比例尺。深色部分为当前列表未涵盖的耗时。</root.rest.tip>
   <!--EN: {0}\n{1} ms per {2} of its own time, {3} of the {4}-->
-  <root.segment.tip>{0}\n{1} ms per {2} of its own time, {3} of the {4}</root.segment.tip>
+  <root.segment.tip>{0}
+自身耗时：每 {2} {1} ms，占 {4} 的 {3}</root.segment.tip>
   <!--EN: game tick-->
-  <root.tick.noun>game tick</root.tick.noun>
+  <root.tick.noun>游戏 Tick</root.tick.noun>
   <!--EN: Game tick (TickManager.DoSingleTick)-->
-  <root.tick.title>Game tick (TickManager.DoSingleTick)</root.tick.title>
+  <root.tick.title>游戏 Tick (TickManager.DoSingleTick)</root.tick.title>
   <!--EN: frame update-->
-  <root.update.noun>frame update</root.update.noun>
+  <root.update.noun>帧更新</root.update.noun>
   <!--EN: Frame update (Root_Play.Update)-->
-  <root.update.title>Frame update (Root_Play.Update)</root.update.title>
+  <root.update.title>帧更新 (Root_Play.Update)</root.update.title>
   <!--EN: Runs every {0} {1}.-->
-  <spike.every>Runs every {0} {1}.</spike.every>
+  <spike.every>每 {0} {1} 运行一次。</spike.every>
   <!--EN: Each run takes about {0} ms. That's normal for this method, but it causes a regular hitch.-->
-  <spike.heavy>Each run takes about {0} ms. That's normal for this method, but it causes a regular hitch.</spike.heavy>
+  <spike.heavy>每次运行约耗时 {0} ms。这对该方法属于正常现象，但会造成周期性卡顿。</spike.heavy>
   <!--EN: Each run takes about {0} ms, so its time comes in bursts. That's expected.-->
-  <spike.light>Each run takes about {0} ms, so its time comes in bursts. That's expected.</spike.light>
+  <spike.light>每次运行约耗时 {0} ms，因此耗时呈脉冲式出现，属于正常现象。</spike.light>
   <!--EN: {0} spikes in the last {1} {2}: worst {3} ms, usual run {4} ms.-->
-  <spike.many>{0} spikes in the last {1} {2}: worst {3} ms, usual run {4} ms.</spike.many>
+  <spike.many>最近 {1} {2} 内出现 {0} 次峰值：最高 {3} ms，常规耗时 {4} ms。</spike.many>
   <!--EN: These are well above its usual run, so the interval doesn't explain them.-->
-  <spike.notinterval>These are well above its usual run, so the interval doesn't explain them.</spike.notinterval>
+  <spike.notinterval>这些耗时远高于常规运行时间，因此并非由固定间隔引起。</spike.notinterval>
   <!--EN: 1 spike in the last {0} {1}: worst {2} ms, usual run {3} ms.-->
-  <spike.one>1 spike in the last {0} {1}: worst {2} ms, usual run {3} ms.</spike.one>
+  <spike.one>最近 {0} {1} 内出现 1 次峰值：最高 {2} ms，常规耗时 {3} ms。</spike.one>
   <!--EN: Called from-->
-  <stack.col.calledfrom>Called from</stack.col.calledfrom>
+  <stack.col.calledfrom>调用来源</stack.col.calledfrom>
   <!--EN: Calls-->
-  <stack.col.calls>Calls</stack.col.calls>
+  <stack.col.calls>调用数</stack.col.calls>
   <!--EN: Method-->
-  <stack.col.method>Method</stack.col.method>
+  <stack.col.method>方法</stack.col.method>
   <!--EN: Mod-->
-  <stack.col.mod>Mod</stack.col.mod>
+  <stack.col.mod>模组</stack.col.mod>
   <!--EN: Patches-->
-  <stack.col.patches>Patches</stack.col.patches>
+  <stack.col.patches>补丁</stack.col.patches>
   <!--EN: Full call stack, nearest caller first. Click a method to profile it-->
-  <stack.full>Full call stack, nearest caller first. Click a method to profile it</stack.full>
+  <stack.full>完整调用栈（最近调用方在前）。点击方法即可对其进行分析</stack.full>
   <!--EN: Copy-->
-  <stack.menu.copy>Copy</stack.menu.copy>
+  <stack.menu.copy>复制</stack.menu.copy>
   <!--EN: Open in dnSpy-->
-  <stack.menu.dnspy>Open in dnSpy</stack.menu.dnspy>
+  <stack.menu.dnspy>在 dnSpy 中打开</stack.menu.dnspy>
   <!--EN: Profile the methods {0} calls (Custom {1})-->
-  <stack.menu.internal>Profile the methods {0} calls (Custom {1})</stack.menu.internal>
+  <stack.menu.internal>分析 {0} 所调用的方法（自定义 {1}）</stack.menu.internal>
   <!--EN: Profile the Harmony patches on {0} (Custom {1})-->
-  <stack.menu.patches>Profile the Harmony patches on {0} (Custom {1})</stack.menu.patches>
+  <stack.menu.patches>分析 {0} 上的 Harmony 补丁（自定义 {1}）</stack.menu.patches>
   <!--EN: Profile {0} (Custom {1})-->
-  <stack.menu.profile>Profile {0} (Custom {1})</stack.menu.profile>
+  <stack.menu.profile>分析 {0}（自定义 {1}）</stack.menu.profile>
   <!--EN: Click to see who made these calls.-->
-  <stack.sample.click>Click to see who made these calls.</stack.sample.click>
+  <stack.sample.click>点击查看这些调用的来源。</stack.sample.click>
   <!--EN: No stacks recorded for this sample.-->
-  <stack.sample.none>No stacks recorded for this sample.</stack.sample.none>
+  <stack.sample.none>此样本未记录调用栈。</stack.sample.none>
   <!--EN: {0} {1} ago: {2} ms, {3} calls-->
-  <stack.sample.tip>{0} {1} ago: {2} ms, {3} calls</stack.sample.tip>
+  <stack.sample.tip>{0} {1} 前：{2} ms，{3} 次调用</stack.sample.tip>
   <!--EN: Click a sample to see its stacks, scroll to zoom at the mouse, drag to pan-->
-  <stack.samples.hint>Click a sample to see its stacks, scroll to zoom at the mouse, drag to pan</stack.samples.hint>
+  <stack.samples.hint>点击样本查看其调用栈，滚轮以鼠标为中心缩放，拖动可平移</stack.samples.hint>
   <!--EN: Selected: {0} ago (click it again to show all)-->
-  <stack.samples.selected>Selected: {0} ago (click it again to show all)</stack.samples.selected>
+  <stack.samples.selected>已选择：{0} 前（再次点击显示全部）</stack.samples.selected>
   <!--EN: Select a row to see its full call stack-->
-  <stack.select>Select a row to see its full call stack</stack.select>
+  <stack.select>选择一行以查看其完整调用栈</stack.select>
   <!--EN: Drag to resize the samples and the stacks below them.-->
-  <stack.splitter.tip>Drag to resize the samples and the stacks below them.</stack.splitter.tip>
+  <stack.splitter.tip>拖动以调整样本图与下方调用栈区域的高度。</stack.splitter.tip>
   <!--EN: Tick 'Trace callers' to start recording.-->
-  <stack.status.idle>Tick 'Trace callers' to start recording.</stack.status.idle>
+  <stack.status.idle>勾选“追踪调用方”开始记录。</stack.status.idle>
   <!--EN: Stopped: {0} stacks captured, {1} different paths.-->
-  <stack.status.stopped>Stopped: {0} stacks captured, {1} different paths.</stack.status.stopped>
+  <stack.status.stopped>已停止：已捕获 {0} 条调用栈，共 {1} 条不同路径。</stack.status.stopped>
   <!--EN: Tracing {0}: {1} stacks captured, {2} different paths. Pause the analyzer to hold the samples still.-->
-  <stack.status.tracing>Tracing {0}: {1} stacks captured, {2} different paths. Pause the analyzer to hold the samples still.</stack.status.tracing>
+  <stack.status.tracing>正在追踪 {0}：已捕获 {1} 条调用栈，共 {2} 条不同路径。暂停分析器可定格当前样本。</stack.status.tracing>
   <!--EN: Each row is one distinct call path into this method. Every call is counted. When a sample has many calls, stacks are captured for the first 128 and then for every 2nd, 4th, 8th... call, and each captured stack counts for the calls it stands for, so the split between callers is then an estimate that adds up to the real total. When the row you selected is one type of a shared method (such as Pawn under Tick Things), only calls on that type are recorded. Called from is the method that made the call. Patches counts the Harmony patches on every method along the path. Click a row to see its full call stack.-->
-  <stack.table.tip>Each row is one distinct call path into this method. Every call is counted. When a sample has many calls, stacks are captured for the first 128 and then for every 2nd, 4th, 8th... call, and each captured stack counts for the calls it stands for, so the split between callers is then an estimate that adds up to the real total. When the row you selected is one type of a shared method (such as Pawn under Tick Things), only calls on that type are recorded. Called from is the method that made the call. Patches counts the Harmony patches on every method along the path. Click a row to see its full call stack.</stack.table.tip>
+  <stack.table.tip>每一行代表进入该方法的一条独立调用路径，所有调用均会被计数。当单个样本调用次数过多时，仅完整捕获前 128 次调用的堆栈，此后按每第 2、4、8……次采样，每条采样堆栈代表其对应的调用次数，因此各调用方的拆分占比为总和等于真实总数的估算值。当所选行为共享方法的某一特定类型（如“物品 Tick”下的 Pawn）时，仅记录该类型的调用。“调用来源”指发起调用的方法。“补丁”统计路径上所有方法的 Harmony 补丁数。点击任意行可查看完整调用栈。</stack.table.tip>
   <!--EN: All recorded samples-->
-  <stack.title.all>All recorded samples</stack.title.all>
+  <stack.title.all>全部已记录样本</stack.title.all>
   <!--EN: All recorded samples, calls on {0}-->
-  <stack.title.alltype>All recorded samples, calls on {0}</stack.title.alltype>
+  <stack.title.alltype>全部已记录样本，针对 {0} 的调用</stack.title.alltype>
   <!--EN: No stacks were recorded for the selected sample-->
-  <stack.title.none>No stacks were recorded for the selected sample</stack.title.none>
+  <stack.title.none>所选样本未记录调用栈</stack.title.none>
   <!--EN: on {0}-->
-  <stack.title.ontype>on {0}</stack.title.ontype>
+  <stack.title.ontype>位于 {0}</stack.title.ontype>
   <!--EN: Sample {0} {1} ago: {2} calls-->
-  <stack.title.sample>Sample {0} {1} ago: {2} calls</stack.title.sample>
+  <stack.title.sample>样本 {0} {1} 前：{2} 次调用</stack.title.sample>
   <!--EN: split by caller from sampled stacks-->
-  <stack.title.sampled>split by caller from sampled stacks</stack.title.sampled>
+  <stack.title.sampled>根据采样堆栈按调用方拆分</stack.title.sampled>
   <!--EN: Trace callers-->
-  <stack.trace>Trace callers</stack.trace>
+  <stack.trace>追踪调用方</stack.trace>
   <!--EN: Record which code paths call this method, sample by sample, so you can click a point below and see who made the calls in it. Ticking it again starts a fresh recording.-->
-  <stack.trace.tip>Record which code paths call this method, sample by sample, so you can click a point below and see who made the calls in it. Ticking it again starts a fresh recording.</stack.trace.tip>
+  <stack.trace.tip>逐样本记录调用此方法的代码路径，便于点击下方采样点查看是谁发起了调用。重新勾选将开始新的记录。</stack.trace.tip>
   <!--EN: Patches-->
-  <tab.patches>Patches</tab.patches>
+  <tab.patches>补丁</tab.patches>
   <!--EN: Harmony patches from every mod. They can run anywhere, so each row says whether it ran in ticks, frame updates or the interface, and the percentages are of the whole frame-->
-  <tab.patches.desc>Harmony patches from every mod. They can run anywhere, so each row says whether it ran in ticks, frame updates or the interface, and the percentages are of the whole frame</tab.patches.desc>
+  <tab.patches.desc>来自所有模组的 Harmony 补丁。它们可能在任意阶段运行，因此每行会标注其运行于 Tick、帧更新还是界面阶段，百分比为占整帧的比例</tab.patches.desc>
   <!--EN: frame-->
-  <unit.frame>frame</unit.frame>
+  <unit.frame>帧</unit.frame>
   <!--EN: frames-->
-  <unit.frames>frames</unit.frames>
+  <unit.frames>帧</unit.frames>
   <!--EN: tick-->
-  <unit.tick>tick</unit.tick>
+  <unit.tick>Tick</unit.tick>
   <!--EN: ticks-->
-  <unit.ticks>ticks</unit.ticks>
+  <unit.ticks>Tick</unit.ticks>
 </LanguageData>

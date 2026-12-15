@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: mast-->
-  <AA_JellyfishBoatBody.corePart.parts.1.customLabel>mast</AA_JellyfishBoatBody.corePart.parts.1.customLabel>
+  <AA_JellyfishBoatBody.corePart.parts.1.customLabel>桅杆</AA_JellyfishBoatBody.corePart.parts.1.customLabel>
   <!--EN: jellyfish-->
-  <AA_JellyfishBoatBody.label>jellyfish</AA_JellyfishBoatBody.label>
+  <AA_JellyfishBoatBody.label>水母躯体</AA_JellyfishBoatBody.label>
 </LanguageData>

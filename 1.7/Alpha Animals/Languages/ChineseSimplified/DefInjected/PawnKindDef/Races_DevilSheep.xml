@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: devil sheep-->
-  <AA_DevilSheep.label>devil sheep</AA_DevilSheep.label>
+  <AA_DevilSheep.label>魔鬼羊</AA_DevilSheep.label>
   <!--EN: devil sheep ewe-->
-  <AA_DevilSheep.labelFemale>devil sheep ewe</AA_DevilSheep.labelFemale>
+  <AA_DevilSheep.labelFemale>母魔鬼羊</AA_DevilSheep.labelFemale>
   <!--EN: devilsheep lamb-->
-  <AA_DevilSheep.lifeStages.0.label>devilsheep lamb</AA_DevilSheep.lifeStages.0.label>
+  <AA_DevilSheep.lifeStages.0.label>魔鬼羊羔</AA_DevilSheep.lifeStages.0.label>
 </LanguageData>

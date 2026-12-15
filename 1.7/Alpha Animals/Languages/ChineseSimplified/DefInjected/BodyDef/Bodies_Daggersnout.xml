@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: snout blade-->
-  <AA_DaggerSnoutBody.corePart.parts.0.parts.0.customLabel>snout blade</AA_DaggerSnoutBody.corePart.parts.0.parts.0.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.0.parts.0.customLabel>吻刃</AA_DaggerSnoutBody.corePart.parts.0.parts.0.customLabel>
   <!--EN: left sight sensor-->
-  <AA_DaggerSnoutBody.corePart.parts.0.parts.2.customLabel>left sight sensor</AA_DaggerSnoutBody.corePart.parts.0.parts.2.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.0.parts.2.customLabel>左视觉传感器</AA_DaggerSnoutBody.corePart.parts.0.parts.2.customLabel>
   <!--EN: right sight sensor-->
-  <AA_DaggerSnoutBody.corePart.parts.0.parts.3.customLabel>right sight sensor</AA_DaggerSnoutBody.corePart.parts.0.parts.3.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.0.parts.3.customLabel>右视觉传感器</AA_DaggerSnoutBody.corePart.parts.0.parts.3.customLabel>
   <!--EN: left hearing sensor-->
-  <AA_DaggerSnoutBody.corePart.parts.0.parts.4.customLabel>left hearing sensor</AA_DaggerSnoutBody.corePart.parts.0.parts.4.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.0.parts.4.customLabel>左听觉传感器</AA_DaggerSnoutBody.corePart.parts.0.parts.4.customLabel>
   <!--EN: right hearing sensor-->
-  <AA_DaggerSnoutBody.corePart.parts.0.parts.5.customLabel>right hearing sensor</AA_DaggerSnoutBody.corePart.parts.0.parts.5.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.0.parts.5.customLabel>右听觉传感器</AA_DaggerSnoutBody.corePart.parts.0.parts.5.customLabel>
   <!--EN: first left leg-->
-  <AA_DaggerSnoutBody.corePart.parts.2.customLabel>first left leg</AA_DaggerSnoutBody.corePart.parts.2.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.2.customLabel>左第一腿</AA_DaggerSnoutBody.corePart.parts.2.customLabel>
   <!--EN: second left leg-->
-  <AA_DaggerSnoutBody.corePart.parts.3.customLabel>second left leg</AA_DaggerSnoutBody.corePart.parts.3.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.3.customLabel>左第二腿</AA_DaggerSnoutBody.corePart.parts.3.customLabel>
   <!--EN: third left leg-->
-  <AA_DaggerSnoutBody.corePart.parts.4.customLabel>third left leg</AA_DaggerSnoutBody.corePart.parts.4.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.4.customLabel>左第三腿</AA_DaggerSnoutBody.corePart.parts.4.customLabel>
   <!--EN: first right leg-->
-  <AA_DaggerSnoutBody.corePart.parts.5.customLabel>first right leg</AA_DaggerSnoutBody.corePart.parts.5.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.5.customLabel>右第一腿</AA_DaggerSnoutBody.corePart.parts.5.customLabel>
   <!--EN: second right leg-->
-  <AA_DaggerSnoutBody.corePart.parts.6.customLabel>second right leg</AA_DaggerSnoutBody.corePart.parts.6.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.6.customLabel>右第二腿</AA_DaggerSnoutBody.corePart.parts.6.customLabel>
   <!--EN: third right leg-->
-  <AA_DaggerSnoutBody.corePart.parts.7.customLabel>third right leg</AA_DaggerSnoutBody.corePart.parts.7.customLabel>
+  <AA_DaggerSnoutBody.corePart.parts.7.customLabel>右第三腿</AA_DaggerSnoutBody.corePart.parts.7.customLabel>
   <!--EN: daggersnout-->
-  <AA_DaggerSnoutBody.label>daggersnout</AA_DaggerSnoutBody.label>
+  <AA_DaggerSnoutBody.label>刃吻兽</AA_DaggerSnoutBody.label>
 </LanguageData>

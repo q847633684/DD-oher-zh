@@ -20,9 +20,9 @@
     <!--EN: dream-&gt;I was flying over a beautiful [color][TerrainFeature], [a0]. [a1]-->
     <li>dream-&gt;我在一个美丽的星球上空飞行[color][TerrainFeature],[a0]。[a1]</li>
     <!--EN: a0-&gt;crowded by [color][AdjectiveFriendly] [PersonJob]s-->
-    <li>a0-&gt;被[color][AdjectiveFriendly][PersonJob]秒</li>
+    <li>a0-&gt;挤满了[color][AdjectiveFriendly][PersonJob]</li>
     <!--EN: a0-&gt;crawling with [color][AdjectiveFriendly] [Animal]s-->
-    <li>a0-&gt;爬行[color][AdjectiveFriendly][Animal]秒</li>
+    <li>a0-&gt;爬满了[color][AdjectiveFriendly][Animal]</li>
     <!--EN: a1-&gt;They looked so tiny from up there...-->
     <li>a1-&gt;从上面看，它们是如此微小……</li>
     <!--EN: a1-&gt;They were all smiling at me, as I flew by...-->
@@ -34,11 +34,11 @@
     <!--EN: dream-&gt;I peacefully walked in a [AdjectiveLarge] [TreeType] forest. So relaxing...[you_in_dream]-->
     <li>dream-&gt;我平静地走进[AdjectiveLarge][TreeType]森林。好放松...[you_in_dream]</li>
     <!--EN: dream-&gt;I was on a stage performing a standup show for [AdjectiveFriendly] [color][Animal]s — everybody was drinking beer and laughing hard![you_in_dream]-->
-    <li>dream-&gt;我在舞台上表演了一个站起来的表演给[AdjectiveFriendly][color][Animal]S-每个人都在喝啤酒和开怀大笑![you_in_dream]</li>
+    <li>dream-&gt;我在舞台上给一群[AdjectiveFriendly][color][Animal]表演脱口秀——大家都在喝啤酒、哈哈大笑！[you_in_dream]</li>
     <!--EN: dream-&gt;There was this [AdjectiveFriendly] [PersonJob] who gave me this [color][Apparel] — I wore it, and I instantly felt so happy!-->
     <li>dream-&gt;曾经有这个[AdjectiveFriendly][PersonJob]谁给我这个[color][Apparel]-我穿上了它，立刻感到非常开心!</li>
     <!--EN: dream-&gt;I was happily swimming in a pool of [color][Vegetable]s — weird right? But when I ate them, they tasted like [nice_food]!-->
-    <li>dream-&gt;我开心地在游泳[color][Vegetable]很奇怪，对吗？但是当我吃了它们的时候味道就像[nice_food]不!</li>
+    <li>dream-&gt;我开心地在满池[color][Vegetable]里游泳——很奇怪吧？可我吃起来味道就像[nice_food]！</li>
     <!--EN: dream-&gt;There was this [AdjectiveFriendly] [PersonJob] speaking to me about [TalkTopicAny] — it was so interesting!-->
     <li>dream-&gt;曾经有这个[AdjectiveFriendly][PersonJob]跟我说[TalkTopicAny]太有趣了!</li>
     <!--EN: dream-&gt;There was this floating [color]parchment with a moving [color]mouth, reciting [poem_adj] poem about [TalkTopicAny]...-->
@@ -334,71 +334,71 @@
   <ReactToThought_Bedroom.label>卧室</ReactToThought_Bedroom.label>
   <ReactToThought_Bedroom.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]-->
-    <li>r_logentry-&gt;…</li>
-    <!--EN: bad_opinion-&gt;My room is none of your business, [RECIPIENT_nameDef][jealous_greedy]-->
     <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]</li>
-    <!--EN: bad_opinion-&gt;Where I sleep is none of your business, [RECIPIENT_nameDef].-->
+    <!--EN: bad_opinion-&gt;My room is none of your business, [RECIPIENT_nameDef][jealous_greedy]-->
     <li>bad_opinion-&gt;我的房间不关你的事,[RECIPIENT_nameDef][jealous_greedy]</li>
-    <!--EN: bad_opinion-&gt;None of your business, [RECIPIENT_nameDef][jealous_greedy]-->
+    <!--EN: bad_opinion-&gt;Where I sleep is none of your business, [RECIPIENT_nameDef].-->
     <li>bad_opinion-&gt;我睡在哪里与你无关,[RECIPIENT_nameDef]。</li>
-    <!--EN: bad_opinion-&gt;...-->
+    <!--EN: bad_opinion-&gt;None of your business, [RECIPIENT_nameDef][jealous_greedy]-->
     <li>bad_opinion-&gt;不关你的事,[RECIPIENT_nameDef][jealous_greedy]</li>
-    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
+    <!--EN: bad_opinion-&gt;...-->
     <li>bad_opinion-&gt;...</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptOnGround,priority=4)-&gt;I don't have a bedroom — in fact, I don't even have a bed!-->
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptOutside,priority=4)-&gt;What bedroom!? Last time I slept, it was out in the open!-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptOnGround,priority=4)-&gt;I don't have a bedroom — in fact, I don't even have a bed!-->
     <li>good_opinion(INITIATOR_thoughtDefName==SleptOnGround,priority=4)-&gt; 我没有卧室 -- 事实上，我甚至没有床!</li>
-    <!--EN: good_opinion(INITIATOR_thoughtLabel==ascetic has awful bedroom,priority=4)-&gt;Mine is just how I want it to be — very humble and simple.-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptOutside,priority=4)-&gt;What bedroom!? Last time I slept, it was out in the open!-->
     <li>good_opinion(INITIATOR_thoughtDefName==SleptOutside,priority=4)-&gt; 什么卧室!？我上次睡觉是在露天环境中!</li>
-    <!--EN: good_opinion(INITIATOR_thoughtLabel==ascetic has dull bedroom,priority=4)-&gt;Mine is just how I want it to be — humble and simple.-->
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==ascetic has awful bedroom,priority=4)-&gt;Mine is just how I want it to be — very humble and simple.-->
     <li>good_opinion(INITIATOR_thoughtLabel==ascetic has awful bedroom,priority=4)-&gt; 我的就是我想要的 -- 非常谦逊和简单。</li>
-    <!--EN: good_opinion(INITIATOR_thoughtLabel==ascetic has mediocre bedroom,priority=4)-&gt;Mine is simple. I like it.-->
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==ascetic has dull bedroom,priority=4)-&gt;Mine is just how I want it to be — humble and simple.-->
     <li>good_opinion(INITIATOR_thoughtLabel==ascetic has dull bedroom,priority=4)-&gt; 我的就是我想要的 -- 谦逊而简单。</li>
-    <!--EN: good_opinion(INITIATOR_thoughtLabel==ascetic has impressive bedroom,priority=4)-&gt;Mine is unnecessarily pompous and extravagant. I'd rather sleep in a simpler room.-->
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==ascetic has mediocre bedroom,priority=4)-&gt;Mine is simple. I like it.-->
     <li>good_opinion(INITIATOR_thoughtLabel==ascetic has mediocre bedroom,priority=4)-&gt; 我的很简单。喜欢。</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptInBarracks,priority=3)-&gt;I don't have my own bedroom — I share one with others.-->
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==ascetic has impressive bedroom,priority=4)-&gt;Mine is unnecessarily pompous and extravagant. I'd rather sleep in a simpler room.-->
     <li>good_opinion(INITIATOR_thoughtLabel==ascetic has impressive bedroom,priority=4)-&gt; 我的是不必要的浮夸和奢侈。我宁愿睡在更简单的房间里。</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptInBarracks,priority=3)-&gt;I wish I had my own bedroom... who knows when I'll get one...-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptInBarracks,priority=3)-&gt;I don't have my own bedroom — I share one with others.-->
     <li>good_opinion(INITIATOR_thoughtDefName==SleptInBarracks,priority=3)-&gt; 我没有自己的卧室 -- 我和别人共用一间卧室。</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptInBedroom,priority=2)-&gt;[bedroom]-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptInBarracks,priority=3)-&gt;I wish I had my own bedroom... who knows when I'll get one...-->
     <li>good_opinion(INITIATOR_thoughtDefName==SleptInBarracks,priority=3)-&gt; 我希望我有自己的卧室...谁知道我什么时候能拿到一个...</li>
-    <!--EN: bedroom(INITIATOR_thoughtLabel==decent bedroom)-&gt;I can say mine is decent, [recipient].-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptInBedroom,priority=2)-&gt;[bedroom]-->
     <li>good_opinion(INITIATOR_thoughtDefName==SleptInBedroom,priority=2)-&gt;[bedroom]</li>
-    <!--EN: bedroom(INITIATOR_thoughtLabel==slightly impressive bedroom)-&gt;Mine is quite nice, [recipient].-->
+    <!--EN: bedroom(INITIATOR_thoughtLabel==decent bedroom)-&gt;I can say mine is decent, [recipient].-->
     <li>bedroom(INITIATOR_thoughtLabel==decent bedroom)-&gt; 我的还可以,[RECIPIENT_nameDef]。</li>
-    <!--EN: bedroom(INITIATOR_thoughtLabel==impressive bedroom)-&gt;Mine is impressive, [recipient].-->
+    <!--EN: bedroom(INITIATOR_thoughtLabel==slightly impressive bedroom)-&gt;Mine is quite nice, [recipient].-->
     <li>bedroom(INITIATOR_thoughtLabel==slightly impressive bedroom)-&gt; 我的不错,[RECIPIENT_nameDef]。</li>
-    <!--EN: bedroom(INITIATOR_thoughtLabel==very impressive bedroom)-&gt;Mine is very impressive, [recipient]!-->
+    <!--EN: bedroom(INITIATOR_thoughtLabel==impressive bedroom)-&gt;Mine is impressive, [recipient].-->
     <li>bedroom(INITIATOR_thoughtLabel==impressive bedroom)-&gt; 我的令人印象深刻,[RECIPIENT_nameDef]。</li>
-    <!--EN: bedroom(INITIATOR_thoughtLabel==extremely impressive bedroom)-&gt;Mine is extremely impressive, [recipient]!-->
+    <!--EN: bedroom(INITIATOR_thoughtLabel==very impressive bedroom)-&gt;Mine is very impressive, [recipient]!-->
     <li>bedroom(INITIATOR_thoughtLabel==very impressive bedroom)-&gt; 我的印象非常深刻,[RECIPIENT_nameDef]！</li>
-    <!--EN: bedroom(INITIATOR_thoughtLabel==unbelievably impressive bedroom)-&gt;Mine feels like a piece of Heaven itself, [recipient]!-->
+    <!--EN: bedroom(INITIATOR_thoughtLabel==extremely impressive bedroom)-&gt;Mine is extremely impressive, [recipient]!-->
     <li>bedroom(INITIATOR_thoughtLabel==extremely impressive bedroom)-&gt; 我的印象极度深刻,[RECIPIENT_nameDef]！</li>
-    <!--EN: bedroom(INITIATOR_thoughtLabel==wondrously impressive bedroom)-&gt;Mine is worthy of an emperor, [recipient]!-->
+    <!--EN: bedroom(INITIATOR_thoughtLabel==unbelievably impressive bedroom)-&gt;Mine feels like a piece of Heaven itself, [recipient]!-->
     <li>bedroom(INITIATOR_thoughtLabel==unbelievably impressive bedroom)-&gt; 我的感觉就像一片天堂,[RECIPIENT_nameDef]！</li>
-    <!--EN: good_opinion-&gt;Mine? Mine could be better[construction]-->
+    <!--EN: bedroom(INITIATOR_thoughtLabel==wondrously impressive bedroom)-&gt;Mine is worthy of an emperor, [recipient]!-->
     <li>bedroom(INITIATOR_thoughtLabel==wondrously impressive bedroom)-&gt; 我的是无上的皇帝,[RECIPIENT_nameDef]！</li>
-    <!--EN: good_opinion(INITIATOR_trait==greedy)-&gt;Mine is terrible! I want a better room NOW.-->
+    <!--EN: good_opinion-&gt;Mine? Mine could be better[construction]-->
     <li>good_opinion-&gt;我的？开采更好的[construction]</li>
-    <!--EN: good_opinion(INITIATOR_thoughtLabel==awful bedroom,priority=1)-&gt;[bedroom_awful]-->
+    <!--EN: good_opinion(INITIATOR_trait==greedy)-&gt;Mine is terrible! I want a better room NOW.-->
     <li>good_opinion(INITIATOR_trait==greedy)-&gt; 我的太糟糕了!我想要一个更好的房间。</li>
-    <!--EN: bedroom_awful-&gt;Mine is so awful — sometimes I think I'd be better off sleeping in the open.-->
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==awful bedroom,priority=1)-&gt;[bedroom_awful]-->
     <li>good_opinion(INITIATOR_thoughtLabel==awful bedroom,priority=1)-&gt;[bedroom_awful]</li>
-    <!--EN: bedroom_awful-&gt;I confess, mine is awful[construction]-->
+    <!--EN: bedroom_awful-&gt;Mine is so awful — sometimes I think I'd be better off sleeping in the open.-->
     <li>bedroom_awful-&gt;我的太糟糕了 -- 有时候我想我最好露天睡觉。</li>
-    <!--EN: construction(INITIATOR_construction_level&gt;=5,priority=1)-&gt;, but I'm planning to improve it myself.-->
+    <!--EN: bedroom_awful-&gt;I confess, mine is awful[construction]-->
     <li>bedroom_awful-&gt;我承认，我的很糟糕[construction]</li>
-    <!--EN: construction-&gt;.-->
+    <!--EN: construction(INITIATOR_construction_level&gt;=5,priority=1)-&gt;, but I'm planning to improve it myself.-->
     <li>construction(INITIATOR_construction_level&gt;=5,priority=1)-&gt;，但我正打算亲自改进它。</li>
+    <!--EN: construction-&gt;.-->
+    <li>construction-&gt;。</li>
     <!--EN: jealous_greedy-&gt;.-->
-    <li>construction-&gt;没有。</li>
+    <li>jealous_greedy-&gt;。</li>
     <!--EN: jealous_greedy(INITIATOR_trait==jealous,priority=1)-&gt;[bad_opinion_jealous_greedy_end]-->
-    <li>jealous_greedy-&gt;没有。</li>
-    <!--EN: jealous_greedy(INITIATOR_trait==greedy,priority=1)-&gt;[bad_opinion_jealous_greedy_end]-->
     <li>jealous_greedy(INITIATOR_trait==jealous,priority=1)-&gt;[bad_opinion_jealous_greedy_end]</li>
-    <!--EN: bad_opinion_jealous_greedy_end-&gt;, but it's probably better than yours.-->
+    <!--EN: jealous_greedy(INITIATOR_trait==greedy,priority=1)-&gt;[bad_opinion_jealous_greedy_end]-->
     <li>jealous_greedy(INITIATOR_trait==greedy,priority=1)-&gt;[bad_opinion_jealous_greedy_end]</li>
+    <!--EN: bad_opinion_jealous_greedy_end-&gt;, but it's probably better than yours.-->
+    <li>bad_opinion_jealous_greedy_end-&gt;，不过大概比你的强多了。</li>
   </ReactToThought_Bedroom.logRulesInitiator.rulesStrings>
   <!--EN: defeated cluster-->
   <ReactToThought_DefeatedMechCluster.label>击败集群</ReactToThought_DefeatedMechCluster.label>
@@ -490,7 +490,7 @@
     <!--EN: good_opinion-&gt;Be careful, [recipient] — [watch_your_step].-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
     <!--EN: good_opinion(INITIATOR_trait==undergrounder,priority=1)-&gt;[undergrounder]-->
-    <li>good_opinion-&gt;当心了,[RECIPIENT_nameDef]X[watch_your_step]。</li>
+    <li>good_opinion-&gt;当心点，[RECIPIENT_nameDef]——[watch_your_step]。</li>
     <!--EN: undergrounder-&gt;Really, [recipient]? I'm not bothered by darkness.-->
     <li>good_opinion(INITIATOR_trait==undergrounder,priority=1)-&gt;[undergrounder]</li>
     <!--EN: undergrounder(RECIPIENT_trait==undergrounder,priority=1)-&gt;I feel the same, [recipient].-->
@@ -515,7 +515,7 @@
     <li>supposed-&gt;期望</li>
   </ReactToThought_EnvironmentDark.logRulesInitiator.rulesStrings>
   <!--EN: environment — hot-->
-  <ReactToThought_EnvironmentHot.label>环境-性感的</ReactToThought_EnvironmentHot.label>
+  <ReactToThought_EnvironmentHot.label>环境-炎热</ReactToThought_EnvironmentHot.label>
   <ReactToThought_EnvironmentHot.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
     <li>r_logentry-&gt;…</li>
@@ -524,17 +524,17 @@
     <!--EN: good_opinion(INITIATOR_thoughtDefName==EnvironmentHot,priority=1)-&gt;[feeling_hot]-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
     <!--EN: feeling_hot(INITIATOR_thoughtLabel==sweaty)-&gt;You're [intensifier]right, [recipient]. I'm sweating.-->
-    <li>good_opinion(INITIATOR_thoughtDefName==EnvironmentHot,priority=1)-&gt;[feeling_性感的]</li>
+    <li>good_opinion(INITIATOR_thoughtDefName==EnvironmentHot,priority=1)-&gt;[feeling_hot]</li>
     <!--EN: feeling_hot(INITIATOR_thoughtLabel==hot)-&gt;Ah, [recipient] — if only I could have a breath of cool air...-->
-    <li>feeling_性感的(INITIATOR_thoughtLabel==sweaty)-&gt; 你是很对,[RECIPIENT_nameDef]。我在出汗。</li>
+    <li>feeling_hot(INITIATOR_thoughtLabel==sweaty)-&gt;你说得太对了，[RECIPIENT_nameDef]。我一直在出汗。</li>
     <!--EN: feeling_hot(INITIATOR_thoughtLabel==hot)-&gt;Yes, [recipient]... It's way too hot.-->
-    <li>feeling_性感的(INITIATOR_thoughtLabel==性感的)-&gt; 啊,[RECIPIENT_nameDef]-要是我能呼吸点冷空气就更好了...</li>
+    <li>feeling_hot(INITIATOR_thoughtLabel==hot)-&gt;啊，[RECIPIENT_nameDef]——要是我能呼吸点冷空气就更好了……</li>
     <!--EN: feeling_hot(INITIATOR_thoughtLabel==sweltering hot)-&gt;I'm not sure how long I can handle this extreme heat, [recipient].-->
-    <li>feeling_性感的(INITIATOR_thoughtLabel==性感的)-&gt; 是,[RECIPIENT_nameDef]。太棒了性感的没有。</li>
+    <li>feeling_hot(INITIATOR_thoughtLabel==hot)-&gt;是啊，[RECIPIENT_nameDef]……这实在是太热了。</li>
     <!--EN: feeling_hot(INITIATOR_thoughtLabel==blistering hot)-&gt;This is worse than Hell itself. The air itself is on fire!-->
-    <li>feeling_性感的(INITIATOR_thoughtLabel==sweltering 性感的)-&gt; 我不确定我能忍受这么热多久,[RECIPIENT_nameDef]。</li>
+    <li>feeling_hot(INITIATOR_thoughtLabel==sweltering hot)-&gt;我不确定我还能忍受这酷热多久，[RECIPIENT_nameDef]。</li>
     <!--EN: good_opinion-&gt;I'm sorry to hear that, [recipient]. [comment]-->
-    <li>feeling_性感的(INITIATOR_thoughtLabel==blistering 性感的)-&gt; 这比地狱它自己。空气本身着火了!</li>
+    <li>feeling_hot(INITIATOR_thoughtLabel==blistering hot)-&gt;这比地狱本身还要热。连空气都着火了！</li>
     <!--EN: good_opinion-&gt;I hope you can cool off soon, [recipient]. [comment]-->
     <li>good_opinion-&gt;听到这个消息我很难过,[RECIPIENT_nameDef]。[comment]</li>
     <!--EN: good_opinion-&gt;I'm [intensifier]sorry, [recipient]. [comment]-->
@@ -898,7 +898,7 @@
     <!--EN: thought_needfood_hungry0-&gt;I could eat [animal_large]!-->
     <li>thought_needfood_hungry0-&gt;我感觉有点饿了。</li>
     <!--EN: thought_needfood_hungry0-&gt;I'm starving!-->
-    <li>thought_needfood_hungry0-&gt;我能吃[animal_large]不!</li>
+    <li>thought_needfood_hungry0-&gt;我能吃下[animal_large]！</li>
     <!--EN: thought_needfood_hungry0-&gt;I'm ravenous!-->
     <li>thought_needfood_hungry0-&gt;我要饿死了!</li>
     <!--EN: thought_needfood_hungry0-&gt;I'm famished!-->
@@ -956,7 +956,7 @@
     <!--EN: animal_large-&gt;a horse-->
     <li>offer_solution_colonist(INITIATOR_social_level&gt;=5)-&gt; 让我们希望有一些远行队经过 -- 我自己来谈判争取更多的食物。</li>
     <!--EN: animal_large-&gt;a muffalo-->
-    <li>animal_large-&gt;ahorse</li>
+    <li>animal_large-&gt;一匹马</li>
     <!--EN: animal_large-&gt;a thrumbo-->
     <li>animal_large-&gt;雪牛</li>
     <!--EN: animal_large-&gt;an elephant-->
@@ -1026,7 +1026,7 @@
     <!--EN: cooking_intro-&gt;Keep your pants on, [recipient]!-->
     <li>cooking_intro-&gt;耐心点,[RECIPIENT_nameDef]！</li>
     <!--EN: cooking_intro-&gt;Hold your horses, [recipient]!-->
-    <li>cooking_intro-&gt;穿上裤子,[RECIPIENT_nameDef]！</li>
+    <li>cooking_intro-&gt;别急嘛，[RECIPIENT_nameDef]！</li>
     <!--EN: cooking_intro-&gt;It'll be a moment, [recipient]!-->
     <li>cooking_intro-&gt;别动马,[RECIPIENT_nameDef]！</li>
     <!--EN: cooking_start-&gt;Just give me a few more minutes and you'll get-->
@@ -1092,29 +1092,29 @@
   <ReactToThought_NeedSpace.label>房间尺寸</ReactToThought_NeedSpace.label>
   <ReactToThought_NeedSpace.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
-    <li>r_logentry-&gt;…</li>
-    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
-    <!--EN: good_opinion(INITIATOR_thoughtLabel==confined interior,priority=1)-&gt;[dissatisfied]-->
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
-    <!--EN: good_opinion(INITIATOR_thoughtLabel==cramped interior,priority=1)-&gt;[dissatisfied]-->
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==confined interior,priority=1)-&gt;[dissatisfied]-->
     <li>good_opinion(INITIATOR_thoughtLabel==confined interior,priority=1)-&gt;[dissatisfied]</li>
-    <!--EN: dissatisfied(INITIATOR_construction_level&gt;=5)-&gt;You're right, [recipient]. I'll do my best to fix that.-->
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==cramped interior,priority=1)-&gt;[dissatisfied]-->
     <li>good_opinion(INITIATOR_thoughtLabel==cramped interior,priority=1)-&gt;[dissatisfied]</li>
-    <!--EN: dissatisfied(INITIATOR_construction_level&lt;5)-&gt;You're right, [recipient]. I feel the same.-->
+    <!--EN: dissatisfied(INITIATOR_construction_level&gt;=5)-&gt;You're right, [recipient]. I'll do my best to fix that.-->
     <li>dissatisfied(INITIATOR_construction_level&gt;=5)-&gt; 你说得对,[RECIPIENT_nameDef]。我会尽力解决这个问题。</li>
-    <!--EN: dissatisfied(INITIATOR_construction_level&gt;=5,RECIPIENT_construction_level&gt;=5,priority=1)-&gt;Yes, [recipient]. In fact, I will help you with that.-->
+    <!--EN: dissatisfied(INITIATOR_construction_level&lt;5)-&gt;You're right, [recipient]. I feel the same.-->
     <li>dissatisfied(INITIATOR_construction_level&lt;5)-&gt; 你说得对,[RECIPIENT_nameDef]。我有同样的感觉。</li>
-    <!--EN: dissatisfied(INITIATOR_construction_level&lt;5,RECIPIENT_construction_level&gt;=5,priority=1)-&gt;Yes, [recipient]. Please go ahead, we need it!-->
+    <!--EN: dissatisfied(INITIATOR_construction_level&gt;=5,RECIPIENT_construction_level&gt;=5,priority=1)-&gt;Yes, [recipient]. In fact, I will help you with that.-->
     <li>dissatisfied(INITIATOR_construction_level&gt;=5,RECIPIENT_construction_level&gt;=5,priority=1)-&gt; 是,[RECIPIENT_nameDef]。事实上，我会帮你的。</li>
-    <!--EN: good_opinion-&gt;[satisfied1]-->
+    <!--EN: dissatisfied(INITIATOR_construction_level&lt;5,RECIPIENT_construction_level&gt;=5,priority=1)-&gt;Yes, [recipient]. Please go ahead, we need it!-->
     <li>dissatisfied(INITIATOR_construction_level&lt;5,RECIPIENT_construction_level&gt;=5,priority=1)-&gt; 是,[RECIPIENT_nameDef]。请继续，我们需要它!</li>
-    <!--EN: satisfied1-&gt;Well, [recipient] — you could be right but I believe our living spaces are just fine the way they are-->
+    <!--EN: good_opinion-&gt;[satisfied1]-->
     <li>good_opinion-&gt;[satisfied1]</li>
-    <!--EN: good_opinion(INITIATOR_thoughtLabel==spacious interior,priority=1)-&gt;[satisfied2]-->
+    <!--EN: satisfied1-&gt;Well, [recipient] — you could be right but I believe our living spaces are just fine the way they are-->
     <li>satisfied1-&gt;嗯,[RECIPIENT_nameDef]-你可能是对的，但我相信我们的生活空间只是很好的方式</li>
-    <!--EN: satisfied2-&gt;Are you sure, [recipient]? I think our living spaces are quite spacious!-->
+    <!--EN: good_opinion(INITIATOR_thoughtLabel==spacious interior,priority=1)-&gt;[satisfied2]-->
     <li>good_opinion(INITIATOR_thoughtLabel==spacious interior,priority=1)-&gt;[satisfied2]</li>
+    <!--EN: satisfied2-&gt;Are you sure, [recipient]? I think our living spaces are quite spacious!-->
+    <li>satisfied2-&gt;你确定吗，[RECIPIENT_nameDef]？我觉得我们的居住空间挺宽敞的！</li>
   </ReactToThought_NeedSpace.logRulesInitiator.rulesStrings>
   <!--EN: new colony-->
   <ReactToThought_NewColony.label>新殖民地</ReactToThought_NewColony.label>
@@ -1470,7 +1470,7 @@
     <!--EN: good_opinion-&gt;Well, it gets [weather_cold_adj] this time of the year...we just have to get used to it.-->
     <li>good_opinion(INITIATOR_faction==PlayerTribe)-&gt; 耶...我希望我们能在更暖和的地方定居。</li>
     <!--EN: weather_cold_adj-&gt;chilly-->
-    <li>good_opinion-&gt;嗯，它得到[weather_cold_adj]一年中的这个时候.我们只需要习惯。</li>
+    <li>good_opinion-&gt;嗯，一年中的这个时候本来就会变[weather_cold_adj]。我们只能习惯它。</li>
     <!--EN: weather_cold_adj-&gt;cold-->
     <li>weather_cold_adj-&gt;有点冷</li>
     <!--EN: weather_cold_adj(INITIATOR_intellectual_level&gt;=5)-&gt;frigid-->
@@ -1482,7 +1482,7 @@
     <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptInCold)-&gt;I agree with you — I woke up [wokeUpCold]!-->
     <li>good_opinion(INITIATOR_social_passion!=None)-&gt; 也许我们能挤在一起会更好。</li>
     <!--EN: annoying-&gt;bad-->
-    <li>good_opinion(INITIATOR_thoughtDefName==SleptInCold)-&gt; 我同意你的观点-我醒了[wokeUpCold]不!</li>
+    <li>good_opinion(INITIATOR_thoughtDefName==SleptInCold)-&gt;我同意你的说法——我醒来时[wokeUpCold]！</li>
     <!--EN: annoying-&gt;irritating-->
     <li>annoying-&gt;恶化</li>
     <!--EN: annoying-&gt;infuriating-->
@@ -1566,7 +1566,7 @@
     <!--EN: bad_opinion-&gt;Is it that hot for you, [recipient]? I thought the temperature was quite comfortable.-->
     <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;[bad_opinion]</li>
     <!--EN: bad_opinion-&gt;...-->
-    <li>bad_opinion-&gt;是不是性感的为了你,[RECIPIENT_nameDef]？我觉得这个温度很舒服。</li>
+    <li>bad_opinion-&gt;对你来说有那么热吗，[RECIPIENT_nameDef]？我觉得这个温度挺舒服的。</li>
     <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>bad_opinion-&gt;...</li>
     <!--EN: good_opinion-&gt;I know, it's [annoying]! Here's hoping that we get some new coolers installed.-->
@@ -1574,9 +1574,9 @@
     <!--EN: good_opinion-&gt;Well, it gets hot this time of the year — we just have to get used to it.-->
     <li>good_opinion-&gt;我知道很烦！希望我们能安装一些新的制冷机。</li>
     <!--EN: good_opinion(INITIATOR_thoughtDefName==SleptInHeat)-&gt;Agreed! It was so hot that I woke up sweating!-->
-    <li>good_opinion-&gt;嗯，它得到性感的一年中这个时候 -- 我们只需要习惯它。</li>
+    <li>good_opinion-&gt;嗯，一年中的这个时候就是很热——我们只能习惯它。</li>
     <!--EN: good_opinion(INITIATOR_mood&gt;=0.7)-&gt;Yeah — at this rate, we should relocate our beds to a freezer!-->
-    <li>good_opinion(INITIATOR_thoughtDefName==SleptInHeat)-&gt; 同意了!就是这样性感的我出汗醒来!</li>
+    <li>good_opinion(INITIATOR_thoughtDefName==SleptInHeat)-&gt;同意！热得我浑身是汗地醒了过来！</li>
     <!--EN: annoying-&gt;bad-->
     <li>good_opinion(INITIATOR_mood&gt;=0.7)-&gt; 是的-按照这个速度，我们应该把我们的床搬到冰箱里去!</li>
     <!--EN: annoying-&gt;irritating-->
@@ -1790,7 +1790,7 @@
     <!--EN: good_opinion(INITIATOR_social_level&gt;=5)-&gt;Bon appétit, [recipient]!-->
     <li>good_opinion-&gt;吃完后,[RECIPIENT_nameDef]！</li>
     <!--EN: good_opinion(INITIATOR_medical_level&gt;=5)-&gt;Chew slowly, [recipient].-->
-    <li>good_opinion(INITIATOR_social_level&gt;=5)-&gt; Bon app é tit,[RECIPIENT_nameDef]！</li>
+    <li>good_opinion(INITIATOR_social_level&gt;=5)-&gt;祝你好胃口，[RECIPIENT_nameDef]！</li>
     <!--EN: good_opinion(INITIATOR_trait==gourmand)-&gt;Enjoy your meal, enjoy your life!-->
     <li>good_opinion(INITIATOR_medical_level&gt;=5)-&gt; 慢慢咀嚼,[RECIPIENT_nameDef]。</li>
     <!--EN: good_opinion(INITIATOR_trait==ascetic)-&gt;Temperance, [recipient], temperance...-->
@@ -1800,108 +1800,109 @@
   <WhatsUp.label>你好吗</WhatsUp.label>
   <WhatsUp.logRulesInitiator.rulesStrings>
     <!--EN: r_logentry(INITIATOR_opinion&lt;0)-&gt;...-->
-    <li>r_logentry-&gt;…</li>
-    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&lt;0)-&gt;…</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==DeadMansApparel,priority=1)-&gt;[deadmans_apparel]-->
+    <!--EN: r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]-->
     <li>r_logentry(INITIATOR_opinion&gt;=0)-&gt;[good_opinion]</li>
-    <!--EN: deadmans_apparel(INITIATOR_trait==bloodlust,priority=1)-&gt;I am wearing apparel that someone died in — and that's perfectly fine by me.-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==DeadMansApparel,priority=1)-&gt;[deadmans_apparel]-->
     <li>idle(INITIATOR_opinion&lt;0)-&gt;…</li>
-    <!--EN: deadmans_apparel-&gt;[deadmans_apparel1] [deadmans_apparel2]-->
+    <!--EN: deadmans_apparel(INITIATOR_trait==bloodlust,priority=1)-&gt;I am wearing apparel that someone died in — and that's perfectly fine by me.-->
     <li>idle(INITIATOR_opinion&gt;=0)-&gt; 还行，[RECIPIENT_nameDef]。随便走走。</li>
-    <!--EN: deadmans_apparel1-&gt;I am wearing apparel that someone died in.-->
+    <!--EN: deadmans_apparel-&gt;[deadmans_apparel1] [deadmans_apparel2]-->
     <li>idle(INITIATOR_opinion&gt;=0)-&gt; 嗯，挺好的。</li>
-    <!--EN: deadmans_apparel1-&gt;Someone died in the apparel I'm wearing.-->
+    <!--EN: deadmans_apparel1-&gt;I am wearing apparel that someone died in.-->
     <li>idle(INITIATOR_opinion&gt;=0)-&gt; 没什么，就随便聊聊，[RECIPIENT_nameDef]。</li>
-    <!--EN: deadmans_apparel1-&gt;Some of my apparel was worn by someone as they died.-->
+    <!--EN: deadmans_apparel1-&gt;Someone died in the apparel I'm wearing.-->
     <li>good_opinion(INITIATOR_thoughtDefName==DeadMansApparel,priority=1)-&gt;[deadmans_apparel]</li>
-    <!--EN: deadmans_apparel2-&gt;It creeps me out and feels dirty!-->
+    <!--EN: deadmans_apparel1-&gt;Some of my apparel was worn by someone as they died.-->
     <li>deadmans_apparel(INITIATOR_trait==bloodlust,priority=1)-&gt; 我穿着有人死去的衣物 -- 这对我来说很好。</li>
-    <!--EN: deadmans_apparel2-&gt;I feel [intensifier]unclean...-->
+    <!--EN: deadmans_apparel2-&gt;It creeps me out and feels dirty!-->
     <li>deadmans_apparel-&gt;[deadmans_apparel1] [deadmans_apparel2]</li>
-    <!--EN: deadmans_apparel2-&gt;It makes me feel [intensifier]uncomfortable — I don't like it.-->
+    <!--EN: deadmans_apparel2-&gt;I feel [intensifier]unclean...-->
     <li>deadmans_apparel1-&gt;我穿着死人的衣物。</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetSanguine,priority=1)-&gt;[sanguine_optimist]-->
+    <!--EN: deadmans_apparel2-&gt;It makes me feel [intensifier]uncomfortable — I don't like it.-->
     <li>deadmans_apparel1-&gt;有人穿着我穿的衣服死去了。</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetOptimist,priority=1)-&gt;[sanguine_optimist]-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetSanguine,priority=1)-&gt;[sanguine_optimist]-->
     <li>deadmans_apparel1-&gt;我的一些衣物在死亡时被人穿着。</li>
-    <!--EN: sanguine_optimist(INITIATOR_mood&gt;=0.4)-&gt;Everything's just fine — and I'm certain it'll get even better!-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetOptimist,priority=1)-&gt;[sanguine_optimist]-->
     <li>deadmans_apparel2-&gt;这让我毛骨悚然，感觉很脏!</li>
-    <!--EN: sanguine_optimist(INITIATOR_mood&lt;0.4)-&gt;Despite my recent troubles, I'm sure things will quickly improve!-->
+    <!--EN: sanguine_optimist(INITIATOR_mood&gt;=0.4)-&gt;Everything's just fine — and I'm certain it'll get even better!-->
     <li>deadmans_apparel2-&gt;我感觉很不干净的...</li>
-    <!--EN: sanguine_optimist(INITIATOR_mood&lt;0.4)-&gt;I'm not doing so well right now, but tomorrow's another day!-->
+    <!--EN: sanguine_optimist(INITIATOR_mood&lt;0.4)-&gt;Despite my recent troubles, I'm sure things will quickly improve!-->
     <li>deadmans_apparel2-&gt;这让我有感觉很不舒服-我不喜欢这样.</li>
-    <!--EN: sanguine_optimist(INITIATOR_mood&lt;0.2)-&gt;Thanks for checking on me, [recipient]. It's really hard, but I know I'll get through it.-->
+    <!--EN: sanguine_optimist(INITIATOR_mood&lt;0.4)-&gt;I'm not doing so well right now, but tomorrow's another day!-->
     <li>good_opinion(INITIATOR_thoughtDefName==MoodOffsetSanguine,priority=1)-&gt;[sanguine_optimist]</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetPessimist,priority=1)-&gt;[depressive_pessimist]-->
+    <!--EN: sanguine_optimist(INITIATOR_mood&lt;0.2)-&gt;Thanks for checking on me, [recipient]. It's really hard, but I know I'll get through it.-->
     <li>good_opinion(INITIATOR_thoughtDefName==MoodOffsetOptimist,priority=1)-&gt;[sanguine_optimist]</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetDepressive,priority=1)-&gt;[depressive_pessimist]-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetPessimist,priority=1)-&gt;[depressive_pessimist]-->
     <li>sanguine_optimist(INITIATOR_mood&gt;=0.4)-&gt; 一切都很好-我相信它会变得更好!</li>
-    <!--EN: depressive_pessimist(INITIATOR_mood&gt;=0.4)-&gt;I've recently had some happy moments — but I'm sure it's just a fleeting illusion...-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetDepressive,priority=1)-&gt;[depressive_pessimist]-->
     <li>sanguine_optimist(INITIATOR_mood&lt;0.4)-&gt; 尽管我最近遇到了麻烦，但我相信事情会很快得到改善!</li>
-    <!--EN: depressive_pessimist(INITIATOR_mood&gt;=0.4)-&gt;I'm... good...-->
+    <!--EN: depressive_pessimist(INITIATOR_mood&gt;=0.4)-&gt;I've recently had some happy moments — but I'm sure it's just a fleeting illusion...-->
     <li>sanguine_optimist(INITIATOR_mood&lt;0.4)-&gt; 我现在过得不太好，但是明天又是新的一天!</li>
-    <!--EN: depressive_pessimist(INITIATOR_mood&lt;0.4)-&gt;Just when I believe life can't get worse, it promptly proves me wrong!-->
+    <!--EN: depressive_pessimist(INITIATOR_mood&gt;=0.4)-&gt;I'm... good...-->
     <li>sanguine_optimist(INITIATOR_mood&lt;0.2)-&gt; 谢谢你来看我,[RECIPIENT_nameDef]。这真的很难，但我知道我会挺过去的。</li>
-    <!--EN: depressive_pessimist(INITIATOR_mood&lt;0.4)-&gt;Nothing...-->
+    <!--EN: depressive_pessimist(INITIATOR_mood&lt;0.4)-&gt;Just when I believe life can't get worse, it promptly proves me wrong!-->
     <li>good_opinion(INITIATOR_thoughtDefName==MoodOffsetPessimist,priority=1)-&gt;[depressive_pessimist]</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetTorturedArtist,priority=1)-&gt;[tortured_artist]-->
+    <!--EN: depressive_pessimist(INITIATOR_mood&lt;0.4)-&gt;Nothing...-->
     <li>good_opinion(INITIATOR_thoughtDefName==MoodOffsetDepressive,priority=1)-&gt;[depressive_pessimist]</li>
-    <!--EN: tortured_artist(INITIATOR_mood&gt;=0.4)-&gt;I almost had it... almost... then suddenly my artistic vision faded... lost...-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==MoodOffsetTorturedArtist,priority=1)-&gt;[tortured_artist]-->
     <li>depressive_pessimist(INITIATOR_mood&gt;=0.4)-&gt; 我最近有些快乐的时刻 -- 但我确信这只是短暂的幻觉...</li>
-    <!--EN: tortured_artist(INITIATOR_mood&lt;0.4)-&gt;I'm in pain — a [pain_adj] pain you shall never be able to feel the way I do.-->
+    <!--EN: tortured_artist(INITIATOR_mood&gt;=0.4)-&gt;I almost had it... almost... then suddenly my artistic vision faded... lost...-->
     <li>depressive_pessimist(INITIATOR_mood&gt;=0.4)-&gt; 我... 很好...</li>
-    <!--EN: tortured_artist(INITIATOR_mood&lt;0.4)-&gt;If only I were able to express the [pain_adj] pain I feel. But I don't think anyone can really understand.-->
+    <!--EN: tortured_artist(INITIATOR_mood&lt;0.4)-&gt;I'm in pain — a [pain_adj] pain you shall never be able to feel the way I do.-->
     <li>depressive_pessimist(INITIATOR_mood&lt;0.4)-&gt; 就在我相信生活不会变得更糟的时候，它立即证明了我错了!</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==GotSomeLovin,priority=1)-&gt;[gotsomelovin]-->
+    <!--EN: tortured_artist(INITIATOR_mood&lt;0.4)-&gt;If only I were able to express the [pain_adj] pain I feel. But I don't think anyone can really understand.-->
     <li>depressive_pessimist(INITIATOR_mood&lt;0.4)-&gt; 没什么...</li>
-    <!--EN: gotsomelovin-&gt;Well, [recipient]... Let's say that not being single has its advantages... *wink*-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==GotSomeLovin,priority=1)-&gt;[gotsomelovin]-->
     <li>good_opinion(INITIATOR_thoughtDefName==MoodOffsetTorturedArtist,priority=1)-&gt;[tortured_artist]</li>
-    <!--EN: gotsomelovin(INITIATOR_opinion&gt;=50)-&gt;There's nothing like a good tumble between the sheets to lift the mood, [recipient]!-->
+    <!--EN: gotsomelovin-&gt;Well, [recipient]... Let's say that not being single has its advantages... *wink*-->
     <li>tortured_artist(INITIATOR_mood&gt;=0.4)-&gt; 我差点就拥有了它.快...然后我的艺术视力突然减退了...失踪了...</li>
+    <!--EN: gotsomelovin(INITIATOR_opinion&gt;=50)-&gt;There's nothing like a good tumble between the sheets to lift the mood, [recipient]!-->
+    <li>tortured_artist(INITIATOR_mood&lt;0.4)-&gt;我正处于痛苦之中——一种你永远无法体会的[pain_adj]痛苦。</li>
     <!--EN: good_opinion(INITIATOR_thoughtDefName==ReleasedHealthyPrisoner,priority=1)-&gt;[released_prisoner]-->
-    <li>tortured_artist(INITIATOR_mood&lt;0.4)-&gt; 我在疼痛-A[疼痛_adj]疼痛你永远也不会有我的感觉。</li>
+    <li>tortured_artist(INITIATOR_mood&lt;0.4)-&gt;要是我能表达出我感受到的这种[pain_adj]痛苦就好了。但我觉得没人能真正理解。</li>
     <!--EN: released_prisoner(INITIATOR_faction==PlayerColony)-&gt;We released a [prisoner] — [comment]-->
-    <li>tortured_artist(INITIATOR_mood&lt;0.4)-&gt; 如果能表达[疼痛_adj]疼痛我有感觉。但是我觉得没有人能真正理解。</li>
-    <!--EN: released_prisoner(INITIATOR_faction==PlayerTribe)-&gt;We released a [prisoner] — [comment]-->
     <li>good_opinion(INITIATOR_thoughtDefName==GotSomeLovin,priority=1)-&gt;[gotsomelovin]</li>
-    <!--EN: released_prisoner(INITIATOR_faction!=PlayerColony,INITIATOR_faction!=PlayerTribe)-&gt;They released a [prisoner] — [comment]-->
+    <!--EN: released_prisoner(INITIATOR_faction==PlayerTribe)-&gt;We released a [prisoner] — [comment]-->
     <li>gotsomelovin-&gt;嗯,[RECIPIENT_nameDef]。比方说不单身有它的好处...* 眨眨眼 *</li>
-    <!--EN: comment-&gt;I think it was the right thing to do.-->
+    <!--EN: released_prisoner(INITIATOR_faction!=PlayerColony,INITIATOR_faction!=PlayerTribe)-&gt;They released a [prisoner] — [comment]-->
     <li>gotsomelovin(INITIATOR_opinion&gt;=50)-&gt; 没有什么比滚床单更能提升心情了,[RECIPIENT_nameDef]！</li>
-    <!--EN: comment-&gt;I'm [intensifier]glad to see it.-->
+    <!--EN: comment-&gt;I think it was the right thing to do.-->
     <li>good_opinion(INITIATOR_thoughtDefName==ReleasedHealthyPrisoner,priority=1)-&gt;[released_prisoner]</li>
+    <!--EN: comment-&gt;I'm [intensifier]glad to see it.-->
+    <li>released_prisoner(INITIATOR_faction==PlayerColony)-&gt;我们释放了一个[prisoner]——[comment]</li>
     <!--EN: comment-&gt;I hope they're enjoying their freedom.-->
-    <li>released_prisoner(INITIATOR_faction==PlayerColony)-&gt; 我们发布了一个[prisoner]X[comment]</li>
+    <li>released_prisoner(INITIATOR_faction==PlayerTribe)-&gt;我们释放了一个[prisoner]——[comment]</li>
     <!--EN: comment(INITIATOR_trait==kind,priority=2)-&gt;poor thing! It was the best thing to do.-->
-    <li>released_prisoner(INITIATOR_faction==PlayerTribe)-&gt; 我们发布了一个[prisoner]X[comment]</li>
+    <li>released_prisoner(INITIATOR_faction!=PlayerColony,INITIATOR_faction!=PlayerTribe)-&gt;他们释放了一个[prisoner]——[comment]</li>
     <!--EN: comment(INITIATOR_trait==cannibal,priority=1)-&gt;what a waste of resources!-->
-    <li>released_prisoner(INITIATOR_faction!=PlayerColony,INITIATOR_faction!=PlayerTribe)-&gt; 他们发布了一个[prisoner]X[comment]</li>
-    <!--EN: comment(INITIATOR_trait==bloodlust,priority=1)-&gt;what a waste of resources!-->
     <li>comment-&gt;我认为这是正确的做法。</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==ThoughtWorker_RoyalTitleApparelMinQualityNotMet,priority=1)-&gt;[INITIATOR_royalTitle0Indef] like me should wear higher quality apparel!-->
+    <!--EN: comment(INITIATOR_trait==bloodlust,priority=1)-&gt;what a waste of resources!-->
     <li>comment-&gt;我很很高兴见到它。</li>
-    <!--EN: good_opinion(INITIATOR_thoughtDefName==ThoughtWorker_RoyalTitleApparelRequirementNotMet,priority=1)-&gt;Every [INITIATOR_royalTitle0] in [INITIATOR_bestRoyalTitleFaction] wears a specific traditional outfit — I should try to get mine too.-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==ThoughtWorker_RoyalTitleApparelMinQualityNotMet,priority=1)-&gt;[INITIATOR_royalTitle0Indef] like me should wear higher quality apparel!-->
     <li>comment-&gt;我希望他们正在享受自由。</li>
-    <!--EN: good_opinion-&gt;[INITIATOR_thoughtText]-->
+    <!--EN: good_opinion(INITIATOR_thoughtDefName==ThoughtWorker_RoyalTitleApparelRequirementNotMet,priority=1)-&gt;Every [INITIATOR_royalTitle0] in [INITIATOR_bestRoyalTitleFaction] wears a specific traditional outfit — I should try to get mine too.-->
     <li>comment(INITIATOR_trait==kind,priority=2)-&gt; 可怜的家伙!这是最好的事情。</li>
-    <!--EN: pain_adj-&gt;spiritual, higher-->
+    <!--EN: good_opinion-&gt;[INITIATOR_thoughtText]-->
     <li>comment(INITIATOR_trait==cannibal,priority=1)-&gt; 多么浪费资源!</li>
-    <!--EN: pain_adj-&gt;heinous, abyssal-->
+    <!--EN: pain_adj-&gt;spiritual, higher-->
     <li>comment(INITIATOR_trait==bloodlust,priority=1)-&gt; 多么浪费资源!</li>
-    <!--EN: pain_adj-&gt;quantic, cosmic-->
+    <!--EN: pain_adj-&gt;heinous, abyssal-->
     <li>good_opinion(INITIATOR_thoughtDefName==ThoughtWorker_RoyalTitleApparelMinQualityNotMet,priority=1)-&gt;[INITIATOR_royalTitle0Indef]像我这样的人应该穿更高品质的衣服!</li>
-    <!--EN: pain_adj-&gt;sculpted, bleeding-->
+    <!--EN: pain_adj-&gt;quantic, cosmic-->
     <li>good_opinion(INITIATOR_thoughtDefName==ThoughtWorker_RoyalTitleApparelRequirementNotMet,priority=1)-&gt; 每[INITIATOR_royalTitle0]于[INITIATOR_bestRoyalTitleFaction]穿着一套传统的服装 -- 我也应该试着穿上我的。</li>
-    <!--EN: pain_adj-&gt;deafening, silent-->
+    <!--EN: pain_adj-&gt;sculpted, bleeding-->
     <li>good_opinion-&gt;[INITIATOR_thoughtText]</li>
-    <!--EN: pain_adj-&gt;tangible, solid-->
+    <!--EN: pain_adj-&gt;deafening, silent-->
     <li>pain_adj-&gt;精神，更高</li>
-    <!--EN: pain_adj-&gt;blinding, searing-->
+    <!--EN: pain_adj-&gt;tangible, solid-->
     <li>pain_adj-&gt;令人发指的深渊</li>
-    <!--EN: prisoner-&gt;prisoner-->
+    <!--EN: pain_adj-&gt;blinding, searing-->
     <li>pain_adj-&gt;量子，宇宙</li>
-    <!--EN: prisoner-&gt;captive-->
+    <!--EN: prisoner-&gt;prisoner-->
     <li>pain_adj-&gt;雕塑，流血</li>
+    <!--EN: prisoner-&gt;captive-->
+    <li>prisoner-&gt;囚犯</li>
+    <li>prisoner-&gt;俘虏</li>
   </WhatsUp.logRulesInitiator.rulesStrings>
 </LanguageData>

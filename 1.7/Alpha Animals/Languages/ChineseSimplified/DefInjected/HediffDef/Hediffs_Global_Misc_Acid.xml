@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A splash of acid that continues to cause burn wounds for quite some time after the initial attack. This will affect even mechanoids which are usually immune to acid!-->
-  <AA_AcidBuildup_AgainstMechs.description>A splash of acid that continues to cause burn wounds for quite some time after the initial attack. This will affect even mechanoids which are usually immune to acid!</AA_AcidBuildup_AgainstMechs.description>
+  <AA_AcidBuildup_AgainstMechs.description>飞溅的酸液在初次攻击后的相当一段时间内仍会持续造成灼伤。这甚至会对通常免疫酸液的机械族生效！</AA_AcidBuildup_AgainstMechs.description>
   <!--EN: acid burn-->
-  <AA_AcidBuildup_AgainstMechs.label>acid burn</AA_AcidBuildup_AgainstMechs.label>
+  <AA_AcidBuildup_AgainstMechs.label>酸液灼伤</AA_AcidBuildup_AgainstMechs.label>
   <!--EN: minor, receiving burns-->
-  <AA_AcidBuildup_AgainstMechs.stages.0.label>minor, receiving burns</AA_AcidBuildup_AgainstMechs.stages.0.label>
+  <AA_AcidBuildup_AgainstMechs.stages.0.label>轻微，持续灼伤</AA_AcidBuildup_AgainstMechs.stages.0.label>
   <!--EN: moderate, receiving burns-->
-  <AA_AcidBuildup_AgainstMechs.stages.1.label>moderate, receiving burns</AA_AcidBuildup_AgainstMechs.stages.1.label>
+  <AA_AcidBuildup_AgainstMechs.stages.1.label>中度，持续灼伤</AA_AcidBuildup_AgainstMechs.stages.1.label>
   <!--EN: serious, receiving burns-->
-  <AA_AcidBuildup_AgainstMechs.stages.2.label>serious, receiving burns</AA_AcidBuildup_AgainstMechs.stages.2.label>
+  <AA_AcidBuildup_AgainstMechs.stages.2.label>严重，持续灼伤</AA_AcidBuildup_AgainstMechs.stages.2.label>
 </LanguageData>

@@ -1,9 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This amorphous translucent creature seems to lack everything but the most basic instincts, moving around slowly and sometimes devouring any plant it comes in contact with, incorporating it into its cytoplasm. To make its appearance even more unsettling, bloodshot eyes of various sizes float inside it, blinking spasmodically at random intervals.\n\nOcular originators are warped versions of the teratogenic originator, twisted by the strange energies of a perverse extra-dimensional realm of pure madness. The strange mutant eyes can be periodically excised from the creature and used at will. Ocular originators can't reproduce and only one will be present on a map at a given time.-->
-  <AA_OcularOriginator.description>This amorphous translucent creature seems to lack everything but the most basic instincts, moving around slowly and sometimes devouring any plant it comes in contact with, incorporating it into its cytoplasm. To make its appearance even more unsettling, bloodshot eyes of various sizes float inside it, blinking spasmodically at random intervals.\n\nOcular originators are warped versions of the teratogenic originator, twisted by the strange energies of a perverse extra-dimensional realm of pure madness. The strange mutant eyes can be periodically excised from the creature and used at will. Ocular originators can't reproduce and only one will be present on a map at a given time.</AA_OcularOriginator.description>
+  <AA_OcularOriginator.description>这种无定形的半透明生物似乎除了最基本的本能外一无所有，它缓慢地四处蠕动，偶尔吞噬接触到的任何植物并将其融入细胞质中。更令人不安的是，它体内漂浮着大小不一、布满血丝的眼睛，以随机间隔痉挛般地眨动着。
+
+视界起源者是畸变起源者的扭曲变体，受纯然疯狂的异次元领域奇异能量所扭曲。人们可以定期从它体内切除奇异的变异眼睛并随意使用。视界起源者无法繁殖，同一时间每张地图上只能存在一只。</AA_OcularOriginator.description>
   <!--EN: ocular originator-->
-  <AA_OcularOriginator.label>ocular originator</AA_OcularOriginator.label>
+  <AA_OcularOriginator.label>视界起源者</AA_OcularOriginator.label>
   <!--EN: tentacles-->
-  <AA_OcularOriginator.tools.0.label>tentacles</AA_OcularOriginator.tools.0.label>
+  <AA_OcularOriginator.tools.0.label>触手</AA_OcularOriginator.tools.0.label>
 </LanguageData>

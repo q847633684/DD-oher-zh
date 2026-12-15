@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A genetically engineered sheep capable of producing extremely strong and valuable red wool.-->
-  <AA_DevilSheep.description>A genetically engineered sheep capable of producing extremely strong and valuable red wool.</AA_DevilSheep.description>
+  <AA_DevilSheep.description>一种经基因工程改造的绵羊，能够产出极其坚韧且珍贵的红色羊毛。</AA_DevilSheep.description>
   <!--EN: devil sheep-->
-  <AA_DevilSheep.label>devil sheep</AA_DevilSheep.label>
+  <AA_DevilSheep.label>恶魔羊</AA_DevilSheep.label>
 </LanguageData>

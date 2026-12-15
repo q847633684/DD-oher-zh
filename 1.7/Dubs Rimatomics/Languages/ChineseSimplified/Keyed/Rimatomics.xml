@@ -46,10 +46,10 @@
   <AutothrotOn>开启自动调节：{0}</AutothrotOn>
   <!--EN: Grid excess must be within +/- 5000w to engage-->
   <!--EN: Power net excess must be within 5000 W of the auto-throttle band ({0} to {1}) to engage.-->
-  <AutothrotRange>电网剩余电量必须在+/-5000w范围内才能接入</AutothrotRange>
+  <AutothrotRange>电网剩余功率必须处于自动调节区间（{0} 至 {1}）上下 5000 W 以内方可启用。</AutothrotRange>
   <!--EN: Engage Auto-throttle\n\ncontrol flux level to match power net load, the grid excess on the power net that this console is connected to must be within +/- 5000w to engage-->
   <!--EN: Engage auto-throttle.\n\nAutomatically adjusts flux to keep the excess between {0} and {1} on every power net this reactor feeds through its transformers.-->
-  <AutothrotTip>开启自动调节\n\n控制中子通量水平以匹配电网负载，此控制台所连接的电网上的剩余电量必须在+/-5000w范围内才能接入</AutothrotTip>
+  <AutothrotTip>开启自动调节。\n\n自动调整中子通量，使该反应堆通过变压器供电的每个电网都保持 {0} 至 {1} 的剩余功率。</AutothrotTip>
   <!--EN: This is a blueprint upgrade, new constructions will have this upgrade built in as standard, existing buildings will need to be manually upgraded using the crafted module-->
   <BlueprintUpgradeDesc>这是一个升级蓝图，新的建筑将以此为标准，现有的建筑仍需要手动升级模块。</BlueprintUpgradeDesc>
   <!--EN: Hot Load-->
@@ -370,7 +370,7 @@
   <!--EN: Requires part: {0}-->
   <SiloMissingPart>需要组件: {0}</SiloMissingPart>
   <!--EN: Estimated Life: {0}\nMax Power: {1}W\nCurrent Power: {2}W\nFuel Life: {3}\nPu Yield: {4}-->
-  <SlotBreakdown>衰变预期: {0}\n最大功率: {1}W\n当前功率: {2}W\n使用: {3}\n比率: {4}\n现在可以处理: {5}</SlotBreakdown>
+  <SlotBreakdown>预计寿命：{0}\n最大功率：{1}W\n当前功率：{2}W\n燃料寿命：{3}\n钚产率：{4}</SlotBreakdown>
   <!--EN: Start Project-->
   <StartProject>启动项目</StartProject>
   <!--EN: Starting up-->
@@ -584,45 +584,45 @@
   <!--EN: {0}-{1}k-->
   <AutothrotBand>{0}-{1}k</AutothrotBand>
   <!--EN: {0} (default)-->
-  <AutothrotBandDefault>{0} (default)</AutothrotBandDefault>
+  <AutothrotBandDefault>{0}（默认）</AutothrotBandDefault>
   <!--EN: Hold {0} to {1} excess-->
-  <AutothrotBandOption>Hold {0} to {1} excess</AutothrotBandOption>
+  <AutothrotBandOption>保持 {0} 至 {1} 余量</AutothrotBandOption>
   <!--EN: Auto-throttle band: {0} to {1} excess.\n\nAuto-throttle keeps the power net excess inside this band. A higher band leaves spare power to charge batteries. Click to change.-->
-  <AutothrotBandTip>Auto-throttle band: {0} to {1} excess.\n\nAuto-throttle keeps the power net excess inside this band. A higher band leaves spare power to charge batteries. Click to change.</AutothrotBandTip>
+  <AutothrotBandTip>自动调节区间：{0} 至 {1} 余量。\n\n自动调节会将电网剩余功率维持在此区间内。更高的区间可留出富余电力为蓄电池充电。点击更改。</AutothrotBandTip>
   <!--EN: Batteries {0} full.-->
-  <AutothrotBatteries>Batteries {0} full.</AutothrotBatteries>
+  <AutothrotBatteries>蓄电池已充至 {0}。</AutothrotBatteries>
   <!--EN: Stop charging batteries first-->
-  <AutothrotChargeOff>Stop charging batteries first</AutothrotChargeOff>
+  <AutothrotChargeOff>停止优先为蓄电池充电</AutothrotChargeOff>
   <!--EN: Charge batteries first-->
-  <AutothrotChargeOn>Charge batteries first</AutothrotChargeOn>
+  <AutothrotChargeOn>优先为蓄电池充电</AutothrotChargeOn>
   <!--EN: Charging batteries ({0} full), holding above the band until they are full.-->
-  <AutothrotCharging>Charging batteries ({0} full), holding above the band until they are full.</AutothrotCharging>
+  <AutothrotCharging>正在为蓄电池充电（已充至 {0}），将在充满前维持高于设定区间的输出。</AutothrotCharging>
   <!--EN: Auto-throttle disengaged for {0}: the console lost its reactor or the reactor stopped.-->
-  <AutothrotLost>Auto-throttle disengaged for {0}: the console lost its reactor or the reactor stopped.</AutothrotLost>
+  <AutothrotLost>{0} 的自动调节已断开：控制台失去了反应堆连接或反应堆已停机。</AutothrotLost>
   <!--EN: holding-->
-  <AutothrotState_Holding>holding</AutothrotState_Holding>
+  <AutothrotState_Holding>保持中</AutothrotState_Holding>
   <!--EN: lowering flux-->
-  <AutothrotState_Lowering>lowering flux</AutothrotState_Lowering>
+  <AutothrotState_Lowering>正在降低中子通量</AutothrotState_Lowering>
   <!--EN: off-->
-  <AutothrotState_Off>off</AutothrotState_Off>
+  <AutothrotState_Off>已关闭</AutothrotState_Off>
   <!--EN: core overheating, lowering flux-->
-  <AutothrotState_Overheating>core overheating, lowering flux</AutothrotState_Overheating>
+  <AutothrotState_Overheating>堆芯过热，正在降低中子通量</AutothrotState_Overheating>
   <!--EN: raising flux-->
-  <AutothrotState_Raising>raising flux</AutothrotState_Raising>
+  <AutothrotState_Raising>正在提高中子通量</AutothrotState_Raising>
   <!--EN: waiting for the reactor to settle-->
-  <AutothrotState_Settling>waiting for the reactor to settle</AutothrotState_Settling>
+  <AutothrotState_Settling>等待反应堆稳定</AutothrotState_Settling>
   <!--EN: transformers at full capacity-->
-  <AutothrotState_TransformerLimit>transformers at full capacity</AutothrotState_TransformerLimit>
+  <AutothrotState_TransformerLimit>变压器已满载</AutothrotState_TransformerLimit>
   <!--EN: turbines at full capacity-->
-  <AutothrotState_TurbineLimit>turbines at full capacity</AutothrotState_TurbineLimit>
+  <AutothrotState_TurbineLimit>涡轮机已满载</AutothrotState_TurbineLimit>
   <!--EN: waiting for the core to warm up-->
-  <AutothrotState_WarmingUp>waiting for the core to warm up</AutothrotState_WarmingUp>
+  <AutothrotState_WarmingUp>等待堆芯预热</AutothrotState_WarmingUp>
   <!--EN: Auto-throttle: {0}.\nExcess {1} on {2} power net(s), holding {3} to {4}.-->
-  <AutothrotStatus>Auto-throttle: {0}.\nExcess {1} on {2} power net(s), holding {3} to {4}.</AutothrotStatus>
+  <AutothrotStatus>自动调节：{0}。\n{2} 个电网剩余功率 {1}，维持区间 {3} 至 {4}。</AutothrotStatus>
   <!--EN: Auto-throttle off.-->
-  <AutothrotStatusOff>Auto-throttle off.</AutothrotStatusOff>
+  <AutothrotStatusOff>自动调节已关闭。</AutothrotStatusOff>
   <!--EN: Choose where to strike-->
-  <ChooseWhereToStrike>Choose where to strike</ChooseWhereToStrike>
+  <ChooseWhereToStrike>选择打击目标位置</ChooseWhereToStrike>
   <!--EN: Inoperative: Vacuum-->
-  <TowerInVacuum>Inoperative: Vacuum</TowerInVacuum>
+  <TowerInVacuum>无法运行：处于真空环境</TowerInVacuum>
 </LanguageData>

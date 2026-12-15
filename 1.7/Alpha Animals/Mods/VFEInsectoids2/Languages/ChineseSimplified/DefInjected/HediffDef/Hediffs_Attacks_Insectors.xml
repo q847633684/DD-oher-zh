@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: mechanoid rending claws-->
-  <AA_MechanoidRendingClaws.comps.0.tools.0.label>mechanoid rending claws</AA_MechanoidRendingClaws.comps.0.tools.0.label>
+  <AA_MechanoidRendingClaws.comps.0.tools.0.label>裂械利爪</AA_MechanoidRendingClaws.comps.0.tools.0.label>
   <!--EN: Razor-sharp claws specially designed to tear through metal and electronics, inflicting extra EMP damage to mechanoids, temporarily disrupting their systems and causing additional electrical damage.-->
-  <AA_MechanoidRendingClaws.description>Razor-sharp claws specially designed to tear through metal and electronics, inflicting extra EMP damage to mechanoids, temporarily disrupting their systems and causing additional electrical damage.</AA_MechanoidRendingClaws.description>
+  <AA_MechanoidRendingClaws.description>专为撕裂金属与电子元件而设计的锋利巨爪，对机械族造成额外的电磁脉冲伤害，暂时扰乱其系统并附加电击伤害。</AA_MechanoidRendingClaws.description>
   <!--EN: mechanoid rending claws-->
-  <AA_MechanoidRendingClaws.label>mechanoid rending claws</AA_MechanoidRendingClaws.label>
+  <AA_MechanoidRendingClaws.label>裂械利爪</AA_MechanoidRendingClaws.label>
 </LanguageData>

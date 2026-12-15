@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A rare wild bush which yields the ambrosia fruit. Ambrosia fruit is delicious and produces a drug-like mood boost. Ambrosia cannot be farmed, which makes wild ambrosia groves very valuable.\n\nIts rarity, beauty, and desirability are why ambrosia was named after the food of the ancient Greek gods.\n\nThis particular plant has been genetically modified to withstand low terrain fertility.-->
-  <AA_Heat_Ambrosia.description>A rare wild bush which yields the ambrosia fruit. Ambrosia fruit is delicious and produces a drug-like mood boost. Ambrosia cannot be farmed, which makes wild ambrosia groves very valuable.\n\nIts rarity, beauty, and desirability are why ambrosia was named after the food of the ancient Greek gods.\n\nThis particular plant has been genetically modified to withstand low terrain fertility.</AA_Heat_Ambrosia.description>
+  <AA_Heat_Ambrosia.description>一种稀有的野生灌木，结出琼浆果。琼浆果美味可口，能带来类似药物的心情愉悦效果。琼浆果无法人工种植，这使得野生琼浆果丛极为珍贵。\n\n正是因为它的稀有、美丽与令人向往，才以古希腊诸神的食物“琼浆”为它命名。\n\n这种特殊植株经过了基因改造，能够在贫瘠的土地上顽强生长。</AA_Heat_Ambrosia.description>
   <!--EN: heat resistant ambrosia bush-->
-  <AA_Heat_Ambrosia.label>heat resistant ambrosia bush</AA_Heat_Ambrosia.label>
+  <AA_Heat_Ambrosia.label>耐热琼浆果丛</AA_Heat_Ambrosia.label>
   <!--EN: This is a clump of rotting organic matter. It has begun fermenting and reeks of rot and alcohol.-->
-  <AA_RottingMound.description>This is a clump of rotting organic matter. It has begun fermenting and reeks of rot and alcohol.</AA_RottingMound.description>
+  <AA_RottingMound.description>这是一堆正在腐烂的有机物。它已经开始发酵，散发着浓烈的腐臭与酒精味。</AA_RottingMound.description>
   <!--EN: fermented rotting mound-->
-  <AA_RottingMound.label>fermented rotting mound</AA_RottingMound.label>
+  <AA_RottingMound.label>发酵腐殖堆</AA_RottingMound.label>
 </LanguageData>

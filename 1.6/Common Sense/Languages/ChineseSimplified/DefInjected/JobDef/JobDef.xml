@@ -3,5 +3,5 @@
   <!--EN: relaxing socially.-->
   <SocialRelaxCommonSense.reportString>正在社交放松</SocialRelaxCommonSense.reportString>
   <!--EN: unloading inventory.-->
-  <UnloadMarkedItems.reportString>正在卸货库存</UnloadMarkedItems.reportString>
+  <UnloadMarkedItems.reportString>正在卸下携带物品</UnloadMarkedItems.reportString>
 </LanguageData>

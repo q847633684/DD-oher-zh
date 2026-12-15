@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Junglelisk is a mutant variation of the Feralisk, adapted to living in the deepest, darkest jungles of the Rim. Some even say that the Junglelisk is the original breed of Lisks from which all the others originate. They certainly reproduce fast enough for this to be the case, and female junglelisks can be fertilized once and store the genetic material to lay eggs for quite a long time.\n\nJunglelisks attack by throwing spider webs at their prey. These huge webs stun and cover with acid anyone they touch, allowing the Junglelisk to close in and finish the kill with their fearsome venom laced fangs.-->
-  <AA_Junglelisk.description>The Junglelisk is a mutant variation of the Feralisk, adapted to living in the deepest, darkest jungles of the Rim. Some even say that the Junglelisk is the original breed of Lisks from which all the others originate. They certainly reproduce fast enough for this to be the case, and female junglelisks can be fertilized once and store the genetic material to lay eggs for quite a long time.\n\nJunglelisks attack by throwing spider webs at their prey. These huge webs stun and cover with acid anyone they touch, allowing the Junglelisk to close in and finish the kill with their fearsome venom laced fangs.</AA_Junglelisk.description>
+  <AA_Junglelisk.description>丛林蛛是狂野蛛的变异种，适应了边缘星域最幽深黑暗的丛林。甚至有人说，丛林蛛才是所有拟蛛物种的原始祖先。它们的繁殖速度确实快得足以印证这一说法——雌性丛林蛛只需受精一次，便能储存遗传物质并持续产卵很长时间。\n\n丛林蛛会向猎物喷吐蛛网进行攻击。这些巨大的蛛网会击晕任何触碰到的目标并使其沾满酸液，让丛林蛛得以逼近并用骇人的毒牙终结猎物。</AA_Junglelisk.description>
   <!--EN: junglelisk-->
-  <AA_Junglelisk.label>junglelisk</AA_Junglelisk.label>
+  <AA_Junglelisk.label>丛林蛛</AA_Junglelisk.label>
   <!--EN: left first leg-->
-  <AA_Junglelisk.tools.0.label>left first leg</AA_Junglelisk.tools.0.label>
+  <AA_Junglelisk.tools.0.label>左前肢</AA_Junglelisk.tools.0.label>
   <!--EN: right first leg-->
-  <AA_Junglelisk.tools.1.label>right first leg</AA_Junglelisk.tools.1.label>
+  <AA_Junglelisk.tools.1.label>右前肢</AA_Junglelisk.tools.1.label>
   <!--EN: head-->
-  <AA_Junglelisk.tools.3.label>head</AA_Junglelisk.tools.3.label>
+  <AA_Junglelisk.tools.3.label>头部</AA_Junglelisk.tools.3.label>
 </LanguageData>

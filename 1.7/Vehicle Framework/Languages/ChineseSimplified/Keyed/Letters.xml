@@ -1,35 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Boat Sunk-->
-  <VF_BoatSunk>Boat Sunk</VF_BoatSunk>
+  <VF_BoatSunk>船只沉没</VF_BoatSunk>
   <!--EN: {0} has sunk to the depths of the ocean.-->
-  <VF_BoatSunkDesc>{0} has sunk to the depths of the ocean.</VF_BoatSunkDesc>
+  <VF_BoatSunkDesc>{0} 已沉入海底。</VF_BoatSunkDesc>
   <!--EN: {0} has sunk to the depths of the ocean. 
 
 It has taken the following pawns down with it:
 {1}-->
-  <VF_BoatSunkWithPawnsDesc>{0} has sunk to the depths of the ocean. 
+  <VF_BoatSunkWithPawnsDesc>{0} 已沉入海底。
 
-It has taken the following pawns down with it:
+以下人物随船一同沉没：
 {1}</VF_BoatSunkWithPawnsDesc>
   <!--EN: These colonists are sitting idly in a vehicle:\n{0}\n\nYou should probably find them something productive to do.-->
-  <VF_IdleInVehicle>These colonists are sitting idly in a vehicle:\n{0}\n\nYou should probably find them something productive to do.</VF_IdleInVehicle>
+  <VF_IdleInVehicle>以下殖民者正闲坐在载具中：\n{0}\n\n你或许应该给他们找点有意义的事情做。</VF_IdleInVehicle>
   <!--EN: {0} Crash Landed-->
-  <VF_IncidentCrashedSiteLabel_Crashing>{0} Crash Landed</VF_IncidentCrashedSiteLabel_Crashing>
+  <VF_IncidentCrashedSiteLabel_Crashing>{0} 坠毁</VF_IncidentCrashedSiteLabel_Crashing>
   <!--EN: {1} Shot Down {0}-->
-  <VF_IncidentCrashedSiteLabel_ShotDown>{1} Shot Down {0}</VF_IncidentCrashedSiteLabel_ShotDown>
+  <VF_IncidentCrashedSiteLabel_ShotDown>{1} 击落了 {0}</VF_IncidentCrashedSiteLabel_ShotDown>
   <!--EN: Lost all flight control-->
-  <VF_IncidentCrashedSiteReason_FlightControl>Lost all flight control</VF_IncidentCrashedSiteReason_FlightControl>
+  <VF_IncidentCrashedSiteReason_FlightControl>完全失去飞行控制</VF_IncidentCrashedSiteReason_FlightControl>
   <!--EN: Ran out of fuel-->
-  <VF_IncidentCrashedSiteReason_OutOfFuel>Ran out of fuel</VF_IncidentCrashedSiteReason_OutOfFuel>
+  <VF_IncidentCrashedSiteReason_OutOfFuel>燃料耗尽</VF_IncidentCrashedSiteReason_OutOfFuel>
   <!--EN: {0} has crashed.-->
-  <VF_IncidentCrashedSite_Crashing>{0} has crashed.</VF_IncidentCrashedSite_Crashing>
+  <VF_IncidentCrashedSite_Crashing>{0} 已坠毁。</VF_IncidentCrashedSite_Crashing>
   <!--EN: {0} has been shot down by {1}.-->
-  <VF_IncidentCrashedSite_ShotDown>{0} has been shot down by {1}.</VF_IncidentCrashedSite_ShotDown>
+  <VF_IncidentCrashedSite_ShotDown>{0} 已被 {1} 击落。</VF_IncidentCrashedSite_ShotDown>
   <!--EN: \n\nReason:\n {0}-->
-  <VF_IncidentReasonLister>\n\nReason:\n {0}</VF_IncidentReasonLister>
+  <VF_IncidentReasonLister>\n\n原因：\n {0}</VF_IncidentReasonLister>
   <!--EN: {0} has arrived with reinforcements to investigate the crash site.-->
-  <VF_ReinforcementsArrived>{0} has arrived with reinforcements to investigate the crash site.</VF_ReinforcementsArrived>
+  <VF_ReinforcementsArrived>{0} 已率援军抵达，准备调查坠机地点。</VF_ReinforcementsArrived>
   <!--EN: Reinforcements-->
-  <VF_ReinforcementsArrivedLabel>Reinforcements</VF_ReinforcementsArrivedLabel>
+  <VF_ReinforcementsArrivedLabel>援军抵达</VF_ReinforcementsArrivedLabel>
 </LanguageData>

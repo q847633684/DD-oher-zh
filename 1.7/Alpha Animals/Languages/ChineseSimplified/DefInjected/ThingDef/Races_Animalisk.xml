@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Animalisk is a psionically gifted variation of the Feralisk, most likely artificially mutated, adapted to living in the very rare Anima forests. Animalisks are the only herbivorous species of Lisks, so they aren't as dangerous to colonies as the rest of their kin. They are however very fond of Anima grass and Anima trees, and as such can be quite obnoxious if they are not quickly controlled.\n\nAnimalisks defend themselves by throwing spider webs at their harassers. These huge webs stun anyone they touch, allowing the Animalisk to close in and finish the kill with their fearsome venom laced fangs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_Animalisk.description>The Animalisk is a psionically gifted variation of the Feralisk, most likely artificially mutated, adapted to living in the very rare Anima forests. Animalisks are the only herbivorous species of Lisks, so they aren't as dangerous to colonies as the rest of their kin. They are however very fond of Anima grass and Anima trees, and as such can be quite obnoxious if they are not quickly controlled.\n\nAnimalisks defend themselves by throwing spider webs at their harassers. These huge webs stun anyone they touch, allowing the Animalisk to close in and finish the kill with their fearsome venom laced fangs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Animalisk.description>
+  <AA_Animalisk.description>仙树蛛是狂野蛛的灵能变种，极可能是人工诱变的产物，适应了极其稀有的仙树森林环境。仙树蛛是拟蛛家族中唯一的草食性物种，因此对殖民地的威胁远不如其他同类。但它们非常喜爱啃食仙草和仙树，若不及时控制也会相当讨厌。\n\n仙树蛛会向骚扰者喷吐蛛网来自卫。这些巨大的蛛网会击晕任何触碰到的目标，让仙树蛛得以逼近并用骇人的毒牙终结猎物。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_Animalisk.description>
   <!--EN: animalisk-->
-  <AA_Animalisk.label>animalisk</AA_Animalisk.label>
+  <AA_Animalisk.label>仙树蛛</AA_Animalisk.label>
   <!--EN: left first leg-->
-  <AA_Animalisk.tools.0.label>left first leg</AA_Animalisk.tools.0.label>
+  <AA_Animalisk.tools.0.label>左前肢</AA_Animalisk.tools.0.label>
   <!--EN: right first leg-->
-  <AA_Animalisk.tools.1.label>right first leg</AA_Animalisk.tools.1.label>
+  <AA_Animalisk.tools.1.label>右前肢</AA_Animalisk.tools.1.label>
   <!--EN: head-->
-  <AA_Animalisk.tools.3.label>head</AA_Animalisk.tools.3.label>
+  <AA_Animalisk.tools.3.label>头部</AA_Animalisk.tools.3.label>
 </LanguageData>

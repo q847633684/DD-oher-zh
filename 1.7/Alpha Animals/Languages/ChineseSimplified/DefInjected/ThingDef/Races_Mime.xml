@@ -3,15 +3,15 @@
   <!--EN: AA_MimeNotTameable-->
   <AA_Mime.comps.0.message>AA_MimeNotTameable</AA_Mime.comps.0.message>
   <!--EN: Whereas most of the "alien" animals of the Rim are heavily genetically modified versions of Earth animals, the Mime is an absolute violation of all ethical principles: a ravenous, animalistic being created by genetically modifying humans.\n\nMimes are psionically gifted parasites, using their mental powers to disguise themselves as normal humans, infiltrating a human community and living among its members for weeks, months or even years. Their voracious appetites, however, cause them to constantly consume the easily available food provided by a stable colony. Only when food runs out will they resort to directly attacking their unwitting hosts.-->
-  <AA_Mime.description>Whereas most of the "alien" animals of the Rim are heavily genetically modified versions of Earth animals, the Mime is an absolute violation of all ethical principles: a ravenous, animalistic being created by genetically modifying humans.\n\nMimes are psionically gifted parasites, using their mental powers to disguise themselves as normal humans, infiltrating a human community and living among its members for weeks, months or even years. Their voracious appetites, however, cause them to constantly consume the easily available food provided by a stable colony. Only when food runs out will they resort to directly attacking their unwitting hosts.</AA_Mime.description>
+  <AA_Mime.description>边缘星域绝大多数“外星”动物都只是地球动物的重度基因改造版，而拟态者则是对一切伦理准则的彻底亵渎：一种通过改造人类基因创造出的贪婪兽性生物。\n\n拟态者是拥有灵能天赋的寄生体，利用精神力量伪装成普通人类，潜入人类社区并在其中共同生活数周、数月甚至数年。然而它们无底洞般的食欲会驱使它们不断消耗稳定殖民地唾手可得的食物。唯有当食物耗尽时，它们才会露出獠牙，直接袭击毫无防备的宿主。</AA_Mime.description>
   <!--EN: mime-->
-  <AA_Mime.label>mime</AA_Mime.label>
+  <AA_Mime.label>拟态者</AA_Mime.label>
   <!--EN: left fist-->
-  <AA_Mime.tools.0.label>left fist</AA_Mime.tools.0.label>
+  <AA_Mime.tools.0.label>左拳</AA_Mime.tools.0.label>
   <!--EN: right fist-->
-  <AA_Mime.tools.1.label>right fist</AA_Mime.tools.1.label>
+  <AA_Mime.tools.1.label>右拳</AA_Mime.tools.1.label>
   <!--EN: teeth-->
-  <AA_Mime.tools.2.label>teeth</AA_Mime.tools.2.label>
+  <AA_Mime.tools.2.label>牙齿</AA_Mime.tools.2.label>
   <!--EN: head-->
-  <AA_Mime.tools.3.label>head</AA_Mime.tools.3.label>
+  <AA_Mime.tools.3.label>头部</AA_Mime.tools.3.label>
 </LanguageData>

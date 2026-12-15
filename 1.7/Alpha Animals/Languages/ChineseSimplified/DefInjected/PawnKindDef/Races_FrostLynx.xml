@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: frost lynx-->
-  <AA_FrostLynx.label>frost lynx</AA_FrostLynx.label>
+  <AA_FrostLynx.label>霜寒猞猁</AA_FrostLynx.label>
   <!--EN: frost lynx kitten-->
-  <AA_FrostLynx.lifeStages.0.label>frost lynx kitten</AA_FrostLynx.lifeStages.0.label>
+  <AA_FrostLynx.lifeStages.0.label>霜寒猞猁幼崽</AA_FrostLynx.lifeStages.0.label>
   <!--EN: frost lynx juvenile-->
-  <AA_FrostLynx.lifeStages.1.label>frost lynx juvenile</AA_FrostLynx.lifeStages.1.label>
+  <AA_FrostLynx.lifeStages.1.label>亚成年霜寒猞猁</AA_FrostLynx.lifeStages.1.label>
 </LanguageData>

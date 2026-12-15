@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Capacity of vehicle for flight.  If value reaches 0, the vehicle will be forced to crash land.-->
-  <FlightControl.description>Capacity of vehicle for flight.  If value reaches 0, the vehicle will be forced to crash land.</FlightControl.description>
+  <FlightControl.description>载具的飞行控制能力。如果该值降至0，载具将被迫迫降坠毁。</FlightControl.description>
   <!--EN: Flight Control-->
-  <FlightControl.label>Flight Control</FlightControl.label>
+  <FlightControl.label>飞行控制</FlightControl.label>
   <!--EN: Speed of movement on the world map while flying.-->
-  <FlightSpeed.description>Speed of movement on the world map while flying.</FlightSpeed.description>
+  <FlightSpeed.description>飞行载具在世界地图上飞行时的移动速度。</FlightSpeed.description>
   <!--EN: Flight Speed-->
-  <FlightSpeed.label>Flight Speed</FlightSpeed.label>
+  <FlightSpeed.label>飞行速度</FlightSpeed.label>
 </LanguageData>

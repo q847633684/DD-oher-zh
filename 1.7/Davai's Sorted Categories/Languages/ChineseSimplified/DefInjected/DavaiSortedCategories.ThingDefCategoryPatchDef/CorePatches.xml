@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Hay, Kibble to Animal feed category-->
-  <DSC_Core_CreateAnimalFeedCategory_Hay.description>Move Hay, Kibble to Animal feed category</DSC_Core_CreateAnimalFeedCategory_Hay.description>
+  <DSC_Core_CreateAnimalFeedCategory_Hay.description>将干草、动物饲料移动至“动物饲料”分类</DSC_Core_CreateAnimalFeedCategory_Hay.description>
   <!--EN: Move Packaged survival meal to Caravan food category-->
-  <DSC_Core_CreateCaravanFoodCategory_MealSurvivalPack.description>Move Packaged survival meal to Caravan food category</DSC_Core_CreateCaravanFoodCategory_MealSurvivalPack.description>
+  <DSC_Core_CreateCaravanFoodCategory_MealSurvivalPack.description>将包装生存食品移动至“远行队食物”分类</DSC_Core_CreateCaravanFoodCategory_MealSurvivalPack.description>
   <!--EN: Move Pemmican to Caravan food category-->
-  <DSC_Core_CreateCaravanFoodCategory_Pemmican.description>Move Pemmican to Caravan food category</DSC_Core_CreateCaravanFoodCategory_Pemmican.description>
+  <DSC_Core_CreateCaravanFoodCategory_Pemmican.description>将干肉饼移动至“远行队食物”分类</DSC_Core_CreateCaravanFoodCategory_Pemmican.description>
   <!--EN: Move Components to Components category-->
-  <DSC_Core_CreateComponentsCategory.description>Move Components to Components category</DSC_Core_CreateComponentsCategory.description>
+  <DSC_Core_CreateComponentsCategory.description>将零部件移动至“零部件”分类</DSC_Core_CreateComponentsCategory.description>
   <!--EN: Move Meals to Basic meals category-->
-  <DSC_Core_CreateMealsSubcategories_DavaiBasicMeals.description>Move Meals to Basic meals category</DSC_Core_CreateMealsSubcategories_DavaiBasicMeals.description>
+  <DSC_Core_CreateMealsSubcategories_DavaiBasicMeals.description>将餐食移动至“基础餐食”分类</DSC_Core_CreateMealsSubcategories_DavaiBasicMeals.description>
   <!--EN: Move Wort to Semi-manufactures category-->
-  <DSC_Core_CreateSemiManufacturesCategory_Wort.description>Move Wort to Semi-manufactures category</DSC_Core_CreateSemiManufacturesCategory_Wort.description>
+  <DSC_Core_CreateSemiManufacturesCategory_Wort.description>将麦芽汁移动至“半成品”分类</DSC_Core_CreateSemiManufacturesCategory_Wort.description>
   <!--EN: Add Ambrosia to Sweets category-->
-  <DSC_Core_MoveAmbrosiaToSweetsCategory.description>Add Ambrosia to Sweets category</DSC_Core_MoveAmbrosiaToSweetsCategory.description>
+  <DSC_Core_MoveAmbrosiaToSweetsCategory.description>将仙馐果添加至“甜食”分类</DSC_Core_MoveAmbrosiaToSweetsCategory.description>
   <!--EN: Move Chocolate to Sweets category-->
-  <DSC_Core_MoveChocolateToSweetsCategory.description>Move Chocolate to Sweets category</DSC_Core_MoveChocolateToSweetsCategory.description>
+  <DSC_Core_MoveChocolateToSweetsCategory.description>将巧克力移动至“甜食”分类</DSC_Core_MoveChocolateToSweetsCategory.description>
   <!--EN: Move Dye to Manufactured category-->
-  <DSC_Core_MoveDyeToManufacturedCategory.description>Move Dye to Manufactured category</DSC_Core_MoveDyeToManufacturedCategory.description>
+  <DSC_Core_MoveDyeToManufacturedCategory.description>将染料移动至“制造品”分类</DSC_Core_MoveDyeToManufacturedCategory.description>
   <!--EN: Move Insect jelly to Sweets category-->
-  <DSC_Core_MoveInsectJellyToSweetsCategory.description>Move Insect jelly to Sweets category</DSC_Core_MoveInsectJellyToSweetsCategory.description>
+  <DSC_Core_MoveInsectJellyToSweetsCategory.description>将虫胶移动至“甜食”分类</DSC_Core_MoveInsectJellyToSweetsCategory.description>
   <!--EN: Move RawTasty ingestibles to Raw tasty category-->
-  <DSC_Core_RawTasty.description>Move RawTasty ingestibles to Raw tasty category</DSC_Core_RawTasty.description>
+  <DSC_Core_RawTasty.description>将可直接食用的生食移动至“美味生食”分类</DSC_Core_RawTasty.description>
 </LanguageData>

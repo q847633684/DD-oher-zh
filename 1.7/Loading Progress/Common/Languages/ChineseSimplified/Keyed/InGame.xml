@@ -1,195 +1,195 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Generating map-->
-  <LoadingProgress.InGame.EncounterMapGeneration>Generating map</LoadingProgress.InGame.EncounterMapGeneration>
+  <LoadingProgress.InGame.EncounterMapGeneration>正在生成地图</LoadingProgress.InGame.EncounterMapGeneration>
   <!--EN: Generating map-->
-  <LoadingProgress.InGame.EncounterMapGenerationStatic>Generating map</LoadingProgress.InGame.EncounterMapGenerationStatic>
+  <LoadingProgress.InGame.EncounterMapGenerationStatic>正在生成地图</LoadingProgress.InGame.EncounterMapGenerationStatic>
   <!--EN: Applying special map features-->
-  <LoadingProgress.InGame.Label.ApplyingMapFeatures>Applying special map features</LoadingProgress.InGame.Label.ApplyingMapFeatures>
+  <LoadingProgress.InGame.Label.ApplyingMapFeatures>正在应用特殊地图特征</LoadingProgress.InGame.Label.ApplyingMapFeatures>
   <!--EN: Applying scenario settings-->
-  <LoadingProgress.InGame.Label.ApplyingScenarioSettings>Applying scenario settings</LoadingProgress.InGame.Label.ApplyingScenarioSettings>
+  <LoadingProgress.InGame.Label.ApplyingScenarioSettings>正在应用剧本设置</LoadingProgress.InGame.Label.ApplyingScenarioSettings>
   <!--EN: Calculating colony wealth-->
-  <LoadingProgress.InGame.Label.CalculatingWealth>Calculating colony wealth</LoadingProgress.InGame.Label.CalculatingWealth>
+  <LoadingProgress.InGame.Label.CalculatingWealth>正在计算殖民地财富</LoadingProgress.InGame.Label.CalculatingWealth>
   <!--EN: Checking for mess in home area-->
-  <LoadingProgress.InGame.Label.CheckingHomeAreaMess>Checking for mess in home area</LoadingProgress.InGame.Label.CheckingHomeAreaMess>
+  <LoadingProgress.InGame.Label.CheckingHomeAreaMess>正在检查居住区杂物</LoadingProgress.InGame.Label.CheckingHomeAreaMess>
   <!--EN: Choosing your starting spot-->
-  <LoadingProgress.InGame.Label.ChoosingStartingSpot>Choosing your starting spot</LoadingProgress.InGame.Label.ChoosingStartingSpot>
+  <LoadingProgress.InGame.Label.ChoosingStartingSpot>正在选择初始落点</LoadingProgress.InGame.Label.ChoosingStartingSpot>
   <!--EN: Combining loaded items-->
-  <LoadingProgress.InGame.Label.CombiningItems>Combining loaded items</LoadingProgress.InGame.Label.CombiningItems>
+  <LoadingProgress.InGame.Label.CombiningItems>正在合并已加载物品</LoadingProgress.InGame.Label.CombiningItems>
   <!--EN: Counting resources-->
-  <LoadingProgress.InGame.Label.CountingResources>Counting resources</LoadingProgress.InGame.Label.CountingResources>
+  <LoadingProgress.InGame.Label.CountingResources>正在统计资源</LoadingProgress.InGame.Label.CountingResources>
   <!--EN: Drawing clouds-->
-  <LoadingProgress.InGame.Label.DrawingClouds>Drawing clouds</LoadingProgress.InGame.Label.DrawingClouds>
+  <LoadingProgress.InGame.Label.DrawingClouds>正在绘制云层</LoadingProgress.InGame.Label.DrawingClouds>
   <!--EN: Drawing hills-->
-  <LoadingProgress.InGame.Label.DrawingHills>Drawing hills</LoadingProgress.InGame.Label.DrawingHills>
+  <LoadingProgress.InGame.Label.DrawingHills>正在绘制丘陵</LoadingProgress.InGame.Label.DrawingHills>
   <!--EN: Drawing landmarks-->
-  <LoadingProgress.InGame.Label.DrawingLandmarks>Drawing landmarks</LoadingProgress.InGame.Label.DrawingLandmarks>
+  <LoadingProgress.InGame.Label.DrawingLandmarks>正在绘制地标</LoadingProgress.InGame.Label.DrawingLandmarks>
   <!--EN: Drawing planet glow-->
-  <LoadingProgress.InGame.Label.DrawingPlanetGlow>Drawing planet glow</LoadingProgress.InGame.Label.DrawingPlanetGlow>
+  <LoadingProgress.InGame.Label.DrawingPlanetGlow>正在绘制星球光晕</LoadingProgress.InGame.Label.DrawingPlanetGlow>
   <!--EN: Drawing pollution-->
-  <LoadingProgress.InGame.Label.DrawingPollution>Drawing pollution</LoadingProgress.InGame.Label.DrawingPollution>
+  <LoadingProgress.InGame.Label.DrawingPollution>正在绘制污染</LoadingProgress.InGame.Label.DrawingPollution>
   <!--EN: Drawing rivers-->
-  <LoadingProgress.InGame.Label.DrawingRivers>Drawing rivers</LoadingProgress.InGame.Label.DrawingRivers>
+  <LoadingProgress.InGame.Label.DrawingRivers>正在绘制河流</LoadingProgress.InGame.Label.DrawingRivers>
   <!--EN: Drawing roads-->
-  <LoadingProgress.InGame.Label.DrawingRoads>Drawing roads</LoadingProgress.InGame.Label.DrawingRoads>
+  <LoadingProgress.InGame.Label.DrawingRoads>正在绘制道路</LoadingProgress.InGame.Label.DrawingRoads>
   <!--EN: Drawing stars-->
-  <LoadingProgress.InGame.Label.DrawingStars>Drawing stars</LoadingProgress.InGame.Label.DrawingStars>
+  <LoadingProgress.InGame.Label.DrawingStars>正在绘制星空</LoadingProgress.InGame.Label.DrawingStars>
   <!--EN: Drawing sunlight-->
-  <LoadingProgress.InGame.Label.DrawingSunlight>Drawing sunlight</LoadingProgress.InGame.Label.DrawingSunlight>
+  <LoadingProgress.InGame.Label.DrawingSunlight>正在绘制日照</LoadingProgress.InGame.Label.DrawingSunlight>
   <!--EN: Drawing terrain-->
-  <LoadingProgress.InGame.Label.DrawingTerrain>Drawing terrain</LoadingProgress.InGame.Label.DrawingTerrain>
+  <LoadingProgress.InGame.Label.DrawingTerrain>正在绘制地形</LoadingProgress.InGame.Label.DrawingTerrain>
   <!--EN: Drawing unexplored areas-->
-  <LoadingProgress.InGame.Label.DrawingUnexploredAreas>Drawing unexplored areas</LoadingProgress.InGame.Label.DrawingUnexploredAreas>
+  <LoadingProgress.InGame.Label.DrawingUnexploredAreas>正在绘制未探索区域</LoadingProgress.InGame.Label.DrawingUnexploredAreas>
   <!--EN: Drawing world objects-->
-  <LoadingProgress.InGame.Label.DrawingWorldObjects>Drawing world objects</LoadingProgress.InGame.Label.DrawingWorldObjects>
+  <LoadingProgress.InGame.Label.DrawingWorldObjects>正在绘制世界对象</LoadingProgress.InGame.Label.DrawingWorldObjects>
   <!--EN: Finalizing map layout-->
-  <LoadingProgress.InGame.Label.FinalizingMapLayout>Finalizing map layout</LoadingProgress.InGame.Label.FinalizingMapLayout>
+  <LoadingProgress.InGame.Label.FinalizingMapLayout>正在完成地图布局</LoadingProgress.InGame.Label.FinalizingMapLayout>
   <!--EN: Finalizing maps-->
-  <LoadingProgress.InGame.Label.FinalizingMaps>Finalizing maps</LoadingProgress.InGame.Label.FinalizingMaps>
+  <LoadingProgress.InGame.Label.FinalizingMaps>正在完成地图处理</LoadingProgress.InGame.Label.FinalizingMaps>
   <!--EN: Finishing up save data-->
-  <LoadingProgress.InGame.Label.FinishingSaveData>Finishing up save data</LoadingProgress.InGame.Label.FinishingSaveData>
+  <LoadingProgress.InGame.Label.FinishingSaveData>正在完成存档数据处理</LoadingProgress.InGame.Label.FinishingSaveData>
   <!--EN: Finishing up-->
-  <LoadingProgress.InGame.Label.FinishingUp>Finishing up</LoadingProgress.InGame.Label.FinishingUp>
+  <LoadingProgress.InGame.Label.FinishingUp>正在收尾</LoadingProgress.InGame.Label.FinishingUp>
   <!--EN: Generating world-->
-  <LoadingProgress.InGame.Label.GeneratingWorld>Generating world</LoadingProgress.InGame.Label.GeneratingWorld>
+  <LoadingProgress.InGame.Label.GeneratingWorld>正在生成世界</LoadingProgress.InGame.Label.GeneratingWorld>
   <!--EN: Growing polux trees-->
-  <LoadingProgress.InGame.Label.GrowingPoluxTrees>Growing polux trees</LoadingProgress.InGame.Label.GrowingPoluxTrees>
+  <LoadingProgress.InGame.Label.GrowingPoluxTrees>正在生长净污树</LoadingProgress.InGame.Label.GrowingPoluxTrees>
   <!--EN: Initializing map objects-->
-  <LoadingProgress.InGame.Label.InitializingMapObjects>Initializing map objects</LoadingProgress.InGame.Label.InitializingMapObjects>
+  <LoadingProgress.InGame.Label.InitializingMapObjects>正在初始化地图对象</LoadingProgress.InGame.Label.InitializingMapObjects>
   <!--EN: Initializing loaded objects-->
-  <LoadingProgress.InGame.Label.InitializingObjects>Initializing loaded objects</LoadingProgress.InGame.Label.InitializingObjects>
+  <LoadingProgress.InGame.Label.InitializingObjects>正在初始化已加载对象</LoadingProgress.InGame.Label.InitializingObjects>
   <!--EN: Loading items-->
-  <LoadingProgress.InGame.Label.LoadingItems>Loading items</LoadingProgress.InGame.Label.LoadingItems>
+  <LoadingProgress.InGame.Label.LoadingItems>正在加载物品</LoadingProgress.InGame.Label.LoadingItems>
   <!--EN: Mapping out rooms-->
-  <LoadingProgress.InGame.Label.MappingOutRooms>Mapping out rooms</LoadingProgress.InGame.Label.MappingOutRooms>
+  <LoadingProgress.InGame.Label.MappingOutRooms>正在划分房间</LoadingProgress.InGame.Label.MappingOutRooms>
   <!--EN: Marking your current tile-->
-  <LoadingProgress.InGame.Label.MarkingCurrentTile>Marking your current tile</LoadingProgress.InGame.Label.MarkingCurrentTile>
+  <LoadingProgress.InGame.Label.MarkingCurrentTile>正在标记当前地块</LoadingProgress.InGame.Label.MarkingCurrentTile>
   <!--EN: Marking the nearest tile-->
-  <LoadingProgress.InGame.Label.MarkingNearestTile>Marking the nearest tile</LoadingProgress.InGame.Label.MarkingNearestTile>
+  <LoadingProgress.InGame.Label.MarkingNearestTile>正在标记最近地块</LoadingProgress.InGame.Label.MarkingNearestTile>
   <!--EN: Marking the selected tile-->
-  <LoadingProgress.InGame.Label.MarkingSelectedTile>Marking the selected tile</LoadingProgress.InGame.Label.MarkingSelectedTile>
+  <LoadingProgress.InGame.Label.MarkingSelectedTile>正在标记所选地块</LoadingProgress.InGame.Label.MarkingSelectedTile>
   <!--EN: Marking the settlement tile-->
-  <LoadingProgress.InGame.Label.MarkingSettlementTile>Marking the settlement tile</LoadingProgress.InGame.Label.MarkingSettlementTile>
+  <LoadingProgress.InGame.Label.MarkingSettlementTile>正在标记据点地块</LoadingProgress.InGame.Label.MarkingSettlementTile>
   <!--EN: Marking the tile under your cursor-->
-  <LoadingProgress.InGame.Label.MarkingTileUnderCursor>Marking the tile under your cursor</LoadingProgress.InGame.Label.MarkingTileUnderCursor>
+  <LoadingProgress.InGame.Label.MarkingTileUnderCursor>正在标记光标下的地块</LoadingProgress.InGame.Label.MarkingTileUnderCursor>
   <!--EN: Placing ancient buildings-->
-  <LoadingProgress.InGame.Label.PlacingAncientBuildings>Placing ancient buildings</LoadingProgress.InGame.Label.PlacingAncientBuildings>
+  <LoadingProgress.InGame.Label.PlacingAncientBuildings>正在放置远古建筑</LoadingProgress.InGame.Label.PlacingAncientBuildings>
   <!--EN: Placing ancient fences-->
-  <LoadingProgress.InGame.Label.PlacingAncientFences>Placing ancient fences</LoadingProgress.InGame.Label.PlacingAncientFences>
+  <LoadingProgress.InGame.Label.PlacingAncientFences>正在放置远古围栏</LoadingProgress.InGame.Label.PlacingAncientFences>
   <!--EN: Placing an ancient landing pad-->
-  <LoadingProgress.InGame.Label.PlacingAncientLandingPad>Placing an ancient landing pad</LoadingProgress.InGame.Label.PlacingAncientLandingPad>
+  <LoadingProgress.InGame.Label.PlacingAncientLandingPad>正在放置远古着陆坪</LoadingProgress.InGame.Label.PlacingAncientLandingPad>
   <!--EN: Placing ancient mechanoids-->
-  <LoadingProgress.InGame.Label.PlacingAncientMechanoids>Placing ancient mechanoids</LoadingProgress.InGame.Label.PlacingAncientMechanoids>
+  <LoadingProgress.InGame.Label.PlacingAncientMechanoids>正在放置远古机械体</LoadingProgress.InGame.Label.PlacingAncientMechanoids>
   <!--EN: Placing ancient pipelines-->
-  <LoadingProgress.InGame.Label.PlacingAncientPipelines>Placing ancient pipelines</LoadingProgress.InGame.Label.PlacingAncientPipelines>
+  <LoadingProgress.InGame.Label.PlacingAncientPipelines>正在放置远古管道</LoadingProgress.InGame.Label.PlacingAncientPipelines>
   <!--EN: Placing ancient roads-->
-  <LoadingProgress.InGame.Label.PlacingAncientRoads>Placing ancient roads</LoadingProgress.InGame.Label.PlacingAncientRoads>
+  <LoadingProgress.InGame.Label.PlacingAncientRoads>正在放置远古道路</LoadingProgress.InGame.Label.PlacingAncientRoads>
   <!--EN: Placing ancient sites-->
-  <LoadingProgress.InGame.Label.PlacingAncientSites>Placing ancient sites</LoadingProgress.InGame.Label.PlacingAncientSites>
+  <LoadingProgress.InGame.Label.PlacingAncientSites>正在放置远古遗址</LoadingProgress.InGame.Label.PlacingAncientSites>
   <!--EN: Placing ancient turrets-->
-  <LoadingProgress.InGame.Label.PlacingAncientTurrets>Placing ancient turrets</LoadingProgress.InGame.Label.PlacingAncientTurrets>
+  <LoadingProgress.InGame.Label.PlacingAncientTurrets>正在放置远古炮塔</LoadingProgress.InGame.Label.PlacingAncientTurrets>
   <!--EN: Placing anima trees-->
-  <LoadingProgress.InGame.Label.PlacingAnimaTrees>Placing anima trees</LoadingProgress.InGame.Label.PlacingAnimaTrees>
+  <LoadingProgress.InGame.Label.PlacingAnimaTrees>正在放置仙树</LoadingProgress.InGame.Label.PlacingAnimaTrees>
   <!--EN: Placing ancient exostrider remains-->
-  <LoadingProgress.InGame.Label.PlacingExostriderRemains>Placing ancient exostrider remains</LoadingProgress.InGame.Label.PlacingExostriderRemains>
+  <LoadingProgress.InGame.Label.PlacingExostriderRemains>正在放置远古外骨骼机甲残骸</LoadingProgress.InGame.Label.PlacingExostriderRemains>
   <!--EN: Placing insect hives-->
-  <LoadingProgress.InGame.Label.PlacingInsectHives>Placing insect hives</LoadingProgress.InGame.Label.PlacingInsectHives>
+  <LoadingProgress.InGame.Label.PlacingInsectHives>正在放置虫巢</LoadingProgress.InGame.Label.PlacingInsectHives>
   <!--EN: Placing mechanoid remains-->
-  <LoadingProgress.InGame.Label.PlacingMechanoidRemains>Placing mechanoid remains</LoadingProgress.InGame.Label.PlacingMechanoidRemains>
+  <LoadingProgress.InGame.Label.PlacingMechanoidRemains>正在放置机械体残骸</LoadingProgress.InGame.Label.PlacingMechanoidRemains>
   <!--EN: Placing rock chunks-->
-  <LoadingProgress.InGame.Label.PlacingRockChunks>Placing rock chunks</LoadingProgress.InGame.Label.PlacingRockChunks>
+  <LoadingProgress.InGame.Label.PlacingRockChunks>正在放置岩石块</LoadingProgress.InGame.Label.PlacingRockChunks>
   <!--EN: Placing rock formations-->
-  <LoadingProgress.InGame.Label.PlacingRockFormations>Placing rock formations</LoadingProgress.InGame.Label.PlacingRockFormations>
+  <LoadingProgress.InGame.Label.PlacingRockFormations>正在放置岩层结构</LoadingProgress.InGame.Label.PlacingRockFormations>
   <!--EN: Placing ruins-->
-  <LoadingProgress.InGame.Label.PlacingRuins>Placing ruins</LoadingProgress.InGame.Label.PlacingRuins>
+  <LoadingProgress.InGame.Label.PlacingRuins>正在放置废墟</LoadingProgress.InGame.Label.PlacingRuins>
   <!--EN: Placing shrines-->
-  <LoadingProgress.InGame.Label.PlacingShrines>Placing shrines</LoadingProgress.InGame.Label.PlacingShrines>
+  <LoadingProgress.InGame.Label.PlacingShrines>正在放置远古密室</LoadingProgress.InGame.Label.PlacingShrines>
   <!--EN: Placing steam geysers-->
-  <LoadingProgress.InGame.Label.PlacingSteamGeysers>Placing steam geysers</LoadingProgress.InGame.Label.PlacingSteamGeysers>
+  <LoadingProgress.InGame.Label.PlacingSteamGeysers>正在放置地热间歇泉</LoadingProgress.InGame.Label.PlacingSteamGeysers>
   <!--EN: Placing the void monolith-->
-  <LoadingProgress.InGame.Label.PlacingVoidMonolith>Placing the void monolith</LoadingProgress.InGame.Label.PlacingVoidMonolith>
+  <LoadingProgress.InGame.Label.PlacingVoidMonolith>正在放置虚空石碑</LoadingProgress.InGame.Label.PlacingVoidMonolith>
   <!--EN: Reading save file-->
-  <LoadingProgress.InGame.Label.ReadingSaveFile>Reading save file</LoadingProgress.InGame.Label.ReadingSaveFile>
+  <LoadingProgress.InGame.Label.ReadingSaveFile>正在读取存档文件</LoadingProgress.InGame.Label.ReadingSaveFile>
   <!--EN: Redrawing map (chunk {0} of {1})-->
-  <LoadingProgress.InGame.Label.RedrawingMapChunk>Redrawing map (chunk {0} of {1})</LoadingProgress.InGame.Label.RedrawingMapChunk>
+  <LoadingProgress.InGame.Label.RedrawingMapChunk>正在重绘地图（区块 {0} / {1}）</LoadingProgress.InGame.Label.RedrawingMapChunk>
   <!--EN: Resolving references-->
-  <LoadingProgress.InGame.Label.ResolvingReferences>Resolving references</LoadingProgress.InGame.Label.ResolvingReferences>
+  <LoadingProgress.InGame.Label.ResolvingReferences>正在解析引用</LoadingProgress.InGame.Label.ResolvingReferences>
   <!--EN: Running final map setup-->
-  <LoadingProgress.InGame.Label.RunningMapComponents>Running final map setup</LoadingProgress.InGame.Label.RunningMapComponents>
+  <LoadingProgress.InGame.Label.RunningMapComponents>正在执行最终地图配置</LoadingProgress.InGame.Label.RunningMapComponents>
   <!--EN: Scattering ancient junk-->
-  <LoadingProgress.InGame.Label.ScatteringAncientJunk>Scattering ancient junk</LoadingProgress.InGame.Label.ScatteringAncientJunk>
+  <LoadingProgress.InGame.Label.ScatteringAncientJunk>正在散布远古废料</LoadingProgress.InGame.Label.ScatteringAncientJunk>
   <!--EN: Scattering cave debris-->
-  <LoadingProgress.InGame.Label.ScatteringCaveDebris>Scattering cave debris</LoadingProgress.InGame.Label.ScatteringCaveDebris>
+  <LoadingProgress.InGame.Label.ScatteringCaveDebris>正在散布洞穴碎石</LoadingProgress.InGame.Label.ScatteringCaveDebris>
   <!--EN: Scattering polluted junk-->
-  <LoadingProgress.InGame.Label.ScatteringPollutedJunk>Scattering polluted junk</LoadingProgress.InGame.Label.ScatteringPollutedJunk>
+  <LoadingProgress.InGame.Label.ScatteringPollutedJunk>正在散布污染废料</LoadingProgress.InGame.Label.ScatteringPollutedJunk>
   <!--EN: Scattering road debris-->
-  <LoadingProgress.InGame.Label.ScatteringRoadDebris>Scattering road debris</LoadingProgress.InGame.Label.ScatteringRoadDebris>
+  <LoadingProgress.InGame.Label.ScatteringRoadDebris>正在散布道路残骸</LoadingProgress.InGame.Label.ScatteringRoadDebris>
   <!--EN: Setting up fog of war-->
-  <LoadingProgress.InGame.Label.SettingUpFogOfWar>Setting up fog of war</LoadingProgress.InGame.Label.SettingUpFogOfWar>
+  <LoadingProgress.InGame.Label.SettingUpFogOfWar>正在初始化战争迷雾</LoadingProgress.InGame.Label.SettingUpFogOfWar>
   <!--EN: Setting up map generation-->
-  <LoadingProgress.InGame.Label.SettingUpMapGeneration>Setting up map generation</LoadingProgress.InGame.Label.SettingUpMapGeneration>
+  <LoadingProgress.InGame.Label.SettingUpMapGeneration>正在配置地图生成</LoadingProgress.InGame.Label.SettingUpMapGeneration>
   <!--EN: Setting up world-->
-  <LoadingProgress.InGame.Label.SettingUpWorld>Setting up world</LoadingProgress.InGame.Label.SettingUpWorld>
+  <LoadingProgress.InGame.Label.SettingUpWorld>正在配置世界</LoadingProgress.InGame.Label.SettingUpWorld>
   <!--EN: Shaping the terrain-->
-  <LoadingProgress.InGame.Label.ShapingTerrain>Shaping the terrain</LoadingProgress.InGame.Label.ShapingTerrain>
+  <LoadingProgress.InGame.Label.ShapingTerrain>正在塑造地形</LoadingProgress.InGame.Label.ShapingTerrain>
   <!--EN: Generating map-->
-  <LoadingProgress.InGame.NewGameMapGeneration>Generating map</LoadingProgress.InGame.NewGameMapGeneration>
+  <LoadingProgress.InGame.NewGameMapGeneration>正在生成地图</LoadingProgress.InGame.NewGameMapGeneration>
   <!--EN: Generating map-->
-  <LoadingProgress.InGame.Phase.EncounterMapGenerationStatic_Generating>Generating map</LoadingProgress.InGame.Phase.EncounterMapGenerationStatic_Generating>
+  <LoadingProgress.InGame.Phase.EncounterMapGenerationStatic_Generating>正在生成地图</LoadingProgress.InGame.Phase.EncounterMapGenerationStatic_Generating>
   <!--EN: Regenerating renderer-->
-  <LoadingProgress.InGame.Phase.EncounterMapGeneration_Deferred>Regenerating renderer</LoadingProgress.InGame.Phase.EncounterMapGeneration_Deferred>
+  <LoadingProgress.InGame.Phase.EncounterMapGeneration_Deferred>正在重建渲染器</LoadingProgress.InGame.Phase.EncounterMapGeneration_Deferred>
   <!--EN: Finalizing map-->
-  <LoadingProgress.InGame.Phase.EncounterMapGeneration_Finalize>Finalizing map</LoadingProgress.InGame.Phase.EncounterMapGeneration_Finalize>
+  <LoadingProgress.InGame.Phase.EncounterMapGeneration_Finalize>正在完成地图处理</LoadingProgress.InGame.Phase.EncounterMapGeneration_Finalize>
   <!--EN: Generating map-->
-  <LoadingProgress.InGame.Phase.EncounterMapGeneration_GenSteps>Generating map</LoadingProgress.InGame.Phase.EncounterMapGeneration_GenSteps>
+  <LoadingProgress.InGame.Phase.EncounterMapGeneration_GenSteps>正在生成地图</LoadingProgress.InGame.Phase.EncounterMapGeneration_GenSteps>
   <!--EN: Finishing up-->
-  <LoadingProgress.InGame.Phase.EncounterMapGeneration_PostInit>Finishing up</LoadingProgress.InGame.Phase.EncounterMapGeneration_PostInit>
+  <LoadingProgress.InGame.Phase.EncounterMapGeneration_PostInit>正在收尾</LoadingProgress.InGame.Phase.EncounterMapGeneration_PostInit>
   <!--EN: Setting up map-->
-  <LoadingProgress.InGame.Phase.EncounterMapGeneration_SetUp>Setting up map</LoadingProgress.InGame.Phase.EncounterMapGeneration_SetUp>
+  <LoadingProgress.InGame.Phase.EncounterMapGeneration_SetUp>正在配置地图</LoadingProgress.InGame.Phase.EncounterMapGeneration_SetUp>
   <!--EN: Spawning colonists-->
-  <LoadingProgress.InGame.Phase.EncounterMapGeneration_SpawningColonists>Spawning colonists</LoadingProgress.InGame.Phase.EncounterMapGeneration_SpawningColonists>
+  <LoadingProgress.InGame.Phase.EncounterMapGeneration_SpawningColonists>正在生成殖民者</LoadingProgress.InGame.Phase.EncounterMapGeneration_SpawningColonists>
   <!--EN: Regenerating renderer-->
-  <LoadingProgress.InGame.Phase.NewGameMapGeneration_Deferred>Regenerating renderer</LoadingProgress.InGame.Phase.NewGameMapGeneration_Deferred>
+  <LoadingProgress.InGame.Phase.NewGameMapGeneration_Deferred>正在重建渲染器</LoadingProgress.InGame.Phase.NewGameMapGeneration_Deferred>
   <!--EN: Finalizing map-->
-  <LoadingProgress.InGame.Phase.NewGameMapGeneration_Finalize>Finalizing map</LoadingProgress.InGame.Phase.NewGameMapGeneration_Finalize>
+  <LoadingProgress.InGame.Phase.NewGameMapGeneration_Finalize>正在完成地图处理</LoadingProgress.InGame.Phase.NewGameMapGeneration_Finalize>
   <!--EN: Generating map-->
-  <LoadingProgress.InGame.Phase.NewGameMapGeneration_GenSteps>Generating map</LoadingProgress.InGame.Phase.NewGameMapGeneration_GenSteps>
+  <LoadingProgress.InGame.Phase.NewGameMapGeneration_GenSteps>正在生成地图</LoadingProgress.InGame.Phase.NewGameMapGeneration_GenSteps>
   <!--EN: Loading assets-->
-  <LoadingProgress.InGame.Phase.NewGameMapGeneration_LoadingScene>Loading assets</LoadingProgress.InGame.Phase.NewGameMapGeneration_LoadingScene>
+  <LoadingProgress.InGame.Phase.NewGameMapGeneration_LoadingScene>正在加载资源</LoadingProgress.InGame.Phase.NewGameMapGeneration_LoadingScene>
   <!--EN: Finishing up-->
-  <LoadingProgress.InGame.Phase.NewGameMapGeneration_PostInit>Finishing up</LoadingProgress.InGame.Phase.NewGameMapGeneration_PostInit>
+  <LoadingProgress.InGame.Phase.NewGameMapGeneration_PostInit>正在收尾</LoadingProgress.InGame.Phase.NewGameMapGeneration_PostInit>
   <!--EN: Setting up map-->
-  <LoadingProgress.InGame.Phase.NewGameMapGeneration_SetUp>Setting up map</LoadingProgress.InGame.Phase.NewGameMapGeneration_SetUp>
+  <LoadingProgress.InGame.Phase.NewGameMapGeneration_SetUp>正在配置地图</LoadingProgress.InGame.Phase.NewGameMapGeneration_SetUp>
   <!--EN: Regenerating layers-->
-  <LoadingProgress.InGame.Phase.PlanetRegeneration_RegeneratingLayers>Regenerating layers</LoadingProgress.InGame.Phase.PlanetRegeneration_RegeneratingLayers>
+  <LoadingProgress.InGame.Phase.PlanetRegeneration_RegeneratingLayers>正在重建图层</LoadingProgress.InGame.Phase.PlanetRegeneration_RegeneratingLayers>
   <!--EN: Regenerating renderer-->
-  <LoadingProgress.InGame.Phase.SaveLoading_Deferred>Regenerating renderer</LoadingProgress.InGame.Phase.SaveLoading_Deferred>
+  <LoadingProgress.InGame.Phase.SaveLoading_Deferred>正在重建渲染器</LoadingProgress.InGame.Phase.SaveLoading_Deferred>
   <!--EN: Finishing up-->
-  <LoadingProgress.InGame.Phase.SaveLoading_Finishing>Finishing up</LoadingProgress.InGame.Phase.SaveLoading_Finishing>
+  <LoadingProgress.InGame.Phase.SaveLoading_Finishing>正在收尾</LoadingProgress.InGame.Phase.SaveLoading_Finishing>
   <!--EN: Loading assets-->
-  <LoadingProgress.InGame.Phase.SaveLoading_LoadingScene>Loading assets</LoadingProgress.InGame.Phase.SaveLoading_LoadingScene>
+  <LoadingProgress.InGame.Phase.SaveLoading_LoadingScene>正在加载资源</LoadingProgress.InGame.Phase.SaveLoading_LoadingScene>
   <!--EN: Loading maps-->
-  <LoadingProgress.InGame.Phase.SaveLoading_Maps>Loading maps</LoadingProgress.InGame.Phase.SaveLoading_Maps>
+  <LoadingProgress.InGame.Phase.SaveLoading_Maps>正在加载地图</LoadingProgress.InGame.Phase.SaveLoading_Maps>
   <!--EN: Initializing game-->
-  <LoadingProgress.InGame.Phase.SaveLoading_PostLoadInits>Initializing game</LoadingProgress.InGame.Phase.SaveLoading_PostLoadInits>
+  <LoadingProgress.InGame.Phase.SaveLoading_PostLoadInits>正在初始化游戏</LoadingProgress.InGame.Phase.SaveLoading_PostLoadInits>
   <!--EN: Reading file-->
-  <LoadingProgress.InGame.Phase.SaveLoading_ReadingFile>Reading file</LoadingProgress.InGame.Phase.SaveLoading_ReadingFile>
+  <LoadingProgress.InGame.Phase.SaveLoading_ReadingFile>正在读取文件</LoadingProgress.InGame.Phase.SaveLoading_ReadingFile>
   <!--EN: Resolving references-->
-  <LoadingProgress.InGame.Phase.SaveLoading_ResolvingCrossReferences>Resolving references</LoadingProgress.InGame.Phase.SaveLoading_ResolvingCrossReferences>
+  <LoadingProgress.InGame.Phase.SaveLoading_ResolvingCrossReferences>正在解析引用</LoadingProgress.InGame.Phase.SaveLoading_ResolvingCrossReferences>
   <!--EN: Spawning things-->
-  <LoadingProgress.InGame.Phase.SaveLoading_Spawning>Spawning things</LoadingProgress.InGame.Phase.SaveLoading_Spawning>
+  <LoadingProgress.InGame.Phase.SaveLoading_Spawning>正在生成物体</LoadingProgress.InGame.Phase.SaveLoading_Spawning>
   <!--EN: Loading world-->
-  <LoadingProgress.InGame.Phase.SaveLoading_World>Loading world</LoadingProgress.InGame.Phase.SaveLoading_World>
+  <LoadingProgress.InGame.Phase.SaveLoading_World>正在加载世界</LoadingProgress.InGame.Phase.SaveLoading_World>
   <!--EN: Regenerating renderer-->
-  <LoadingProgress.InGame.Phase.WorldGeneration_Deferred>Regenerating renderer</LoadingProgress.InGame.Phase.WorldGeneration_Deferred>
+  <LoadingProgress.InGame.Phase.WorldGeneration_Deferred>正在重建渲染器</LoadingProgress.InGame.Phase.WorldGeneration_Deferred>
   <!--EN: Generating layers-->
-  <LoadingProgress.InGame.Phase.WorldGeneration_LayerSteps>Generating layers</LoadingProgress.InGame.Phase.WorldGeneration_LayerSteps>
+  <LoadingProgress.InGame.Phase.WorldGeneration_LayerSteps>正在生成图层</LoadingProgress.InGame.Phase.WorldGeneration_LayerSteps>
   <!--EN: Setting up-->
-  <LoadingProgress.InGame.Phase.WorldGeneration_SetupSteps>Setting up</LoadingProgress.InGame.Phase.WorldGeneration_SetupSteps>
+  <LoadingProgress.InGame.Phase.WorldGeneration_SetupSteps>正在配置</LoadingProgress.InGame.Phase.WorldGeneration_SetupSteps>
   <!--EN: Regenerating planet-->
-  <LoadingProgress.InGame.PlanetRegeneration>Regenerating planet</LoadingProgress.InGame.PlanetRegeneration>
+  <LoadingProgress.InGame.PlanetRegeneration>正在重建星球</LoadingProgress.InGame.PlanetRegeneration>
   <!--EN: Loading game-->
-  <LoadingProgress.InGame.SaveLoading>Loading game</LoadingProgress.InGame.SaveLoading>
+  <LoadingProgress.InGame.SaveLoading>正在加载存档</LoadingProgress.InGame.SaveLoading>
   <!--EN: Generating world-->
-  <LoadingProgress.InGame.WorldGeneration>Generating world</LoadingProgress.InGame.WorldGeneration>
+  <LoadingProgress.InGame.WorldGeneration>正在生成世界</LoadingProgress.InGame.WorldGeneration>
 </LanguageData>

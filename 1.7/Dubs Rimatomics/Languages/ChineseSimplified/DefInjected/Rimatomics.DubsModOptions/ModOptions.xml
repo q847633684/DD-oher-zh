@@ -27,7 +27,7 @@
   <!--EN: 500%-->
   <FuelBurnRate.options.9.label>500%</FuelBurnRate.options.9.label>
   <!--EN: Plutonium Processing Speed-->
-  <PlutoniumProcessingSpeed.label>Plutonium Processing Speed</PlutoniumProcessingSpeed.label>
+  <PlutoniumProcessingSpeed.label>钚处理速度</PlutoniumProcessingSpeed.label>
   <!--EN: 10%-->
   <PlutoniumProcessingSpeed.options.0.label>10%</PlutoniumProcessingSpeed.options.0.label>
   <!--EN: 25%-->

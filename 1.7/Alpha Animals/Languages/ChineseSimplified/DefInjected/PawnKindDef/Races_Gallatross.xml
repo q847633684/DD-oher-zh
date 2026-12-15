@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: gallatross-->
-  <AA_Gallatross.label>gallatross</AA_Gallatross.label>
+  <AA_Gallatross.label>盖拉特罗斯</AA_Gallatross.label>
   <!--EN: gallatross-->
-  <AA_Gallatross.lifeStages.0.label>gallatross</AA_Gallatross.lifeStages.0.label>
+  <AA_Gallatross.lifeStages.0.label>盖拉特罗斯</AA_Gallatross.lifeStages.0.label>
   <!--EN: gallatross-->
-  <AA_Gallatross.lifeStages.1.label>gallatross</AA_Gallatross.lifeStages.1.label>
+  <AA_Gallatross.lifeStages.1.label>盖拉特罗斯</AA_Gallatross.lifeStages.1.label>
   <!--EN: moribund gallatross-->
-  <AA_GallatrossMoribund.label>moribund gallatross</AA_GallatrossMoribund.label>
+  <AA_GallatrossMoribund.label>濒死盖拉特罗斯</AA_GallatrossMoribund.label>
 </LanguageData>

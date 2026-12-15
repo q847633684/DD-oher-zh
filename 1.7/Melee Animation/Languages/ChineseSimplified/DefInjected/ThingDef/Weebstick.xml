@@ -3,13 +3,13 @@
   <!--EN: A legendary weapon of origin unknown.
 The wielder of this mighty weapon feels compelled to wear a dark trenchcoat and answer questions with a grunt. Some may find this unsettling but none can deny its effectiveness in combat.
 Unlocks a unique and deadly Special Skill animation.-->
-  <AM_Weebstick.description>A legendary weapon of origin unknown.
-The wielder of this mighty weapon feels compelled to wear a dark trenchcoat and answer questions with a grunt. Some may find this unsettling but none can deny its effectiveness in combat.
-Unlocks a unique and deadly Special Skill animation.</AM_Weebstick.description>
+  <AM_Weebstick.description>一把来历不明的传奇武器。
+手持这把强大武器的人总会忍不住穿上黑色风衣，并用低沉的哼声回应别人的问题。有人觉得这令人不安，但没人能否认它在战斗中的威力。
+解锁专属且致命的特殊技能动画。</AM_Weebstick.description>
   <!--EN: Scarlet Edge-->
-  <AM_Weebstick.label>Scarlet Edge</AM_Weebstick.label>
+  <AM_Weebstick.label>猩红之刃</AM_Weebstick.label>
   <!--EN: point-->
-  <AM_Weebstick.tools.0.label>point</AM_Weebstick.tools.0.label>
+  <AM_Weebstick.tools.0.label>剑尖</AM_Weebstick.tools.0.label>
   <!--EN: edge-->
-  <AM_Weebstick.tools.1.label>edge</AM_Weebstick.tools.1.label>
+  <AM_Weebstick.tools.1.label>剑刃</AM_Weebstick.tools.1.label>
 </LanguageData>

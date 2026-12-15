@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Produce FSX from stored chemfuel, used for making explosives and specialty ammunition.-->
-  <CE_FsxProduction.description>Produce FSX from stored chemfuel, used for making explosives and specialty ammunition.</CE_FsxProduction.description>
+  <CE_FsxProduction.description>利用储存的化合燃料生产FSX，用于制造炸药和特种弹药。</CE_FsxProduction.description>
   <!--EN: FSX Refining-->
-  <CE_FsxProduction.label>FSX Refining</CE_FsxProduction.label>
+  <CE_FsxProduction.label>FSX精炼</CE_FsxProduction.label>
 </LanguageData>

@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.-->
-  <AA_AlienGrass.description>This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.</AA_AlienGrass.description>
+  <AA_AlienGrass.description>这种草完全属于异界造物，甚至可能并非100%碳基生命，暴露在地球式环境中后似乎正在迅速腐败。</AA_AlienGrass.description>
   <!--EN: ocular grass-->
-  <AA_AlienGrass.label>ocular grass</AA_AlienGrass.label>
+  <AA_AlienGrass.label>眼球草</AA_AlienGrass.label>
   <!--EN: This tree is completely otherworldly, probably not even 100% carbon based, and it seems to be struggling to grow from exposure to a terrestrial environment. Strange fruits resembling eyeballs hang from the tree, but they are probably not edible. Its wood releases a powerful, sweet scent. Perhaps it can be somehow useful?-->
-  <AA_AlienTree.description>This tree is completely otherworldly, probably not even 100% carbon based, and it seems to be struggling to grow from exposure to a terrestrial environment. Strange fruits resembling eyeballs hang from the tree, but they are probably not edible. Its wood releases a powerful, sweet scent. Perhaps it can be somehow useful?</AA_AlienTree.description>
+  <AA_AlienTree.description>这棵树完全属于异界造物，甚至可能并非100%碳基生命，暴露在地球式环境中后似乎正艰难求生。树上挂着酷似眼球的怪异果实，大概不能食用。它的木材会散发浓郁的甜香，或许能派上某种用场？</AA_AlienTree.description>
   <!--EN: ocular tree-->
-  <AA_AlienTree.label>ocular tree</AA_AlienTree.label>
+  <AA_AlienTree.label>眼球树</AA_AlienTree.label>
   <!--EN: This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.-->
-  <AA_RedLeaves.description>This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.</AA_RedLeaves.description>
+  <AA_RedLeaves.description>这种草完全属于异界造物，甚至可能并非100%碳基生命，暴露在地球式环境中后似乎正在迅速腐败。</AA_RedLeaves.description>
   <!--EN: ocular plant-->
-  <AA_RedLeaves.label>ocular plant</AA_RedLeaves.label>
+  <AA_RedLeaves.label>眼球植物</AA_RedLeaves.label>
   <!--EN: This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.-->
-  <AA_RedPlantsTall.description>This grass is completely otherworldly, probably not even 100% carbon based, and it seems to be decaying quickly from exposure to a terrestrial environment.</AA_RedPlantsTall.description>
+  <AA_RedPlantsTall.description>这种草完全属于异界造物，甚至可能并非100%碳基生命，暴露在地球式环境中后似乎正在迅速腐败。</AA_RedPlantsTall.description>
   <!--EN: ocular plant-->
-  <AA_RedPlantsTall.label>ocular plant</AA_RedPlantsTall.label>
+  <AA_RedPlantsTall.label>眼球植物</AA_RedPlantsTall.label>
 </LanguageData>

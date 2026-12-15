@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Ray-hounds (<i>Salvator Electricus</i>), also called Reptile Hounds, are a genetically engineered species based on the Argentine black and white tegu, with several traits from the common electric eel. The pair of fleshy tentacles extending from a ray-hound's skull are electrogenic, and are used by the animal as a defense mechanism against predators. In practice, Ray-hounds were created as an easily trainable biological defense against mechanoids, since an electrical discharge from a ray-hound's tentacles can easily disable electronic circuits.\n\nRay-hounds make amenable pets, as they tend to become acclimated to their owners and are generally quite docile as adults.\n\nArt by MahrimbArt (check his Instagram at https://www.instagram.com/mahrimb.art/)-->
-  <AA_RayHound.description>Ray-hounds (&lt;i&gt;Salvator Electricus&lt;/i&gt;), also called Reptile Hounds, are a genetically engineered species based on the Argentine black and white tegu, with several traits from the common electric eel. The pair of fleshy tentacles extending from a ray-hound's skull are electrogenic, and are used by the animal as a defense mechanism against predators. In practice, Ray-hounds were created as an easily trainable biological defense against mechanoids, since an electrical discharge from a ray-hound's tentacles can easily disable electronic circuits.\n\nRay-hounds make amenable pets, as they tend to become acclimated to their owners and are generally quite docile as adults.\n\nArt by MahrimbArt (check his Instagram at https://www.instagram.com/mahrimb.art/)</AA_RayHound.description>
+  <AA_RayHound.description>电鳐猎犬（&lt;i&gt;Salvator Electricus&lt;/i&gt;），亦称爬行猎犬，是以阿根廷黑白南美蜥为蓝本、融合普通电鳗多种性状的基因工程物种。从电鳐猎犬颅骨延伸出的一对肉质触手具有发电能力，被用作抵御掠食者的防御机制。实际上，电鳐猎犬是被造来充当易于训练的反机械族生物防线，因为其触手释放的电流足以轻松瘫痪电子电路。\n\n电鳐猎犬是相当乖巧的宠物，容易亲近主人，成年后通常性情温顺。\n\n美术：MahrimbArt（欢迎访问他的 Instagram：https://www.instagram.com/mahrimb.art/）。</AA_RayHound.description>
   <!--EN: ray-hound-->
-  <AA_RayHound.label>ray-hound</AA_RayHound.label>
+  <AA_RayHound.label>电鳐猎犬</AA_RayHound.label>
   <!--EN: left tentacle-->
-  <AA_RayHound.tools.0.label>left tentacle</AA_RayHound.tools.0.label>
+  <AA_RayHound.tools.0.label>左触手</AA_RayHound.tools.0.label>
   <!--EN: right tentacle-->
-  <AA_RayHound.tools.1.label>right tentacle</AA_RayHound.tools.1.label>
+  <AA_RayHound.tools.1.label>右触手</AA_RayHound.tools.1.label>
   <!--EN: head-->
-  <AA_RayHound.tools.3.label>head</AA_RayHound.tools.3.label>
+  <AA_RayHound.tools.3.label>头部</AA_RayHound.tools.3.label>
 </LanguageData>

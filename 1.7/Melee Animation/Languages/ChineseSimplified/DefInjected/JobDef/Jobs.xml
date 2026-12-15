@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: casting animation-->
-  <AM_ChannelAnimation.reportString>casting animation</AM_ChannelAnimation.reportString>
+  <AM_ChannelAnimation.reportString>正在施放动画技能</AM_ChannelAnimation.reportString>
   <!--EN: engaging in friendly duel with TargetA-->
-  <AM_DoFriendlyDuel.reportString>engaging in friendly duel with TargetA</AM_DoFriendlyDuel.reportString>
+  <AM_DoFriendlyDuel.reportString>正在与TargetA进行友谊决斗</AM_DoFriendlyDuel.reportString>
   <!--EN: lassoing pawn-->
-  <AM_GrapplePawn.reportString>lassoing pawn</AM_GrapplePawn.reportString>
+  <AM_GrapplePawn.reportString>正在用套索套住目标</AM_GrapplePawn.reportString>
   <!--EN: in animation-->
-  <AM_InAnimation.reportString>in animation</AM_InAnimation.reportString>
+  <AM_InAnimation.reportString>正在播放动画</AM_InAnimation.reportString>
   <!--EN: spectating duel: cheering for TargetC-->
-  <AM_SpectateFriendlyDuel.reportString>spectating duel: cheering for TargetC</AM_SpectateFriendlyDuel.reportString>
+  <AM_SpectateFriendlyDuel.reportString>正在观战决斗：为TargetC加油</AM_SpectateFriendlyDuel.reportString>
   <!--EN: moving towards TargetA to perform execution.-->
-  <AM_WalkToExecution.reportString>moving towards TargetA to perform execution.</AM_WalkToExecution.reportString>
+  <AM_WalkToExecution.reportString>正在前往处决TargetA。</AM_WalkToExecution.reportString>
 </LanguageData>

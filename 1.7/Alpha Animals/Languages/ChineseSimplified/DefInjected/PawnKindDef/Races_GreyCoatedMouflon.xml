@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: grey-coated mouflon-->
-  <AA_GreyCoatedMouflon.label>grey-coated mouflon</AA_GreyCoatedMouflon.label>
+  <AA_GreyCoatedMouflon.label>灰毛盘羊</AA_GreyCoatedMouflon.label>
   <!--EN: grey-coated mouflon ewe-->
-  <AA_GreyCoatedMouflon.labelFemale>grey-coated mouflon ewe</AA_GreyCoatedMouflon.labelFemale>
+  <AA_GreyCoatedMouflon.labelFemale>母灰毛盘羊</AA_GreyCoatedMouflon.labelFemale>
   <!--EN: grey-coated mouflon lamb-->
-  <AA_GreyCoatedMouflon.lifeStages.0.label>grey-coated mouflon lamb</AA_GreyCoatedMouflon.lifeStages.0.label>
+  <AA_GreyCoatedMouflon.lifeStages.0.label>灰毛盘羊羔</AA_GreyCoatedMouflon.lifeStages.0.label>
 </LanguageData>

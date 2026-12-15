@@ -8,32 +8,32 @@
       Power that so-called gods call heresy.
       Beware, beware would-be foes
       Beware, the wrath of the Gallatross.\n\nConcept and art by A_Friend (aka SentientLine), the original Alpha Animals artist.-->
-  <AA_Gallatross.description>Throughout every world,
-      Flow the tale of old,
-      A creature with untold might
-      And an immeasurable height.
-      Strength that machines can’t copy
-      Power that so-called gods call heresy.
-      Beware, beware would-be foes
-      Beware, the wrath of the Gallatross.\n\nConcept and art by A_Friend (aka SentientLine), the original Alpha Animals artist.</AA_Gallatross.description>
+  <AA_Gallatross.description>诸界流传，
+      古老传说，
+      伟力无匹之兽，
+      身躯巍峨难测。
+      机械难仿其巨力，
+      伪神斥其为异端。
+      戒之慎之，妄图犯境之敌，
+      敬畏盖拉特罗斯之怒。\n\n概念与美术：A_Friend（又名 SentientLine），Alpha Animals 原画师。</AA_Gallatross.description>
   <!--EN: gallatross-->
-  <AA_Gallatross.label>gallatross</AA_Gallatross.label>
+  <AA_Gallatross.label>盖拉特罗斯</AA_Gallatross.label>
   <!--EN: horn-->
-  <AA_Gallatross.tools.0.label>horn</AA_Gallatross.tools.0.label>
+  <AA_Gallatross.tools.0.label>尖角</AA_Gallatross.tools.0.label>
   <!--EN: horn-->
-  <AA_Gallatross.tools.1.label>horn</AA_Gallatross.tools.1.label>
+  <AA_Gallatross.tools.1.label>尖角</AA_Gallatross.tools.1.label>
   <!--EN: head-->
-  <AA_Gallatross.tools.3.label>head</AA_Gallatross.tools.3.label>
+  <AA_Gallatross.tools.3.label>头部</AA_Gallatross.tools.3.label>
   <!--EN: AA_GallatrossNotTameable-->
   <AA_GallatrossMoribund.comps.0.message>AA_GallatrossNotTameable</AA_GallatrossMoribund.comps.0.message>
   <!--EN: Gallatross are deeply intelligent creatures, and they can somehow ascertain when they are close to death. They'll then instinctively direct themselves to an arid shrubland known as the Gallatross Graveyard, and die there alone, far from their group.\n\nOf course, the timescales involved are impressive for humans, and a Gallatross might expend as long as two decades roaming around a Graveyard.\n\nConcept and art by A_Friend (aka SentientLine), the original Alpha Animals artist.-->
-  <AA_GallatrossMoribund.description>Gallatross are deeply intelligent creatures, and they can somehow ascertain when they are close to death. They'll then instinctively direct themselves to an arid shrubland known as the Gallatross Graveyard, and die there alone, far from their group.\n\nOf course, the timescales involved are impressive for humans, and a Gallatross might expend as long as two decades roaming around a Graveyard.\n\nConcept and art by A_Friend (aka SentientLine), the original Alpha Animals artist.</AA_GallatrossMoribund.description>
+  <AA_GallatrossMoribund.description>盖拉特罗斯拥有极高的智慧，不知通过何种方式能感知到自己大限将至。随后它们会本能地独自前往被称为“盖拉特罗斯墓地”的干旱灌木林，远离族群，在那里静静死去。\n\n当然，对人类而言这种时间尺度令人惊叹——一只盖拉特罗斯可能会在墓地周围游荡长达二十年。\n\n概念与美术：A_Friend（又名 SentientLine），Alpha Animals 原画师。</AA_GallatrossMoribund.description>
   <!--EN: moribund gallatross-->
-  <AA_GallatrossMoribund.label>moribund gallatross</AA_GallatrossMoribund.label>
+  <AA_GallatrossMoribund.label>濒死盖拉特罗斯</AA_GallatrossMoribund.label>
   <!--EN: horn-->
-  <AA_GallatrossMoribund.tools.0.label>horn</AA_GallatrossMoribund.tools.0.label>
+  <AA_GallatrossMoribund.tools.0.label>尖角</AA_GallatrossMoribund.tools.0.label>
   <!--EN: horn-->
-  <AA_GallatrossMoribund.tools.1.label>horn</AA_GallatrossMoribund.tools.1.label>
+  <AA_GallatrossMoribund.tools.1.label>尖角</AA_GallatrossMoribund.tools.1.label>
   <!--EN: head-->
-  <AA_GallatrossMoribund.tools.3.label>head</AA_GallatrossMoribund.tools.3.label>
+  <AA_GallatrossMoribund.tools.3.label>头部</AA_GallatrossMoribund.tools.3.label>
 </LanguageData>

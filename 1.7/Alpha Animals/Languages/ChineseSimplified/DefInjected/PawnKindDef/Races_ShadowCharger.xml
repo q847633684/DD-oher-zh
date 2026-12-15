@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: shadow charger-->
-  <AA_ShadowCharger.label>shadow charger</AA_ShadowCharger.label>
+  <AA_ShadowCharger.label>暗影冲锋兽</AA_ShadowCharger.label>
   <!--EN: shadow charger calf-->
-  <AA_ShadowCharger.lifeStages.0.label>shadow charger calf</AA_ShadowCharger.lifeStages.0.label>
+  <AA_ShadowCharger.lifeStages.0.label>暗影冲锋兽幼崽</AA_ShadowCharger.lifeStages.0.label>
   <!--EN: shadow charger calves-->
-  <AA_ShadowCharger.lifeStages.0.labelPlural>shadow charger calves</AA_ShadowCharger.lifeStages.0.labelPlural>
+  <AA_ShadowCharger.lifeStages.0.labelPlural>暗影冲锋兽幼崽</AA_ShadowCharger.lifeStages.0.labelPlural>
 </LanguageData>

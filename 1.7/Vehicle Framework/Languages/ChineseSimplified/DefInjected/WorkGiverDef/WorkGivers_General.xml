@@ -1,69 +1,69 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: disassembling-->
-  <DisassembleVehicle.gerund>disassembling</DisassembleVehicle.gerund>
+  <DisassembleVehicle.gerund>正在拆解</DisassembleVehicle.gerund>
   <!--EN: disassemble vehicle-->
-  <DisassembleVehicle.label>disassemble vehicle</DisassembleVehicle.label>
+  <DisassembleVehicle.label>拆解载具</DisassembleVehicle.label>
   <!--EN: disassemble-->
-  <DisassembleVehicle.verb>disassemble</DisassembleVehicle.verb>
+  <DisassembleVehicle.verb>拆解</DisassembleVehicle.verb>
   <!--EN: fishing-->
-  <FishWithVehicle.gerund>fishing</FishWithVehicle.gerund>
+  <FishWithVehicle.gerund>正在捕鱼</FishWithVehicle.gerund>
   <!--EN: fish-->
-  <FishWithVehicle.label>fish</FishWithVehicle.label>
+  <FishWithVehicle.label>捕鱼</FishWithVehicle.label>
   <!--EN: fish-->
-  <FishWithVehicle.verb>fish</FishWithVehicle.verb>
+  <FishWithVehicle.verb>捕鱼</FishWithVehicle.verb>
   <!--EN: packing-->
-  <HelpPackVehicleCaravan.gerund>packing</HelpPackVehicleCaravan.gerund>
+  <HelpPackVehicleCaravan.gerund>正在装载</HelpPackVehicleCaravan.gerund>
   <!--EN: pack vehicle-->
-  <HelpPackVehicleCaravan.label>pack vehicle</HelpPackVehicleCaravan.label>
+  <HelpPackVehicleCaravan.label>装载载具</HelpPackVehicleCaravan.label>
   <!--EN: pack-->
-  <HelpPackVehicleCaravan.verb>pack</HelpPackVehicleCaravan.verb>
+  <HelpPackVehicleCaravan.verb>装载</HelpPackVehicleCaravan.verb>
   <!--EN: loading-->
-  <LoadUpgradeMaterials.gerund>loading</LoadUpgradeMaterials.gerund>
+  <LoadUpgradeMaterials.gerund>正在装填</LoadUpgradeMaterials.gerund>
   <!--EN: load materials-->
-  <LoadUpgradeMaterials.label>load materials</LoadUpgradeMaterials.label>
+  <LoadUpgradeMaterials.label>装填材料</LoadUpgradeMaterials.label>
   <!--EN: load-->
-  <LoadUpgradeMaterials.verb>load</LoadUpgradeMaterials.verb>
+  <LoadUpgradeMaterials.verb>装填</LoadUpgradeMaterials.verb>
   <!--EN: packing-->
-  <PackVehicle.gerund>packing</PackVehicle.gerund>
+  <PackVehicle.gerund>正在装载</PackVehicle.gerund>
   <!--EN: pack vehicle-->
-  <PackVehicle.label>pack vehicle</PackVehicle.label>
+  <PackVehicle.label>装载载具</PackVehicle.label>
   <!--EN: pack-->
-  <PackVehicle.verb>pack</PackVehicle.verb>
+  <PackVehicle.verb>装载</PackVehicle.verb>
   <!--EN: packing-->
-  <PackVehicleTurret.gerund>packing</PackVehicleTurret.gerund>
+  <PackVehicleTurret.gerund>正在装填</PackVehicleTurret.gerund>
   <!--EN: pack vehicle-->
-  <PackVehicleTurret.label>pack vehicle</PackVehicleTurret.label>
+  <PackVehicleTurret.label>装填载具炮塔</PackVehicleTurret.label>
   <!--EN: pack-->
-  <PackVehicleTurret.verb>pack</PackVehicleTurret.verb>
+  <PackVehicleTurret.verb>装填</PackVehicleTurret.verb>
   <!--EN: painting-->
-  <PaintVehicle.gerund>painting</PaintVehicle.gerund>
+  <PaintVehicle.gerund>正在涂装</PaintVehicle.gerund>
   <!--EN: paint vehicle-->
-  <PaintVehicle.label>paint vehicle</PaintVehicle.label>
+  <PaintVehicle.label>涂装载具</PaintVehicle.label>
   <!--EN: paint-->
-  <PaintVehicle.verb>paint</PaintVehicle.verb>
+  <PaintVehicle.verb>涂装</PaintVehicle.verb>
   <!--EN: refueling-->
-  <RefuelVehicle.gerund>refueling</RefuelVehicle.gerund>
+  <RefuelVehicle.gerund>正在加油</RefuelVehicle.gerund>
   <!--EN: refuel vehicle-->
-  <RefuelVehicle.label>refuel vehicle</RefuelVehicle.label>
+  <RefuelVehicle.label>为载具加油</RefuelVehicle.label>
   <!--EN: refuel-->
-  <RefuelVehicle.verb>refuel</RefuelVehicle.verb>
+  <RefuelVehicle.verb>加油</RefuelVehicle.verb>
   <!--EN: emptying-->
-  <RemoveFuelFromVehicle.gerund>emptying</RemoveFuelFromVehicle.gerund>
+  <RemoveFuelFromVehicle.gerund>正在抽油</RemoveFuelFromVehicle.gerund>
   <!--EN: remove fuel from vehicle-->
-  <RemoveFuelFromVehicle.label>remove fuel from vehicle</RemoveFuelFromVehicle.label>
+  <RemoveFuelFromVehicle.label>抽空载具燃料</RemoveFuelFromVehicle.label>
   <!--EN: refuel-->
-  <RemoveFuelFromVehicle.verb>refuel</RemoveFuelFromVehicle.verb>
+  <RemoveFuelFromVehicle.verb>抽油</RemoveFuelFromVehicle.verb>
   <!--EN: repairing-->
-  <RepairVehicle.gerund>repairing</RepairVehicle.gerund>
+  <RepairVehicle.gerund>正在修理</RepairVehicle.gerund>
   <!--EN: repair vehicle-->
-  <RepairVehicle.label>repair vehicle</RepairVehicle.label>
+  <RepairVehicle.label>修理载具</RepairVehicle.label>
   <!--EN: repair-->
-  <RepairVehicle.verb>repair</RepairVehicle.verb>
+  <RepairVehicle.verb>修理</RepairVehicle.verb>
   <!--EN: upgrading-->
-  <WorkOnUpgrade.gerund>upgrading</WorkOnUpgrade.gerund>
+  <WorkOnUpgrade.gerund>正在升级</WorkOnUpgrade.gerund>
   <!--EN: work on upgrade-->
-  <WorkOnUpgrade.label>work on upgrade</WorkOnUpgrade.label>
+  <WorkOnUpgrade.label>进行升级</WorkOnUpgrade.label>
   <!--EN: upgrade-->
-  <WorkOnUpgrade.verb>upgrade</WorkOnUpgrade.verb>
+  <WorkOnUpgrade.verb>升级</WorkOnUpgrade.verb>
 </LanguageData>

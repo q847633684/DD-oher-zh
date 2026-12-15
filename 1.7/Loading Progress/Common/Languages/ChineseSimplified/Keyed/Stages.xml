@@ -1,91 +1,91 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Applying XML patches... (<i>{0}</i>)-->
-  <LoadingProgress.Stage.ApplyPatches>Applying XML patches... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ApplyPatches>
+  <LoadingProgress.Stage.ApplyPatches>正在应用 XML 补丁……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.ApplyPatches>
   <!--EN: Baking static atlases...-->
-  <LoadingProgress.Stage.AtlasBaking>Baking static atlases...</LoadingProgress.Stage.AtlasBaking>
+  <LoadingProgress.Stage.AtlasBaking>正在烘焙静态贴图集……</LoadingProgress.Stage.AtlasBaking>
   <!--EN: Clearing cached patches...-->
-  <LoadingProgress.Stage.ClearCachedPatches>Clearing cached patches...</LoadingProgress.Stage.ClearCachedPatches>
+  <LoadingProgress.Stage.ClearCachedPatches>正在清除缓存的补丁……</LoadingProgress.Stage.ClearCachedPatches>
   <!--EN: Combining XML...-->
-  <LoadingProgress.Stage.CombineIntoUnifiedXml>Combining XML...</LoadingProgress.Stage.CombineIntoUnifiedXml>
+  <LoadingProgress.Stage.CombineIntoUnifiedXml>正在合并 XML……</LoadingProgress.Stage.CombineIntoUnifiedXml>
   <!--EN: Copying all Defs from mods to global databases...-->
-  <LoadingProgress.Stage.CopyAllDefsToGlobalDatabases>Copying all Defs from mods to global databases...</LoadingProgress.Stage.CopyAllDefsToGlobalDatabases>
+  <LoadingProgress.Stage.CopyAllDefsToGlobalDatabases>正在将所有模组的 Def 复制到全局数据库……</LoadingProgress.Stage.CopyAllDefsToGlobalDatabases>
   <!--EN: Checking all defs for errors...-->
-  <LoadingProgress.Stage.ErrorCheckAllDefs>Checking all defs for errors...</LoadingProgress.Stage.ErrorCheckAllDefs>
+  <LoadingProgress.Stage.ErrorCheckAllDefs>正在检查所有 Def 的错误……</LoadingProgress.Stage.ErrorCheckAllDefs>
   <!--EN: Checking XML patches for errors...-->
-  <LoadingProgress.Stage.ErrorCheckPatches>Checking XML patches for errors...</LoadingProgress.Stage.ErrorCheckPatches>
+  <LoadingProgress.Stage.ErrorCheckPatches>正在检查 XML 补丁的错误……</LoadingProgress.Stage.ErrorCheckPatches>
   <!--EN: Checking XML patches for errors.. (<i>{0}</i>)-->
-  <LoadingProgress.Stage.ErrorCheckPatches.ForMod>Checking XML patches for errors.. (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ErrorCheckPatches.ForMod>
+  <LoadingProgress.Stage.ErrorCheckPatches.ForMod>正在检查 XML 补丁的错误……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.ErrorCheckPatches.ForMod>
   <!--EN: Running delayed initialization tasks... (<i>{0}</i>)-->
-  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished>Running delayed initialization tasks... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ExecuteToExecuteWhenFinished>
+  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished>正在运行延迟初始化任务……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.ExecuteToExecuteWhenFinished>
   <!--EN: Loading asset bundles for <i>{0}</i>-->
-  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.asset_bundles>Loading asset bundles for &lt;i&gt;{0}&lt;/i&gt;</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.asset_bundles>
+  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.asset_bundles>正在加载 &lt;i&gt;{0}&lt;/i&gt; 的资源包</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.asset_bundles>
   <!--EN: Loading audio clips for <i>{0}</i>-->
-  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.audio_clips>Loading audio clips for &lt;i&gt;{0}&lt;/i&gt;</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.audio_clips>
+  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.audio_clips>正在加载 &lt;i&gt;{0}&lt;/i&gt; 的音频剪辑</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.audio_clips>
   <!--EN: Loading strings for <i>{0}</i>-->
-  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.strings>Loading strings for &lt;i&gt;{0}&lt;/i&gt;</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.strings>
+  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.strings>正在加载 &lt;i&gt;{0}&lt;/i&gt; 的文本字符串</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.strings>
   <!--EN: Loading textures for <i>{0}</i>-->
-  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.textures>Loading textures for &lt;i&gt;{0}&lt;/i&gt;</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.textures>
+  <LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.textures>正在加载 &lt;i&gt;{0}&lt;/i&gt; 的贴图</LoadingProgress.Stage.ExecuteToExecuteWhenFinished.Reloading.textures>
   <!--EN: Finished!-->
-  <LoadingProgress.Stage.Finished>Finished!</LoadingProgress.Stage.Finished>
+  <LoadingProgress.Stage.Finished>已完成！</LoadingProgress.Stage.Finished>
   <!--EN: Running garbage collection...-->
-  <LoadingProgress.Stage.GarbageCollection>Running garbage collection...</LoadingProgress.Stage.GarbageCollection>
+  <LoadingProgress.Stage.GarbageCollection>正在执行垃圾回收……</LoadingProgress.Stage.GarbageCollection>
   <!--EN: Generating implied Defs (pre-resolve)...-->
-  <LoadingProgress.Stage.GenerateImpliedDefs>Generating implied Defs (pre-resolve)...</LoadingProgress.Stage.GenerateImpliedDefs>
+  <LoadingProgress.Stage.GenerateImpliedDefs>正在生成隐式 Def（解析前）……</LoadingProgress.Stage.GenerateImpliedDefs>
   <!--EN: Running global operations (early pass)...-->
-  <LoadingProgress.Stage.GlobalOperationsEarly>Running global operations (early pass)...</LoadingProgress.Stage.GlobalOperationsEarly>
+  <LoadingProgress.Stage.GlobalOperationsEarly>正在执行全局操作（早期阶段）……</LoadingProgress.Stage.GlobalOperationsEarly>
   <!--EN: Initializing...-->
-  <LoadingProgress.Stage.Initializing>Initializing...</LoadingProgress.Stage.Initializing>
+  <LoadingProgress.Stage.Initializing>正在初始化……</LoadingProgress.Stage.Initializing>
   <!--EN: Injecting selected language data into game data (early pass)...-->
-  <LoadingProgress.Stage.InjectSelectedLanguageDataEarly>Injecting selected language data into game data (early pass)...</LoadingProgress.Stage.InjectSelectedLanguageDataEarly>
+  <LoadingProgress.Stage.InjectSelectedLanguageDataEarly>正在将所选语言数据注入游戏数据（早期阶段）……</LoadingProgress.Stage.InjectSelectedLanguageDataEarly>
   <!--EN: Injecting selected language data into game data...-->
-  <LoadingProgress.Stage.InjectSelectedLanguageDataIntoGameData>Injecting selected language data into game data...</LoadingProgress.Stage.InjectSelectedLanguageDataIntoGameData>
+  <LoadingProgress.Stage.InjectSelectedLanguageDataIntoGameData>正在将所选语言数据注入游戏数据……</LoadingProgress.Stage.InjectSelectedLanguageDataIntoGameData>
   <!--EN: Loading legacy backstory translations...-->
-  <LoadingProgress.Stage.LegacyBackstoryTranslations>Loading legacy backstory translations...</LoadingProgress.Stage.LegacyBackstoryTranslations>
+  <LoadingProgress.Stage.LegacyBackstoryTranslations>正在加载旧版背景故事翻译……</LoadingProgress.Stage.LegacyBackstoryTranslations>
   <!--EN: Loading language data... (<i>{0}</i>)-->
-  <LoadingProgress.Stage.LoadLanguage>Loading language data... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.LoadLanguage>
+  <LoadingProgress.Stage.LoadLanguage>正在加载语言数据……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.LoadLanguage>
   <!--EN: Loading language metadata...-->
-  <LoadingProgress.Stage.LoadLanguageMetadata>Loading language metadata...</LoadingProgress.Stage.LoadLanguageMetadata>
+  <LoadingProgress.Stage.LoadLanguageMetadata>正在加载语言元数据……</LoadingProgress.Stage.LoadLanguageMetadata>
   <!--EN: Loading mod XML... (<i>{0}</i>)-->
-  <LoadingProgress.Stage.LoadModXml>Loading mod XML... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.LoadModXml>
+  <LoadingProgress.Stage.LoadModXml>正在加载模组 XML……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.LoadModXml>
   <!--EN: Loading all bios...-->
-  <LoadingProgress.Stage.LoadingAllBios>Loading all bios...</LoadingProgress.Stage.LoadingAllBios>
+  <LoadingProgress.Stage.LoadingAllBios>正在加载所有人物传记……</LoadingProgress.Stage.LoadingAllBios>
   <!--EN: Loading defs... (<i>{0}</i>)-->
-  <LoadingProgress.Stage.LoadingDefs>Loading defs... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.LoadingDefs>
+  <LoadingProgress.Stage.LoadingDefs>正在加载 Def……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.LoadingDefs>
   <!--EN: Loading defs... (<i>{0} — {1} ({2})</i>)-->
-  <LoadingProgress.Stage.LoadingDefs.WithDef>Loading defs... (&lt;i&gt;{0} — {1} ({2})&lt;/i&gt;)</LoadingProgress.Stage.LoadingDefs.WithDef>
+  <LoadingProgress.Stage.LoadingDefs.WithDef>正在加载 Def……（&lt;i&gt;{0} — {1} ({2})&lt;/i&gt;）</LoadingProgress.Stage.LoadingDefs.WithDef>
   <!--EN: Loading mod classes... (<i>{0}</i>)-->
-  <LoadingProgress.Stage.LoadingModClasses>Loading mod classes... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.LoadingModClasses>
+  <LoadingProgress.Stage.LoadingModClasses>正在加载模组类……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.LoadingModClasses>
   <!--EN: Running other global operations (post-resolve)...-->
-  <LoadingProgress.Stage.OtherOperationsPostResolve>Running other global operations (post-resolve)...</LoadingProgress.Stage.OtherOperationsPostResolve>
+  <LoadingProgress.Stage.OtherOperationsPostResolve>正在执行其他全局操作（解析后）……</LoadingProgress.Stage.OtherOperationsPostResolve>
   <!--EN: Running other global operations (pre-resolve)...-->
-  <LoadingProgress.Stage.OtherOperationsPreResolve>Running other global operations (pre-resolve)...</LoadingProgress.Stage.OtherOperationsPreResolve>
+  <LoadingProgress.Stage.OtherOperationsPreResolve>正在执行其他全局操作（解析前）……</LoadingProgress.Stage.OtherOperationsPreResolve>
   <!--EN: Parsing and processing XML...-->
-  <LoadingProgress.Stage.ParseAndProcessXml>Parsing and processing XML...</LoadingProgress.Stage.ParseAndProcessXml>
+  <LoadingProgress.Stage.ParseAndProcessXml>正在解析并处理 XML……</LoadingProgress.Stage.ParseAndProcessXml>
   <!--EN: Parsing and processing XML... (<i>{0}</i>)-->
-  <LoadingProgress.Stage.ParseAndProcessXml.ForMod>Parsing and processing XML... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ParseAndProcessXml.ForMod>
+  <LoadingProgress.Stage.ParseAndProcessXml.ForMod>正在解析并处理 XML……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.ParseAndProcessXml.ForMod>
   <!--EN: Rebinding DefOfs (early)...-->
-  <LoadingProgress.Stage.RebindDefOfsEarly>Rebinding DefOfs (early)...</LoadingProgress.Stage.RebindDefOfsEarly>
+  <LoadingProgress.Stage.RebindDefOfsEarly>正在重新绑定 DefOf（早期）……</LoadingProgress.Stage.RebindDefOfsEarly>
   <!--EN: Rebinding DefOfs (final)...-->
-  <LoadingProgress.Stage.RebindDefOfsFinal>Rebinding DefOfs (final)...</LoadingProgress.Stage.RebindDefOfsFinal>
+  <LoadingProgress.Stage.RebindDefOfsFinal>正在重新绑定 DefOf（最终）……</LoadingProgress.Stage.RebindDefOfsFinal>
   <!--EN: Resolving cross-references between Defs made by the implied defs...-->
-  <LoadingProgress.Stage.ResolveCrossReferencesBetweenImpliedDefs>Resolving cross-references between Defs made by the implied defs...</LoadingProgress.Stage.ResolveCrossReferencesBetweenImpliedDefs>
+  <LoadingProgress.Stage.ResolveCrossReferencesBetweenImpliedDefs>正在解析隐式 Def 之间的交叉引用……</LoadingProgress.Stage.ResolveCrossReferencesBetweenImpliedDefs>
   <!--EN: Resolving cross-references between non-implied Defs (stage 1)...-->
-  <LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage1>Resolving cross-references between non-implied Defs (stage 1)...</LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage1>
+  <LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage1>正在解析非隐式 Def 之间的交叉引用（第 1 阶段）……</LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage1>
   <!--EN: Resolving cross-references between non-implied Defs (stage 2)...-->
-  <LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage2>Resolving cross-references between non-implied Defs (stage 2)...</LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage2>
+  <LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage2>正在解析非隐式 Def 之间的交叉引用（第 2 阶段）……</LoadingProgress.Stage.ResolveCrossReferencesBetweenNonImpliedDefsStage2>
   <!--EN: Resolving references... (<i>{0}</i>)-->
-  <LoadingProgress.Stage.ResolveReferences>Resolving references... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.ResolveReferences>
+  <LoadingProgress.Stage.ResolveReferences>正在解析引用……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.ResolveReferences>
   <!--EN: Giving short hashes to defs...-->
-  <LoadingProgress.Stage.ShortHashGiving>Giving short hashes to defs...</LoadingProgress.Stage.ShortHashGiving>
+  <LoadingProgress.Stage.ShortHashGiving>正在为 Def 分配短哈希……</LoadingProgress.Stage.ShortHashGiving>
   <!--EN: Calling all static constructors... (<i>{0}</i>)-->
-  <LoadingProgress.Stage.StaticConstructorOnStartupCallAll>Calling all static constructors... (&lt;i&gt;{0}&lt;/i&gt;)</LoadingProgress.Stage.StaticConstructorOnStartupCallAll>
+  <LoadingProgress.Stage.StaticConstructorOnStartupCallAll>正在调用所有静态构造函数……（&lt;i&gt;{0}&lt;/i&gt;）</LoadingProgress.Stage.StaticConstructorOnStartupCallAll>
   <!--EN: Building Translation Key system mappings...-->
-  <LoadingProgress.Stage.TKeySystemBuildMappings>Building Translation Key system mappings...</LoadingProgress.Stage.TKeySystemBuildMappings>
+  <LoadingProgress.Stage.TKeySystemBuildMappings>正在构建翻译键系统映射……</LoadingProgress.Stage.TKeySystemBuildMappings>
   <!--EN: Parsing Translation Key system...-->
-  <LoadingProgress.Stage.TKeySystemParse>Parsing Translation Key system...</LoadingProgress.Stage.TKeySystemParse>
+  <LoadingProgress.Stage.TKeySystemParse>正在解析翻译键系统……</LoadingProgress.Stage.TKeySystemParse>
   <!--EN: Clearing XML inheritance...-->
-  <LoadingProgress.Stage.XmlInheritanceClear>Clearing XML inheritance...</LoadingProgress.Stage.XmlInheritanceClear>
+  <LoadingProgress.Stage.XmlInheritanceClear>正在清除 XML 继承缓存……</LoadingProgress.Stage.XmlInheritanceClear>
   <!--EN: Resolving XML inheritance...-->
-  <LoadingProgress.Stage.XmlInheritanceResolve>Resolving XML inheritance...</LoadingProgress.Stage.XmlInheritanceResolve>
+  <LoadingProgress.Stage.XmlInheritanceResolve>正在解析 XML 继承……</LoadingProgress.Stage.XmlInheritanceResolve>
 </LanguageData>

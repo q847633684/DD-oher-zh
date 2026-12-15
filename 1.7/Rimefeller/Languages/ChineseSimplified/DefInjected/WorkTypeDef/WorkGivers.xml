@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Operate Rimefeller resource consoles.-->
-  <RimefellerCrafting.description>Operate Rimefeller resource consoles.</RimefellerCrafting.description>
+  <RimefellerCrafting.description>操作边缘石油资源控制台。</RimefellerCrafting.description>
   <!--EN: resource consoles-->
-  <RimefellerCrafting.gerundLabel>resource consoles</RimefellerCrafting.gerundLabel>
+  <RimefellerCrafting.gerundLabel>操作资源控制台</RimefellerCrafting.gerundLabel>
   <!--EN: Resource-->
-  <RimefellerCrafting.labelShort>Resource</RimefellerCrafting.labelShort>
+  <RimefellerCrafting.labelShort>资源</RimefellerCrafting.labelShort>
   <!--EN: Resource console operator-->
-  <RimefellerCrafting.pawnLabel>Resource console operator</RimefellerCrafting.pawnLabel>
+  <RimefellerCrafting.pawnLabel>资源控制台操作员</RimefellerCrafting.pawnLabel>
   <!--EN: Resource-->
-  <RimefellerCrafting.verb>Resource</RimefellerCrafting.verb>
+  <RimefellerCrafting.verb>操作资源</RimefellerCrafting.verb>
 </LanguageData>

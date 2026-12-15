@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This large arthropod seems to be a distant relative of the smaller Frostmite, sharing many similarities in its body plan, though none of their carrion eating habits. It is a creature adapted to extreme low temperatures, feeding on half inorganic vegetation present in the unnatural propane lakes. Its slow metabolism makes it a very efficient creature, which allows it to survive in such environments.\n\nIt is generally peaceful, and produces a blueish liquid that can be used as a milk substitute, so they are considered a nice farm animal for cold climates. Also, Jedi love this milk.-->
-  <AA_FrostboundBehemoth.description>This large arthropod seems to be a distant relative of the smaller Frostmite, sharing many similarities in its body plan, though none of their carrion eating habits. It is a creature adapted to extreme low temperatures, feeding on half inorganic vegetation present in the unnatural propane lakes. Its slow metabolism makes it a very efficient creature, which allows it to survive in such environments.\n\nIt is generally peaceful, and produces a blueish liquid that can be used as a milk substitute, so they are considered a nice farm animal for cold climates. Also, Jedi love this milk.</AA_FrostboundBehemoth.description>
+  <AA_FrostboundBehemoth.description>这种大型节肢动物似乎是体型较小的霜寒螨的远亲，身体结构颇多相似之处，却毫无食腐习性。它适应了极低温度，以反常丙烷湖泊中的半无机植被为食。缓慢的新陈代谢使其能量利用率极高，得以在此类严酷环境中存活。\n\n它通常性情温顺，还会产出一种可作牛奶替代品的淡蓝色液体，因此在寒冷气候中被视为不错的农场牲畜。另外，绝地武士超爱喝这种奶。</AA_FrostboundBehemoth.description>
   <!--EN: frostbound behemoth-->
-  <AA_FrostboundBehemoth.label>frostbound behemoth</AA_FrostboundBehemoth.label>
+  <AA_FrostboundBehemoth.label>霜缚巨兽</AA_FrostboundBehemoth.label>
   <!--EN: body-->
-  <AA_FrostboundBehemoth.tools.0.label>body</AA_FrostboundBehemoth.tools.0.label>
+  <AA_FrostboundBehemoth.tools.0.label>躯体</AA_FrostboundBehemoth.tools.0.label>
 </LanguageData>

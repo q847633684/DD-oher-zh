@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: painting-->
-  <DPSPaintFloors.gerund>painting</DPSPaintFloors.gerund>
+  <DPSPaintFloors.gerund>粉刷</DPSPaintFloors.gerund>
   <!--EN: paint floors-->
-  <DPSPaintFloors.label>paint floors</DPSPaintFloors.label>
+  <DPSPaintFloors.label>粉刷地板</DPSPaintFloors.label>
   <!--EN: paint-->
-  <DPSPaintFloors.verb>paint</DPSPaintFloors.verb>
+  <DPSPaintFloors.verb>粉刷</DPSPaintFloors.verb>
   <!--EN: painting-->
-  <DPSPaintThings.gerund>painting</DPSPaintThings.gerund>
+  <DPSPaintThings.gerund>涂装</DPSPaintThings.gerund>
   <!--EN: paint things-->
-  <DPSPaintThings.label>paint things</DPSPaintThings.label>
+  <DPSPaintThings.label>涂装物品</DPSPaintThings.label>
   <!--EN: paint-->
-  <DPSPaintThings.verb>paint</DPSPaintThings.verb>
+  <DPSPaintThings.verb>涂装</DPSPaintThings.verb>
   <!--EN: painting-->
-  <DPSStripPaint.gerund>painting</DPSStripPaint.gerund>
+  <DPSStripPaint.gerund>除漆</DPSStripPaint.gerund>
   <!--EN: strip paint-->
-  <DPSStripPaint.label>strip paint</DPSStripPaint.label>
+  <DPSStripPaint.label>清除油漆</DPSStripPaint.label>
   <!--EN: paint-->
-  <DPSStripPaint.verb>paint</DPSStripPaint.verb>
+  <DPSStripPaint.verb>除漆</DPSStripPaint.verb>
 </LanguageData>

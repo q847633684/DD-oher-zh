@@ -3,9 +3,9 @@
   <!--EN: Default-->
   <AM.AMSettings.Presets.Default>默认</AM.AMSettings.Presets.Default>
   <!--EN: Enables all features the mod has to offer-->
-  <AM.AMSettings.Presets.Default.Desc>启用该模组必须提供的所有功能</AM.AMSettings.Presets.Default.Desc>
+  <AM.AMSettings.Presets.Default.Desc>启用该模组提供的全部功能</AM.AMSettings.Presets.Default.Desc>
   <!--EN: No Lassos-->
-  <AM.AMSettings.Presets.NoLassos>没有套索</AM.AMSettings.Presets.NoLassos>
+  <AM.AMSettings.Presets.NoLassos>禁用套索</AM.AMSettings.Presets.NoLassos>
   <!--EN: Everything is enabled except lassos. You can still craft and use lassos manually if you want but enemies will not spawn with or use lassos.
 
 * Adds melee attack animations.
@@ -13,109 +13,109 @@
 * Adds duels
 * Adds execution animations
 * Adds Unique Skills-->
-  <AM.AMSettings.Presets.NoLassos.Desc>除了套索之外，一切都已启用。如果需要，您仍然可以手动制作和使用套索，但敌人不会生成或使用套索。
+  <AM.AMSettings.Presets.NoLassos.Desc>启用除套索外的所有功能。如果需要，你仍可手动制作和使用套索，但敌人不会生成或使用套索。
 
-* 添加近战攻击动画。
-* 添加近战武器闲置动画
+* 添加近战攻击动画
+* 添加近战武器待机动画
 * 添加决斗
-* 添加执行动画
+* 添加处决动画
 * 添加独特技能</AM.AMSettings.Presets.NoLassos.Desc>
   <!--EN: Vanilla+-->
-  <AM.AMSettings.Presets.VanillaPlus>香草+</AM.AMSettings.Presets.VanillaPlus>
+  <AM.AMSettings.Presets.VanillaPlus>原版+</AM.AMSettings.Presets.VanillaPlus>
   <!--EN: Keeps things very close to vanilla combat. Your pawns will not use lassos unless you manually instruct them to. Your pawns can not do executions, ever. Enemies will never do executions or use lassos.
 
 * Adds melee attack animations.
 * Adds melee weapon idle animations
 * Lassos can be used by friendly pawns, but must be equipped and triggered manually.-->
-  <AM.AMSettings.Presets.VanillaPlus.Desc>使事情非常接近原版战斗。你的 pawn 不会使用套索，除非你手动指示它们。你的棋子永远不能执行死刑。敌人永远不会执行处决或使用套索。
+  <AM.AMSettings.Presets.VanillaPlus.Desc>保持极度接近原版的战斗体验。除非手动下令，否则你的殖民者不会使用套索。你的殖民者永远无法执行处决。敌人永远不会执行处决或使用套索。
 
-* 添加近战攻击动画。
-* 添加近战武器闲置动画
-* 套索可由友方 pawn 使用，但必须手动装备和触发。</AM.AMSettings.Presets.VanillaPlus.Desc>
+* 添加近战攻击动画
+* 添加近战武器待机动画
+* 友方人物可使用套索，但必须手动装备和触发。</AM.AMSettings.Presets.VanillaPlus.Desc>
   <!--EN: Animated Pawns Considered Invisible-->
-  <AM.AMSettings.Settings.AllowInvisiblePawns>动画 Pawn 被视为隐形</AM.AMSettings.Settings.AllowInvisiblePawns>
+  <AM.AMSettings.Settings.AllowInvisiblePawns>播放动画的人物视为隐形</AM.AMSettings.Settings.AllowInvisiblePawns>
   <!--EN: When in an animation, such as an execution, pawns are considered invisible by all other pawns and turrets: they will not be actively targeted or shot at. This makes executions less risky.
 Note that pawns in animations can still take damage, such as from stray gunfire or explosions.-->
-  <AM.AMSettings.Settings.AllowInvisiblePawns.Desc>在动画中（例如处决）时，pawn 被所有其他 pawn 和炮塔视为 一个透明人参与了性行为。：它们不会被主动瞄准或射击。这使得处决的风险较小。
-请注意，动画中的 pawn 仍然会受到伤害，例如来自流弹或爆炸的伤害。</AM.AMSettings.Settings.AllowInvisiblePawns.Desc>
+  <AM.AMSettings.Settings.AllowInvisiblePawns.Desc>在播放动画（例如处决）期间，人物会被所有其他人物和炮塔视为隐形：他们不会被主动瞄准或射击。这能降低处决的风险。
+请注意，动画中的人物仍可能受到流弹或爆炸等伤害。</AM.AMSettings.Settings.AllowInvisiblePawns.Desc>
   <!--EN: Animals Can Be Executed-->
   <AM.AMSettings.Settings.AnimalsCanBeExecuted>动物可以被处决</AM.AMSettings.Settings.AnimalsCanBeExecuted>
   <!--EN: Allows animals to be executed.
 You are a bad person if you enable this.-->
   <AM.AMSettings.Settings.AnimalsCanBeExecuted.Desc>允许处决动物。
-如果您启用此功能，您就是一个坏人。</AM.AMSettings.Settings.AnimalsCanBeExecuted.Desc>
+如果你启用此功能，那你可真是个坏人。</AM.AMSettings.Settings.AnimalsCanBeExecuted.Desc>
   <!--EN: Always Animate Weapons-->
-  <AM.AMSettings.Settings.AnimateAtIdle>始终激活武器</AM.AMSettings.Settings.AnimateAtIdle>
+  <AM.AMSettings.Settings.AnimateAtIdle>始终播放武器动画</AM.AMSettings.Settings.AnimateAtIdle>
   <!--EN: If enabled, melee weapons are animated whenever they are held, such as when standing drafted or while moving in combat.
 If disabled, animations are limited to duels, special skills and executions.
 
 <b>Leaving this enabled can have a large performance impact on densely populated maps.
 Please reload your save after changing this setting.</b>-->
-  <AM.AMSettings.Settings.AnimateAtIdle.Desc>如果启用，近战武器无论何时握持都会有动画效果，例如站立征兵或在战斗中移动时。
-如果禁用，动画仅限于决斗、特殊技能和处决。
+  <AM.AMSettings.Settings.AnimateAtIdle.Desc>启用后，只要手持近战武器就会播放动画，例如征召站立或在战斗中移动时。
+禁用后，动画仅限于决斗、特殊技能和处决。
 
-&lt;b&gt;启用此功能可能会对人口稠密的地图产生很大的性能影响。
-更改此设置后请重新加载保存设置。&lt;/b&gt;</AM.AMSettings.Settings.AnimateAtIdle.Desc>
+&lt;b&gt;在人口密集的地图上启用此项可能会带来较大的性能开销。
+更改此设置后请重新加载存档。&lt;/b&gt;</AM.AMSettings.Settings.AnimateAtIdle.Desc>
   <!--EN: Attack Pause Duration-->
-  <AM.AMSettings.Settings.AttackPauseDuration>攻击暂停时间</AM.AMSettings.Settings.AttackPauseDuration>
+  <AM.AMSettings.Settings.AttackPauseDuration>攻击顿帧时长</AM.AMSettings.Settings.AttackPauseDuration>
   <!--EN: When doing a regular melee attack, the animation will very briefly pause at the point when the weapon intersects the target.
 This lets you know whether an attack connected, as well as giving the hit a bit more visual <i>oomph</i>.
 This setting changes the duration of that pause, or disables it entirely. This is a purely visual change and does not affect combat.-->
-  <AM.AMSettings.Settings.AttackPauseDuration.Desc>进行常规近战攻击时，动画会在武器与目标相交时短暂暂停。
-这可以让您知道攻击是否已连接，并让攻击更具视觉效果&lt;i&gt;oomph&lt;/i&gt;。
-此设置会更改暂停的持续时间，或完全禁用它。这只是纯粹的视觉变化，并不影响战斗。</AM.AMSettings.Settings.AttackPauseDuration.Desc>
+  <AM.AMSettings.Settings.AttackPauseDuration.Desc>进行常规近战攻击时，动画会在武器命中目标的瞬间极短暂地停顿。
+这能让你感知攻击是否命中，并赋予打击更强的视觉&lt;i&gt;冲击感&lt;/i&gt;。
+此设置用于调整顿帧时长，或将其完全禁用。这仅为纯视觉变化，不影响战斗数值。</AM.AMSettings.Settings.AttackPauseDuration.Desc>
   <!--EN: Auto Execute-->
-  <AM.AMSettings.Settings.AutoExecute>自动执行</AM.AMSettings.Settings.AutoExecute>
+  <AM.AMSettings.Settings.AutoExecute>自动处决</AM.AMSettings.Settings.AutoExecute>
   <!--EN: If true, your pawns will automatically execute enemy pawns in combat, without your input.
 This may include opportunistically using their grappling hooks if the Auto Grapple setting is enabled.
 
 This only changes the <b>default</b> setting. It can also be configured on a per-pawn basis.-->
-  <AM.AMSettings.Settings.AutoExecute.Desc>如果为 true，您的 pawn 将在战斗中自动处决敌方 pawn，无需您的输入。
-如果启用了“自动抓斗”设置，这可能包括机会性地使用其抓钩。
+  <AM.AMSettings.Settings.AutoExecute.Desc>启用后，你的殖民者在战斗中会自动处决敌方人物，无需手动操作。
+如果同时启用了“自动套索”，这可能包含适时使用套索将目标拉近。
 
-这只会更改 &lt;b&gt;默认&lt;/b&gt;设置。它还可以按每个 pawn 进行配置。</AM.AMSettings.Settings.AutoExecute.Desc>
+此项仅更改&lt;b&gt;默认&lt;/b&gt;设置，也可针对每个人物单独配置。</AM.AMSettings.Settings.AutoExecute.Desc>
   <!--EN: Auto Lasso-->
-  <AM.AMSettings.Settings.AutoGrapple>汽车套索</AM.AMSettings.Settings.AutoGrapple>
+  <AM.AMSettings.Settings.AutoGrapple>自动套索</AM.AMSettings.Settings.AutoGrapple>
   <!--EN: If true, your colonists will automatically use their lassos against enemies.
 
 This only changes the <b>default</b> setting. It can also be configured on a per-pawn basis.-->
-  <AM.AMSettings.Settings.AutoGrapple.Desc>如果为 true，您的殖民者将自动使用套索对抗敌人。
+  <AM.AMSettings.Settings.AutoGrapple.Desc>启用后，你的殖民者会自动对敌人使用套索。
 
-这只会更改 &lt;b&gt;默认&lt;/b&gt; 设置。它还可以按每个 pawn 进行配置。</AM.AMSettings.Settings.AutoGrapple.Desc>
+此项仅更改&lt;b&gt;默认&lt;/b&gt;设置，也可针对每个人物单独配置。</AM.AMSettings.Settings.AutoGrapple.Desc>
   <!--EN: Execution Failure Chance (High Skill)-->
-  <AM.AMSettings.Settings.ChanceToFailMaxSkill>执行失败几率（高技能）</AM.AMSettings.Settings.ChanceToFailMaxSkill>
+  <AM.AMSettings.Settings.ChanceToFailMaxSkill>处决失败几率（高技能）</AM.AMSettings.Settings.ChanceToFailMaxSkill>
   <!--EN: The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time.
 This is the chance when a pawn has 20 melee skill.
 Affects all pawns.-->
-  <AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>执行尝试会导致失败的几率，击晕攻击者 pawn 并使其在短时间内处于脆弱状态。
-这是当 pawn 拥有 20 近战技能时的几率。
-影响所有 pawn。</AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>
+  <AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>尝试处决失败的几率；失败会击晕攻击者并使其在短时间内处于破绽状态。
+此为人物近战技能为 20 级时的失败几率。
+影响所有人物。</AM.AMSettings.Settings.ChanceToFailMaxSkill.Desc>
   <!--EN: Execution Failure Chance (Low Skill)-->
-  <AM.AMSettings.Settings.ChanceToFailMinSkill>执行失败几率（低技能）</AM.AMSettings.Settings.ChanceToFailMinSkill>
+  <AM.AMSettings.Settings.ChanceToFailMinSkill>处决失败几率（低技能）</AM.AMSettings.Settings.ChanceToFailMinSkill>
   <!--EN: The chance that an execution attempt will result in failure, stunning the attacking pawn and leaving them vulnerable for a short time.
 This is the chance when a pawn has 0 melee skill.
 Affects all pawns.-->
-  <AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>执行尝试会导致失败的几率，击晕攻击的 pawn 并使他们在短时间内处于脆弱状态。
-这是 pawn 近战技能为 0 时的几率。
-影响所有 pawn。</AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>
+  <AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>尝试处决失败的几率；失败会击晕攻击者并使其在短时间内处于破绽状态。
+此为人物近战技能为 0 级时的失败几率。
+影响所有人物。</AM.AMSettings.Settings.ChanceToFailMinSkill.Desc>
   <!--EN: Corpse Offset Mode-->
   <AM.AMSettings.Settings.CorpseOffsetMode>尸体偏移模式</AM.AMSettings.Settings.CorpseOffsetMode>
   <!--EN: In order for the animation to transition seamlessly to regular gameplay, execution animations leave the corpse of the victim in non-vanilla positions and rotations.
 This offset can be confusing however, because the corpse no longer occupies the center of the tile.
 <b>Note:</b> The offset corpses are reset after a save-reload.-->
-  <AM.AMSettings.Settings.CorpseOffsetMode.Desc>为了使动画无缝过渡到常规游戏玩法，执行动画将受害者的尸体留在非原版位置和旋转。
-但是，此偏移量可能会令人困惑，因为尸体不再占据图块的中心。
-&lt;b&gt;注意：&lt;/b&gt;偏移尸体在保存重新加载后会重置。</AM.AMSettings.Settings.CorpseOffsetMode.Desc>
+  <AM.AMSettings.Settings.CorpseOffsetMode.Desc>为了使动画无缝过渡回常规游玩，处决动画会让受害者的尸体停留在非原版的位置与旋转角度。
+不过这种偏移有时会令人困惑，因为尸体不再位于格子正中心。
+&lt;b&gt;注意：&lt;/b&gt;偏移的尸体在保存并重新加载后会重置。</AM.AMSettings.Settings.CorpseOffsetMode.Desc>
   <!--EN: Draw Names In Animation-->
-  <AM.AMSettings.Settings.DrawNamesInAnimation>在动画中绘制名字</AM.AMSettings.Settings.DrawNamesInAnimation>
+  <AM.AMSettings.Settings.DrawNamesInAnimation>在动画中显示名称</AM.AMSettings.Settings.DrawNamesInAnimation>
   <!--EN: If true, the name of pawns is drawn below them, just like in the base game.
 If false, the name is not drawn, for a more cinematic animation.-->
-  <AM.AMSettings.Settings.DrawNamesInAnimation.Desc>如果为 true，则 pawn 的名称将绘制在它们下方，就像在基础游戏中一样。
-如果为 false，则不会绘制名称，以获得更具电影感的动画。</AM.AMSettings.Settings.DrawNamesInAnimation.Desc>
+  <AM.AMSettings.Settings.DrawNamesInAnimation.Desc>启用后，人物下方会像原版一样显示名称。
+禁用后，动画期间不显示名称，更具电影感。</AM.AMSettings.Settings.DrawNamesInAnimation.Desc>
   <!--EN: Enable Executions-->
-  <AM.AMSettings.Settings.EnableExecutions>启用执行</AM.AMSettings.Settings.EnableExecutions>
+  <AM.AMSettings.Settings.EnableExecutions>启用处决</AM.AMSettings.Settings.EnableExecutions>
   <!--EN: Entirely enables or disables the execution system. Disabling this means that no pawns will ever be able to do executions, and the option is removed from the UI.-->
-  <AM.AMSettings.Settings.EnableExecutions.Desc>完全启用或禁用执行系统。禁用此功能意味着没有 pawn 能够执行执行，并且该选项将从 UI 中删除。</AM.AMSettings.Settings.EnableExecutions.Desc>
+  <AM.AMSettings.Settings.EnableExecutions.Desc>完全启用或禁用处决系统。禁用后，任何人物都无法执行处决，相关选项也会从界面中移除。</AM.AMSettings.Settings.EnableExecutions.Desc>
   <!--EN: Enable Unique Skills-->
   <AM.AMSettings.Settings.EnableUniqueSkills>启用独特技能</AM.AMSettings.Settings.EnableUniqueSkills>
   <!--EN: Enables or disables the Unique Skill system.
@@ -123,7 +123,7 @@ Unique Skills are powerful attacks or abilities that are unlocked under certain 
 Only your colonists can use these skills and they must be activated manually. See the Steam workshop page for more info.-->
   <AM.AMSettings.Settings.EnableUniqueSkills.Desc>启用或禁用独特技能系统。
 独特技能是在特定条件下解锁的强大攻击或能力。
-只有你的殖民者可以使用这些技能，并且必须手动激活。请参阅 Steam 创意工坊页面了解更多信息。</AM.AMSettings.Settings.EnableUniqueSkills.Desc>
+只有你的殖民者可以使用这些技能，且必须手动激活。详情请参阅 Steam 创意工坊页面。</AM.AMSettings.Settings.EnableUniqueSkills.Desc>
   <!--EN: Enemies Can Perform Executions-->
   <AM.AMSettings.Settings.EnemiesCanExecute>敌人可以执行处决</AM.AMSettings.Settings.EnemiesCanExecute>
   <!--EN: Can enemies perform execution animations?-->
@@ -133,155 +133,155 @@ Only your colonists can use these skills and they must be activated manually. Se
   <!--EN: Can enemies use lassos (if they have any) to pull your colonists into melee range?-->
   <AM.AMSettings.Settings.EnemiesCanGrapple.Desc>敌人可以使用套索（如果有的话）将你的殖民者拉入近战范围吗？</AM.AMSettings.Settings.EnemiesCanGrapple.Desc>
   <!--EN: Execution Cooldown Factor (Enemy)-->
-  <AM.AMSettings.Settings.EnemyExecCooldownFactor>执行冷却因子（敌人）</AM.AMSettings.Settings.EnemyExecCooldownFactor>
+  <AM.AMSettings.Settings.EnemyExecCooldownFactor>处决冷却系数（敌方）</AM.AMSettings.Settings.EnemyExecCooldownFactor>
   <!--EN: This adjust the execution cooldown time for hostile pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats.-->
-  <AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>这调整了敌对棋子的执行冷却时间。较低的值会减少冷却时间。您可以在 pawn 的统计数据中查看最终冷却时间。</AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>
+  <AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>调整敌对人物的处决冷却时间。数值越低，冷却时间越短。你可以在人物的属性面板中查看最终冷却时间。</AM.AMSettings.Settings.EnemyExecCooldownFactor.Desc>
   <!--EN: Automatic Execution Average Interval (Friendly)-->
-  <AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>自动执行平均间隔（友好）</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>自动处决平均间隔（友方）</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds>
   <!--EN: This is the average time, in seconds, at which friendly pawns will attempt to start an execution animation on the enemy they are currently fighting.
 For example, if this is set to 5 and your pawn is fighting in melee, an execution animation will be triggered on average after 5 seconds.
 This does not affect execution cooldown, which is a pawn-specific stat.
 
 Lower values can greatly impact performance on populated maps.-->
-  <AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>这是友方 pawn 尝试对当前 战斗中的 的敌人启动处决动画的平均时间（以秒为单位）。
-例如，如果将其设置为 5 并且你的 pawn 在近战中为 战斗中的，则平均会在 5 秒后触发处决动画。
-这不会影响处决冷却时间，是 pawn 特定的统计数据。
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>友方人物尝试对当前正在近战交锋的敌人发起处决动画的平均间隔时间（秒）。
+例如，设为 5 时，你的殖民者在近战中平均每 5 秒会触发一次处决动画。
+这不会影响处决冷却时间（后者是人物自身的属性）。
 
-较低的值会极大地影响已填充地图的性能。</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>
+较低的数值在人口密集的地图上会大幅影响性能。</AM.AMSettings.Settings.ExecuteAttemptMTBSeconds.Desc>
   <!--EN: Automatic Execution Average Interval (Enemy)-->
-  <AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>自动执行平均间隔（敌人）</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>自动处决平均间隔（敌方）</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy>
   <!--EN: This is the average time, in seconds, at which enemy pawns will attempt to start an execution animation on the target they are currently fighting.
 For example, if this is set to 5 and an enemy is fighting in melee, an execution animation will be triggered on average after 5 seconds.
 This does not affect execution cooldown, which is a pawn-specific stat.
 
 Lower values can greatly impact performance on populated maps.-->
-  <AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>这是敌人 Pawn 尝试在当前目标上启动执行动画的平均时间（以秒为单位）。
-例如，如果将其设置为 5 并且敌人处于近战中 战斗中的，则平均在 5 秒后触发执行动画。
-这不会影响执行冷却时间，即pawn特定统计数据。
+  <AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>敌方人物尝试对当前正在近战交锋的目标发起处决动画的平均间隔时间（秒）。
+例如，设为 5 时，敌人在近战中平均每 5 秒会触发一次处决动画。
+这不会影响处决冷却时间（后者是人物自身的属性）。
 
-较低的值会极大地影响已填充地图的性能。</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>
+较低的数值在人口密集的地图上会大幅影响性能。</AM.AMSettings.Settings.ExecuteAttemptMTBSecondsEnemy.Desc>
   <!--EN: Execution Armor Strength-->
-  <AM.AMSettings.Settings.ExecutionArmorCoefficient>处决装甲强度</AM.AMSettings.Settings.ExecutionArmorCoefficient>
+  <AM.AMSettings.Settings.ExecutionArmorCoefficient>处决护甲权重</AM.AMSettings.Settings.ExecutionArmorCoefficient>
   <!--EN: A multiplier on the effectiveness of armor when calculating execution animation outcome.
 Lower values decrease the effect of armor on the outcome, higher values increase the strength of armor.
 Set to 0% to make armor be ignored.-->
-  <AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>计算执行动画结果时护甲效果的乘数。
-较低的值会降低护甲对结果的影响，较高的值会增加护甲的强度。
-设置为 0% 会使护甲被忽略。</AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>
+  <AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>计算处决动画结果时护甲生效强度的乘数。
+数值越低，护甲对结果的影响越小；数值越高，护甲的作用越强。
+设为 0% 将完全无视护甲。</AM.AMSettings.Settings.ExecutionArmorCoefficient.Desc>
   <!--EN: Execution Lethality Modifier-->
-  <AM.AMSettings.Settings.ExecutionLethalityModifier>执行致命修改器</AM.AMSettings.Settings.ExecutionLethalityModifier>
+  <AM.AMSettings.Settings.ExecutionLethalityModifier>处决杀伤力修正</AM.AMSettings.Settings.ExecutionLethalityModifier>
   <!--EN: A general modifier on the lethality of execution animations. Higher values make executions more lethal. Affects all pawns.-->
-  <AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>对执行动画杀伤力的一般修改。值越高，处决就越致命。影响所有棋子。</AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>
+  <AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>对处决动画杀伤力的全局修正。数值越高，处决越致命。影响所有人物。</AM.AMSettings.Settings.ExecutionLethalityModifier.Desc>
   <!--EN: Executions Can Destroy Body Parts-->
-  <AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>处决会毁坏身体部位</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>
+  <AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>处决可摧毁身体部位</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts>
   <!--EN: If true, executions can destroy specific vital body parts, such as the heart or head.
 If false, the pawn is simply killed by 'magic' (no specific part takes damage)
 Note: if disabled, combat log generation does not work properly for the execution, and will give a default message: "<i>name was killed.</i>"-->
-  <AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>如果为 true，处决可以摧毁特定的重要身体部位，例如心脏或头部。
-如果为 false，则 pawn 会被“魔法”简单杀死（没有特定部位受到伤害）
-注意：如果禁用，战斗日志生成将无法正常执行处决，并且会给出默认消息：“&lt;i&gt;name was dead.&lt;/i&gt;”</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>
+  <AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>启用后，处决可以摧毁特定的要害部位，例如心脏或头部。
+禁用后，人物只会直接“凭空”死亡（不会对特定部位造成伤害）。
+注意：禁用时处决的战斗日志无法正常生成，只会显示默认信息：“&lt;i&gt;某人被杀死了。&lt;/i&gt;”</AM.AMSettings.Settings.ExecutionsCanDestroyBodyParts.Desc>
   <!--EN: Executions Are Non Lethal On Friendlies-->
-  <AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>友谊赛中处决不是致命的</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>
+  <AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>对友方处决不致命</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal>
   <!--EN: If enabled, execution animations on friendly pawns are always non-lethal regardless of other settings.
 Prisoners and slaves are considered friendly.
 
 Useful when trying to stop a mental break or prisoner uprising without causing a bloodbath.-->
-  <AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>如果启用，无论其他设置如何，友方棋子上的处决动画始终是非致命的。
-囚犯和奴隶被视为友好。
+  <AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>启用后，无论其他设置如何，对友方人物的处决动画始终是非致命的。
+囚犯和奴隶均视为友方。
 
-在尝试停止精神崩溃或囚犯起义而不引起血战时很有用。</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>
+适合在不酿成血案的情况下制止精神崩溃或囚犯越狱。</AM.AMSettings.Settings.ExecutionsOnFriendliesAreNotLethal.Desc>
   <!--EN: Idle Animation Average Interval-->
-  <AM.AMSettings.Settings.FlavourMTB>空闲动画 平均 间隔</AM.AMSettings.Settings.FlavourMTB>
+  <AM.AMSettings.Settings.FlavourMTB>待机动作平均间隔</AM.AMSettings.Settings.FlavourMTB>
   <!--EN: Pawns standing with their weapon out (such as when drafted) will sometimes play an animation where they swing their weapon about, flourish it etc.
 This option controls the average time, in seconds, between the occurrence of this animation.
 Set to 0 to disable the animations entirely.-->
-  <AM.AMSettings.Settings.FlavourMTB.Desc>拿着武器站立的 Pawn（例如起草时）有时会播放挥舞武器、挥舞武器等的动画。
-此选项控制此动画发生之间的平均时间（以秒为单位）。
-设置为 0 以完全禁用动画。</AM.AMSettings.Settings.FlavourMTB.Desc>
+  <AM.AMSettings.Settings.FlavourMTB.Desc>持握武器站立的人物（例如处于征召状态时）偶尔会播放挥舞或炫耀武器等待机动作。
+此选项控制此类动画触发的平均间隔时间（秒）。
+设为 0 可完全禁用此类动画。</AM.AMSettings.Settings.FlavourMTB.Desc>
   <!--EN: Friendly Duel Cooldown-->
-  <AM.AMSettings.Settings.FriendlyDuelCooldown>友好决斗冷却时间</AM.AMSettings.Settings.FriendlyDuelCooldown>
+  <AM.AMSettings.Settings.FriendlyDuelCooldown>友谊决斗冷却时间</AM.AMSettings.Settings.FriendlyDuelCooldown>
   <!--EN: The cooldown time, in seconds, after a friendly duel where a friendly duel cannot be started again.-->
-  <AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>友好决斗后的冷却时间（以秒为单位），并且无法再次开始友好决斗。</AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>
+  <AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>一次友谊决斗结束后的冷却时间（秒），期间无法再次发起友谊决斗。</AM.AMSettings.Settings.FriendlyDuelCooldown.Desc>
   <!--EN: Execution Cooldown Factor (Friendly)-->
-  <AM.AMSettings.Settings.FriendlyExecCooldownFactor>执行冷却因子（友好）</AM.AMSettings.Settings.FriendlyExecCooldownFactor>
+  <AM.AMSettings.Settings.FriendlyExecCooldownFactor>处决冷却系数（友方）</AM.AMSettings.Settings.FriendlyExecCooldownFactor>
   <!--EN: This adjust the execution cooldown time for friendly pawns. Lower values decrease the cooldown. You can see the final cooldown time in the pawn's stats.-->
-  <AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>这调整了友方棋子的执行冷却时间。较低的值会减少冷却时间。您可以在 pawn 的统计数据中查看最终冷却时间。</AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>
+  <AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>调整友方人物的处决冷却时间。数值越低，冷却时间越短。你可以在人物的属性面板中查看最终冷却时间。</AM.AMSettings.Settings.FriendlyExecCooldownFactor.Desc>
   <!--EN: Friendly Pawn Duel Ability Bonus-->
-  <AM.AMSettings.Settings.FriendlyPawnDuelBonus>友善典当决斗能力奖励</AM.AMSettings.Settings.FriendlyPawnDuelBonus>
+  <AM.AMSettings.Settings.FriendlyPawnDuelBonus>友方人物决斗能力加成</AM.AMSettings.Settings.FriendlyPawnDuelBonus>
   <!--EN: Positive values act as a duel ability bonus for friendly pawns (including slaves), meaning that they will win duels more often.-->
-  <AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>正值作为友方棋子（包括奴隶）的决斗能力奖励，意味着他们会更频繁地赢得决斗。</AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>
+  <AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>正值会为友方人物（包括奴隶）提供决斗能力加成，使其更容易赢得决斗。</AM.AMSettings.Settings.FriendlyPawnDuelBonus.Desc>
   <!--EN: Friendly Pawn Lethality Bonus-->
-  <AM.AMSettings.Settings.FriendlyPawnLethalityBonus>友好典当杀伤力奖励</AM.AMSettings.Settings.FriendlyPawnLethalityBonus>
+  <AM.AMSettings.Settings.FriendlyPawnLethalityBonus>友方人物杀伤力加成</AM.AMSettings.Settings.FriendlyPawnLethalityBonus>
   <!--EN: Positive values act as a lethality bonus for friendly pawns (including slaves) in execution & duel outcomes, meaning that they will be lethal more often.-->
-  <AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>正值在执行和决斗结果中充当友方棋子（包括奴隶）的杀伤力加成，这意味着他们将更频繁地致命。</AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>
+  <AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>正值会为友方人物（包括奴隶）在处决与决斗结果中提供杀伤力加成，使其更容易造成致命结果。</AM.AMSettings.Settings.FriendlyPawnLethalityBonus.Desc>
   <!--EN: Global Animation Speed-->
-  <AM.AMSettings.Settings.GlobalAnimationSpeed>全球动画速度</AM.AMSettings.Settings.GlobalAnimationSpeed>
+  <AM.AMSettings.Settings.GlobalAnimationSpeed>全局动画速度</AM.AMSettings.Settings.GlobalAnimationSpeed>
   <!--EN: A modifier on the speed of all animations.
 Higher is faster.-->
-  <AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>所有动画速度的调节器。
-越高速度越快。</AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>
+  <AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>所有动画播放速度的倍率。
+数值越高速度越快。</AM.AMSettings.Settings.GlobalAnimationSpeed.Desc>
   <!--EN: Damage Effect-->
   <AM.AMSettings.Settings.Gore_DamageEffect>伤害效果</AM.AMSettings.Settings.Gore_DamageEffect>
   <!--EN: Enable or disable the damage affect in animations.
 The damage effect is normally a small, temporary puff of blood.-->
-  <AM.AMSettings.Settings.Gore_DamageEffect.Desc>启用或禁用动画中的伤害效果。
-伤害效果通常是一小股暂时的血液。</AM.AMSettings.Settings.Gore_DamageEffect.Desc>
+  <AM.AMSettings.Settings.Gore_DamageEffect.Desc>启用或禁用动画中的受击特效。
+受击特效通常表现为一小团短暂的血雾。</AM.AMSettings.Settings.Gore_DamageEffect.Desc>
   <!--EN: Blood (filth)-->
-  <AM.AMSettings.Settings.Gore_FloorBlood>血（污秽）</AM.AMSettings.Settings.Gore_FloorBlood>
+  <AM.AMSettings.Settings.Gore_FloorBlood>血迹（污物）</AM.AMSettings.Settings.Gore_FloorBlood>
   <!--EN: Enable or disable the spawning of blood in animations.
 The blood is filth that must be cleaned up. Includes modded blood and mechanoid blood (oil).-->
-  <AM.AMSettings.Settings.Gore_FloorBlood.Desc>启用或禁用动画中 血液 的生成。
-血液 是必须清理的污物。包括改装的 血液 和机械人 血液（油）。</AM.AMSettings.Settings.Gore_FloorBlood.Desc>
+  <AM.AMSettings.Settings.Gore_FloorBlood.Desc>启用或禁用动画中生成的地面血迹。
+血迹属于需要清理的污物，包括模组血迹与机械体机油。</AM.AMSettings.Settings.Gore_FloorBlood.Desc>
   <!--EN: Automatic Lasso Average Interval (Friendly)-->
-  <AM.AMSettings.Settings.GrappleAttemptMTBSeconds>自动套索 平均 间隔（友好）</AM.AMSettings.Settings.GrappleAttemptMTBSeconds>
+  <AM.AMSettings.Settings.GrappleAttemptMTBSeconds>自动套索平均间隔（友方）</AM.AMSettings.Settings.GrappleAttemptMTBSeconds>
   <!--EN: This is the average time, in seconds, at which friendly pawns will attempt to use their lasso to pull an enemy into melee range.
 If their execution is off cooldown and Auto Execute is enabled, they will immediately execute the lassoed target too.-->
-  <AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>这是友方 pawn 尝试使用 套索 将敌人拉入近战范围的平均时间（以秒为单位）。
-如果他们的执行已结束冷却并且启用了自动执行，他们也会立即执行套索的目标。</AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>
+  <AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>友方人物尝试使用套索将敌人拉入近战范围的平均间隔时间（秒）。
+如果其处决不在冷却中且启用了“自动处决”，他们会在拉近目标后立即处决。</AM.AMSettings.Settings.GrappleAttemptMTBSeconds.Desc>
   <!--EN: Automatic Lasso Average Interval (Enemy)-->
-  <AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>自动套索 平均 间隔（敌人）</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>
+  <AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>自动套索平均间隔（敌方）</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy>
   <!--EN: This is the average time, in seconds, at which enemy pawns will attempt to use their lasso to pull a target into melee range.
 If their execution is off cooldown and 'Enemies Can Perform Executions' is enabled, they will immediately execute the lassoed target too.-->
-  <AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>这是敌人 pawn 尝试使用 套索 将目标拉入近战范围的平均时间（以秒为单位）。
-如果他们的处决已结束冷却并且启用了“敌人可以执行处决”，他们也会立即处决被套索的目标。</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>
+  <AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>敌方人物尝试使用套索将目标拉入近战范围的平均间隔时间（秒）。
+如果其处决不在冷却中且启用了“敌人可以执行处决”，他们会在拉近目标后立即处决。</AM.AMSettings.Settings.GrappleAttemptMTBSecondsEnemy.Desc>
   <!--EN: Lasso Travel Speed-->
   <AM.AMSettings.Settings.GrappleSpeed>套索行进速度</AM.AMSettings.Settings.GrappleSpeed>
   <!--EN: Adjusts the speed <b>(not cooldown)</b> of lassos, making it faster or slower to ensnare and pull in an enemy.
 Higher values make the lasso faster.
 Affects all pawns.-->
-  <AM.AMSettings.Settings.GrappleSpeed.Desc>调整套索的速度&lt;b&gt;（无冷却时间）&lt;/b&gt;，使其更快或更慢地诱捕和拉动敌人。
-较高的值使套索更快。
-影响所有pawn。</AM.AMSettings.Settings.GrappleSpeed.Desc>
+  <AM.AMSettings.Settings.GrappleSpeed.Desc>调整套索的速度&lt;b&gt;（非冷却时间）&lt;/b&gt;，使其更快或更慢地套住并拉回敌人。
+数值越高，套索速度越快。
+影响所有人物。</AM.AMSettings.Settings.GrappleSpeed.Desc>
   <!--EN: Executions & Duels-->
   <AM.AMSettings.Settings.Header.Executions___Duels>处决与决斗</AM.AMSettings.Settings.Header.Executions___Duels>
   <!--EN: General-->
-  <AM.AMSettings.Settings.Header.General>一般的</AM.AMSettings.Settings.Header.General>
+  <AM.AMSettings.Settings.Header.General>常规</AM.AMSettings.Settings.Header.General>
   <!--EN: Lasso-->
   <AM.AMSettings.Settings.Header.Lasso>套索</AM.AMSettings.Settings.Header.Lasso>
   <!--EN: Other-->
   <AM.AMSettings.Settings.Header.Other>其他</AM.AMSettings.Settings.Header.Other>
   <!--EN: Performance-->
-  <AM.AMSettings.Settings.Header.Performance>表现</AM.AMSettings.Settings.Header.Performance>
+  <AM.AMSettings.Settings.Header.Performance>性能</AM.AMSettings.Settings.Header.Performance>
   <!--EN: Visuals-->
   <AM.AMSettings.Settings.Header.Visuals>视觉效果</AM.AMSettings.Settings.Header.Visuals>
   <!--EN: Lasso Commonality-->
-  <AM.AMSettings.Settings.LassoSpawnChance>套索共性</AM.AMSettings.Settings.LassoSpawnChance>
+  <AM.AMSettings.Settings.LassoSpawnChance>套索生成几率</AM.AMSettings.Settings.LassoSpawnChance>
   <!--EN: This is the % chance for any <b>melee fighter</b> pawn to spawn with a lasso equipped.
 Set this to 0% to disable natural lasso generation on pawns.-->
-  <AM.AMSettings.Settings.LassoSpawnChance.Desc>这是任何 &lt;b&gt; 近战战士 &lt;/b&gt; pawn 生成时装备有 套索 的几率百分比。
-将此设置为 0% 以禁用 pawn 上的自然 套索 生成。</AM.AMSettings.Settings.LassoSpawnChance.Desc>
+  <AM.AMSettings.Settings.LassoSpawnChance.Desc>任意&lt;b&gt;近战单位&lt;/b&gt;生成时自带套索的百分比几率。
+设为 0% 可禁用人物自然生成套索。</AM.AMSettings.Settings.LassoSpawnChance.Desc>
   <!--EN: Max Duel Duration-->
   <AM.AMSettings.Settings.MaxDuelDuration>最大决斗持续时间</AM.AMSettings.Settings.MaxDuelDuration>
   <!--EN: The maximum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel.-->
   <AM.AMSettings.Settings.MaxDuelDuration.Desc>决斗中的最大攻击次数。只影响动画的持续时间，对决斗的结果没有影响。</AM.AMSettings.Settings.MaxDuelDuration.Desc>
   <!--EN: Max Building Fill For Lasso Drag-->
-  <AM.AMSettings.Settings.MaxFillPctForLasso>套索拖动的最大建筑填充</AM.AMSettings.Settings.MaxFillPctForLasso>
+  <AM.AMSettings.Settings.MaxFillPctForLasso>套索拖拽最大建筑填充度</AM.AMSettings.Settings.MaxFillPctForLasso>
   <!--EN: The maximum 'fill' percentage of a building that a pawn can be dragged through by a lasso.
 Lower values mean that pawns can <b>not</b> be dragged through/over partial cover such as sand bags or embrasures. A value of 100% means that the lasso can pull pawns though/over anything except completely solid walls and buildings.-->
-  <AM.AMSettings.Settings.MaxFillPctForLasso.Desc>pawn 可以通过 套索 拖动通过的建筑物的最大“填充”百分比。
-较低的值意味着 pawn 可以 &lt;b&gt; 不能&lt;/b&gt; 拖动通过/越过部分覆盖物，例如沙袋或射孔。值为 100% 意味着 套索 可以将 pawn 拉过/越过除完全坚固的墙壁和建筑物之外的任何物体。</AM.AMSettings.Settings.MaxFillPctForLasso.Desc>
+  <AM.AMSettings.Settings.MaxFillPctForLasso.Desc>允许用套索将人物拖过的建筑物的最大“填充度”百分比。
+数值越低，人物越&lt;b&gt;无法&lt;/b&gt;被拖过或越过沙袋、射击孔等半高掩体。设为 100% 表示套索可将人物拉过除完全实心墙体与建筑以外的任何物体。</AM.AMSettings.Settings.MaxFillPctForLasso.Desc>
   <!--EN: Max Pawn Size-->
-  <AM.AMSettings.Settings.MaxLassoBodySize>最大棋子尺寸</AM.AMSettings.Settings.MaxLassoBodySize>
+  <AM.AMSettings.Settings.MaxLassoBodySize>最大套索体型</AM.AMSettings.Settings.MaxLassoBodySize>
   <!--EN: The maximum 'body size' that a pawn can have in order for it to be lassoed.
 For reference, here are some example body sizes:
 • Chicken: 0.3
@@ -292,140 +292,140 @@ For reference, here are some example body sizes:
 
 
 Set to zero to disable the body size limit.-->
-  <AM.AMSettings.Settings.MaxLassoBodySize.Desc>pawn 可以被套索的最大“体型”。
-作为参考，以下是一些体型大小示例：
+  <AM.AMSettings.Settings.MaxLassoBodySize.Desc>允许被套索套住的人物最大“体型”。
+以下是部分体型参考：
 • 鸡：0.3
 • 人类：1
-• 牛羚：2
-• 狼： 3
-• Thrumbo：4
+• 爆炸羚：2
+• 座狼：3
+• 敲击兽：4
 
 
-设置为零以禁用主体尺寸限制。</AM.AMSettings.Settings.MaxLassoBodySize.Desc>
+设为 0 以禁用体型限制。</AM.AMSettings.Settings.MaxLassoBodySize.Desc>
   <!--EN: Max Pawn Mass-->
-  <AM.AMSettings.Settings.MaxLassoMass>最大棋子质量</AM.AMSettings.Settings.MaxLassoMass>
+  <AM.AMSettings.Settings.MaxLassoMass>最大套索质量</AM.AMSettings.Settings.MaxLassoMass>
   <!--EN: The maximum mass that a pawn can have in order for it to be lassoed. The mass is measured in kilograms. You can check the mass of pawns in their Stat sheet.
 Set to zero to disable the mass limit.-->
-  <AM.AMSettings.Settings.MaxLassoMass.Desc>pawn 被套索时可以拥有的最大质量。质量以千克为单位测量。您可以在统计表中检查 pawn 的质量。
-设置为零以禁用质量限制。</AM.AMSettings.Settings.MaxLassoMass.Desc>
+  <AM.AMSettings.Settings.MaxLassoMass.Desc>允许被套索套住的人物最大质量（单位：千克）。你可以在人物属性面板中查看其质量。
+设为 0 以禁用质量限制。</AM.AMSettings.Settings.MaxLassoMass.Desc>
   <!--EN: Max Processing Threads-->
   <AM.AMSettings.Settings.MaxProcessingThreads>最大处理线程数</AM.AMSettings.Settings.MaxProcessingThreads>
   <!--EN: The maximum number of CPU threads to use when processing pawns for automatic executions & lasso usage.
 If set to 0, the thread count is automatically determined based on your CPU, and if set to 1 then multi-threaded processing is disabled.
 Set to 1 if you experience error spam caused by a mod conflict, although it will decrease performance considerably.-->
-  <AM.AMSettings.Settings.MaxProcessingThreads.Desc>处理 pawn 进行自动执行和 套索 使用时使用的最大 CPU 线程数。
-如果设置为 0，则根据您的 CPU 自动确定线程数，如果设置为 1，则禁用多线程处理。
-如果您遇到由 mod 冲突引起的错误垃圾邮件，则设置为 1，尽管这会显着降低性能。</AM.AMSettings.Settings.MaxProcessingThreads.Desc>
+  <AM.AMSettings.Settings.MaxProcessingThreads.Desc>处理人物自动处决和套索逻辑时使用的最大 CPU 线程数。
+设为 0 时将根据你的 CPU 自动决定线程数；设为 1 时将禁用多线程处理。
+如果因模组冲突遇到错误刷屏，请设为 1（但这会显著降低性能）。</AM.AMSettings.Settings.MaxProcessingThreads.Desc>
   <!--EN: Amount Skill Affects Execution Cooldown-->
-  <AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>技能数量影响执行冷却时间</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>
+  <AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>近战技能对处决冷却的影响权重</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor>
   <!--EN: The amount that melee skill affects execution cooldown time.
 Higher melee skill means lower cooldown, changing this value increases or decreases the effect of melee skill.
 Set to 0% to disable melee skill as a factor.
 
 Note: only affects friendly pawns.-->
-  <AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>近战技能影响执行冷却时间的量。
-近战技能越高意味着冷却时间越短，更改此值会增加或减少近战技能的效果。
-设置为 0% 将禁用近战技能作为一个因素。
+  <AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>近战技能对处决冷却时间的影响程度。
+近战技能越高，冷却时间越短；调整此值可增强或减弱近战技能的影响。
+设为 0% 可使近战技能不再影响冷却时间。
 
-注意：仅影响友方棋子。</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>
+注意：仅影响友方人物。</AM.AMSettings.Settings.MeleeSkillExecCooldownFactor.Desc>
   <!--EN: Min Duel Duration-->
   <AM.AMSettings.Settings.MinDuelDuration>最短决斗持续时间</AM.AMSettings.Settings.MinDuelDuration>
   <!--EN: The minimum number of attacks in a duel. Just affects the duration of the animation, has no impact on the outcome of the duel.-->
   <AM.AMSettings.Settings.MinDuelDuration.Desc>决斗中的最少攻击次数。只影响动画的持续时间，对决斗的结果没有影响。</AM.AMSettings.Settings.MinDuelDuration.Desc>
   <!--EN: Minimum Manipulation-->
-  <AM.AMSettings.Settings.MinManipulationToLasso>最少的操纵</AM.AMSettings.Settings.MinManipulationToLasso>
+  <AM.AMSettings.Settings.MinManipulationToLasso>最低操作能力</AM.AMSettings.Settings.MinManipulationToLasso>
   <!--EN: The minimum Manipulation stat required to use a lasso.
 Affects all pawns.-->
-  <AM.AMSettings.Settings.MinManipulationToLasso.Desc>使用 套索 所需的最低操纵统计数据。
-影响所有 pawn。</AM.AMSettings.Settings.MinManipulationToLasso.Desc>
+  <AM.AMSettings.Settings.MinManipulationToLasso.Desc>使用套索所需的最低操作能力。
+影响所有人物。</AM.AMSettings.Settings.MinManipulationToLasso.Desc>
   <!--EN: Minimum Melee Skill-->
   <AM.AMSettings.Settings.MinMeleeSkillToLasso>最低近战技能</AM.AMSettings.Settings.MinMeleeSkillToLasso>
   <!--EN: The minumum melee skill required to use a lasso.
 Affects all pawns.-->
   <AM.AMSettings.Settings.MinMeleeSkillToLasso.Desc>使用套索所需的最低近战技能。
-影响所有pawn。</AM.AMSettings.Settings.MinMeleeSkillToLasso.Desc>
+影响所有人物。</AM.AMSettings.Settings.MinMeleeSkillToLasso.Desc>
   <!--EN: Move Animation Speed-->
   <AM.AMSettings.Settings.MoveAnimSpeedCoef>移动动画速度</AM.AMSettings.Settings.MoveAnimSpeedCoef>
   <!--EN: Changes the speed of the movement animations.
 Higher values increase the speed. This is just a visual change, it obviously doesn't change the pawn's movement speed.-->
-  <AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>更改移动动画的速度。
-值越高，速度越高。这只是视觉上的变化，显然不会改变pawn的移动速度。</AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>
+  <AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>调整移动动画的播放速度。
+数值越高速度越快。这仅为纯视觉变化，不会改变人物的实际移动速度。</AM.AMSettings.Settings.MoveAnimSpeedCoef.Desc>
   <!--EN: Multithreaded Matrix Calculations-->
   <AM.AMSettings.Settings.MultithreadedMatrixCalculations>多线程矩阵计算</AM.AMSettings.Settings.MultithreadedMatrixCalculations>
   <!--EN: When enabled, multiple CPU threads are used to calculate complex matrix transformation needed for animations.
 The number of threads is given by the Max Processing Threads setting.-->
-  <AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>启用后，多个 CPU 线程用于计算动画所需的复杂矩阵 肉体变形。
-线程数由最大处理线程设置给出。</AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>
+  <AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>启用后，将使用多个 CPU 线程来计算动画所需的复杂矩阵变换。
+使用的线程数由“最大处理线程数”设置决定。</AM.AMSettings.Settings.MultithreadedMatrixCalculations.Desc>
   <!--EN: Duel Normal Distribution-->
   <AM.AMSettings.Settings.NormalDist>决斗正态分布</AM.AMSettings.Settings.NormalDist>
   <!--EN: Higher values make duel outcomes less dependent on duel ability and more on randomness, lower values make the outcome more dependent on duel ability and less on randomness.
 
 Technical: This is the standard deviation used in the duel outcome normal distribution curve.-->
-  <AM.AMSettings.Settings.NormalDist.Desc>较高的值使决斗结果更少地依赖于决斗能力而更多地依赖于随机性，较低的值使结果更多地依赖于决斗能力而更少地依赖于随机性。
+  <AM.AMSettings.Settings.NormalDist.Desc>数值越高，决斗结果越依赖随机性而越少依赖决斗能力；数值越低，结果越依赖决斗能力而越少依赖随机性。
 
-技术：这是决斗结果正态分布曲线中使用的标准偏差。</AM.AMSettings.Settings.NormalDist.Desc>
+技术说明：这是决斗结果正态分布曲线所使用的标准差。</AM.AMSettings.Settings.NormalDist.Desc>
   <!--EN: Offscreen Culling-->
   <AM.AMSettings.Settings.OffscreenCulling>离屏剔除</AM.AMSettings.Settings.OffscreenCulling>
   <!--EN: When enabled, offscreen animations are not drawn to save time and increase FPS.
 This option is only here in case there are unexpected bugs related to this culling.-->
-  <AM.AMSettings.Settings.OffscreenCulling.Desc>启用后，不会绘制离屏动画，以节省时间并提高 FPS。
-此选项仅在出现与此剔除相关的意外错误时才出现。</AM.AMSettings.Settings.OffscreenCulling.Desc>
+  <AM.AMSettings.Settings.OffscreenCulling.Desc>启用后，不会绘制屏幕外的动画，以节省时间并提升帧率（FPS）。
+此选项仅用于在剔除机制出现意外故障时排查问题。</AM.AMSettings.Settings.OffscreenCulling.Desc>
   <!--EN: Scan Tick Interval-->
-  <AM.AMSettings.Settings.ScanTickInterval>扫描刻度间隔</AM.AMSettings.Settings.ScanTickInterval>
+  <AM.AMSettings.Settings.ScanTickInterval>扫描间隔（Tick）</AM.AMSettings.Settings.ScanTickInterval>
   <!--EN: The number of ticks between scanning all pawns on the map for automatic execution/duel/lasso opportunities.
 Higher values can increase FPS at the cost of less responsiveness.-->
-  <AM.AMSettings.Settings.ScanTickInterval.Desc>扫描地图上所有 pawn 以获得自动执行/决斗/套索机会之间的刻度数。
-较高的值可以提高 FPS，但代价是响应能力较低。</AM.AMSettings.Settings.ScanTickInterval.Desc>
+  <AM.AMSettings.Settings.ScanTickInterval.Desc>扫描地图上所有人物以寻找自动处决/决斗/套索机会之间的游戏刻（Tick）间隔。
+提高此值可以提升帧率，但会降低响应速度。</AM.AMSettings.Settings.ScanTickInterval.Desc>
   <!--EN: Send Anonymous Patch Statistics-->
   <AM.AMSettings.Settings.SendStatistics>发送匿名补丁统计信息</AM.AMSettings.Settings.SendStatistics>
   <!--EN: When a mod is missing a patch (that allows the melee weapons to do animations), the ID of said mod is anonymously logged to let this mod's author know that a patch is needed. The <b>only</b> information logged is: mod ID, mod name, weapon count.
 You can opt out of this functionality by disabling this option.
 Note: logging does not occur the first time you run the game with this mod.-->
-  <AM.AMSettings.Settings.SendStatistics.Desc>当某个 mod 缺少补丁（允许近战武器执行动画）时，该 mod 的 ID 会被匿名记录，以让该 mod 的作者知道需要补丁。 &lt;b&gt;仅记录的&lt;/b&gt;信息为：模组 ID、模组名称、武器数量。
-您可以通过禁用此选项来选择退出此功能。
-注意：第一次使用此模组运行游戏时不会发生记录。</AM.AMSettings.Settings.SendStatistics.Desc>
+  <AM.AMSettings.Settings.SendStatistics.Desc>当某个模组缺少补丁（使近战武器能够播放动画）时，该模组的 ID 会被匿名上报，以便本模组作者知晓需要制作补丁。&lt;b&gt;唯一&lt;/b&gt;上报的信息为：模组 ID、模组名称、武器数量。
+你可以通过禁用此选项来退出匿名上报。
+注意：首次启用本模组运行游戏时不会进行上报。</AM.AMSettings.Settings.SendStatistics.Desc>
   <!--EN: Show Execution Outcome Text-->
-  <AM.AMSettings.Settings.ShowExecutionMotes>显示执行结果文本</AM.AMSettings.Settings.ShowExecutionMotes>
+  <AM.AMSettings.Settings.ShowExecutionMotes>显示处决结果提示文本</AM.AMSettings.Settings.ShowExecutionMotes>
   <!--EN: Enables or disables the text popup that shows the outcome of an execution (i.e. injure, down or kill) when an execution animation plays.-->
-  <AM.AMSettings.Settings.ShowExecutionMotes.Desc>启用或禁用播放执行动画时显示执行结果（即伤害、击倒或杀死）的文本弹出窗口。</AM.AMSettings.Settings.ShowExecutionMotes.Desc>
+  <AM.AMSettings.Settings.ShowExecutionMotes.Desc>启用或禁用播放处决动画时显示处决结果（即受伤、倒地或击杀）的浮动文本提示。</AM.AMSettings.Settings.ShowExecutionMotes.Desc>
   <!--EN: Show Hands-->
-  <AM.AMSettings.Settings.ShowHands>举手示意</AM.AMSettings.Settings.ShowHands>
+  <AM.AMSettings.Settings.ShowHands>显示手部</AM.AMSettings.Settings.ShowHands>
   <!--EN: Should pawn hands be displayed holding melee weapons?-->
-  <AM.AMSettings.Settings.ShowHands.Desc>是否应该显示 pawn 双手持有近战武器？</AM.AMSettings.Settings.ShowHands.Desc>
+  <AM.AMSettings.Settings.ShowHands.Desc>是否显示人物手持近战武器时的双手？</AM.AMSettings.Settings.ShowHands.Desc>
   <!--EN: Increase Animation Speed When Attacks Are Fast-->
-  <AM.AMSettings.Settings.SpeedUpAttackAnims>当攻击快速时提高动画速度</AM.AMSettings.Settings.SpeedUpAttackAnims>
+  <AM.AMSettings.Settings.SpeedUpAttackAnims>高攻速时加快攻击动画</AM.AMSettings.Settings.SpeedUpAttackAnims>
   <!--EN: If enabled, the speed of melee attack animations will be automatically increased to match the pawn's melee speed.
 If false, the attack animation speed will never change however the animation may be interrupted by the next attack animation starting before the last one ended.
 This is a purely visual change and does not affect combat.-->
-  <AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>如果启用，近战攻击动画的速度将自动增加以匹配 pawn 的近战速度。
-如果为 false，攻击动画速度将永远不会改变，但动画可能会被上一个攻击动画结束之前开始的下一个攻击动画打断。
-这纯粹是视觉变化，不会影响战斗。</AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>
+  <AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>启用后，近战攻击动画的速度会自动加快以匹配人物的近战攻速。
+禁用后，攻击动画速度保持不变，但上一次攻击动画可能在结束前被下一次攻击打断。
+这仅为纯视觉变化，不影响战斗数值。</AM.AMSettings.Settings.SpeedUpAttackAnims.Desc>
   <!--EN: Weapon Trail Color-->
   <AM.AMSettings.Settings.TrailColor>武器轨迹颜色</AM.AMSettings.Settings.TrailColor>
   <!--EN: The base color of weapon trails. If you set the alpha to 0, trails will be disabled.-->
-  <AM.AMSettings.Settings.TrailColor.Desc>武器轨迹的基色。如果将 alpha 设置为 0，轨迹将被禁用。</AM.AMSettings.Settings.TrailColor.Desc>
+  <AM.AMSettings.Settings.TrailColor.Desc>武器挥舞轨迹的基础颜色。如果将透明度（Alpha）设为 0，则会禁用轨迹。</AM.AMSettings.Settings.TrailColor.Desc>
   <!--EN: Weapon Trail Length-->
   <AM.AMSettings.Settings.TrailLengthScale>武器轨迹长度</AM.AMSettings.Settings.TrailLengthScale>
   <!--EN: A multiplier on the length of weapon trails. If 0%, trails are disabled.-->
-  <AM.AMSettings.Settings.TrailLengthScale.Desc>武器轨迹长度的乘数。如果为 0%，则禁用路径。</AM.AMSettings.Settings.TrailLengthScale.Desc>
+  <AM.AMSettings.Settings.TrailLengthScale.Desc>武器挥舞轨迹长度的倍率。设为 0% 将禁用轨迹。</AM.AMSettings.Settings.TrailLengthScale.Desc>
   <!--EN: Show Warning Before Executing Friendly-->
-  <AM.AMSettings.Settings.WarnOfFriendlyExecution>执行友好之前显示警告</AM.AMSettings.Settings.WarnOfFriendlyExecution>
+  <AM.AMSettings.Settings.WarnOfFriendlyExecution>处决友方前需要确认</AM.AMSettings.Settings.WarnOfFriendlyExecution>
   <!--EN: Prevents you from accidentally executing a friendly pawn by requiring you to hold the [Shift] key when selecting a friendly pawn for execution.-->
-  <AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>通过要求您在选择执行友方 pawn 时按住 [Shift] 键来防止您意外执行友方 pawn。</AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>
+  <AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>选择对友方人物执行处决时要求按住 [Shift] 键，以防止误触处决友方人物。</AM.AMSettings.Settings.WarnOfFriendlyExecution.Desc>
   <!--EN: Individual Animation Settings-->
   <AM.AMSettings.Settings.animSettings>单独的动画设置</AM.AMSettings.Settings.animSettings>
   <!--EN: Animation-->
-  <AM.Animation>动画片</AM.Animation>
+  <AM.Animation>动画</AM.Animation>
   <!--EN: {Pawn} is dead-->
   <AM.Error.Duel.Dead>{Pawn} 已死亡</AM.Error.Duel.Dead>
   <!--EN: {Pawn} is downed-->
-  <AM.Error.Duel.Down>{Pawn} 已被击落</AM.Error.Duel.Down>
+  <AM.Error.Duel.Down>{Pawn} 已倒地</AM.Error.Duel.Down>
   <!--EN: Int.Error: {Error}-->
   <AM.Error.Duel.Internal>内部错误：{Error}</AM.Error.Duel.Internal>
   <!--EN: {Pawn} does not have a valid melee weapon-->
   <AM.Error.Duel.MissingWeapon>{Pawn} 没有有效的近战武器</AM.Error.Duel.MissingWeapon>
   <!--EN: The weapon(s) these pawns are carrying cannot be used to duel with.-->
-  <AM.Error.Duel.NoAnim>这些棋子携带的weapon(s)不能用于决斗。</AM.Error.Duel.NoAnim>
+  <AM.Error.Duel.NoAnim>这些人物携带的武器无法用于决斗。</AM.Error.Duel.NoAnim>
   <!--EN: These melee weapons cannot be used to duel-->
   <AM.Error.Duel.NoAnim.Short>这些近战武器不能用于决斗</AM.Error.Duel.NoAnim.Short>
   <!--EN: {0} cannot reach {1} to start a duel-->
@@ -437,11 +437,11 @@ This is a purely visual change and does not affect combat.-->
   <!--EN: {0}'s duel is on cooldown-->
   <AM.Error.Duel.OnCooldown>{0}的决斗正在冷却中</AM.Error.Duel.OnCooldown>
   <!--EN: {0} got tired of waiting for {1} to arrive to their duel, and called it off.-->
-  <AM.Error.Duel.WaitedTooLong>{0} 厌倦了等待 {1} 到达决斗场，因此取消了比赛。</AM.Error.Duel.WaitedTooLong>
+  <AM.Error.Duel.WaitedTooLong>{0} 等得不耐烦了，由于 {1} 迟迟未到达决斗地点，于是取消了决斗。</AM.Error.Duel.WaitedTooLong>
   <!--EN: {Exec} use their fists for execution: {Additional}.-->
-  <AM.Error.Exec.BadFists>{Exec}用拳头执行：{Additional}。</AM.Error.Exec.BadFists>
+  <AM.Error.Exec.BadFists>{Exec} 无法用拳头执行处决：{Additional}。</AM.Error.Exec.BadFists>
   <!--EN: Cannot use their fists for execution-->
-  <AM.Error.Exec.BadFists.Short>不能用拳头执行死刑</AM.Error.Exec.BadFists.Short>
+  <AM.Error.Exec.BadFists.Short>无法用拳头执行处决</AM.Error.Exec.BadFists.Short>
   <!--EN: {Target} is not a valid target.-->
   <AM.Error.Exec.BadRace>{Target} 不是有效目标。</AM.Error.Exec.BadRace>
   <!--EN: {Target} is not a valid target-->
@@ -453,48 +453,48 @@ This is a purely visual change and does not affect combat.-->
   <!--EN: {Exec}'s execution is on cooldown-->
   <AM.Error.Exec.Cooldown>{Exec} 的处决正在冷却中</AM.Error.Exec.Cooldown>
   <!--EN: Execution on cooldown-->
-  <AM.Error.Exec.Cooldown.Short>冷却时执行</AM.Error.Exec.Cooldown.Short>
+  <AM.Error.Exec.Cooldown.Short>处决冷却中</AM.Error.Exec.Cooldown.Short>
   <!--EN: {Exec} is dead-->
   <AM.Error.Exec.Dead>{Exec} 已死亡</AM.Error.Exec.Dead>
   <!--EN: {Target} is dead-->
   <AM.Error.Exec.DeadTarget>{Target} 已死亡</AM.Error.Exec.DeadTarget>
   <!--EN: {Exec} is downed-->
-  <AM.Error.Exec.Downed>{Exec} 已被击落</AM.Error.Exec.Downed>
+  <AM.Error.Exec.Downed>{Exec} 已倒地</AM.Error.Exec.Downed>
   <!--EN: {Target} is downed. Downed pawns cannot be executed.-->
-  <AM.Error.Exec.DownedTarget>{Target} 已被击落。被击倒的棋子不能被处决。</AM.Error.Exec.DownedTarget>
+  <AM.Error.Exec.DownedTarget>{Target} 已倒地。无法处决倒地的人物。</AM.Error.Exec.DownedTarget>
   <!--EN: {Target} is downed-->
-  <AM.Error.Exec.DownedTarget.Short>{Target} 已被击落</AM.Error.Exec.DownedTarget.Short>
+  <AM.Error.Exec.DownedTarget.Short>{Target} 已倒地</AM.Error.Exec.DownedTarget.Short>
   <!--EN: Cannot execute: {0}-->
-  <AM.Error.Exec.FloatMenu>无法执行：{0}</AM.Error.Exec.FloatMenu>
+  <AM.Error.Exec.FloatMenu>无法处决：{0}</AM.Error.Exec.FloatMenu>
   <!--EN: {Target} cannot be executed right now-->
-  <AM.Error.Exec.InAnimation>{Target} 现在无法执行</AM.Error.Exec.InAnimation>
+  <AM.Error.Exec.InAnimation>{Target} 现在无法被处决</AM.Error.Exec.InAnimation>
   <!--EN: Int.Error: {Error}-->
   <AM.Error.Exec.Internal>内部错误：{Error}</AM.Error.Exec.Internal>
   <!--EN: {Exec} cannot perform any execution animations using their {Weapon}.\nThis is probably due to a lack of melee skill or because all animations are disabled in the mod settings.-->
-  <AM.Error.Exec.NoAnims>{Exec} 无法使用其 {Weapon} 执行任何执行动画。
-这可能是由于缺乏近战技能或因为 Mod 设置中禁用了所有动画。</AM.Error.Exec.NoAnims>
+  <AM.Error.Exec.NoAnims>{Exec} 无法使用其 {Weapon} 执行任何处决动画。
+这可能是因为近战技能不足，或模组设置中禁用了所有动画。</AM.Error.Exec.NoAnims>
   <!--EN: No animations available-->
   <AM.Error.Exec.NoAnims.Short>没有可用的动画</AM.Error.Exec.NoAnims.Short>
   <!--EN: {Exec} cannot reach {Target} by walking, and their lasso is unavailable or unusable.-->
-  <AM.Error.Exec.NoPath>{Exec} 无法通过步行到达 {Target}，并且他们的 套索 不可用或无法使用。</AM.Error.Exec.NoPath>
+  <AM.Error.Exec.NoPath>{Exec} 无法步行到达 {Target}，且其套索不可用或无法使用。</AM.Error.Exec.NoPath>
   <!--EN: No path to target-->
   <AM.Error.Exec.NoPath.Short>没有到达目标的路径</AM.Error.Exec.NoPath.Short>
   <!--EN: There is not enough space to perform any execution animation here-->
-  <AM.Error.Exec.NoSpace>这里没有足够的空间来执行任何执行动画</AM.Error.Exec.NoSpace>
+  <AM.Error.Exec.NoSpace>此处没有足够的空间来播放任何处决动画</AM.Error.Exec.NoSpace>
   <!--EN: Not enough space-->
   <AM.Error.Exec.NoSpace.Short>空间不足</AM.Error.Exec.NoSpace.Short>
   <!--EN: {Target} is not adjacent to {Exec}, and cannot be lassoed or walked to.-->
   <AM.Error.Exec.NoWalk>{Target} 与 {Exec} 不相邻，无法用套索套住或步行前往。</AM.Error.Exec.NoWalk>
   <!--EN: {Target} cannot be reached-->
-  <AM.Error.Exec.NoWalk.Short>无法联系 {Target}</AM.Error.Exec.NoWalk.Short>
+  <AM.Error.Exec.NoWalk.Short>无法到达 {Target}</AM.Error.Exec.NoWalk.Short>
   <!--EN: {Exec} is not wielding a valid melee weapon-->
-  <AM.Error.Exec.NoWeapon>{Exec} 没有使用有效的近战武器</AM.Error.Exec.NoWeapon>
+  <AM.Error.Exec.NoWeapon>{Exec} 未装备有效的近战武器</AM.Error.Exec.NoWeapon>
   <!--EN: No melee weapon-->
   <AM.Error.Exec.NoWeapon.Short>没有近战武器</AM.Error.Exec.NoWeapon.Short>
   <!--EN: {Exec} cannot execute anyone right now-->
   <AM.Error.Exec.SelfInAnimation>{Exec} 现在无法处决任何人</AM.Error.Exec.SelfInAnimation>
   <!--EN: {Exec} is stunned-->
-  <AM.Error.Exec.Stunned>{Exec}惊呆了</AM.Error.Exec.Stunned>
+  <AM.Error.Exec.Stunned>{Exec} 处于眩晕状态</AM.Error.Exec.Stunned>
   <!--EN: {Target} is already in melee range-->
   <AM.Error.Grapple.AlreadyAtTarget>{Target} 已处于近战范围内</AM.Error.Grapple.AlreadyAtTarget>
   <!--EN: {Target} is already being lassoed-->
@@ -502,124 +502,124 @@ This is a purely visual change and does not affect combat.-->
   <!--EN: Already being lassoed-->
   <AM.Error.Grapple.AlreadyTarget.Short>已经被套住了</AM.Error.Grapple.AlreadyTarget.Short>
   <!--EN: {Grappler}'s lasso is on cooldown-->
-  <AM.Error.Grapple.Cooldown>{Grappler} 的 套索 正在冷却</AM.Error.Grapple.Cooldown>
+  <AM.Error.Grapple.Cooldown>{Grappler} 的套索正在冷却中</AM.Error.Grapple.Cooldown>
   <!--EN: Lasso on cooldown-->
-  <AM.Error.Grapple.Cooldown.Short>套索已冷却</AM.Error.Grapple.Cooldown.Short>
+  <AM.Error.Grapple.Cooldown.Short>套索冷却中</AM.Error.Grapple.Cooldown.Short>
   <!--EN: {Grappler} is dead-->
   <AM.Error.Grapple.Dead>{Grappler} 已死亡</AM.Error.Grapple.Dead>
   <!--EN: {Target} is dead-->
   <AM.Error.Grapple.DeadTarget>{Target} 已死亡</AM.Error.Grapple.DeadTarget>
   <!--EN: {Grappler} is downed-->
-  <AM.Error.Grapple.Downed>{Grappler} 已被击落</AM.Error.Grapple.Downed>
+  <AM.Error.Grapple.Downed>{Grappler} 已倒地</AM.Error.Grapple.Downed>
   <!--EN: Cannot lasso: {0}-->
-  <AM.Error.Grapple.FloatMenu>无法 套索：{0}</AM.Error.Grapple.FloatMenu>
+  <AM.Error.Grapple.FloatMenu>无法套索：{0}</AM.Error.Grapple.FloatMenu>
   <!--EN: {Target} cannot be lassoed right now-->
   <AM.Error.Grapple.InAnimation>现在无法套住 {Target}</AM.Error.Grapple.InAnimation>
   <!--EN: Int.Error: {Error}-->
   <AM.Error.Grapple.Internal>内部错误：{Error}</AM.Error.Grapple.Internal>
   <!--EN: {Grappler} does not have the required manipulation to use their lasso-->
-  <AM.Error.Grapple.Manipulation>{Grappler} 没有使用其 套索 所需的操作</AM.Error.Grapple.Manipulation>
+  <AM.Error.Grapple.Manipulation>{Grappler} 的操作能力不足，无法使用套索</AM.Error.Grapple.Manipulation>
   <!--EN: Not enough manipulation-->
-  <AM.Error.Grapple.Manipulation.Short>操纵不够</AM.Error.Grapple.Manipulation.Short>
+  <AM.Error.Grapple.Manipulation.Short>操作能力不足</AM.Error.Grapple.Manipulation.Short>
   <!--EN: {Target} is too heavy for {Grappler} to lasso-->
-  <AM.Error.Grapple.Mass>{Target} 对于 {Grappler} 到 套索 来说太重</AM.Error.Grapple.Mass>
+  <AM.Error.Grapple.Mass>{Target} 太重，{Grappler} 无法用套索拉动</AM.Error.Grapple.Mass>
   <!--EN: {Target} is too heavy-->
   <AM.Error.Grapple.Mass.Short>{Target} 太重</AM.Error.Grapple.Mass.Short>
   <!--EN: No line of sight-->
   <AM.Error.Grapple.MissingLOS>没有视线</AM.Error.Grapple.MissingLOS>
   <!--EN: There is no free spot around {Grappler} to drag {Target} to-->
-  <AM.Error.Grapple.NoDest>{Grappler} 周围没有空闲位置可将 {Target} 拖动到</AM.Error.Grapple.NoDest>
+  <AM.Error.Grapple.NoDest>{Grappler} 周围没有空位可将 {Target} 拉过来</AM.Error.Grapple.NoDest>
   <!--EN: No free spot around {Grappler}-->
   <AM.Error.Grapple.NoDest.Short>{Grappler} 周围没有空闲位置</AM.Error.Grapple.NoDest.Short>
   <!--EN: {Grappler} cannot lasso right now-->
-  <AM.Error.Grapple.SelfInAnimation>{Grappler} 现在不能 套索</AM.Error.Grapple.SelfInAnimation>
+  <AM.Error.Grapple.SelfInAnimation>{Grappler} 现在无法使用套索</AM.Error.Grapple.SelfInAnimation>
   <!--EN: {Target} is too large for {Grappler} to lasso-->
-  <AM.Error.Grapple.Size>{Target} 对于 {Grappler} 到 套索 来说太大</AM.Error.Grapple.Size>
+  <AM.Error.Grapple.Size>{Target} 体型过大，{Grappler} 无法用套索拉动</AM.Error.Grapple.Size>
   <!--EN: {Target} is too large-->
   <AM.Error.Grapple.Size.Short>{Target} 太大</AM.Error.Grapple.Size.Short>
   <!--EN: {Grappler} does not have the required melee skill ({MeleeSkill}) to use their lasso-->
-  <AM.Error.Grapple.SkillIssue>{Grappler} 不具备使用 套索 所需的近战技能 ({MeleeSkill})</AM.Error.Grapple.SkillIssue>
+  <AM.Error.Grapple.SkillIssue>{Grappler} 未达到使用套索所需的近战技能等级（{MeleeSkill}）</AM.Error.Grapple.SkillIssue>
   <!--EN: Not enough melee skill-->
-  <AM.Error.Grapple.SkillIssue.Short>近战技能不够</AM.Error.Grapple.SkillIssue.Short>
+  <AM.Error.Grapple.SkillIssue.Short>近战技能不足</AM.Error.Grapple.SkillIssue.Short>
   <!--EN: {Grappler} is stunned-->
-  <AM.Error.Grapple.Stunned>{Grappler}惊呆了</AM.Error.Grapple.Stunned>
+  <AM.Error.Grapple.Stunned>{Grappler} 处于眩晕状态</AM.Error.Grapple.Stunned>
   <!--EN: {Target} is out of reach of {Grappler}'s lasso-->
-  <AM.Error.Grapple.TooFar>{Target} 超出 {Grappler} 的 套索 范围</AM.Error.Grapple.TooFar>
+  <AM.Error.Grapple.TooFar>{Target} 超出 {Grappler} 的套索射程</AM.Error.Grapple.TooFar>
   <!--EN: Too far away-->
   <AM.Error.Grapple.TooFar.Short>太远了</AM.Error.Grapple.TooFar.Short>
   <!--EN: Execute {0}-->
-  <AM.Exec.FloatMenu>执行{0}</AM.Exec.FloatMenu>
+  <AM.Exec.FloatMenu>处决 {0}</AM.Exec.FloatMenu>
   <!--EN: (lasso)-->
   <AM.Exec.FloatMenu.Lasso>（套索）</AM.Exec.FloatMenu.Lasso>
   <!--EN: Perform an execution animation on {1}.\nPossible outcomes based on weapon, melee skill, armor, mod settings etc:\n{2}-->
-  <AM.Exec.FloatMenu.Tip>在 {1} 上执行执行动画。
-基于武器、近战技能、盔甲、模组设置等的可能结果：
+  <AM.Exec.FloatMenu.Tip>对 {1} 执行处决动画。
+基于武器、近战技能、护甲、模组设置等因素的可能结果：
 {2}</AM.Exec.FloatMenu.Tip>
   <!--EN: (walk to target)-->
   <AM.Exec.FloatMenu.Walk>（步行至目标）</AM.Exec.FloatMenu.Walk>
   <!--EN: Downed-->
-  <AM.ExecutionOutcome.Downed>被击落</AM.ExecutionOutcome.Downed>
+  <AM.ExecutionOutcome.Downed>倒地</AM.ExecutionOutcome.Downed>
   <!--EN: Failed!-->
-  <AM.ExecutionOutcome.Failed>失败的！</AM.ExecutionOutcome.Failed>
+  <AM.ExecutionOutcome.Failed>失败！</AM.ExecutionOutcome.Failed>
   <!--EN: Injured-->
   <AM.ExecutionOutcome.Injured>受伤</AM.ExecutionOutcome.Injured>
   <!--EN: Killed-->
-  <AM.ExecutionOutcome.Killed>被杀</AM.ExecutionOutcome.Killed>
+  <AM.ExecutionOutcome.Killed>击杀</AM.ExecutionOutcome.Killed>
   <!--EN: {0}'s current job cannot be interrupted-->
-  <AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>{0} 的当前作业无法中断</AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>
+  <AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>{0} 当前的工作无法中断</AM.Gizmos.DuelSpot.StartDuel.CannotInterrupt>
   <!--EN: Manually start a duel between two friendly pawns with valid weapons. Prisoners cannot participate.\n\nThis is a friendly duel, nobody will be hurt.-->
-  <AM.Gizmos.DuelSpot.StartDuel.Desc>使用有效武器手动开始两个友方棋子之间的决斗。囚犯不能参加。
+  <AM.Gizmos.DuelSpot.StartDuel.Desc>手动发起两名装备有效武器的友方人物之间的决斗。囚犯无法参加。
 
-这是一场友好的决斗，没有人会受伤。</AM.Gizmos.DuelSpot.StartDuel.Desc>
+这是一场友谊决斗，不会有人受伤。</AM.Gizmos.DuelSpot.StartDuel.Desc>
   <!--EN: An unexpected error caused the duel to not be able to be started. Please send logs to the mod author.-->
   <AM.Gizmos.DuelSpot.StartDuel.FailedToStart>意外错误导致决斗无法开始。请将日志发送给模组作者。</AM.Gizmos.DuelSpot.StartDuel.FailedToStart>
   <!--EN: Select a pawn to duel-->
-  <AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>选择 pawn 进行决斗</AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>
+  <AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>选择人物进行决斗</AM.Gizmos.DuelSpot.StartDuel.FloatMenuTitle>
   <!--EN: The duel spot is forbidden-->
-  <AM.Gizmos.DuelSpot.StartDuel.Forbidden>决斗场被禁止</AM.Gizmos.DuelSpot.StartDuel.Forbidden>
+  <AM.Gizmos.DuelSpot.StartDuel.Forbidden>决斗场已被禁止交互</AM.Gizmos.DuelSpot.StartDuel.Forbidden>
   <!--EN: The duel spot is currently in use-->
-  <AM.Gizmos.DuelSpot.StartDuel.InUse>决斗场地目前正在使用中</AM.Gizmos.DuelSpot.StartDuel.InUse>
+  <AM.Gizmos.DuelSpot.StartDuel.InUse>决斗场当前正在使用中</AM.Gizmos.DuelSpot.StartDuel.InUse>
   <!--EN: {0}'s weapon cannot be used to duel {1}, their weapons are incompatible (must be long weapons, not short)-->
-  <AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>{0}的武器不能用于决斗{1}，他们的武器不兼容（必须是长武器，不能是短武器）</AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>
+  <AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>{0} 的武器无法与 {1} 决斗，双方的武器不兼容（必须是长武器，不能是短武器）</AM.Gizmos.DuelSpot.StartDuel.IncompatWeapon>
   <!--EN: Start duel-->
   <AM.Gizmos.DuelSpot.StartDuel.Label>开始决斗</AM.Gizmos.DuelSpot.StartDuel.Label>
   <!--EN: {0} does not have a valid melee weapon (must be long weapon, not short)-->
-  <AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>{0}没有有效的近战武器（必须是长武器，而不是短武器）</AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>
+  <AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>{0} 没有有效的近战武器（必须是长武器，不能是短武器）</AM.Gizmos.DuelSpot.StartDuel.MissingWeapon>
   <!--EN: {0} cannot reach the duel spot-->
-  <AM.Gizmos.DuelSpot.StartDuel.NoPath>{0}无法到达决斗地点</AM.Gizmos.DuelSpot.StartDuel.NoPath>
+  <AM.Gizmos.DuelSpot.StartDuel.NoPath>{0} 无法到达决斗场</AM.Gizmos.DuelSpot.StartDuel.NoPath>
   <!--EN: {0} cannot do a friendly duel for another {2} seconds-->
-  <AM.Gizmos.DuelSpot.StartDuel.OnCooldown>{0} 在 {2} 秒内无法进行友好决斗</AM.Gizmos.DuelSpot.StartDuel.OnCooldown>
+  <AM.Gizmos.DuelSpot.StartDuel.OnCooldown>{0} 在 {2} 秒内无法再次进行友谊决斗</AM.Gizmos.DuelSpot.StartDuel.OnCooldown>
   <!--EN: Toggle visibility-->
   <AM.Gizmos.DuelSpot.ToggleVisibility>切换可见性</AM.Gizmos.DuelSpot.ToggleVisibility>
   <!--EN: Makes this duel spot invisible, or shows it again.\nWarning: it really is invisible! Don't forget where you put it down or you may struggle to find it again...-->
-  <AM.Gizmos.DuelSpot.ToggleVisibility.Desc>使此决斗点隐形，或再次显示。
-警告：这确实是隐形！不要忘记你把它放在哪里，否则你可能很难再找到它......</AM.Gizmos.DuelSpot.ToggleVisibility.Desc>
+  <AM.Gizmos.DuelSpot.ToggleVisibility.Desc>隐藏此决斗场，或再次显示。
+警告：它真的会完全隐形！别忘了你把它放在哪儿，否则可能很难再找到它……</AM.Gizmos.DuelSpot.ToggleVisibility.Desc>
   <!--EN: Lasso {0}-->
   <AM.Grapple.FloatMenu>套索 {0}</AM.Grapple.FloatMenu>
   <!--EN: Use a lasso to pull {1} towards {0}.\nThis does not harm {1}.-->
-  <AM.Grapple.FloatMenu.Tip>使用 套索 将 {1} 拉向 {0}。
+  <AM.Grapple.FloatMenu.Tip>使用套索将 {1} 拉向 {0}。
 这不会伤害 {1}。</AM.Grapple.FloatMenu.Tip>
   <!--EN: Use a lasso to pull {1} towards {0}.\nThis does not harm {1}, but it does put them into melee/execution range.-->
-  <AM.Grapple.FloatMenu.TipEnemy>使用套索将{1}拉向{0}。
-这不会伤害{1}，但确实会将它们置于近战/处决范围内。</AM.Grapple.FloatMenu.TipEnemy>
+  <AM.Grapple.FloatMenu.TipEnemy>使用套索将 {1} 拉向 {0}。
+这不会伤害 {1}，但会将其拉入近战/处决范围。</AM.Grapple.FloatMenu.TipEnemy>
   <!--EN: Loading Melee Animation-->
-  <AM.LoadingText>加载近战动画</AM.LoadingText>
+  <AM.LoadingText>正在加载近战动画</AM.LoadingText>
   <!--EN: Epicguru's Melee Animation-->
-  <AM.ModTitle>Epiguru 的近战动画</AM.ModTitle>
+  <AM.ModTitle>Epicguru 的近战动画</AM.ModTitle>
   <!--EN: The invisibilty optimization has been disabled by the Melee Animation mod due to visual bugs.-->
   <AM.Patch.OptDisabled>由于视觉错误，近战动画模组已禁用隐形优化。</AM.Patch.OptDisabled>
   <!--EN: Down-->
-  <AM.ProbReport.Down>向下</AM.ProbReport.Down>
+  <AM.ProbReport.Down>倒地</AM.ProbReport.Down>
   <!--EN: Fail-->
   <AM.ProbReport.Fail>失败</AM.ProbReport.Fail>
   <!--EN: Injure-->
-  <AM.ProbReport.Injure>损伤</AM.ProbReport.Injure>
+  <AM.ProbReport.Injure>受伤</AM.ProbReport.Injure>
   <!--EN: Kill-->
-  <AM.ProbReport.Kill>杀</AM.ProbReport.Kill>
+  <AM.ProbReport.Kill>击杀</AM.ProbReport.Kill>
   <!--EN: The skill is already active.-->
   <AM.Skill.AlreadyActive>该技能已经激活。</AM.Skill.AlreadyActive>
   <!--EN: Target invalid state.-->
-  <AM.Skill.BadTargetState>目标无效状态。</AM.Skill.BadTargetState>
+  <AM.Skill.BadTargetState>目标状态无效。</AM.Skill.BadTargetState>
   <!--EN: Missing required weapon.-->
   <AM.Skill.BadWeapon>缺少所需的武器。</AM.Skill.BadWeapon>
   <!--EN: Can't cast {0}: {1}-->
@@ -631,11 +631,11 @@ This is a purely visual change and does not affect combat.-->
   <!--EN: Melee level {0} is below required level {1}.-->
   <AM.Skill.Gilgamesh.LowMelee>近战等级 {0} 低于所需等级 {1}。</AM.Skill.Gilgamesh.LowMelee>
   <!--EN: Psylink level {0} is below required level {1}.-->
-  <AM.Skill.Gilgamesh.LowPsy>PSYLINK 级别 {0} 低于所需级别 {1}。</AM.Skill.Gilgamesh.LowPsy>
+  <AM.Skill.Gilgamesh.LowPsy>启灵神经等级 {0} 低于所需等级 {1}。</AM.Skill.Gilgamesh.LowPsy>
   <!--EN: On cooldown for {0} seconds.-->
-  <AM.Skill.OnCooldown>冷却时间为 {0} 秒。</AM.Skill.OnCooldown>
+  <AM.Skill.OnCooldown>冷却中，剩余 {0} 秒。</AM.Skill.OnCooldown>
   <!--EN: On cooldown for {0} seconds (because of recent execution).-->
-  <AM.Skill.OnCooldownExec>冷却时间为 {0} 秒（因为最近执行过）。</AM.Skill.OnCooldownExec>
+  <AM.Skill.OnCooldownExec>冷却中，剩余 {0} 秒（因刚刚执行过处决）。</AM.Skill.OnCooldownExec>
   <!--EN: Base Value: {0}-->
   <AM.Stats.BaseValue>基础值：{0}</AM.Stats.BaseValue>
   <!--EN: Consciousness ({0}) Effect: {1}-->
@@ -643,25 +643,25 @@ This is a purely visual change and does not affect combat.-->
   <!--EN: duel ability-->
   <AM.Stats.DuelAbility>决斗能力</AM.Stats.DuelAbility>
   <!--EN: Hostile Pawn Multiplier (from mod settings): x{0}-->
-  <AM.Stats.EnemyCoef>敌对兵乘数（来自模组设置）：x{0}</AM.Stats.EnemyCoef>
+  <AM.Stats.EnemyCoef>敌方人物乘数（来自模组设置）：x{0}</AM.Stats.EnemyCoef>
   <!--EN: Friendly Pawn Multiplier (from mod settings): x{0}-->
-  <AM.Stats.FriendlyCoef>友善兵倍数（来自模组设置）：x{0}</AM.Stats.FriendlyCoef>
+  <AM.Stats.FriendlyCoef>友方人物乘数（来自模组设置）：x{0}</AM.Stats.FriendlyCoef>
   <!--EN: Friendly Pawn Bonus (from mod settings): {0}-->
-  <AM.Stats.FriendlyPawnBonus>友好典当奖励（来自模组设置）：{0}</AM.Stats.FriendlyPawnBonus>
+  <AM.Stats.FriendlyPawnBonus>友方人物加成（来自模组设置）：{0}</AM.Stats.FriendlyPawnBonus>
   <!--EN: Global {0} Multiplier (from mod settings): {1}-->
-  <AM.Stats.GlobalCoef>全局 {0} 乘数（来自 mod 设置）：{1}</AM.Stats.GlobalCoef>
+  <AM.Stats.GlobalCoef>全局{0}乘数（来自模组设置）：{1}</AM.Stats.GlobalCoef>
   <!--EN: lethality-->
   <AM.Stats.Lethality>杀伤力</AM.Stats.Lethality>
   <!--EN: Manipulation ({0}) Effect: {1}-->
-  <AM.Stats.ManipulationOffset>操纵 ({0}) 效果：{1}</AM.Stats.ManipulationOffset>
+  <AM.Stats.ManipulationOffset>操作能力（{0}）影响：{1}</AM.Stats.ManipulationOffset>
   <!--EN: Melee Skill ({0}) Effect: {1}-->
   <AM.Stats.MeleeSkillOffset>近战技能（{0}）效果：{1}</AM.Stats.MeleeSkillOffset>
   <!--EN: No Melee Weapon Equipped: {0}-->
   <AM.Stats.NoWeapon>未装备近战武器：{0}</AM.Stats.NoWeapon>
   <!--EN: Melee Skill Multiplier: x{0}-->
-  <AM.Stats.SkillCoef>近战技能倍增：x{0}</AM.Stats.SkillCoef>
+  <AM.Stats.SkillCoef>近战技能乘数：x{0}</AM.Stats.SkillCoef>
   <!--EN: Weapon DPS ({0}) Effect: {1}-->
-  <AM.Stats.WeaponDPSCoef>武器 DPS ({0}) 效果：{1}</AM.Stats.WeaponDPSCoef>
+  <AM.Stats.WeaponDPSCoef>武器每秒伤害（{0}）影响：{1}</AM.Stats.WeaponDPSCoef>
   <!--EN: Weapon Damage Type ({0}) Effect: {1}-->
   <AM.Stats.WeaponDamageTypeOffset>武器伤害类型（{0}）效果：{1}</AM.Stats.WeaponDamageTypeOffset>
   <!--EN: Right-click to set an option back to its default value.-->
@@ -669,5 +669,5 @@ This is a purely visual change and does not affect combat.-->
   <!--EN: Preset:-->
   <SimpleSettings.Preset>预设：</SimpleSettings.Preset>
   <!--EN: Custom-->
-  <SimpleSettings.Preset.Custom>风俗</SimpleSettings.Preset.Custom>
+  <SimpleSettings.Preset.Custom>自定义</SimpleSettings.Preset.Custom>
 </LanguageData>

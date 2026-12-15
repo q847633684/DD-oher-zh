@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The rate at which the car accelerates in cells per second.-->
-  <AccelerationRate.description>The rate at which the car accelerates in cells per second.</AccelerationRate.description>
+  <AccelerationRate.description>载具每秒加速的格数速率。</AccelerationRate.description>
   <!--EN: Acceleration rate-->
-  <AccelerationRate.label>Acceleration rate</AccelerationRate.label>
+  <AccelerationRate.label>加速度</AccelerationRate.label>
   <!--EN: The average of all vehicle parts' health. If the integrity of the vehicle reaches 0, it will disintegrate into a fraction of its build cost.-->
-  <BodyIntegrity.description>The average of all vehicle parts' health. If the integrity of the vehicle reaches 0, it will disintegrate into a fraction of its build cost.</BodyIntegrity.description>
+  <BodyIntegrity.description>所有载具部件耐久度的平均值。如果载具完整度降至0，它将解体并仅残留部分建造成本。</BodyIntegrity.description>
   <!--EN: Body integrity-->
-  <BodyIntegrity.label>Body integrity</BodyIntegrity.label>
+  <BodyIntegrity.label>车体完整度</BodyIntegrity.label>
   <!--EN: Amount of weight this vehicle can carry as cargo.-->
-  <CargoCapacity.description>Amount of weight this vehicle can carry as cargo.</CargoCapacity.description>
+  <CargoCapacity.description>该载具作为货舱可装载的货物重量上限。</CargoCapacity.description>
   <!--EN: Cargo-->
-  <CargoCapacity.label>Cargo</CargoCapacity.label>
+  <CargoCapacity.label>货舱容量</CargoCapacity.label>
   <!--EN: The physical mass of this vehicle.-->
-  <Mass.description>The physical mass of this vehicle.</Mass.description>
+  <Mass.description>该载具的物理质量。</Mass.description>
   <!--EN: Mass-->
-  <Mass.label>Mass</Mass.label>
+  <Mass.label>质量</Mass.label>
   <!--EN: Speed of movement in cells per second.-->
-  <MoveSpeed.description>Speed of movement in cells per second.</MoveSpeed.description>
+  <MoveSpeed.description>每秒移动的格数速度。</MoveSpeed.description>
   <!--EN: Move speed-->
-  <MoveSpeed.label>Move speed</MoveSpeed.label>
+  <MoveSpeed.label>移动速度</MoveSpeed.label>
   <!--EN: The amount of health that is repaired per second.-->
-  <RepairRate.description>The amount of health that is repaired per second.</RepairRate.description>
+  <RepairRate.description>每秒可修复的耐久度数值。</RepairRate.description>
   <!--EN: Repair rate-->
-  <RepairRate.label>Repair rate</RepairRate.label>
+  <RepairRate.label>修理速度</RepairRate.label>
   <!--EN: The base amount of work it takes to sabotage a vehicle.-->
-  <WorkToSabotage.description>The base amount of work it takes to sabotage a vehicle.</WorkToSabotage.description>
+  <WorkToSabotage.description>破坏一辆载具所需的基础工作量。</WorkToSabotage.description>
   <!--EN: Work to sabotage-->
-  <WorkToSabotage.label>Work to sabotage</WorkToSabotage.label>
+  <WorkToSabotage.label>破坏工作量</WorkToSabotage.label>
 </LanguageData>

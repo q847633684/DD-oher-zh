@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: composite-->
-  <FiberComposite.label>composite</FiberComposite.label>
+  <FiberComposite.label>复合材料</FiberComposite.label>
   <!--EN: Composite-->
-  <FiberComposite.stuffProps.stuffAdjective>Composite</FiberComposite.stuffProps.stuffAdjective>
+  <FiberComposite.stuffProps.stuffAdjective>复合材料</FiberComposite.stuffProps.stuffAdjective>
 </LanguageData>

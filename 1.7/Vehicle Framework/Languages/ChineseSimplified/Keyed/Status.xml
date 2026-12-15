@@ -1,35 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Fishing from {0}.-->
-  <VF_FishingInVehicle>Fishing from {0}.</VF_FishingInVehicle>
+  <VF_FishingInVehicle>正在从 {0} 上捕鱼。</VF_FishingInVehicle>
   <!--EN: Boarding.-->
-  <VF_FormingCaravanStatus_BoardVehicles>Boarding.</VF_FormingCaravanStatus_BoardVehicles>
+  <VF_FormingCaravanStatus_BoardVehicles>正在登乘载具。</VF_FormingCaravanStatus_BoardVehicles>
   <!--EN: Boarding. (waiting)-->
-  <VF_FormingCaravanStatus_BoardVehicles_Pause>Boarding. (waiting)</VF_FormingCaravanStatus_BoardVehicles_Pause>
+  <VF_FormingCaravanStatus_BoardVehicles_Pause>正在登乘载具。（等待中）</VF_FormingCaravanStatus_BoardVehicles_Pause>
   <!--EN: Leaving.-->
-  <VF_FormingCaravanStatus_Leaving_Vehicles>Leaving.</VF_FormingCaravanStatus_Leaving_Vehicles>
+  <VF_FormingCaravanStatus_Leaving_Vehicles>正在出发。</VF_FormingCaravanStatus_Leaving_Vehicles>
   <!--EN: Leaving. (waiting)-->
-  <VF_FormingCaravanStatus_Leaving_Vehicles_Pause>Leaving. (waiting)</VF_FormingCaravanStatus_Leaving_Vehicles_Pause>
+  <VF_FormingCaravanStatus_Leaving_Vehicles_Pause>正在出发。（等待中）</VF_FormingCaravanStatus_Leaving_Vehicles_Pause>
   <!--EN: Roping animals to vehicles.-->
-  <VF_FormingCaravanStatus_RopingAnimals>Roping animals to vehicles.</VF_FormingCaravanStatus_RopingAnimals>
+  <VF_FormingCaravanStatus_RopingAnimals>正在将动物牵引至载具。</VF_FormingCaravanStatus_RopingAnimals>
   <!--EN: Roping animals to vehicles. (waiting)-->
-  <VF_FormingCaravanStatus_RopingAnimals_Pause>Roping animals to vehicles. (waiting)</VF_FormingCaravanStatus_RopingAnimals_Pause>
+  <VF_FormingCaravanStatus_RopingAnimals_Pause>正在将动物牵引至载具。（等待中）</VF_FormingCaravanStatus_RopingAnimals_Pause>
   <!--EN: Generating Vehicle PathData-->
-  <VF_GeneratingPathData>Generating Vehicle PathData</VF_GeneratingPathData>
+  <VF_GeneratingPathData>正在生成载具寻路数据</VF_GeneratingPathData>
   <!--EN: Generating PathGrids-->
-  <VF_GeneratingPathGrids>Generating PathGrids</VF_GeneratingPathGrids>
+  <VF_GeneratingPathGrids>正在生成寻路网格</VF_GeneratingPathGrids>
   <!--EN: Generating Vehicle Regions-->
-  <VF_GeneratingRegions>Generating Vehicle Regions</VF_GeneratingRegions>
+  <VF_GeneratingRegions>正在生成载具区域</VF_GeneratingRegions>
   <!--EN: Start Engine-->
-  <VF_draftLabel>Start Engine</VF_draftLabel>
+  <VF_draftLabel>启动引擎</VF_draftLabel>
   <!--EN: Beached-->
-  <VF_healthLabel_Beached>Beached</VF_healthLabel_Beached>
+  <VF_healthLabel_Beached>搁浅</VF_healthLabel_Beached>
   <!--EN: Ruined-->
-  <VF_healthLabel_Dead>Ruined</VF_healthLabel_Dead>
+  <VF_healthLabel_Dead>已损毁</VF_healthLabel_Dead>
   <!--EN: Operational-->
-  <VF_healthLabel_Healthy>Operational</VF_healthLabel_Healthy>
+  <VF_healthLabel_Healthy>运行正常</VF_healthLabel_Healthy>
   <!--EN: Inoperable-->
-  <VF_healthLabel_Immobile>Inoperable</VF_healthLabel_Immobile>
+  <VF_healthLabel_Immobile>无法移动</VF_healthLabel_Immobile>
   <!--EN: Needs Repairs-->
-  <VF_healthLabel_Injured>Needs Repairs</VF_healthLabel_Injured>
+  <VF_healthLabel_Injured>需要修理</VF_healthLabel_Injured>
 </LanguageData>

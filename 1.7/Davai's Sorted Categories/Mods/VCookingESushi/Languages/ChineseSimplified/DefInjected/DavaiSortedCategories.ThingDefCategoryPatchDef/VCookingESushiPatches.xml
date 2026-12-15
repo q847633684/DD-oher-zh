@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Sushi to Sushi category-->
-  <DSC_VCookingESushi_CreateMealsSubcategories_DavaiSushi.description>Move Sushi to Sushi category</DSC_VCookingESushi_CreateMealsSubcategories_DavaiSushi.description>
+  <DSC_VCookingESushi_CreateMealsSubcategories_DavaiSushi.description>将寿司移动至“寿司”分类</DSC_VCookingESushi_CreateMealsSubcategories_DavaiSushi.description>
   <!--EN: Move Deep fried sushi to Deep fried category-->
-  <DSC_VCookingESushi_CreateMealsSubcategories_VCE_DeepFriedSushi.description>Move Deep fried sushi to Deep fried category</DSC_VCookingESushi_CreateMealsSubcategories_VCE_DeepFriedSushi.description>
+  <DSC_VCookingESushi_CreateMealsSubcategories_VCE_DeepFriedSushi.description>将油炸寿司移动至“油炸食品”分类</DSC_VCookingESushi_CreateMealsSubcategories_VCE_DeepFriedSushi.description>
 </LanguageData>

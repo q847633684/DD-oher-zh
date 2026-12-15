@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Contains {0} / {1} {2}-->
-  <AutoclaveContains>Contains {0} / {1} {2}</AutoclaveContains>
+  <AutoclaveContains>当前装有 {0} / {1} {2}</AutoclaveContains>
   <!--EN: Cured: {0} {1}, ready to take out-->
-  <AutoclaveCured>Cured: {0} {1}, ready to take out</AutoclaveCured>
+  <AutoclaveCured>已固化：{0} {1}，可取出</AutoclaveCured>
   <!--EN: Empty, holds up to {0} {1}-->
-  <AutoclaveEmpty>Empty, holds up to {0} {1}</AutoclaveEmpty>
+  <AutoclaveEmpty>空，最多可容纳 {0} {1}</AutoclaveEmpty>
   <!--EN: Curing progress: {0}-->
-  <AutoclaveProgress>Curing progress: {0}</AutoclaveProgress>
+  <AutoclaveProgress>固化进度：{0}</AutoclaveProgress>
 </LanguageData>

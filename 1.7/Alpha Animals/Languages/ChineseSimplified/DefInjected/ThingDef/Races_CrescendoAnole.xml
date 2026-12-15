@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Most of the time, the Crescendo Anole is a harmless iguanian lizard that feeds on vegetation and small arthropods. They are unusually intelligent, and can be kept as pets. However, when the anole becomes aggressive in any way, usually in self defense, an unstable cocktail of growth hormones and biomechanical mechanites causes a runaway growth of the creature's cells, turning it into a hulking crocodilian nightmare.\n\nThis effect is temporary, lasting a few hours, and afterwards the anole must recover its strength to be able to go through it again, becoming extremely hungry in the interim.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_CrescendoAnole.description>Most of the time, the Crescendo Anole is a harmless iguanian lizard that feeds on vegetation and small arthropods. They are unusually intelligent, and can be kept as pets. However, when the anole becomes aggressive in any way, usually in self defense, an unstable cocktail of growth hormones and biomechanical mechanites causes a runaway growth of the creature's cells, turning it into a hulking crocodilian nightmare.\n\nThis effect is temporary, lasting a few hours, and afterwards the anole must recover its strength to be able to go through it again, becoming extremely hungry in the interim.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_CrescendoAnole.description>
+  <AA_CrescendoAnole.description>大多数时候，暴涨安乐蜥只是一种以植被和小型节肢动物为食的无害鬣蜥类蜥蜴。它们异常聪明，可以当作宠物饲养。然而，一旦安乐蜥因任何原因进入攻击状态（通常是出于自卫），体内不稳定的生长激素与生物机械纳米体混合物便会引发细胞失控增殖，使其瞬间化作一头庞大骇人的鳄类噩梦。\n\n这种效果是暂时的，仅持续数小时；之后安乐蜥必须恢复体力才能再次变身，在此期间会变得极度饥饿。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_CrescendoAnole.description>
   <!--EN: crescendo anole-->
-  <AA_CrescendoAnole.label>crescendo anole</AA_CrescendoAnole.label>
+  <AA_CrescendoAnole.label>暴涨安乐蜥</AA_CrescendoAnole.label>
   <!--EN: left claw-->
-  <AA_CrescendoAnole.tools.0.label>left claw</AA_CrescendoAnole.tools.0.label>
+  <AA_CrescendoAnole.tools.0.label>左爪</AA_CrescendoAnole.tools.0.label>
   <!--EN: right claw-->
-  <AA_CrescendoAnole.tools.1.label>right claw</AA_CrescendoAnole.tools.1.label>
+  <AA_CrescendoAnole.tools.1.label>右爪</AA_CrescendoAnole.tools.1.label>
   <!--EN: head-->
-  <AA_CrescendoAnole.tools.3.label>head</AA_CrescendoAnole.tools.3.label>
+  <AA_CrescendoAnole.tools.3.label>头部</AA_CrescendoAnole.tools.3.label>
 </LanguageData>

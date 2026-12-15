@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Move Cocktails to Cocktails category and remove from Meals category-->
-  <DSC_VBrewingE_DavaiCocktails.description>Move Cocktails to Cocktails category and remove from Meals category</DSC_VBrewingE_DavaiCocktails.description>
+  <DSC_VBrewingE_DavaiCocktails.description>将鸡尾酒移动至“鸡尾酒”分类并从“餐食”分类中移除</DSC_VBrewingE_DavaiCocktails.description>
   <!--EN: Remove Juice from Meals category-->
-  <DSC_VBrewingE_RemoveJuiceFromMealsCategory.description>Remove Juice from Meals category</DSC_VBrewingE_RemoveJuiceFromMealsCategory.description>
+  <DSC_VBrewingE_RemoveJuiceFromMealsCategory.description>将果汁从“餐食”分类中移除</DSC_VBrewingE_RemoveJuiceFromMealsCategory.description>
   <!--EN: Move Psychite tea to Non-alcoholic drinks category-->
-  <DSC_VBrewingE_VBE_DrinksNonAlcoholic_PsychiteTea.description>Move Psychite tea to Non-alcoholic drinks category</DSC_VBrewingE_VBE_DrinksNonAlcoholic_PsychiteTea.description>
+  <DSC_VBrewingE_VBE_DrinksNonAlcoholic_PsychiteTea.description>将精神茶移动至“无酒精饮品”分类</DSC_VBrewingE_VBE_DrinksNonAlcoholic_PsychiteTea.description>
   <!--EN: Move Wort to Musts and syrups category-->
-  <DSC_VBrewingE_Wort_ToMusts.description>Move Wort to Musts and syrups category</DSC_VBrewingE_Wort_ToMusts.description>
+  <DSC_VBrewingE_Wort_ToMusts.description>将麦芽汁移动至“果浆与糖浆”分类</DSC_VBrewingE_Wort_ToMusts.description>
 </LanguageData>

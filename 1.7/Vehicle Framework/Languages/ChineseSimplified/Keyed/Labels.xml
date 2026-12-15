@@ -1,263 +1,263 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Add-->
-  <VF_AddToRole>Add</VF_AddToRole>
+  <VF_AddToRole>添加</VF_AddToRole>
   <!--EN: Apply-->
-  <VF_ApplyButton>Apply</VF_ApplyButton>
+  <VF_ApplyButton>应用</VF_ApplyButton>
   <!--EN: Assigned-->
-  <VF_Assigned>Assigned</VF_Assigned>
+  <VF_Assigned>已分配</VF_Assigned>
   <!--EN: Autofill-->
-  <VF_AutoAssign>Autofill</VF_AutoAssign>
+  <VF_AutoAssign>自动填充</VF_AutoAssign>
   <!--EN: Base armor rating: {0}-->
-  <VF_BaseArmorRating>Base armor rating: {0}</VF_BaseArmorRating>
+  <VF_BaseArmorRating>基础护甲值：{0}</VF_BaseArmorRating>
   <!--EN: Cancel the upgrade that is in progress for {0}.-->
-  <VF_CancelUpgrade>Cancel the upgrade that is in progress for {0}.</VF_CancelUpgrade>
+  <VF_CancelUpgrade>取消 {0} 当前正在进行的升级。</VF_CancelUpgrade>
   <!--EN: {0} cannot launch without being able to move.-->
-  <VF_CannotLaunchImmobile>{0} cannot launch without being able to move.</VF_CannotLaunchImmobile>
+  <VF_CannotLaunchImmobile>{0} 无法移动，不能起飞。</VF_CannotLaunchImmobile>
   <!--EN: {0} cannot launch while over-encumbered.-->
-  <VF_CannotLaunchOverEncumbered>{0} cannot launch while over-encumbered.</VF_CannotLaunchOverEncumbered>
+  <VF_CannotLaunchOverEncumbered>{0} 已超载，无法起飞。</VF_CannotLaunchOverEncumbered>
   <!--EN: {0} cannot launch at an angle.-->
-  <VF_CannotLaunchRotated>{0} cannot launch at an angle.</VF_CannotLaunchRotated>
+  <VF_CannotLaunchRotated>{0} 处于倾斜角度，无法起飞。</VF_CannotLaunchRotated>
   <!--EN: Cannot launch while {0} is moving.-->
-  <VF_CannotLaunchWhileMoving>Cannot launch while {0} is moving.</VF_CannotLaunchWhileMoving>
+  <VF_CannotLaunchWhileMoving>{0} 正在移动，无法起飞。</VF_CannotLaunchWhileMoving>
   <!--EN: Cannot load {0_labelShort} in {1_labelShort}-->
-  <VF_CantLoadInVehicle>Cannot load {0_labelShort} in {1_labelShort}</VF_CantLoadInVehicle>
+  <VF_CantLoadInVehicle>无法将 {0_labelShort} 装入 {1_labelShort}</VF_CantLoadInVehicle>
   <!--EN: Cannot refuel {0} while inflight.-->
-  <VF_CantRefuelWhileFlying>Cannot refuel {0} while inflight.</VF_CantRefuelWhileFlying>
+  <VF_CantRefuelWhileFlying>{0} 飞行期间无法加注燃料。</VF_CantRefuelWhileFlying>
   <!--EN: Cargo-->
-  <VF_Cargo>Cargo</VF_Cargo>
+  <VF_Cargo>货舱</VF_Cargo>
   <!--EN: Carry {0_labelShort} to {1_labelShort}-->
-  <VF_CarryToVehicle>Carry {0_labelShort} to {1_labelShort}</VF_CarryToVehicle>
+  <VF_CarryToVehicle>将 {0_labelShort} 搬运至 {1_labelShort}</VF_CarryToVehicle>
   <!--EN: Clear-->
-  <VF_ClearSeats>Clear</VF_ClearSeats>
+  <VF_ClearSeats>清空</VF_ClearSeats>
   <!--EN: Colonists-->
-  <VF_Colonists>Colonists</VF_Colonists>
+  <VF_Colonists>殖民者</VF_Colonists>
   <!--EN: Color 1-->
-  <VF_ColorOne>Color 1</VF_ColorOne>
+  <VF_ColorOne>颜色1</VF_ColorOne>
   <!--EN: Hex-->
-  <VF_ColorPickerHex>Hex</VF_ColorPickerHex>
+  <VF_ColorPickerHex>十六进制</VF_ColorPickerHex>
   <!--EN: Color 3-->
-  <VF_ColorThree>Color 3</VF_ColorThree>
+  <VF_ColorThree>颜色3</VF_ColorThree>
   <!--EN: Color 2-->
-  <VF_ColorTwo>Color 2</VF_ColorTwo>
+  <VF_ColorTwo>颜色2</VF_ColorTwo>
   <!--EN: Armor-->
-  <VF_ComponentArmor>Armor</VF_ComponentArmor>
+  <VF_ComponentArmor>护甲</VF_ComponentArmor>
   <!--EN: Click for detailed information.-->
-  <VF_ComponentClickMoreInfoTooltip>Click for detailed information.</VF_ComponentClickMoreInfoTooltip>
+  <VF_ComponentClickMoreInfoTooltip>点击查看详细信息。</VF_ComponentClickMoreInfoTooltip>
   <!--EN: Efficiency-->
-  <VF_ComponentEfficiency>Efficiency</VF_ComponentEfficiency>
+  <VF_ComponentEfficiency>效率</VF_ComponentEfficiency>
   <!--EN: Health-->
-  <VF_ComponentHealth>Health</VF_ComponentHealth>
+  <VF_ComponentHealth>耐久</VF_ComponentHealth>
   <!--EN: Cancel landing in this map? Aerial vehicle will be kicked out to the world map.-->
-  <VF_ConfirmationCancelLanding>Cancel landing in this map? Aerial vehicle will be kicked out to the world map.</VF_ConfirmationCancelLanding>
+  <VF_ConfirmationCancelLanding>确定取消在此地图降落？飞行载具将被送回世界地图。</VF_ConfirmationCancelLanding>
   <!--EN: Crew-->
-  <VF_CrewCount>Crew</VF_CrewCount>
+  <VF_CrewCount>乘员</VF_CrewCount>
   <!--EN: Number of crew and passengers that can fit inside of this vehicle.-->
-  <VF_CrewCountDesc>Number of crew and passengers that can fit inside of this vehicle.</VF_CrewCountDesc>
+  <VF_CrewCountDesc>该载具可容纳的乘员与乘客数量。</VF_CrewCountDesc>
   <!--EN: Deploy-->
-  <VF_Deploy>Deploy</VF_Deploy>
+  <VF_Deploy>部署</VF_Deploy>
   <!--EN: Deploy vehicle to enable use of turrets.-->
-  <VF_DeployDescription>Deploy vehicle to enable use of turrets.</VF_DeployDescription>
+  <VF_DeployDescription>部署载具以启用炮塔。</VF_DeployDescription>
   <!--EN: Depth-->
-  <VF_Depth>Depth</VF_Depth>
+  <VF_Depth>层级</VF_Depth>
   <!--EN: External-->
-  <VF_Depth_External>External</VF_Depth_External>
+  <VF_Depth_External>外部</VF_Depth_External>
   <!--EN: Internal-->
-  <VF_Depth_Internal>Internal</VF_Depth_Internal>
+  <VF_Depth_Internal>内部</VF_Depth_Internal>
   <!--EN: Undefined-->
-  <VF_Depth_Undefined>Undefined</VF_Depth_Undefined>
+  <VF_Depth_Undefined>未定义</VF_Depth_Undefined>
   <!--EN: {0} is being upgraded.-->
-  <VF_DisabledByVehicleUpgrading>{0} is being upgraded.</VF_DisabledByVehicleUpgrading>
+  <VF_DisabledByVehicleUpgrading>{0} 正在升级中。</VF_DisabledByVehicleUpgrading>
   <!--EN: Unload everyone-->
-  <VF_DisembarkAllPawns>Unload everyone</VF_DisembarkAllPawns>
+  <VF_DisembarkAllPawns>全员下车</VF_DisembarkAllPawns>
   <!--EN: Unable to exit vehicle. No valid cells to exit onto.-->
-  <VF_DisembarkNoExit>Unable to exit vehicle. No valid cells to exit onto.</VF_DisembarkNoExit>
+  <VF_DisembarkNoExit>无法离开载具，周围没有可供落脚的有效格。</VF_DisembarkNoExit>
   <!--EN: Unload {0}-->
-  <VF_DisembarkSinglePawn>Unload {0}</VF_DisembarkSinglePawn>
+  <VF_DisembarkSinglePawn>令 {0} 下车</VF_DisembarkSinglePawn>
   <!--EN: Click to Confirm Destination-->
-  <VF_DoubleClickShuttleTarget>Click to Confirm Destination</VF_DoubleClickShuttleTarget>
+  <VF_DoubleClickShuttleTarget>点击确认目的地</VF_DoubleClickShuttleTarget>
   <!--EN: Drafts vehicle allowing it to move. This will consume fuel if applicable even if the vehicle is idle.-->
-  <VF_DraftVehicleDesc>Drafts vehicle allowing it to move. This will consume fuel if applicable even if the vehicle is idle.</VF_DraftVehicleDesc>
+  <VF_DraftVehicleDesc>征召载具使其可以移动。若该载具消耗燃料，即使处于待命状态也会持续耗油。</VF_DraftVehicleDesc>
   <!--EN: Edit Pawn Overlay-->
-  <VF_EditPawnOverlayRendererTooltip>Edit Pawn Overlay</VF_EditPawnOverlayRendererTooltip>
+  <VF_EditPawnOverlayRendererTooltip>编辑人物覆盖层</VF_EditPawnOverlayRendererTooltip>
   <!--EN: Stats Effected-->
-  <VF_EfficiencyEffector>Stats Effected</VF_EfficiencyEffector>
+  <VF_EfficiencyEffector>受影响属性</VF_EfficiencyEffector>
   <!--EN: Toggle connecting to the power grid.-->
-  <VF_ElectricFlick>Toggle connecting to the power grid.</VF_ElectricFlick>
+  <VF_ElectricFlick>切换电网连接。</VF_ElectricFlick>
   <!--EN: When on top of a power conduit, this connects to the power grid and transfers energy to recharge its battery.
 
 Currently connected: {0}-->
-  <VF_ElectricFlickDesc>When on top of a power conduit, this connects to the power grid and transfers energy to recharge its battery.
+  <VF_ElectricFlickDesc>位于电力电缆上方时，连接电网并传输电力以为电池充电。
 
-Currently connected: {0}</VF_ElectricFlickDesc>
+当前连接状态：{0}</VF_ElectricFlickDesc>
   <!--EN: Electricity-->
-  <VF_Electricity>Electricity</VF_Electricity>
+  <VF_Electricity>电力</VF_Electricity>
   <!--EN: Explosive-->
-  <VF_ExplosiveComponent>Explosive</VF_ExplosiveComponent>
+  <VF_ExplosiveComponent>易爆</VF_ExplosiveComponent>
   <!--EN: Fuel Type-->
-  <VF_FuelType>Fuel Type</VF_FuelType>
+  <VF_FuelType>燃料类型</VF_FuelType>
   <!--EN: What resource this vehicle consumes in order to operate.-->
-  <VF_FuelTypeDesc>What resource this vehicle consumes in order to operate.</VF_FuelTypeDesc>
+  <VF_FuelTypeDesc>该载具运行所需消耗的资源类型。</VF_FuelTypeDesc>
   <!--EN: Fuel-->
-  <VF_FueledTravelPropertes>Fuel</VF_FueledTravelPropertes>
+  <VF_FueledTravelPropertes>燃料</VF_FueledTravelPropertes>
   <!--EN: Forward-->
-  <VF_GearForward>Forward</VF_GearForward>
+  <VF_GearForward>前进挡</VF_GearForward>
   <!--EN: Reverse-->
-  <VF_GearReverse>Reverse</VF_GearReverse>
+  <VF_GearReverse>倒车挡</VF_GearReverse>
   <!--EN: Load into {0_labelShort}-->
-  <VF_HaulPawnToVehicle>Load into {0_labelShort}</VF_HaulPawnToVehicle>
+  <VF_HaulPawnToVehicle>装入 {0_labelShort}</VF_HaulPawnToVehicle>
   <!--EN: Max Workers per Job-->
-  <VF_JobLimitations>Max Workers per Job</VF_JobLimitations>
+  <VF_JobLimitations>单任务最大工人数</VF_JobLimitations>
   <!--EN: Job Settings-->
-  <VF_JobSettings>Job Settings</VF_JobSettings>
+  <VF_JobSettings>任务设置</VF_JobSettings>
   <!--EN: Launch Properties-->
-  <VF_LauncherProperties>Launch Properties</VF_LauncherProperties>
+  <VF_LauncherProperties>发射属性</VF_LauncherProperties>
   <!--EN: Load cargo-->
-  <VF_LoadCargo>Load cargo</VF_LoadCargo>
+  <VF_LoadCargo>装载货物</VF_LoadCargo>
   <!--EN: Must be deployed.-->
-  <VF_MustBeDeployed>Must be deployed.</VF_MustBeDeployed>
+  <VF_MustBeDeployed>必须处于部署状态。</VF_MustBeDeployed>
   <!--EN: Must be undeployed.-->
-  <VF_MustBeUndeployed>Must be undeployed.</VF_MustBeUndeployed>
+  <VF_MustBeUndeployed>必须取消部署状态。</VF_MustBeUndeployed>
   <!--EN: No fish at this location.-->
-  <VF_NoFishAtSpot>No fish at this location.</VF_NoFishAtSpot>
+  <VF_NoFishAtSpot>此处没有鱼群。</VF_NoFishAtSpot>
   <!--EN: No colonists onboard that are capable of fishing.-->
-  <VF_NoFishermenTooltip>No colonists onboard that are capable of fishing.</VF_NoFishermenTooltip>
+  <VF_NoFishermenTooltip>载具上没有能够捕鱼的殖民者。</VF_NoFishermenTooltip>
   <!--EN: Unable to launch with Flight Speed = 0-->
-  <VF_NoFlightSpeed>Unable to launch with Flight Speed = 0</VF_NoFlightSpeed>
+  <VF_NoFlightSpeed>飞行速度为0，无法起飞</VF_NoFlightSpeed>
   <!--EN: No fuel in {0}.-->
-  <VF_NoFuelInVehicle>No fuel in {0}.</VF_NoFuelInVehicle>
+  <VF_NoFuelInVehicle>{0} 中没有燃料。</VF_NoFuelInVehicle>
   <!--EN: No return trip-->
-  <VF_NoFuelReturnTrip>No return trip</VF_NoFuelReturnTrip>
+  <VF_NoFuelReturnTrip>燃料不足以返航</VF_NoFuelReturnTrip>
   <!--EN: No seat available.-->
-  <VF_NoRoleAvailable>No seat available.</VF_NoRoleAvailable>
+  <VF_NoRoleAvailable>没有可用座位。</VF_NoRoleAvailable>
   <!--EN: {0} is incapable of space flight.-->
-  <VF_NoSpaceFlight>{0} is incapable of space flight.</VF_NoSpaceFlight>
+  <VF_NoSpaceFlight>{0} 不具备太空飞行能力。</VF_NoSpaceFlight>
   <!--EN: Out of range-->
-  <VF_NotEnoughFuel>Out of range</VF_NotEnoughFuel>
+  <VF_NotEnoughFuel>超出航程</VF_NotEnoughFuel>
   <!--EN: Confirm name-->
-  <VF_OkName>Confirm name</VF_OkName>
+  <VF_OkName>确认名称</VF_OkName>
   <!--EN: Cannot move. {0} needs more fuel.-->
-  <VF_OutOfFuel>Cannot move. {0} needs more fuel.</VF_OutOfFuel>
+  <VF_OutOfFuel>无法移动，{0} 需要更多燃料。</VF_OutOfFuel>
   <!--EN: Vehicle can be painted through color menu.-->
-  <VF_PaintableDesc>Vehicle can be painted through color menu.</VF_PaintableDesc>
+  <VF_PaintableDesc>可通过配色菜单为该载具涂装。</VF_PaintableDesc>
   <!--EN: Displacement X-->
-  <VF_PatternDisplacementX>Displacement X</VF_PatternDisplacementX>
+  <VF_PatternDisplacementX>水平偏移 X</VF_PatternDisplacementX>
   <!--EN: Moves texture along the horizontal axis.-->
-  <VF_PatternDisplacementXTooltip>Moves texture along the horizontal axis.</VF_PatternDisplacementXTooltip>
+  <VF_PatternDisplacementXTooltip>沿水平轴移动迷彩纹理。</VF_PatternDisplacementXTooltip>
   <!--EN: Displacement Y-->
-  <VF_PatternDisplacementY>Displacement Y</VF_PatternDisplacementY>
+  <VF_PatternDisplacementY>垂直偏移 Y</VF_PatternDisplacementY>
   <!--EN: Moves texture along the vertical axis.-->
-  <VF_PatternDisplacementYTooltip>Moves texture along the vertical axis.</VF_PatternDisplacementYTooltip>
+  <VF_PatternDisplacementYTooltip>沿垂直轴移动迷彩纹理。</VF_PatternDisplacementYTooltip>
   <!--EN: Zoom-->
-  <VF_PatternZoom>Zoom</VF_PatternZoom>
+  <VF_PatternZoom>缩放</VF_PatternZoom>
   <!--EN: Scale the pattern up or down.-->
-  <VF_PatternZoomTooltip>Scale the pattern up or down.</VF_PatternZoomTooltip>
+  <VF_PatternZoomTooltip>放大或缩小迷彩图案。</VF_PatternZoomTooltip>
   <!--EN: Patterns-->
-  <VF_Patterns>Patterns</VF_Patterns>
+  <VF_Patterns>迷彩</VF_Patterns>
   <!--EN: Not enough seats-->
-  <VF_PawnsLeftBehindConfirm>Not enough seats</VF_PawnsLeftBehindConfirm>
+  <VF_PawnsLeftBehindConfirm>座位不足</VF_PawnsLeftBehindConfirm>
   <!--EN: Leave-->
-  <VF_PawnsLeftBehindConfirmDesc>Leave</VF_PawnsLeftBehindConfirmDesc>
+  <VF_PawnsLeftBehindConfirmDesc>留下</VF_PawnsLeftBehindConfirmDesc>
   <!--EN: Properties-->
-  <VF_Properties>Properties</VF_Properties>
+  <VF_Properties>属性</VF_Properties>
   <!--EN: Random Vehicle-->
-  <VF_RandomVehicle>Random Vehicle</VF_RandomVehicle>
+  <VF_RandomVehicle>随机载具</VF_RandomVehicle>
   <!--EN: Paint vehicle-->
-  <VF_RecolorTooltip>Paint vehicle</VF_RecolorTooltip>
+  <VF_RecolorTooltip>涂装载具</VF_RecolorTooltip>
   <!--EN: Refuel {0}x {1}-->
-  <VF_RefuelFromInventoryCount>Refuel {0}x {1}</VF_RefuelFromInventoryCount>
+  <VF_RefuelFromInventoryCount>加注燃料 {0}x {1}</VF_RefuelFromInventoryCount>
   <!--EN: Refuel {0} using fuel stored in cargo.-->
-  <VF_RefuelFromInventoryDesc>Refuel {0} using fuel stored in cargo.</VF_RefuelFromInventoryDesc>
+  <VF_RefuelFromInventoryDesc>使用货舱中储存的燃料为 {0} 加油。</VF_RefuelFromInventoryDesc>
   <!--EN: Remove-->
-  <VF_RemoveFromRole>Remove</VF_RemoveFromRole>
+  <VF_RemoveFromRole>移除</VF_RemoveFromRole>
   <!--EN: Remove name-->
-  <VF_RemoveName>Remove name</VF_RemoveName>
+  <VF_RemoveName>清除名称</VF_RemoveName>
   <!--EN: Assign or clear name.-->
-  <VF_RenameVehicleTooltip>Assign or clear name.</VF_RenameVehicleTooltip>
+  <VF_RenameVehicleTooltip>设置或清除名称。</VF_RenameVehicleTooltip>
   <!--EN: Rescue {0_labelShort} to {1_labelShort}-->
-  <VF_RescueToVehicle>Rescue {0_labelShort} to {1_labelShort}</VF_RescueToVehicle>
+  <VF_RescueToVehicle>将 {0_labelShort} 救援至 {1_labelShort}</VF_RescueToVehicle>
   <!--EN: Reset All Palettes-->
-  <VF_ResetColorPalettes>Reset All Palettes</VF_ResetColorPalettes>
+  <VF_ResetColorPalettes>重置所有配色板</VF_ResetColorPalettes>
   <!--EN: Are you sure you want to reset all saved palettes back to default settings? This action cannot be undone.-->
-  <VF_ResetColorPalettesConfirmation>Are you sure you want to reset all saved palettes back to default settings? This action cannot be undone.</VF_ResetColorPalettesConfirmation>
+  <VF_ResetColorPalettesConfirmation>确定要将所有已保存的配色板重置为默认设置吗？此操作无法撤销。</VF_ResetColorPalettesConfirmation>
   <!--EN: Clear road area-->
-  <VF_RoadZoneClear>Clear road area</VF_RoadZoneClear>
+  <VF_RoadZoneClear>清除行车区</VF_RoadZoneClear>
   <!--EN: Removes road zone. Vehicles will no longer have modified movement over the area.-->
-  <VF_RoadZoneClearDesc>Removes road zone. Vehicles will no longer have modified movement over the area.</VF_RoadZoneClearDesc>
+  <VF_RoadZoneClearDesc>移除行车区域。载具经过此区域时将不再受行车偏好影响。</VF_RoadZoneClearDesc>
   <!--EN: Road area-->
-  <VF_RoadZoneExpand>Road area</VF_RoadZoneExpand>
+  <VF_RoadZoneExpand>行车区</VF_RoadZoneExpand>
   <!--EN: Create an area where vehicles will prioritize or avoid moving through.
 
 'Prioritize' areas applied on the edge of the map will designate where vehicle caravans should enter from.-->
-  <VF_RoadZoneExpandDesc>Create an area where vehicles will prioritize or avoid moving through.
+  <VF_RoadZoneExpandDesc>划定载具优先通行或尽量避开的区域。
 
-'Prioritize' areas applied on the edge of the map will designate where vehicle caravans should enter from.</VF_RoadZoneExpandDesc>
+在地图边缘划定的“优先”区域将用于指定载具远行队的入场位置。</VF_RoadZoneExpandDesc>
   <!--EN: Rotate vehicle-->
-  <VF_RotateVehicleRendering>Rotate vehicle</VF_RotateVehicleRendering>
+  <VF_RotateVehicleRendering>旋转载具</VF_RotateVehicleRendering>
   <!--EN: Click to enter the planning mode for Vehicles where you can select specific vehicles you own, and plan your journey. Pathing is adjusted based on the vehicles selected.-->
-  <VF_RoutePlannerButtonTip>Click to enter the planning mode for Vehicles where you can select specific vehicles you own, and plan your journey. Pathing is adjusted based on the vehicles selected.</VF_RoutePlannerButtonTip>
+  <VF_RoutePlannerButtonTip>点击进入载具路线规划模式，可选择你拥有的特定载具来规划行程。寻路会根据所选载具自动调整。</VF_RoutePlannerButtonTip>
   <!--EN: Save Palette-->
-  <VF_SaveColorPalette>Save Palette</VF_SaveColorPalette>
+  <VF_SaveColorPalette>保存配色板</VF_SaveColorPalette>
   <!--EN: Select vehicles-->
-  <VF_SelectVehiclesForPlanner>Select vehicles</VF_SelectVehiclesForPlanner>
+  <VF_SelectVehiclesForPlanner>选择载具</VF_SelectVehiclesForPlanner>
   <!--EN: Show All Items On Map-->
-  <VF_ShowAllItemsOnMap>Show All Items On Map</VF_ShowAllItemsOnMap>
+  <VF_ShowAllItemsOnMap>显示地图上所有物品</VF_ShowAllItemsOnMap>
   <!--EN: Skins-->
-  <VF_Skins>Skins</VF_Skins>
+  <VF_Skins>涂装</VF_Skins>
   <!--EN: Fish-->
-  <VF_StartFishing>Fish</VF_StartFishing>
+  <VF_StartFishing>捕鱼</VF_StartFishing>
   <!--EN: Gather fish from the water.-->
-  <VF_StartFishingDesc>Gather fish from the water.</VF_StartFishingDesc>
+  <VF_StartFishingDesc>从水域中捕捞鱼类。</VF_StartFishingDesc>
   <!--EN: Start route-->
-  <VF_StartVehicleRoutePlanner>Start route</VF_StartVehicleRoutePlanner>
+  <VF_StartVehicleRoutePlanner>开始规划路线</VF_StartVehicleRoutePlanner>
   <!--EN: Cargo: {0}-->
-  <VF_StatsReport_CargoWeight>Cargo: {0}</VF_StatsReport_CargoWeight>
+  <VF_StatsReport_CargoWeight>货舱载重：{0}</VF_StatsReport_CargoWeight>
   <!--EN: Deployed-->
-  <VF_StatsReport_Deployed>Deployed</VF_StatsReport_Deployed>
+  <VF_StatsReport_Deployed>已部署</VF_StatsReport_Deployed>
   <!--EN: Stop-->
-  <VF_StopVehicle>Stop</VF_StopVehicle>
+  <VF_StopVehicle>停止</VF_StopVehicle>
   <!--EN: Stop the vehicle immediately.-->
-  <VF_StopVehicleDesc>Stop the vehicle immediately.</VF_StopVehicleDesc>
+  <VF_StopVehicleDesc>立即停止载具移动。</VF_StopVehicleDesc>
   <!--EN: Cycle colors between each other.\n\nColorOne > ColorTwo > ColorThree-->
-  <VF_SwapColors>Cycle colors between each other.\n\nColorOne &gt; ColorTwo &gt; ColorThree</VF_SwapColors>
+  <VF_SwapColors>在各颜色之间循环切换。\n\n颜色1 &gt; 颜色2 &gt; 颜色3</VF_SwapColors>
   <!--EN: Cargo-->
-  <VF_TabCargo>Cargo</VF_TabCargo>
+  <VF_TabCargo>货舱</VF_TabCargo>
   <!--EN: Health-->
-  <VF_TabComponents>Health</VF_TabComponents>
+  <VF_TabComponents>健康</VF_TabComponents>
   <!--EN: Pawns-->
-  <VF_TabPassengers>Pawns</VF_TabPassengers>
+  <VF_TabPassengers>乘员</VF_TabPassengers>
   <!--EN: Customize-->
-  <VF_TabUpgrades>Customize</VF_TabUpgrades>
+  <VF_TabUpgrades>改装</VF_TabUpgrades>
   <!--EN: Cancel transfer-->
-  <VF_TransferToVehicle_Cancel>Cancel transfer</VF_TransferToVehicle_Cancel>
+  <VF_TransferToVehicle_Cancel>取消装载</VF_TransferToVehicle_Cancel>
   <!--EN: Cancel transfer of selected thing(s) to any vehicle's cargo.-->
-  <VF_TransferToVehicle_Cancel_Desc>Cancel transfer of selected thing(s) to any vehicle's cargo.</VF_TransferToVehicle_Cancel_Desc>
+  <VF_TransferToVehicle_Cancel_Desc>取消将所选物品装载至任何载具货舱的指令。</VF_TransferToVehicle_Cancel_Desc>
   <!--EN: Transfer to vehicle-->
-  <VF_TransferToVehicle_Order>Transfer to vehicle</VF_TransferToVehicle_Order>
+  <VF_TransferToVehicle_Order>装载至载具</VF_TransferToVehicle_Order>
   <!--EN: Transfer selected thing(s) to the target vehicle's cargo.-->
-  <VF_TransferToVehicle_Order_Desc>Transfer selected thing(s) to the target vehicle's cargo.</VF_TransferToVehicle_Order_Desc>
+  <VF_TransferToVehicle_Order_Desc>将所选物品装载至目标载具的货舱中。</VF_TransferToVehicle_Order_Desc>
   <!--EN: {0} needs repairs.-->
-  <VF_TurretComponentDisabled>{0} needs repairs.</VF_TurretComponentDisabled>
+  <VF_TurretComponentDisabled>{0} 需要修理。</VF_TurretComponentDisabled>
   <!--EN: Undeploy-->
-  <VF_Undeploy>Undeploy</VF_Undeploy>
+  <VF_Undeploy>取消部署</VF_Undeploy>
   <!--EN: Turn off-->
-  <VF_UndraftVehicle>Turn off</VF_UndraftVehicle>
+  <VF_UndraftVehicle>熄火</VF_UndraftVehicle>
   <!--EN: Undrafts vehicle, disabling the consumption of fuel and disallowing movement.-->
-  <VF_UndraftVehicleDesc>Undrafts vehicle, disabling the consumption of fuel and disallowing movement.</VF_UndraftVehicleDesc>
+  <VF_UndraftVehicleDesc>取消征召载具，停止消耗燃料并禁止移动。</VF_UndraftVehicleDesc>
   <!--EN: Upgradeable-->
-  <VF_Upgradeable>Upgradeable</VF_Upgradeable>
+  <VF_Upgradeable>可升级</VF_Upgradeable>
   <!--EN: Vehicle can be modifed through an upgrade tree-->
-  <VF_UpgradeableDesc>Vehicle can be modifed through an upgrade tree</VF_UpgradeableDesc>
+  <VF_UpgradeableDesc>该载具可通过升级树进行改装</VF_UpgradeableDesc>
   <!--EN: Produced: {0}-->
-  <VF_VehicleAgeReadout>Produced: {0}</VF_VehicleAgeReadout>
+  <VF_VehicleAgeReadout>制造日期：{0}</VF_VehicleAgeReadout>
   <!--EN: Fuel: {0}-->
-  <VF_VehicleFuelCost>Fuel: {0}</VF_VehicleFuelCost>
+  <VF_VehicleFuelCost>燃料：{0}</VF_VehicleFuelCost>
   <!--EN: {0} is already fully fueled.-->
-  <VF_VehicleFullyFueled>{0} is already fully fueled.</VF_VehicleFullyFueled>
+  <VF_VehicleFullyFueled>{0} 的燃料已满。</VF_VehicleFullyFueled>
   <!--EN: Cannot fire while moving.-->
-  <VF_VehicleRestriction_Stationary>Cannot fire while moving.</VF_VehicleRestriction_Stationary>
+  <VF_VehicleRestriction_Stationary>移动时无法开火。</VF_VehicleRestriction_Stationary>
   <!--EN: Vehicles-->
-  <VF_Vehicles>Vehicles</VF_Vehicles>
+  <VF_Vehicles>载具</VF_Vehicles>
   <!--EN: Vehicle Framework-->
-  <VehicleFramework>Vehicle Framework</VehicleFramework>
+  <VehicleFramework>载具框架</VehicleFramework>
 </LanguageData>

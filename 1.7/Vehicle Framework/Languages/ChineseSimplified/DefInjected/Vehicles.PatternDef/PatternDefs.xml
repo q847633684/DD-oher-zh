@@ -1,33 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Abstract Large-->
-  <Abstract_Large.label>Abstract Large</Abstract_Large.label>
+  <Abstract_Large.label>大号抽象迷彩</Abstract_Large.label>
   <!--EN: Abstract Medium-->
-  <Abstract_Medium.label>Abstract Medium</Abstract_Medium.label>
+  <Abstract_Medium.label>中号抽象迷彩</Abstract_Medium.label>
   <!--EN: Default-->
-  <Default.label>Default</Default.label>
+  <Default.label>默认</Default.label>
   <!--EN: Digital-->
-  <Digital.label>Digital</Digital.label>
+  <Digital.label>数码迷彩</Digital.label>
   <!--EN: Hearts-->
-  <Hearts.label>Hearts</Hearts.label>
+  <Hearts.label>爱心</Hearts.label>
   <!--EN: Hexagon-->
-  <Hexagon.label>Hexagon</Hexagon.label>
+  <Hexagon.label>六边形</Hexagon.label>
   <!--EN: Lizard-->
-  <Lizard.label>Lizard</Lizard.label>
+  <Lizard.label>蜥蜴迷彩</Lizard.label>
   <!--EN: Panther-->
-  <Panther.label>Panther</Panther.label>
+  <Panther.label>黑豹迷彩</Panther.label>
   <!--EN: Polygon-->
-  <Polygon.label>Polygon</Polygon.label>
+  <Polygon.label>多边形</Polygon.label>
   <!--EN: Rusty-->
-  <Rusty.label>Rusty</Rusty.label>
+  <Rusty.label>锈迹</Rusty.label>
   <!--EN: Tiger-->
-  <Tiger.label>Tiger</Tiger.label>
+  <Tiger.label>虎纹迷彩</Tiger.label>
   <!--EN: Tiger Stripes-->
-  <TigerStripes.label>Tiger Stripes</TigerStripes.label>
+  <TigerStripes.label>虎斑条纹</TigerStripes.label>
   <!--EN: Waves-->
-  <Waves.label>Waves</Waves.label>
+  <Waves.label>波浪</Waves.label>
   <!--EN: Woodland-->
-  <Woodland.label>Woodland</Woodland.label>
+  <Woodland.label>林地迷彩</Woodland.label>
   <!--EN: Zig Zag-->
-  <ZigZag.label>Zig Zag</ZigZag.label>
+  <ZigZag.label>锯齿纹</ZigZag.label>
 </LanguageData>

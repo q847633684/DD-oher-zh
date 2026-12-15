@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: {0} declined to unite.-->
-  <WeAreUnited_FailedMessage>{0} declined to unite.</WeAreUnited_FailedMessage>
+  <WeAreUnited_FailedMessage>{0}拒绝了团聚。</WeAreUnited_FailedMessage>
   <!--EN: Unconvincing\n{0} chance-->
-  <WeAreUnited_FailedMote>Unconvincing\n{0} chance</WeAreUnited_FailedMote>
+  <WeAreUnited_FailedMote>劝说失败\n{0} 概率</WeAreUnited_FailedMote>
   <!--EN: Ask to reunite-->
-  <WeAreUnited_FloatMenu>Ask to reunite</WeAreUnited_FloatMenu>
+  <WeAreUnited_FloatMenu>劝说团聚</WeAreUnited_FloatMenu>
   <!--EN: Ask to unite-->
-  <WeAreUnited_FloatMenu_NotRelated>Ask to unite</WeAreUnited_FloatMenu_NotRelated>
+  <WeAreUnited_FloatMenu_NotRelated>劝说加入</WeAreUnited_FloatMenu_NotRelated>
   <!--EN: {0} was convinced.-->
-  <WeAreUnited_SucceededMessage>{0} was convinced.</WeAreUnited_SucceededMessage>
+  <WeAreUnited_SucceededMessage>{0}已被说服。</WeAreUnited_SucceededMessage>
   <!--EN: Convincing\n{0} chance-->
-  <WeAreUnited_SucceededMote>Convincing\n{0} chance</WeAreUnited_SucceededMote>
+  <WeAreUnited_SucceededMote>劝说成功\n{0} 概率</WeAreUnited_SucceededMote>
   <!--EN: Tried too recently-->
-  <WeAreUnited_TooRecently>Tried too recently</WeAreUnited_TooRecently>
+  <WeAreUnited_TooRecently>最近刚尝试过</WeAreUnited_TooRecently>
   <!--EN: ask-->
-  <WeAreUnited_Verb>ask</WeAreUnited_Verb>
+  <WeAreUnited_Verb>劝说</WeAreUnited_Verb>
 </LanguageData>

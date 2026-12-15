@@ -1,11 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A cloud of sun-blocking mechanites is shadowing the surface. It will be dark, even during the daytime.-->
-  <AA_Eclipse.description>A cloud of sun-blocking mechanites is shadowing the surface. It will be dark, even during the daytime.</AA_Eclipse.description>
+  <AA_Eclipse.description>一团遮蔽阳光的机械微粒云正笼罩着地表。即使在白天也会一片漆黑。</AA_Eclipse.description>
   <!--EN: The cloud of sun-blocking mechanites is dissipating.-->
-  <AA_Eclipse.endMessage>The cloud of sun-blocking mechanites is dissipating.</AA_Eclipse.endMessage>
+  <AA_Eclipse.endMessage>遮蔽阳光的机械微粒云正在消散。</AA_Eclipse.endMessage>
   <!--EN: mechanite eclipse-->
-  <AA_Eclipse.label>mechanite eclipse</AA_Eclipse.label>
+  <AA_Eclipse.label>机械微粒日食</AA_Eclipse.label>
   <!--EN: A Darkbeast has died nearby, releasing a cloud of sun-blocking mechanites.\n\nThese mechanites will block sunlight, plunging the whole region into darkness. They will eventually dissipate and it will thankfully last less than a natural eclipse.-->
-  <AA_Eclipse.letterText>A Darkbeast has died nearby, releasing a cloud of sun-blocking mechanites.\n\nThese mechanites will block sunlight, plunging the whole region into darkness. They will eventually dissipate and it will thankfully last less than a natural eclipse.</AA_Eclipse.letterText>
+  <AA_Eclipse.letterText>一只暗影兽在附近死去，释放出一团遮蔽阳光的机械微粒云。
+
+这些机械微粒会阻挡阳光，使整个地区陷入黑暗。它们最终会消散，幸好持续时间比自然日食要短。</AA_Eclipse.letterText>
 </LanguageData>

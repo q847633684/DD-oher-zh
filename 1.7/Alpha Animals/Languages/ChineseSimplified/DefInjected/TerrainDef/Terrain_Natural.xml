@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: fertilized sand-->
-  <AA_FertilizedSand.label>fertilized sand</AA_FertilizedSand.label>
+  <AA_FertilizedSand.label>肥沃沙地</AA_FertilizedSand.label>
   <!--EN: sand-->
-  <AA_FertilizedSand.tools.0.label>sand</AA_FertilizedSand.tools.0.label>
+  <AA_FertilizedSand.tools.0.label>沙子</AA_FertilizedSand.tools.0.label>
   <!--EN: pollinated soil-->
-  <AA_PollenSoil.label>pollinated soil</AA_PollenSoil.label>
+  <AA_PollenSoil.label>花粉土壤</AA_PollenSoil.label>
   <!--EN: dirt-->
-  <AA_PollenSoil.tools.0.label>dirt</AA_PollenSoil.tools.0.label>
+  <AA_PollenSoil.tools.0.label>泥土</AA_PollenSoil.tools.0.label>
   <!--EN: superior fertilized sand-->
-  <AA_SuperiorFertilizedSand.label>superior fertilized sand</AA_SuperiorFertilizedSand.label>
+  <AA_SuperiorFertilizedSand.label>优质肥沃沙地</AA_SuperiorFertilizedSand.label>
   <!--EN: sand-->
-  <AA_SuperiorFertilizedSand.tools.0.label>sand</AA_SuperiorFertilizedSand.tools.0.label>
+  <AA_SuperiorFertilizedSand.tools.0.label>沙子</AA_SuperiorFertilizedSand.tools.0.label>
 </LanguageData>

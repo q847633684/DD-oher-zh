@@ -1,29 +1,29 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: stomach pouch-->
-  <AA_OcularJellyBody.corePart.parts.0.customLabel>stomach pouch</AA_OcularJellyBody.corePart.parts.0.customLabel>
+  <AA_OcularJellyBody.corePart.parts.0.customLabel>胃囊</AA_OcularJellyBody.corePart.parts.0.customLabel>
   <!--EN: gastrovascular cavity-->
-  <AA_OcularJellyBody.corePart.parts.1.customLabel>gastrovascular cavity</AA_OcularJellyBody.corePart.parts.1.customLabel>
+  <AA_OcularJellyBody.corePart.parts.1.customLabel>消化循环腔</AA_OcularJellyBody.corePart.parts.1.customLabel>
   <!--EN: left hydrogen sac-->
-  <AA_OcularJellyBody.corePart.parts.2.customLabel>left hydrogen sac</AA_OcularJellyBody.corePart.parts.2.customLabel>
+  <AA_OcularJellyBody.corePart.parts.2.customLabel>左氢气囊</AA_OcularJellyBody.corePart.parts.2.customLabel>
   <!--EN: right hydrogen sac-->
-  <AA_OcularJellyBody.corePart.parts.3.customLabel>right hydrogen sac</AA_OcularJellyBody.corePart.parts.3.customLabel>
+  <AA_OcularJellyBody.corePart.parts.3.customLabel>右氢气囊</AA_OcularJellyBody.corePart.parts.3.customLabel>
   <!--EN: first eye spot-->
-  <AA_OcularJellyBody.corePart.parts.4.parts.0.customLabel>first eye spot</AA_OcularJellyBody.corePart.parts.4.parts.0.customLabel>
+  <AA_OcularJellyBody.corePart.parts.4.parts.0.customLabel>第一眼点</AA_OcularJellyBody.corePart.parts.4.parts.0.customLabel>
   <!--EN: second eye spot-->
-  <AA_OcularJellyBody.corePart.parts.4.parts.1.customLabel>second eye spot</AA_OcularJellyBody.corePart.parts.4.parts.1.customLabel>
+  <AA_OcularJellyBody.corePart.parts.4.parts.1.customLabel>第二眼点</AA_OcularJellyBody.corePart.parts.4.parts.1.customLabel>
   <!--EN: third eye spot-->
-  <AA_OcularJellyBody.corePart.parts.4.parts.2.customLabel>third eye spot</AA_OcularJellyBody.corePart.parts.4.parts.2.customLabel>
+  <AA_OcularJellyBody.corePart.parts.4.parts.2.customLabel>第三眼点</AA_OcularJellyBody.corePart.parts.4.parts.2.customLabel>
   <!--EN: fourth eye spot-->
-  <AA_OcularJellyBody.corePart.parts.4.parts.3.customLabel>fourth eye spot</AA_OcularJellyBody.corePart.parts.4.parts.3.customLabel>
+  <AA_OcularJellyBody.corePart.parts.4.parts.3.customLabel>第四眼点</AA_OcularJellyBody.corePart.parts.4.parts.3.customLabel>
   <!--EN: fifth eye spot-->
-  <AA_OcularJellyBody.corePart.parts.4.parts.4.customLabel>fifth eye spot</AA_OcularJellyBody.corePart.parts.4.parts.4.customLabel>
+  <AA_OcularJellyBody.corePart.parts.4.parts.4.customLabel>第五眼点</AA_OcularJellyBody.corePart.parts.4.parts.4.customLabel>
   <!--EN: first tentacle-->
-  <AA_OcularJellyBody.corePart.parts.5.customLabel>first tentacle</AA_OcularJellyBody.corePart.parts.5.customLabel>
+  <AA_OcularJellyBody.corePart.parts.5.customLabel>第一触手</AA_OcularJellyBody.corePart.parts.5.customLabel>
   <!--EN: second tentacle-->
-  <AA_OcularJellyBody.corePart.parts.6.customLabel>second tentacle</AA_OcularJellyBody.corePart.parts.6.customLabel>
+  <AA_OcularJellyBody.corePart.parts.6.customLabel>第二触手</AA_OcularJellyBody.corePart.parts.6.customLabel>
   <!--EN: third tentacle-->
-  <AA_OcularJellyBody.corePart.parts.7.customLabel>third tentacle</AA_OcularJellyBody.corePart.parts.7.customLabel>
+  <AA_OcularJellyBody.corePart.parts.7.customLabel>第三触手</AA_OcularJellyBody.corePart.parts.7.customLabel>
   <!--EN: ocular jelly-->
-  <AA_OcularJellyBody.label>ocular jelly</AA_OcularJellyBody.label>
+  <AA_OcularJellyBody.label>眼球水母</AA_OcularJellyBody.label>
 </LanguageData>

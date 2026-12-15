@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This creature can carry extra weight both while hauling and on caravans.-->
-  <AA_CarryWeight1.description>This creature can carry extra weight both while hauling and on caravans.</AA_CarryWeight1.description>
+  <AA_CarryWeight1.description>这种生物在搬运和组成远行队时都能携带额外的重量。</AA_CarryWeight1.description>
   <!--EN: extra carry weight (awful)-->
-  <AA_CarryWeight1.label>extra carry weight (awful)</AA_CarryWeight1.label>
+  <AA_CarryWeight1.label>额外负重（极差）</AA_CarryWeight1.label>
   <!--EN: This creature can carry extra weight both while hauling and on caravans.-->
-  <AA_CarryWeight2.description>This creature can carry extra weight both while hauling and on caravans.</AA_CarryWeight2.description>
+  <AA_CarryWeight2.description>这种生物在搬运和组成远行队时都能携带额外的重量。</AA_CarryWeight2.description>
   <!--EN: extra carry weight (poor)-->
-  <AA_CarryWeight2.label>extra carry weight (poor)</AA_CarryWeight2.label>
+  <AA_CarryWeight2.label>额外负重（较差）</AA_CarryWeight2.label>
   <!--EN: This creature can carry extra weight both while hauling and on caravans.-->
-  <AA_CarryWeight3.description>This creature can carry extra weight both while hauling and on caravans.</AA_CarryWeight3.description>
+  <AA_CarryWeight3.description>这种生物在搬运和组成远行队时都能携带额外的重量。</AA_CarryWeight3.description>
   <!--EN: extra carry weight (normal)-->
-  <AA_CarryWeight3.label>extra carry weight (normal)</AA_CarryWeight3.label>
+  <AA_CarryWeight3.label>额外负重（一般）</AA_CarryWeight3.label>
   <!--EN: This creature can carry extra weight both while hauling and on caravans.-->
-  <AA_CarryWeight4.description>This creature can carry extra weight both while hauling and on caravans.</AA_CarryWeight4.description>
+  <AA_CarryWeight4.description>这种生物在搬运和组成远行队时都能携带额外的重量。</AA_CarryWeight4.description>
   <!--EN: extra carry weight (good)-->
-  <AA_CarryWeight4.label>extra carry weight (good)</AA_CarryWeight4.label>
+  <AA_CarryWeight4.label>额外负重（良好）</AA_CarryWeight4.label>
   <!--EN: This creature can carry extra weight both while hauling and on caravans.-->
-  <AA_CarryWeight5.description>This creature can carry extra weight both while hauling and on caravans.</AA_CarryWeight5.description>
+  <AA_CarryWeight5.description>这种生物在搬运和组成远行队时都能携带额外的重量。</AA_CarryWeight5.description>
   <!--EN: extra carry weight (excellent)-->
-  <AA_CarryWeight5.label>extra carry weight (excellent)</AA_CarryWeight5.label>
+  <AA_CarryWeight5.label>额外负重（极佳）</AA_CarryWeight5.label>
   <!--EN: This creature can carry extra weight both while hauling and on caravans.-->
-  <AA_CarryWeight6.description>This creature can carry extra weight both while hauling and on caravans.</AA_CarryWeight6.description>
+  <AA_CarryWeight6.description>这种生物在搬运和组成远行队时都能携带额外的重量。</AA_CarryWeight6.description>
   <!--EN: extra carry weight (masterwork)-->
-  <AA_CarryWeight6.label>extra carry weight (masterwork)</AA_CarryWeight6.label>
+  <AA_CarryWeight6.label>额外负重（大师）</AA_CarryWeight6.label>
   <!--EN: This creature can carry extra weight both while hauling and on caravans.-->
-  <AA_CarryWeight7.description>This creature can carry extra weight both while hauling and on caravans.</AA_CarryWeight7.description>
+  <AA_CarryWeight7.description>这种生物在搬运和组成远行队时都能携带额外的重量。</AA_CarryWeight7.description>
   <!--EN: extra carry weight (legendary)-->
-  <AA_CarryWeight7.label>extra carry weight (legendary)</AA_CarryWeight7.label>
+  <AA_CarryWeight7.label>额外负重（传奇）</AA_CarryWeight7.label>
 </LanguageData>

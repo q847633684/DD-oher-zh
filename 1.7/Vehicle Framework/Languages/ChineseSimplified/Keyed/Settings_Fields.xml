@@ -1,219 +1,219 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Ambient Heat-->
-  <VF_AmbientHeat>Ambient Heat</VF_AmbientHeat>
+  <VF_AmbientHeat>环境产热</VF_AmbientHeat>
   <!--EN: Heat emitted when fuel is being consumed.-->
-  <VF_AmbientHeatTooltip>Heat emitted when fuel is being consumed.</VF_AmbientHeatTooltip>
+  <VF_AmbientHeatTooltip>消耗燃料时向周围散发的热量。</VF_AmbientHeatTooltip>
   <!--EN: Auto Refuel %-->
-  <VF_AutoRefuelPercent>Auto Refuel %</VF_AutoRefuelPercent>
+  <VF_AutoRefuelPercent>自动加油阈值 %</VF_AutoRefuelPercent>
   <!--EN: Colonists will attempt to refuel the vehicle when fuel gets below this percent.-->
-  <VF_AutoRefuelPercentTooltip>Colonists will attempt to refuel the vehicle when fuel gets below this percent.</VF_AutoRefuelPercentTooltip>
+  <VF_AutoRefuelPercentTooltip>当载具燃料低于此百分比时，殖民者会尝试为其加油。</VF_AutoRefuelPercentTooltip>
   <!--EN: Can Adapt-->
-  <VF_CanAdaptToEMP>Can Adapt</VF_CanAdaptToEMP>
+  <VF_CanAdaptToEMP>可适应EMP</VF_CanAdaptToEMP>
   <!--EN: Can adapt to emp damage and become temporarily immune from stuns.-->
-  <VF_CanAdaptToEMPTooltip>Can adapt to emp damage and become temporarily immune from stuns.</VF_CanAdaptToEMPTooltip>
+  <VF_CanAdaptToEMPTooltip>能够适应EMP伤害并暂时免疫眩晕效果。</VF_CanAdaptToEMPTooltip>
   <!--EN: Caravan-->
-  <VF_CanCaravan>Caravan</VF_CanCaravan>
+  <VF_CanCaravan>可编入远行队</VF_CanCaravan>
   <!--EN: Vehicle is able to be taken on caravans.-->
-  <VF_CanCaravanTooltip>Vehicle is able to be taken on caravans.</VF_CanCaravanTooltip>
+  <VF_CanCaravanTooltip>该载具可以随远行队一同出行。</VF_CanCaravanTooltip>
   <!--EN: Can Roof Punch-->
-  <VF_CanRoofPunch>Can Roof Punch</VF_CanRoofPunch>
+  <VF_CanRoofPunch>可击穿屋顶</VF_CanRoofPunch>
   <!--EN: Vehicle can punch through roofs when landing.-->
-  <VF_CanRoofPunchTooltip>Vehicle can punch through roofs when landing.</VF_CanRoofPunchTooltip>
+  <VF_CanRoofPunchTooltip>该载具降落时可以击穿屋顶。</VF_CanRoofPunchTooltip>
   <!--EN: Pawn Damage-->
-  <VF_CollisionMultiplier>Pawn Damage</VF_CollisionMultiplier>
+  <VF_CollisionMultiplier>人物撞击伤害</VF_CollisionMultiplier>
   <!--EN: Multiplier for damage applied to pawns being run over by vehicles.-->
-  <VF_CollisionMultiplierTooltip>Multiplier for damage applied to pawns being run over by vehicles.</VF_CollisionMultiplierTooltip>
+  <VF_CollisionMultiplierTooltip>载具碾压人物时对人物造成伤害的倍率。</VF_CollisionMultiplierTooltip>
   <!--EN: Vehicle Damage-->
-  <VF_CollisionVehicleMultiplier>Vehicle Damage</VF_CollisionVehicleMultiplier>
+  <VF_CollisionVehicleMultiplier>载具撞击自伤</VF_CollisionVehicleMultiplier>
   <!--EN: Multiplier for damage applied to the vehicle when running over a pawn.-->
-  <VF_CollisionVehicleMultiplierTooltip>Multiplier for damage applied to the vehicle when running over a pawn.</VF_CollisionVehicleMultiplierTooltip>
+  <VF_CollisionVehicleMultiplierTooltip>载具碾压人物时载具自身承受伤害的倍率。</VF_CollisionVehicleMultiplierTooltip>
   <!--EN: Combat Power-->
-  <VF_CombatPower>Combat Power</VF_CombatPower>
+  <VF_CombatPower>战斗点数</VF_CombatPower>
   <!--EN: Combat points vehicle costs in order to generate in an event.-->
-  <VF_CombatPowerTooltip>Combat points vehicle costs in order to generate in an event.</VF_CombatPowerTooltip>
+  <VF_CombatPowerTooltip>事件中生成该载具所需消耗的战斗点数。</VF_CombatPowerTooltip>
   <!--EN: Control in Flight-->
-  <VF_ControlInFlight>Control in Flight</VF_ControlInFlight>
+  <VF_ControlInFlight>飞行中操控</VF_ControlInFlight>
   <!--EN: Control the aerial vehicle while it is in flight. Allows for changing of flight paths midflight, choosing your landing after loading a map, and strafing maps that have not yet been loaded.-->
-  <VF_ControlInFlightTooltip>Control the aerial vehicle while it is in flight. Allows for changing of flight paths midflight, choosing your landing after loading a map, and strafing maps that have not yet been loaded.</VF_ControlInFlightTooltip>
+  <VF_ControlInFlightTooltip>允许在飞行途中操控该飞行载具，包括中途更改航线、加载地图后再选择降落点，以及对尚未加载的地图执行扫射。</VF_ControlInFlightTooltip>
   <!--EN: Disabled for all Vehicles at this time.-->
-  <VF_DebugDisabledTooltip>Disabled for all Vehicles at this time.</VF_DebugDisabledTooltip>
+  <VF_DebugDisabledTooltip>当前已对所有载具禁用。</VF_DebugDisabledTooltip>
   <!--EN: Deploy Time-->
-  <VF_DeployTime>Deploy Time</VF_DeployTime>
+  <VF_DeployTime>部署时间</VF_DeployTime>
   <!--EN: Disabled. Compatible mods not in active mod list: {0}-->
-  <VF_DisabledMultipleModsDependencyTooltip>Disabled. Compatible mods not in active mod list: {0}</VF_DisabledMultipleModsDependencyTooltip>
+  <VF_DisabledMultipleModsDependencyTooltip>已禁用。已启用模组列表中缺少兼容模组：{0}</VF_DisabledMultipleModsDependencyTooltip>
   <!--EN: Disabled. Compatible mod not in active mod list: {0}-->
-  <VF_DisabledSingleModDependencyTooltip>Disabled. Compatible mod not in active mod list: {0}</VF_DisabledSingleModDependencyTooltip>
+  <VF_DisabledSingleModDependencyTooltip>已禁用。已启用模组列表中缺少兼容模组：{0}</VF_DisabledSingleModDependencyTooltip>
   <!--EN: Discharge Rate-->
-  <VF_DischargePerTick>Discharge Rate</VF_DischargePerTick>
+  <VF_DischargePerTick>放电速率</VF_DischargePerTick>
   <!--EN: Amount per tick in which battery loses its charge.-->
-  <VF_DischargePerTickTooltip>Amount per tick in which battery loses its charge.</VF_DischargePerTickTooltip>
+  <VF_DischargePerTickTooltip>电池每刻（tick）流失的电量。</VF_DischargePerTickTooltip>
   <!--EN: EMP Stuns-->
-  <VF_EMPStuns>EMP Stuns</VF_EMPStuns>
+  <VF_EMPStuns>受EMP瘫痪</VF_EMPStuns>
   <!--EN: EMP weapons will temporarily disable this vehicle.-->
-  <VF_EMPStunsTooltip>EMP weapons will temporarily disable this vehicle.</VF_EMPStunsTooltip>
+  <VF_EMPStunsTooltip>EMP武器会暂时使该载具瘫痪。</VF_EMPStunsTooltip>
   <!--EN: If disabled this vehicle will not be available in-game. Applies to both the player and NPC factions.-->
-  <VF_EnableButtonTooltip>If disabled this vehicle will not be available in-game. Applies to both the player and NPC factions.</VF_EnableButtonTooltip>
+  <VF_EnableButtonTooltip>禁用后，该载具将不会在游戏中出现。同时适用于玩家与NPC派系。</VF_EnableButtonTooltip>
   <!--EN: Firing Modes-->
-  <VF_FireModes>Firing Modes</VF_FireModes>
+  <VF_FireModes>射击模式</VF_FireModes>
   <!--EN: Rates of fire this turret can be set to.-->
-  <VF_FireModesTooltip>Rates of fire this turret can be set to.</VF_FireModesTooltip>
+  <VF_FireModesTooltip>该炮塔可切换的射速模式。</VF_FireModesTooltip>
   <!--EN: Can Fish-->
-  <VF_FishingEnabled>Can Fish</VF_FishingEnabled>
+  <VF_FishingEnabled>可捕鱼</VF_FishingEnabled>
   <!--EN: Enables fishing when stationary over water.-->
-  <VF_FishingEnabledTooltip>Enables fishing when stationary over water.</VF_FishingEnabledTooltip>
+  <VF_FishingEnabledTooltip>静止在水面上时启用捕鱼功能。</VF_FishingEnabledTooltip>
   <!--EN: Fuel-->
-  <VF_Fuel>Fuel</VF_Fuel>
+  <VF_Fuel>燃料</VF_Fuel>
   <!--EN: Fuel Capacity-->
-  <VF_FuelCapacity>Fuel Capacity</VF_FuelCapacity>
+  <VF_FuelCapacity>燃料容量</VF_FuelCapacity>
   <!--EN: Amount of fuel that can be stored-->
-  <VF_FuelCapacityTooltip>Amount of fuel that can be stored</VF_FuelCapacityTooltip>
+  <VF_FuelCapacityTooltip>可储存的燃料上限。</VF_FuelCapacityTooltip>
   <!--EN: Fuel Consumption Rate-->
-  <VF_FuelConsumptionRate>Fuel Consumption Rate</VF_FuelConsumptionRate>
+  <VF_FuelConsumptionRate>燃料消耗率</VF_FuelConsumptionRate>
   <!--EN: Fuel consumed per day.  Idle vehicles consume 50% less fuel.-->
-  <VF_FuelConsumptionRateTooltip>Fuel consumed per day.  Idle vehicles consume 50% less fuel.</VF_FuelConsumptionRateTooltip>
+  <VF_FuelConsumptionRateTooltip>每天消耗的燃料量。待命状态的载具耗油量减少50%。</VF_FuelConsumptionRateTooltip>
   <!--EN: Fuel World %-->
-  <VF_FuelConsumptionRateWorldMultiplier>Fuel World %</VF_FuelConsumptionRateWorldMultiplier>
+  <VF_FuelConsumptionRateWorldMultiplier>大地图耗油倍率 %</VF_FuelConsumptionRateWorldMultiplier>
   <!--EN: Fuel consumption multiplier on the world map-->
-  <VF_FuelConsumptionRateWorldMultiplierTooltip>Fuel consumption multiplier on the world map</VF_FuelConsumptionRateWorldMultiplierTooltip>
+  <VF_FuelConsumptionRateWorldMultiplierTooltip>在世界地图上行进时的燃料消耗倍率。</VF_FuelConsumptionRateWorldMultiplierTooltip>
   <!--EN: Fuel Consumption %-->
-  <VF_FuelConsumptionWorld>Fuel Consumption %</VF_FuelConsumptionWorld>
+  <VF_FuelConsumptionWorld>燃料消耗 %</VF_FuelConsumptionWorld>
   <!--EN: Fuel consumption multiplier on the world map.-->
-  <VF_FuelConsumptionWorldTooltip>Fuel consumption multiplier on the world map.</VF_FuelConsumptionWorldTooltip>
+  <VF_FuelConsumptionWorldTooltip>在世界地图上的燃料消耗倍率。</VF_FuelConsumptionWorldTooltip>
   <!--EN: Disabled in the mod settings.-->
-  <VF_GizmoDisabledTooltip>Disabled in the mod settings.</VF_GizmoDisabledTooltip>
+  <VF_GizmoDisabledTooltip>已在模组设置中禁用。</VF_GizmoDisabledTooltip>
   <!--EN: Instant-->
-  <VF_Instant>Instant</VF_Instant>
+  <VF_Instant>瞬间</VF_Instant>
   <!--EN: Vehicle Jobs-->
-  <VF_JobLimitations>Vehicle Jobs</VF_JobLimitations>
+  <VF_JobLimitations>载具任务</VF_JobLimitations>
   <!--EN: Fixed Max Distance-->
-  <VF_LaunchFixedMaxDistance>Fixed Max Distance</VF_LaunchFixedMaxDistance>
+  <VF_LaunchFixedMaxDistance>固定最大航程</VF_LaunchFixedMaxDistance>
   <!--EN: None-->
-  <VF_LaunchFixedMaxDistanceDisabled>None</VF_LaunchFixedMaxDistanceDisabled>
+  <VF_LaunchFixedMaxDistanceDisabled>无</VF_LaunchFixedMaxDistanceDisabled>
   <!--EN: Set a fixed max distance this vehicle can fly regardless of fuel level.-->
-  <VF_LaunchFixedMaxDistanceTooltip>Set a fixed max distance this vehicle can fly regardless of fuel level.</VF_LaunchFixedMaxDistanceTooltip>
+  <VF_LaunchFixedMaxDistanceTooltip>无论燃料多少，为该载具设定固定的最大飞行距离。</VF_LaunchFixedMaxDistanceTooltip>
   <!--EN: Magazine Capacity-->
-  <VF_MagazineCapacity>Magazine Capacity</VF_MagazineCapacity>
+  <VF_MagazineCapacity>弹匣容量</VF_MagazineCapacity>
   <!--EN: How many shots this turret can shoot before having to reload.-->
-  <VF_MagazineCapacityTooltip>How many shots this turret can shoot before having to reload.</VF_MagazineCapacityTooltip>
+  <VF_MagazineCapacityTooltip>该炮塔在需要重新装填前可发射的次数。</VF_MagazineCapacityTooltip>
   <!--EN: Manhunter Targets-->
-  <VF_ManhunterTargetsVehicle>Manhunter Targets</VF_ManhunterTargetsVehicle>
+  <VF_ManhunterTargetsVehicle>猎杀人类动物锁定载具</VF_ManhunterTargetsVehicle>
   <!--EN: Manhunter animals will target this vehicle if any colonist is inside. If the vehicle is empty, it will not be targeted.-->
-  <VF_ManhunterTargetsVehicleTooltip>Manhunter animals will target this vehicle if any colonist is inside. If the vehicle is empty, it will not be targeted.</VF_ManhunterTargetsVehicleTooltip>
+  <VF_ManhunterTargetsVehicleTooltip>若载具内有殖民者，猎杀人类状态的动物会攻击该载具；若载具为空则不会将其作为目标。</VF_ManhunterTargetsVehicleTooltip>
   <!--EN: Max Altitude-->
-  <VF_MaxAltitude>Max Altitude</VF_MaxAltitude>
+  <VF_MaxAltitude>最大飞行高度</VF_MaxAltitude>
   <!--EN: Maximum altitude this vehicle can achieve when in flight.-->
-  <VF_MaxAltitudeTooltip>Maximum altitude this vehicle can achieve when in flight.</VF_MaxAltitudeTooltip>
+  <VF_MaxAltitudeTooltip>该载具在飞行时可达到的最大高度。</VF_MaxAltitudeTooltip>
   <!--EN: Max Fall Rate-->
-  <VF_MaxFallRate>Max Fall Rate</VF_MaxFallRate>
+  <VF_MaxFallRate>最大坠落速率</VF_MaxFallRate>
   <!--EN: Max amount this vehicle will descend when shot down or out of fuel.-->
-  <VF_MaxFallRateTooltip>Max amount this vehicle will descend when shot down or out of fuel.</VF_MaxFallRateTooltip>
+  <VF_MaxFallRateTooltip>该载具被击落或耗尽燃料时的最大下降速率。</VF_MaxFallRateTooltip>
   <!--EN: Max Range-->
-  <VF_MaxRange>Max Range</VF_MaxRange>
+  <VF_MaxRange>最大射程</VF_MaxRange>
   <!--EN: The maximum range of this turret.-->
-  <VF_MaxRangeTooltip>The maximum range of this turret.</VF_MaxRangeTooltip>
+  <VF_MaxRangeTooltip>该炮塔的最大射程。</VF_MaxRangeTooltip>
   <!--EN: Max Workers-->
-  <VF_MaxWorkers>Max Workers</VF_MaxWorkers>
+  <VF_MaxWorkers>最大工人数</VF_MaxWorkers>
   <!--EN: Min Range-->
-  <VF_MinRange>Min Range</VF_MinRange>
+  <VF_MinRange>最小射程</VF_MinRange>
   <!--EN: The minimum range of this turret.-->
-  <VF_MinRangeTooltip>The minimum range of this turret.</VF_MinRangeTooltip>
+  <VF_MinRangeTooltip>该炮塔的最小射程。</VF_MinRangeTooltip>
   <!--EN: Control Type-->
-  <VF_MovementPermissions>Control Type</VF_MovementPermissions>
+  <VF_MovementPermissions>操控类型</VF_MovementPermissions>
   <!--EN: Can Assign Name-->
-  <VF_Nameable>Can Assign Name</VF_Nameable>
+  <VF_Nameable>允许命名</VF_Nameable>
   <!--EN: Allow naming of this vehicle. Name will appear over the vehicle and will replace the displayed label.-->
-  <VF_NameableTooltip>Allow naming of this vehicle. Name will appear over the vehicle and will replace the displayed label.</VF_NameableTooltip>
+  <VF_NameableTooltip>允许为该载具自定义名称，名称将显示在载具上方并替换默认标签。</VF_NameableTooltip>
   <!--EN: Navigation-->
-  <VF_NavigationType>Navigation</VF_NavigationType>
+  <VF_NavigationType>导航模式</VF_NavigationType>
   <!--EN: Navigation category for the World Map. Dictates when the Vehicle may move on the World Map.-->
-  <VF_NavigationTypeTooltip>Navigation category for the World Map. Dictates when the Vehicle may move on the World Map.</VF_NavigationTypeTooltip>
+  <VF_NavigationTypeTooltip>世界地图上的导航类别，决定载具何时可在世界地图上移动。</VF_NavigationTypeTooltip>
   <!--EN: Not electric powered.-->
-  <VF_NotElectricPowered>Not electric powered.</VF_NotElectricPowered>
+  <VF_NotElectricPowered>非电力驱动。</VF_NotElectricPowered>
   <!--EN: Off Road Multiplier-->
-  <VF_OffRoadMultiplier>Off Road Multiplier</VF_OffRoadMultiplier>
+  <VF_OffRoadMultiplier>越野消耗倍率</VF_OffRoadMultiplier>
   <!--EN: PathCost multiplier for traveling on roads.-->
-  <VF_OffRoadMultiplierTooltip>PathCost multiplier for traveling on roads.</VF_OffRoadMultiplierTooltip>
+  <VF_OffRoadMultiplierTooltip>在道路上行进时的路径消耗倍率。</VF_OffRoadMultiplierTooltip>
   <!--EN: / day-->
-  <VF_PerDay>/ day</VF_PerDay>
+  <VF_PerDay>/ 天</VF_PerDay>
   <!--EN: Rate of Climb-->
-  <VF_RateOfClimb>Rate of Climb</VF_RateOfClimb>
+  <VF_RateOfClimb>爬升速率</VF_RateOfClimb>
   <!--EN: Amount the vehicle ascends per tick.-->
-  <VF_RateOfClimbTooltip>Amount the vehicle ascends per tick.</VF_RateOfClimbTooltip>
+  <VF_RateOfClimbTooltip>载具每刻（tick）爬升的高度。</VF_RateOfClimbTooltip>
   <!--EN: Rate of fire-->
-  <VF_RateOfFire>Rate of fire</VF_RateOfFire>
+  <VF_RateOfFire>射速</VF_RateOfFire>
   <!--EN: {0} rounds / minute-->
-  <VF_RateOfFireValue>{0} rounds / minute</VF_RateOfFireValue>
+  <VF_RateOfFireValue>{0} 发/分钟</VF_RateOfFireValue>
   <!--EN: Recon Distance-->
-  <VF_ReconDistance>Recon Distance</VF_ReconDistance>
+  <VF_ReconDistance>侦察距离</VF_ReconDistance>
   <!--EN: Distance in tiles the shuttle will be able to perform recon of a site or settlement.-->
-  <VF_ReconDistanceTooltip>Distance in tiles the shuttle will be able to perform recon of a site or settlement.</VF_ReconDistanceTooltip>
+  <VF_ReconDistanceTooltip>穿梭机可对地点或定居点执行侦察的格数距离。</VF_ReconDistanceTooltip>
   <!--EN: Reload Time-->
-  <VF_ReloadTime>Reload Time</VF_ReloadTime>
+  <VF_ReloadTime>装填时间</VF_ReloadTime>
   <!--EN: Amount of time it takes to reload this turret.-->
-  <VF_ReloadTimeTooltip>Amount of time it takes to reload this turret.</VF_ReloadTimeTooltip>
+  <VF_ReloadTimeTooltip>重新装填该炮塔所需的时间。</VF_ReloadTimeTooltip>
   <!--EN: {0}s-->
-  <VF_ReloadTimeValue>{0}s</VF_ReloadTimeValue>
+  <VF_ReloadTimeValue>{0}秒</VF_ReloadTimeValue>
   <!--EN: Rotatable-->
-  <VF_Rotatable>Rotatable</VF_Rotatable>
+  <VF_Rotatable>可旋转</VF_Rotatable>
   <!--EN: Whether turret can rotate to aim toward its target, or is static and can only shoot in the direction it's facing.-->
-  <VF_RotatableTooltip>Whether turret can rotate to aim toward its target, or is static and can only shoot in the direction it's facing.</VF_RotatableTooltip>
+  <VF_RotatableTooltip>炮塔是否可旋转以瞄准目标，还是固定朝向只能向前方射击。</VF_RotatableTooltip>
   <!--EN: Rotation Speed-->
-  <VF_RotationSpeed>Rotation Speed</VF_RotationSpeed>
+  <VF_RotationSpeed>旋转速度</VF_RotationSpeed>
   <!--EN: How quickly this turret rotates to face its target.-->
-  <VF_RotationSpeedTooltip>How quickly this turret rotates to face its target.</VF_RotationSpeedTooltip>
+  <VF_RotationSpeedTooltip>该炮塔转向瞄准目标的速度。</VF_RotationSpeedTooltip>
   <!--EN: {0} deg/s-->
-  <VF_RotationSpeedValue>{0} deg/s</VF_RotationSpeedValue>
+  <VF_RotationSpeedValue>{0} 度/秒</VF_RotationSpeedValue>
   <!--EN: Disabled. {0}-->
-  <VF_SaveableFieldDisabledConditionTooltip>Disabled. {0}</VF_SaveableFieldDisabledConditionTooltip>
+  <VF_SaveableFieldDisabledConditionTooltip>已禁用。{0}</VF_SaveableFieldDisabledConditionTooltip>
   <!--EN: Disabled for this Vehicle Type.-->
-  <VF_SaveableFieldDisabledTooltip>Disabled for this Vehicle Type.</VF_SaveableFieldDisabledTooltip>
+  <VF_SaveableFieldDisabledTooltip>对该载具类型已禁用。</VF_SaveableFieldDisabledTooltip>
   <!--EN: Setting is locked for this Vehicle.-->
-  <VF_SaveableFieldLockedTooltip>Setting is locked for this Vehicle.</VF_SaveableFieldLockedTooltip>
+  <VF_SaveableFieldLockedTooltip>该载具的此项设置已锁定。</VF_SaveableFieldLockedTooltip>
   <!--EN: Shot Group-->
-  <VF_ShotGroup>Shot Group</VF_ShotGroup>
+  <VF_ShotGroup>散布半径</VF_ShotGroup>
   <!--EN: {0} cells-->
-  <VF_ShotGroupValue>{0} cells</VF_ShotGroupValue>
+  <VF_ShotGroupValue>{0} 格</VF_ShotGroupValue>
   <!--EN: Shots per burst-->
-  <VF_ShotsPerBurst>Shots per burst</VF_ShotsPerBurst>
+  <VF_ShotsPerBurst>单次连发数</VF_ShotsPerBurst>
   <!--EN: Signal Jammer-->
-  <VF_SignalJamming>Signal Jammer</VF_SignalJamming>
+  <VF_SignalJamming>信号干扰器</VF_SignalJamming>
   <!--EN: Vehicle is capable of jamming signals in order to visit certain orbital platforms.-->
-  <VF_SignalJammingTooltip>Vehicle is capable of jamming signals in order to visit certain orbital platforms.</VF_SignalJammingTooltip>
+  <VF_SignalJammingTooltip>载具具备干扰信号的能力，可借此访问某些轨道平台。</VF_SignalJammingTooltip>
   <!--EN: Space Faring-->
-  <VF_SpaceFlight>Space Faring</VF_SpaceFlight>
+  <VF_SpaceFlight>太空航行</VF_SpaceFlight>
   <!--EN: Vehicle is capable of launching to and taking off from space objects.-->
-  <VF_SpaceFlightTooltip>Vehicle is capable of launching to and taking off from space objects.</VF_SpaceFlightTooltip>
+  <VF_SpaceFlightTooltip>载具具备飞往太空目标及从太空目标起飞的能力。</VF_SpaceFlightTooltip>
   <!--EN: Fuel Level Configurable-->
-  <VF_TargetFuelConfigurable>Fuel Level Configurable</VF_TargetFuelConfigurable>
+  <VF_TargetFuelConfigurable>燃料上限可调</VF_TargetFuelConfigurable>
   <!--EN: Max fuel level can be configured.-->
-  <VF_TargetFuelConfigurableTooltip>Max fuel level can be configured.</VF_TargetFuelConfigurableTooltip>
+  <VF_TargetFuelConfigurableTooltip>允许自定义目标燃料上限。</VF_TargetFuelConfigurableTooltip>
   <!--EN: Charge Rate-->
-  <VF_TicksPerCharge>Charge Rate</VF_TicksPerCharge>
+  <VF_TicksPerCharge>充电速率</VF_TicksPerCharge>
   <!--EN: Charge amount per tick applied to battery.-->
-  <VF_TicksPerChargeTooltip>Charge amount per tick applied to battery.</VF_TicksPerChargeTooltip>
+  <VF_TicksPerChargeTooltip>每刻（tick）为电池充入的电量。</VF_TicksPerChargeTooltip>
   <!--EN: Vehicle has no stunnable components.-->
-  <VF_VehicleCannotStun>Vehicle has no stunnable components.</VF_VehicleCannotStun>
+  <VF_VehicleCannotStun>该载具没有可被瘫痪的部件。</VF_VehicleCannotStun>
   <!--EN: Disabled-->
-  <VF_VehicleDisabled>Disabled</VF_VehicleDisabled>
+  <VF_VehicleDisabled>禁用</VF_VehicleDisabled>
   <!--EN: Enabled-->
-  <VF_VehicleEnabled>Enabled</VF_VehicleEnabled>
+  <VF_VehicleEnabled>启用</VF_VehicleEnabled>
   <!--EN: Player Only-->
-  <VF_VehiclePlayerOnly>Player Only</VF_VehiclePlayerOnly>
+  <VF_VehiclePlayerOnly>仅限玩家</VF_VehiclePlayerOnly>
   <!--EN: NPC Only-->
-  <VF_VehicleRaiderOnly>NPC Only</VF_VehicleRaiderOnly>
+  <VF_VehicleRaiderOnly>仅限NPC</VF_VehicleRaiderOnly>
   <!--EN: Warmup Time-->
-  <VF_WarmupTime>Warmup Time</VF_WarmupTime>
+  <VF_WarmupTime>瞄准时间</VF_WarmupTime>
   <!--EN: Amount of time it takes for this turret to shoot.-->
-  <VF_WarmupTimeTooltip>Amount of time it takes for this turret to shoot.</VF_WarmupTimeTooltip>
+  <VF_WarmupTimeTooltip>该炮塔开火前的瞄准预热时间。</VF_WarmupTimeTooltip>
   <!--EN: {0}s-->
-  <VF_WarmupTimeValue>{0}s</VF_WarmupTimeValue>
+  <VF_WarmupTimeValue>{0}秒</VF_WarmupTimeValue>
   <!--EN: Winter Speed Multiplier-->
-  <VF_WinterSpeedMultiplier>Winter Speed Multiplier</VF_WinterSpeedMultiplier>
+  <VF_WinterSpeedMultiplier>冬季移速倍率</VF_WinterSpeedMultiplier>
   <!--EN: PathCost multiplier for traveling during winter.-->
-  <VF_WinterSpeedMultiplierTooltip>PathCost multiplier for traveling during winter.</VF_WinterSpeedMultiplierTooltip>
+  <VF_WinterSpeedMultiplierTooltip>冬季行进时的路径消耗倍率。</VF_WinterSpeedMultiplierTooltip>
   <!--EN: World Speed Multiplier-->
-  <VF_WorldSpeedMultiplier>World Speed Multiplier</VF_WorldSpeedMultiplier>
+  <VF_WorldSpeedMultiplier>大地图移速倍率</VF_WorldSpeedMultiplier>
   <!--EN: Multiplier to MoveSpeed when on the world map in a caravan.-->
-  <VF_WorldSpeedMultiplierTooltip>Multiplier to MoveSpeed when on the world map in a caravan.</VF_WorldSpeedMultiplierTooltip>
+  <VF_WorldSpeedMultiplierTooltip>作为远行队在世界地图上行进时的移动速度倍率。</VF_WorldSpeedMultiplierTooltip>
 </LanguageData>

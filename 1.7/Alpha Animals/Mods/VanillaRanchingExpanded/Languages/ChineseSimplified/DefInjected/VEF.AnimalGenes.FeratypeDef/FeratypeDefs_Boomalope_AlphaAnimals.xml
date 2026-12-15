@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Ideal pack beasts that carry more weight than their body mass would usually allow. While they are mammals, Gigantelopes have pneumatized bones: strong, dense and sturdy without being heavy.-->
-  <AA_Gigantelope.description>Ideal pack beasts that carry more weight than their body mass would usually allow. While they are mammals, Gigantelopes have pneumatized bones: strong, dense and sturdy without being heavy.</AA_Gigantelope.description>
+  <AA_Gigantelope.description>理想的驮兽，能背负远超自身体重常规极限的重量。尽管是哺乳动物，巨羚却拥有气腔化骨骼：坚固、致密而结实，却并不沉重。</AA_Gigantelope.description>
   <!--EN: gigantelope-->
-  <AA_Gigantelope.label>gigantelope</AA_Gigantelope.label>
+  <AA_Gigantelope.label>巨羚</AA_Gigantelope.label>
 </LanguageData>

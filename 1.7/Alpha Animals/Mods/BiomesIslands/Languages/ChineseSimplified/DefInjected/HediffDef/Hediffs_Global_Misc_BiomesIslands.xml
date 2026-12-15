@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A primal sense of fear and terror caused by the presence of a grotesque fangsquid nearby.-->
-  <AA_HorrifyingDread.description>A primal sense of fear and terror caused by the presence of a grotesque fangsquid nearby.</AA_HorrifyingDread.description>
+  <AA_HorrifyingDread.description>因附近存在一只怪异的獠牙鱿而引发的原始恐惧与惊骇。</AA_HorrifyingDread.description>
   <!--EN: horrifying dread-->
-  <AA_HorrifyingDread.label>horrifying dread</AA_HorrifyingDread.label>
+  <AA_HorrifyingDread.label>毛骨悚然的恐惧</AA_HorrifyingDread.label>
 </LanguageData>

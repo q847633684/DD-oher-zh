@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A gestating, insectoid spawn. Starting from a small egg, it will quickly absorb nutrients and grow, slowly causing more pain to the host. It will quickly take control of the nervous system, grow, and extend throughout the host's body until it is ready to emerge through the rib cage, ultimately killing the host. During its growth, the spawn absorbs memories of the host, which will make the insectoid friendly to your colony.-->
-  <VFEI2_BlackEmpressSpawn.description>A gestating, insectoid spawn. Starting from a small egg, it will quickly absorb nutrients and grow, slowly causing more pain to the host. It will quickly take control of the nervous system, grow, and extend throughout the host's body until it is ready to emerge through the rib cage, ultimately killing the host. During its growth, the spawn absorbs memories of the host, which will make the insectoid friendly to your colony.</VFEI2_BlackEmpressSpawn.description>
+  <VFEI2_BlackEmpressSpawn.description>正在孕育中的虫族子嗣。从一枚小卵开始，它会迅速吸收养分并成长，逐渐给宿主带来越来越剧烈的疼痛。它很快会接管神经系统，不断生长并蔓延至宿主全身，直至准备好破胸而出，最终杀死宿主。在成长过程中，子嗣会吸收宿主的记忆，使破体而出的虫族对你的殖民地保持友好。</VFEI2_BlackEmpressSpawn.description>
   <!--EN: black empress spawn-->
-  <VFEI2_BlackEmpressSpawn.label>black empress spawn</VFEI2_BlackEmpressSpawn.label>
+  <VFEI2_BlackEmpressSpawn.label>黑巢女皇幼体</VFEI2_BlackEmpressSpawn.label>
   <!--EN: egg-->
-  <VFEI2_BlackEmpressSpawn.stages.0.label>egg</VFEI2_BlackEmpressSpawn.stages.0.label>
+  <VFEI2_BlackEmpressSpawn.stages.0.label>卵</VFEI2_BlackEmpressSpawn.stages.0.label>
   <!--EN: larva-->
-  <VFEI2_BlackEmpressSpawn.stages.1.label>larva</VFEI2_BlackEmpressSpawn.stages.1.label>
+  <VFEI2_BlackEmpressSpawn.stages.1.label>幼虫</VFEI2_BlackEmpressSpawn.stages.1.label>
   <!--EN: pupa-->
-  <VFEI2_BlackEmpressSpawn.stages.2.label>pupa</VFEI2_BlackEmpressSpawn.stages.2.label>
+  <VFEI2_BlackEmpressSpawn.stages.2.label>蛹</VFEI2_BlackEmpressSpawn.stages.2.label>
   <!--EN: juvenile-->
-  <VFEI2_BlackEmpressSpawn.stages.3.label>juvenile</VFEI2_BlackEmpressSpawn.stages.3.label>
+  <VFEI2_BlackEmpressSpawn.stages.3.label>幼体</VFEI2_BlackEmpressSpawn.stages.3.label>
 </LanguageData>

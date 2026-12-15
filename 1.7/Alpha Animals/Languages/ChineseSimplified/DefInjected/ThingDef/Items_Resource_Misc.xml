@@ -1,85 +1,85 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Raw Agarilux from a living Agaripod, they are very nice to eat, even when raw.-->
-  <AA_AgariluxRawFungus.description>Raw Agarilux from a living Agaripod, they are very nice to eat, even when raw.</AA_AgariluxRawFungus.description>
+  <AA_AgariluxRawFungus.description>从活体伞菌巨体身上采集的生发光伞菌，即便生吃也十分可口。</AA_AgariluxRawFungus.description>
   <!--EN: agarilux raw fungus-->
-  <AA_AgariluxRawFungus.label>agarilux raw fungus</AA_AgariluxRawFungus.label>
+  <AA_AgariluxRawFungus.label>生发光伞菌</AA_AgariluxRawFungus.label>
   <!--EN: Raw black truffles. A delicious and valuable variety of fungus.-->
-  <AA_BlackTruffles.description>Raw black truffles. A delicious and valuable variety of fungus.</AA_BlackTruffles.description>
+  <AA_BlackTruffles.description>生黑松露。一种美味且珍贵的真菌品种。</AA_BlackTruffles.description>
   <!--EN: black truffles-->
-  <AA_BlackTruffles.label>black truffles</AA_BlackTruffles.label>
+  <AA_BlackTruffles.label>黑松露</AA_BlackTruffles.label>
   <!--EN: A syrupy residue extracted from Aerofleets which can be refined into an energy-dense compound. It can be used to build powerful batteries and generators with the appropriate research (Biofuel refining to process it further, and Batteries).-->
-  <AA_BlueGel.description>A syrupy residue extracted from Aerofleets which can be refined into an energy-dense compound. It can be used to build powerful batteries and generators with the appropriate research (Biofuel refining to process it further, and Batteries).</AA_BlueGel.description>
+  <AA_BlueGel.description>从浮空水母身上提取的糖浆状残留物，可精炼为高能量密度化合物。完成相应研究（用于进一步加工的“生物燃料精炼”以及“蓄电池”）后，可用于建造强力的蓄电池与发电机。</AA_BlueGel.description>
   <!--EN: blue gel-->
-  <AA_BlueGel.label>blue gel</AA_BlueGel.label>
+  <AA_BlueGel.label>蓝色凝胶</AA_BlueGel.label>
   <!--EN: "Milk" from a frostbound behemoth. Very nutritive but the colour is more than a little unsettling.-->
-  <AA_BlueMilk.description>"Milk" from a frostbound behemoth. Very nutritive but the colour is more than a little unsettling.</AA_BlueMilk.description>
+  <AA_BlueMilk.description>霜缚巨兽产出的“奶”。营养非常丰富，但那抹蓝色实在让人心里发毛。</AA_BlueMilk.description>
   <!--EN: blue milk-->
-  <AA_BlueMilk.label>blue milk</AA_BlueMilk.label>
+  <AA_BlueMilk.label>蓝奶</AA_BlueMilk.label>
   <!--EN: These quills are coated with a powerful anesthetic, and can be used as an alternative to herbal medicines. Not as powerful as industrial medicine, but useful in an emergency situation.-->
-  <AA_CactipineQuill.description>These quills are coated with a powerful anesthetic, and can be used as an alternative to herbal medicines. Not as powerful as industrial medicine, but useful in an emergency situation.</AA_CactipineQuill.description>
+  <AA_CactipineQuill.description>这些棘刺表面涂有强效麻醉剂，可作为草药的替代品使用。虽然药效不如工业医药，但在紧急情况下非常有用。</AA_CactipineQuill.description>
   <!--EN: medicinal cactipine quill-->
-  <AA_CactipineQuill.label>medicinal cactipine quill</AA_CactipineQuill.label>
+  <AA_CactipineQuill.label>药用仙人掌豪猪刺</AA_CactipineQuill.label>
   <!--EN: A synthetic mixture of protein, carbohydrates, and vitamins, amino acids and minerals. Everything the body needs, and absolutely disgusting. This paste is EVEN more disgusting than the paste produced by a nutrient paste dispenser, and people will just outright hate eating it. It was cheap, though!\n\nThis slurry is edible for carnivore and omnivore animals, but barely, and completely indigestible for herbivores.-->
-  <AA_DisgustingMealNutrientPaste.description>A synthetic mixture of protein, carbohydrates, and vitamins, amino acids and minerals. Everything the body needs, and absolutely disgusting. This paste is EVEN more disgusting than the paste produced by a nutrient paste dispenser, and people will just outright hate eating it. It was cheap, though!\n\nThis slurry is edible for carnivore and omnivore animals, but barely, and completely indigestible for herbivores.</AA_DisgustingMealNutrientPaste.description>
+  <AA_DisgustingMealNutrientPaste.description>一种由蛋白质、碳水化合物、维生素、氨基酸和矿物质组成的合成混合物。包含人体所需的一切营养，却难吃得令人作呕。这种糊状物比营养膏合成机产出的营养膏还要恶心，人们打心底里讨厌吃它。不过胜在便宜！\n\n这种泥浆勉强可供肉食和杂食动物食用，但草食动物完全无法消化。</AA_DisgustingMealNutrientPaste.description>
   <!--EN: disgusting nutrient paste meal-->
-  <AA_DisgustingMealNutrientPaste.label>disgusting nutrient paste meal</AA_DisgustingMealNutrientPaste.label>
+  <AA_DisgustingMealNutrientPaste.label>令人作呕的营养膏</AA_DisgustingMealNutrientPaste.label>
   <!--EN: A Gallatross' horn. This rock-hard horn is very valuable, and given the dangers inherent in hunting a Gallatross, a scarce commodity.-->
-  <AA_GallatrossHorn.description>A Gallatross' horn. This rock-hard horn is very valuable, and given the dangers inherent in hunting a Gallatross, a scarce commodity.</AA_GallatrossHorn.description>
+  <AA_GallatrossHorn.description>盖拉特罗斯的角。这根坚如磐石的角价值连城，考虑到狩猎盖拉特罗斯的极高风险，它也是极为稀缺的珍品。</AA_GallatrossHorn.description>
   <!--EN: gallatross horn-->
-  <AA_GallatrossHorn.label>gallatross horn</AA_GallatrossHorn.label>
+  <AA_GallatrossHorn.label>盖拉特罗斯角</AA_GallatrossHorn.label>
   <!--EN: point-->
-  <AA_GallatrossHorn.tools.0.label>point</AA_GallatrossHorn.tools.0.label>
+  <AA_GallatrossHorn.tools.0.label>角尖</AA_GallatrossHorn.tools.0.label>
   <!--EN: base-->
-  <AA_GallatrossHorn.tools.1.label>base</AA_GallatrossHorn.tools.1.label>
+  <AA_GallatrossHorn.tools.1.label>角根</AA_GallatrossHorn.tools.1.label>
   <!--EN: Milk from a spined gow. Very nutritive but the reddish colour is a little unsettling.-->
-  <AA_GowMilk.description>Milk from a spined gow. Very nutritive but the reddish colour is a little unsettling.</AA_GowMilk.description>
+  <AA_GowMilk.description>脊刺牛羊产出的奶。营养非常丰富，但微红的色泽略微让人不安。</AA_GowMilk.description>
   <!--EN: gow milk-->
-  <AA_GowMilk.label>gow milk</AA_GowMilk.label>
+  <AA_GowMilk.label>脊刺牛羊奶</AA_GowMilk.label>
   <!--EN: A crystallized and condensed variety of blue gel. Hexagel is capable of storing much more energy than its non-refined cousin, but it also seems to be quite unstable. Hexagel can be used to build powerful batteries and generators, with the appropiate research (Batteries and Advanced Fabrication).-->
-  <AA_Hexagel.description>A crystallized and condensed variety of blue gel. Hexagel is capable of storing much more energy than its non-refined cousin, but it also seems to be quite unstable. Hexagel can be used to build powerful batteries and generators, with the appropiate research (Batteries and Advanced Fabrication).</AA_Hexagel.description>
+  <AA_Hexagel.description>结晶浓缩后的蓝色凝胶变体。六角凝胶的储能能力远胜未经精炼的蓝色凝胶，但也显得相当不稳定。完成相应研究（“蓄电池”和“高级精密装配”）后，可用于建造强力的蓄电池和发电机。</AA_Hexagel.description>
   <!--EN: hexagel-->
-  <AA_Hexagel.label>hexagel</AA_Hexagel.label>
+  <AA_Hexagel.label>六角凝胶</AA_Hexagel.label>
   <!--EN: A hexagonal shaped energy core composed of -in itself highly unstable- hydrogen-rich blue gel stabilized within a uranium shell.-->
-  <AA_HexagelCore.description>A hexagonal shaped energy core composed of -in itself highly unstable- hydrogen-rich blue gel stabilized within a uranium shell.</AA_HexagelCore.description>
+  <AA_HexagelCore.description>一种六角形能量核心，由封装在铀外壳内、本身极不稳定的富氢蓝色凝胶构成。</AA_HexagelCore.description>
   <!--EN: hexagel core-->
-  <AA_HexagelCore.label>hexagel core</AA_HexagelCore.label>
+  <AA_HexagelCore.label>六角凝胶核心</AA_HexagelCore.label>
   <!--EN: Plant huge anima pearl-->
-  <AA_HugeAnimaPearl.comps.0.useLabel>Plant huge anima pearl</AA_HugeAnimaPearl.comps.0.useLabel>
+  <AA_HugeAnimaPearl.comps.0.useLabel>种植巨大仙树珍珠</AA_HugeAnimaPearl.comps.0.useLabel>
   <!--EN: This huge anima pearl seems to be bursting with barely contained living energy. It can be planted and an anima tree will grow from it.-->
-  <AA_HugeAnimaPearl.description>This huge anima pearl seems to be bursting with barely contained living energy. It can be planted and an anima tree will grow from it.</AA_HugeAnimaPearl.description>
+  <AA_HugeAnimaPearl.description>这颗巨大的仙树珍珠仿佛满溢着几近喷薄的生命能量。将其种下后，便会生长出一棵新的仙树。</AA_HugeAnimaPearl.description>
   <!--EN: huge anima pearl-->
-  <AA_HugeAnimaPearl.label>huge anima pearl</AA_HugeAnimaPearl.label>
+  <AA_HugeAnimaPearl.label>巨大仙树珍珠</AA_HugeAnimaPearl.label>
   <!--EN: Very nutritive but the colour is more than a little unsettling.-->
-  <AA_NightMilk.description>Very nutritive but the colour is more than a little unsettling.</AA_NightMilk.description>
+  <AA_NightMilk.description>营养非常丰富，但那深沉的色泽实在让人心里发毛。</AA_NightMilk.description>
   <!--EN: night milk-->
-  <AA_NightMilk.label>night milk</AA_NightMilk.label>
+  <AA_NightMilk.label>夜奶</AA_NightMilk.label>
   <!--EN: This should never appear ingame. If it does, it's a bug-->
-  <AA_RandomBricks.description>This should never appear ingame. If it does, it's a bug</AA_RandomBricks.description>
+  <AA_RandomBricks.description>此物品绝不应在游戏中出现。如果你看到了它，那就是个漏洞。</AA_RandomBricks.description>
   <!--EN: random bricks-->
-  <AA_RandomBricks.label>random bricks</AA_RandomBricks.label>
+  <AA_RandomBricks.label>随机石砖</AA_RandomBricks.label>
   <!--EN: This should never appear ingame. If it does, it's a bug-->
-  <AA_RandomStones.description>This should never appear ingame. If it does, it's a bug</AA_RandomStones.description>
+  <AA_RandomStones.description>此物品绝不应在游戏中出现。如果你看到了它，那就是个漏洞。</AA_RandomStones.description>
   <!--EN: random stone-->
-  <AA_RandomStones.label>random stone</AA_RandomStones.label>
+  <AA_RandomStones.label>随机石块</AA_RandomStones.label>
   <!--EN: This is a clump of rotting organic matter. It has begun fermenting and reeks of rot and alcohol.-->
-  <AA_RottingMoundItem.description>This is a clump of rotting organic matter. It has begun fermenting and reeks of rot and alcohol.</AA_RottingMoundItem.description>
+  <AA_RottingMoundItem.description>这是一堆正在腐烂的有机物。它已经开始发酵，散发着浓烈的腐臭与酒精味。</AA_RottingMoundItem.description>
   <!--EN: fermented rotting mound-->
-  <AA_RottingMoundItem.label>fermented rotting mound</AA_RottingMoundItem.label>
+  <AA_RottingMoundItem.label>发酵腐殖堆</AA_RottingMoundItem.label>
   <!--EN: A weird iron based compound found in a fallen asteroid. Stronger than normal steel, but a terrible insulator.-->
-  <AA_SkySteel.description>A weird iron based compound found in a fallen asteroid. Stronger than normal steel, but a terrible insulator.</AA_SkySteel.description>
+  <AA_SkySteel.description>在坠落小行星中发现的奇异铁基化合物。比普通钢铁更坚固，但隔热性能极差。</AA_SkySteel.description>
   <!--EN: sky steel-->
-  <AA_SkySteel.label>sky steel</AA_SkySteel.label>
+  <AA_SkySteel.label>天钢</AA_SkySteel.label>
   <!--EN: This crystal can be refined in a chemfuel refinery into uranium.-->
-  <AA_UraniumCrystals.description>This crystal can be refined in a chemfuel refinery into uranium.</AA_UraniumCrystals.description>
+  <AA_UraniumCrystals.description>这种结晶可以在化合燃料精炼机中精炼成铀。</AA_UraniumCrystals.description>
   <!--EN: unrefined uranium crystals-->
-  <AA_UraniumCrystals.label>unrefined uranium crystals</AA_UraniumCrystals.label>
+  <AA_UraniumCrystals.label>未精炼铀结晶</AA_UraniumCrystals.label>
   <!--EN: This red tinged wood is oddly strong, and a sweet scent emanates from it. Less flammable than terrestrial wood, but quite ugly.-->
-  <GU_RedWood.description>This red tinged wood is oddly strong, and a sweet scent emanates from it. Less flammable than terrestrial wood, but quite ugly.</GU_RedWood.description>
+  <GU_RedWood.description>这种泛红的木材出奇坚固，还散发着一股甜香。虽然不如地球木材易燃，但长得相当丑陋。</GU_RedWood.description>
   <!--EN: red wood-->
-  <GU_RedWood.label>red wood</GU_RedWood.label>
+  <GU_RedWood.label>红木</GU_RedWood.label>
   <!--EN: red wooden-->
-  <GU_RedWood.stuffProps.stuffAdjective>red wooden</GU_RedWood.stuffProps.stuffAdjective>
+  <GU_RedWood.stuffProps.stuffAdjective>红木制</GU_RedWood.stuffProps.stuffAdjective>
   <!--EN: red wood log-->
-  <GU_RedWood.tools.0.label>red wood log</GU_RedWood.tools.0.label>
+  <GU_RedWood.tools.0.label>红木原木</GU_RedWood.tools.0.label>
 </LanguageData>

@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A creature known for its mighty elongated horns, the Shadow Charger is actually rather passive, their horns only being used upon provocation or during mating. Their name is derived from their aggression against potential rivals during mating season, where the females are seen charging and locking horns with each other to secure a mate. While they were once used as battle mounts due to their speed and ability to ram, nowadays they are mostly raised across the Rim for their creamy milk and abundant meat.\n\nSpecial abilities: Shadow chargers provide very good amounts of milk, and they can defend themselves much better than cows.-->
-  <AA_ShadowCharger.description>A creature known for its mighty elongated horns, the Shadow Charger is actually rather passive, their horns only being used upon provocation or during mating. Their name is derived from their aggression against potential rivals during mating season, where the females are seen charging and locking horns with each other to secure a mate. While they were once used as battle mounts due to their speed and ability to ram, nowadays they are mostly raised across the Rim for their creamy milk and abundant meat.\n\nSpecial abilities: Shadow chargers provide very good amounts of milk, and they can defend themselves much better than cows.</AA_ShadowCharger.description>
+  <AA_ShadowCharger.description>以威猛修长巨角著称的暗影冲锋兽其实性情相当温和，只有在受到挑衅或交配季节才会动用双角。它们的名字源于交配季对潜在竞争者的好斗习性——雌性会互相冲锋顶角以争夺配偶。虽然它们曾因速度与冲撞能力被用作战骑，但如今在边缘星域各地主要因其香浓的奶水与丰沛的肉类而被饲养。\n\n特殊能力：暗影冲锋兽产奶量相当可观，且自卫能力远胜普通奶牛。</AA_ShadowCharger.description>
   <!--EN: shadow charger-->
-  <AA_ShadowCharger.label>shadow charger</AA_ShadowCharger.label>
+  <AA_ShadowCharger.label>暗影冲锋兽</AA_ShadowCharger.label>
   <!--EN: horn-->
-  <AA_ShadowCharger.tools.0.label>horn</AA_ShadowCharger.tools.0.label>
+  <AA_ShadowCharger.tools.0.label>尖角</AA_ShadowCharger.tools.0.label>
   <!--EN: left hoof-->
-  <AA_ShadowCharger.tools.1.label>left hoof</AA_ShadowCharger.tools.1.label>
+  <AA_ShadowCharger.tools.1.label>左蹄</AA_ShadowCharger.tools.1.label>
   <!--EN: right hoof-->
-  <AA_ShadowCharger.tools.2.label>right hoof</AA_ShadowCharger.tools.2.label>
+  <AA_ShadowCharger.tools.2.label>右蹄</AA_ShadowCharger.tools.2.label>
   <!--EN: head-->
-  <AA_ShadowCharger.tools.4.label>head</AA_ShadowCharger.tools.4.label>
+  <AA_ShadowCharger.tools.4.label>头部</AA_ShadowCharger.tools.4.label>
 </LanguageData>

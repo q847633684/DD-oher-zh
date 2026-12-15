@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A narrow wardrobe that can hold up to 4 pieces of apparel.-->
-  <sbz_HangerShelf.description>A narrow wardrobe that can hold up to 4 pieces of apparel.</sbz_HangerShelf.description>
+  <sbz_HangerShelf.description>可容纳最多 4 件衣物的窄衣柜。</sbz_HangerShelf.description>
   <!--EN: narrow wardrobe-->
-  <sbz_HangerShelf.label>narrow wardrobe</sbz_HangerShelf.label>
+  <sbz_HangerShelf.label>窄衣柜</sbz_HangerShelf.label>
   <!--EN: A wardrobe that can hold up to 8 pieces of apparel.-->
-  <sbz_WideHangerShelf.description>A wardrobe that can hold up to 8 pieces of apparel.</sbz_WideHangerShelf.description>
+  <sbz_WideHangerShelf.description>可容纳最多 8 件衣物的衣柜。</sbz_WideHangerShelf.description>
   <!--EN: wardrobe-->
-  <sbz_WideHangerShelf.label>wardrobe</sbz_WideHangerShelf.label>
+  <sbz_WideHangerShelf.label>衣柜</sbz_WideHangerShelf.label>
 </LanguageData>

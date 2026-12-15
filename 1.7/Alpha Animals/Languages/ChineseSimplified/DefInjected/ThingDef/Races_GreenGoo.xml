@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: These amorphous, ambulatory masses of gelatinous fluid seem to be a mockery of life. Although they look like individuals, in reality they are part of a greater gelatinous superorganism, with only one objective: grow and expand.\n\nThey have been nicknamed green goo due to their ability to reproduce constantly, requiring very little sustenance, and quickly filling all available ecological niches. In the field of eschatology, a grey goo is an end-of-the-world scenario involving molecular nanotechnology in which out-of-control self-replicating robots consume all biomass while building more of themselves. A green goo scenario, however, involves biological self-replicating entities. NOTE: due to gameplay constraints, green goo will only self-replicate until the map holds 40 creatures, because I don't want to fry your computers. Note that asexual creatures can't be sterilized.-->
-  <AA_GreenGoo.description>These amorphous, ambulatory masses of gelatinous fluid seem to be a mockery of life. Although they look like individuals, in reality they are part of a greater gelatinous superorganism, with only one objective: grow and expand.\n\nThey have been nicknamed green goo due to their ability to reproduce constantly, requiring very little sustenance, and quickly filling all available ecological niches. In the field of eschatology, a grey goo is an end-of-the-world scenario involving molecular nanotechnology in which out-of-control self-replicating robots consume all biomass while building more of themselves. A green goo scenario, however, involves biological self-replicating entities. NOTE: due to gameplay constraints, green goo will only self-replicate until the map holds 40 creatures, because I don't want to fry your computers. Note that asexual creatures can't be sterilized.</AA_GreenGoo.description>
+  <AA_GreenGoo.description>这些无定形、能自主移动的凝胶状液体团块仿佛是对生命的拙劣模仿。虽然看似独立个体，但实际上它们属于一个更庞大凝胶超有机体的一部分，只有一个目标：生长与扩张。\n\n由于它们几乎不需要营养就能不断自我复制、迅速填满所有生态位，人们戏称其为“绿色粘液怪”。在末世论中，“灰蛊（grey goo）”指失控的分子纳米机器人吞噬所有生物质并不断复制自身的世界末日情景；而“绿蛊”则是指能够自我复制的生物实体。注意：出于游戏性能考虑，当本地图已有 40 只绿色粘液怪时它们会停止自我复制，毕竟我可不想烧坏你的电脑。另注：无性繁殖生物无法进行绝育手术。</AA_GreenGoo.description>
   <!--EN: green goo-->
-  <AA_GreenGoo.label>green goo</AA_GreenGoo.label>
+  <AA_GreenGoo.label>绿色粘液怪</AA_GreenGoo.label>
   <!--EN: tentacles-->
-  <AA_GreenGoo.tools.0.label>tentacles</AA_GreenGoo.tools.0.label>
+  <AA_GreenGoo.tools.0.label>触手</AA_GreenGoo.tools.0.label>
 </LanguageData>

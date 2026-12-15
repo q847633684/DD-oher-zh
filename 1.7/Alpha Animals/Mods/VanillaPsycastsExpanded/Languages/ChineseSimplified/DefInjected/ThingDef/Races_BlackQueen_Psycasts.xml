@@ -1,11 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A giant, genetically-engineered insectoid responsible for creating new spawn. A mother to the insects of the black hive, the black queen is incredibly aggressive and doesn't shy away from brutal combat. As massive as an adult thrumbo, the queen instils fear in most opponents. Her thick chitinous armour makes her hard to kill, whilst long, deadly blades can tear through plasteel shielding in seconds and cause grievous, infected wounds.\n\n<color=#E5E54C>Gameplay effect:</color> The Black Queen regenerates health and her physical attacks have a 95% chance to cause infections.-->
-  <AAVPE_BlackQueen.description>A giant, genetically-engineered insectoid responsible for creating new spawn. A mother to the insects of the black hive, the black queen is incredibly aggressive and doesn't shy away from brutal combat. As massive as an adult thrumbo, the queen instils fear in most opponents. Her thick chitinous armour makes her hard to kill, whilst long, deadly blades can tear through plasteel shielding in seconds and cause grievous, infected wounds.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; The Black Queen regenerates health and her physical attacks have a 95% chance to cause infections.</AAVPE_BlackQueen.description>
+  <AAVPE_BlackQueen.description>一种经基因工程改造的巨型虫族，负责孕育新的子嗣。作为黑巢虫群的母亲，黑巢虫后极具攻击性，从不回避残酷的战斗。体型堪比成年敲击兽，足以令大多数对手心生畏惧。厚重的几丁质护甲使她难以被击杀，而修长致命的利刃能在数秒内撕裂玻璃钢护盾，并造成严重的感染伤口。
+
+&lt;color=#E5E54C&gt;游戏效果：&lt;/color&gt;黑巢虫后会持续再生生命值，且其物理攻击有 95% 的概率引发感染。</AAVPE_BlackQueen.description>
   <!--EN: summoned black queen-->
-  <AAVPE_BlackQueen.label>summoned black queen</AAVPE_BlackQueen.label>
+  <AAVPE_BlackQueen.label>召唤的黑巢虫后</AAVPE_BlackQueen.label>
   <!--EN: infected mandibles-->
-  <AAVPE_BlackQueen.tools.0.label>infected mandibles</AAVPE_BlackQueen.tools.0.label>
+  <AAVPE_BlackQueen.tools.0.label>感染上颚</AAVPE_BlackQueen.tools.0.label>
   <!--EN: head-->
-  <AAVPE_BlackQueen.tools.1.label>head</AAVPE_BlackQueen.tools.1.label>
+  <AAVPE_BlackQueen.tools.1.label>头部</AAVPE_BlackQueen.tools.1.label>
 </LanguageData>

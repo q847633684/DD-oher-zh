@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: ray-hound-->
-  <AA_RayHound.label>ray-hound</AA_RayHound.label>
+  <AA_RayHound.label>电鳐猎犬</AA_RayHound.label>
   <!--EN: ray-hound lizardling-->
-  <AA_RayHound.lifeStages.0.label>ray-hound lizardling</AA_RayHound.lifeStages.0.label>
+  <AA_RayHound.lifeStages.0.label>电鳐幼蜥</AA_RayHound.lifeStages.0.label>
 </LanguageData>

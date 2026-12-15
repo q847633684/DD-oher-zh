@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: black scarab-->
-  <AA_BlackScarab.label>black scarab</AA_BlackScarab.label>
+  <AA_BlackScarab.label>黑巢圣甲虫</AA_BlackScarab.label>
   <!--EN: black spelopede-->
-  <AA_BlackSpelopede.label>black spelopede</AA_BlackSpelopede.label>
+  <AA_BlackSpelopede.label>黑巢洞穴蜈蚣</AA_BlackSpelopede.label>
   <!--EN: blackspider-->
-  <AA_BlackSpider.label>blackspider</AA_BlackSpider.label>
+  <AA_BlackSpider.label>黑巢巨蛛</AA_BlackSpider.label>
 </LanguageData>

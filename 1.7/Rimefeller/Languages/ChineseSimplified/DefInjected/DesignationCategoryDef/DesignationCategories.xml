@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Things for oil and plastic production.-->
-  <Rimefeller.description>Things for oil and plastic production.</Rimefeller.description>
+  <Rimefeller.description>用于石油开采与塑料生产的设施。</Rimefeller.description>
   <!--EN: Rimefeller-->
-  <Rimefeller.label>Rimefeller</Rimefeller.label>
+  <Rimefeller.label>边缘石油</Rimefeller.label>
 </LanguageData>

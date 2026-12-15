@@ -9,7 +9,7 @@
   <!--EN: filling water bottle from TargetA-->
   <DBHPackWaterBottle.reportString>用TargetA的水装满水瓶。</DBHPackWaterBottle.reportString>
   <!--EN: relieving in vac suit-->
-  <DBHRelieveInVacSuit.reportString>relieving in vac suit</DBHRelieveInVacSuit.reportString>
+  <DBHRelieveInVacSuit.reportString>正在宇航服内如厕。</DBHRelieveInVacSuit.reportString>
   <!--EN: stockpiling water from TargetA-->
   <DBHStockpileWaterBottles.reportString>储存来自TargetA的水。</DBHStockpileWaterBottles.reportString>
   <!--EN: draining TargetA-->

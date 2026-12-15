@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: aerofleet-->
-  <AA_Aerofleet.label>aerofleet</AA_Aerofleet.label>
+  <AA_Aerofleet.label>浮空水母</AA_Aerofleet.label>
   <!--EN: colossal aerofleet-->
-  <AA_ColossalAerofleet.label>colossal aerofleet</AA_ColossalAerofleet.label>
+  <AA_ColossalAerofleet.label>巨型浮空水母</AA_ColossalAerofleet.label>
 </LanguageData>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: shock goat-->
-  <AA_ShockGoat.label>shock goat</AA_ShockGoat.label>
+  <AA_ShockGoat.label>电击山羊</AA_ShockGoat.label>
   <!--EN: shock goat ewe-->
-  <AA_ShockGoat.labelFemale>shock goat ewe</AA_ShockGoat.labelFemale>
+  <AA_ShockGoat.labelFemale>母电击山羊</AA_ShockGoat.labelFemale>
   <!--EN: shock goat lamb-->
-  <AA_ShockGoat.lifeStages.0.label>shock goat lamb</AA_ShockGoat.lifeStages.0.label>
+  <AA_ShockGoat.lifeStages.0.label>电击山羊羔</AA_ShockGoat.lifeStages.0.label>
 </LanguageData>

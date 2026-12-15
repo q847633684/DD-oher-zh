@@ -1,45 +1,45 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: front right leg-->
-  <AA_SixEyedGoat.corePart.parts.10.customLabel>front right leg</AA_SixEyedGoat.corePart.parts.10.customLabel>
+  <AA_SixEyedGoat.corePart.parts.10.customLabel>右前腿</AA_SixEyedGoat.corePart.parts.10.customLabel>
   <!--EN: front right hoof-->
-  <AA_SixEyedGoat.corePart.parts.10.parts.0.customLabel>front right hoof</AA_SixEyedGoat.corePart.parts.10.parts.0.customLabel>
+  <AA_SixEyedGoat.corePart.parts.10.parts.0.customLabel>右前蹄</AA_SixEyedGoat.corePart.parts.10.parts.0.customLabel>
   <!--EN: rear left leg-->
-  <AA_SixEyedGoat.corePart.parts.11.customLabel>rear left leg</AA_SixEyedGoat.corePart.parts.11.customLabel>
+  <AA_SixEyedGoat.corePart.parts.11.customLabel>左后腿</AA_SixEyedGoat.corePart.parts.11.customLabel>
   <!--EN: rear left hoof-->
-  <AA_SixEyedGoat.corePart.parts.11.parts.0.customLabel>rear left hoof</AA_SixEyedGoat.corePart.parts.11.parts.0.customLabel>
+  <AA_SixEyedGoat.corePart.parts.11.parts.0.customLabel>左后蹄</AA_SixEyedGoat.corePart.parts.11.parts.0.customLabel>
   <!--EN: rear right leg-->
-  <AA_SixEyedGoat.corePart.parts.12.customLabel>rear right leg</AA_SixEyedGoat.corePart.parts.12.customLabel>
+  <AA_SixEyedGoat.corePart.parts.12.customLabel>右后腿</AA_SixEyedGoat.corePart.parts.12.customLabel>
   <!--EN: rear right hoof-->
-  <AA_SixEyedGoat.corePart.parts.12.parts.0.customLabel>rear right hoof</AA_SixEyedGoat.corePart.parts.12.parts.0.customLabel>
+  <AA_SixEyedGoat.corePart.parts.12.parts.0.customLabel>右后蹄</AA_SixEyedGoat.corePart.parts.12.parts.0.customLabel>
   <!--EN: left lung-->
-  <AA_SixEyedGoat.corePart.parts.3.customLabel>left lung</AA_SixEyedGoat.corePart.parts.3.customLabel>
+  <AA_SixEyedGoat.corePart.parts.3.customLabel>左肺</AA_SixEyedGoat.corePart.parts.3.customLabel>
   <!--EN: right lung-->
-  <AA_SixEyedGoat.corePart.parts.4.customLabel>right lung</AA_SixEyedGoat.corePart.parts.4.customLabel>
+  <AA_SixEyedGoat.corePart.parts.4.customLabel>右肺</AA_SixEyedGoat.corePart.parts.4.customLabel>
   <!--EN: left kidney-->
-  <AA_SixEyedGoat.corePart.parts.5.customLabel>left kidney</AA_SixEyedGoat.corePart.parts.5.customLabel>
+  <AA_SixEyedGoat.corePart.parts.5.customLabel>左肾</AA_SixEyedGoat.corePart.parts.5.customLabel>
   <!--EN: right kidney-->
-  <AA_SixEyedGoat.corePart.parts.6.customLabel>right kidney</AA_SixEyedGoat.corePart.parts.6.customLabel>
+  <AA_SixEyedGoat.corePart.parts.6.customLabel>右肾</AA_SixEyedGoat.corePart.parts.6.customLabel>
   <!--EN: first left eye-->
-  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.1.customLabel>first left eye</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.1.customLabel>
+  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.1.customLabel>左第一眼</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.1.customLabel>
   <!--EN: first right eye-->
-  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.2.customLabel>first right eye</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.2.customLabel>
+  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.2.customLabel>右第一眼</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.2.customLabel>
   <!--EN: second left eye-->
-  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.3.customLabel>second left eye</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.3.customLabel>
+  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.3.customLabel>左第二眼</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.3.customLabel>
   <!--EN: second right eye-->
-  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.4.customLabel>second right eye</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.4.customLabel>
+  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.4.customLabel>右第二眼</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.4.customLabel>
   <!--EN: third left eye-->
-  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.5.customLabel>third left eye</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.5.customLabel>
+  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.5.customLabel>左第三眼</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.5.customLabel>
   <!--EN: third right eye-->
-  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.6.customLabel>third right eye</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.6.customLabel>
+  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.6.customLabel>右第三眼</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.6.customLabel>
   <!--EN: left ear-->
-  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.7.customLabel>left ear</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.7.customLabel>
+  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.7.customLabel>左耳</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.7.customLabel>
   <!--EN: right ear-->
-  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.8.customLabel>right ear</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.8.customLabel>
+  <AA_SixEyedGoat.corePart.parts.8.parts.0.parts.8.customLabel>右耳</AA_SixEyedGoat.corePart.parts.8.parts.0.parts.8.customLabel>
   <!--EN: front left leg-->
-  <AA_SixEyedGoat.corePart.parts.9.customLabel>front left leg</AA_SixEyedGoat.corePart.parts.9.customLabel>
+  <AA_SixEyedGoat.corePart.parts.9.customLabel>左前腿</AA_SixEyedGoat.corePart.parts.9.customLabel>
   <!--EN: front left hoof-->
-  <AA_SixEyedGoat.corePart.parts.9.parts.0.customLabel>front left hoof</AA_SixEyedGoat.corePart.parts.9.parts.0.customLabel>
+  <AA_SixEyedGoat.corePart.parts.9.parts.0.customLabel>左前蹄</AA_SixEyedGoat.corePart.parts.9.parts.0.customLabel>
   <!--EN: six eyed goat-->
-  <AA_SixEyedGoat.label>six eyed goat</AA_SixEyedGoat.label>
+  <AA_SixEyedGoat.label>六眼山羊</AA_SixEyedGoat.label>
 </LanguageData>

@@ -3,9 +3,9 @@
   <!--EN: Category-->
   <Category>分类</Category>
   <!--EN: Pawns will clean around this bench-->
-  <DoCleanCompToggleDescActive>殖民者就座前会清洁该工作台周围区域。</DoCleanCompToggleDescActive>
+  <DoCleanCompToggleDescActive>殖民者使用该工作台前会清洁其周围区域。</DoCleanCompToggleDescActive>
   <!--EN: Pawns will NOT clean around this bench-->
-  <DoCleanCompToggleDescInactive>殖民者就座前不会清洁该工作台周围区域。</DoCleanCompToggleDescInactive>
+  <DoCleanCompToggleDescInactive>殖民者使用该工作台前不会清洁其周围区域。</DoCleanCompToggleDescInactive>
   <!--EN: Clean around this bench-->
   <DoCleanCompToggleLabel>清洁</DoCleanCompToggleLabel>
   <!--EN: Unload-->
@@ -97,7 +97,7 @@
   <!--EN: Pawns are encouraged to haul ingredients for a bill to a stockpile-->
   <hauling_over_bills_label>殖民者制作清单时会优先搬运一整堆原材料</hauling_over_bills_label>
   <!--EN: When working on a bill, pawns will prefer hauling ingredients to a stockpile, instead of taking a small fraction, required for a recipe-->
-  <hauling_over_bills_note>殖民者制作时会优先搬运一整堆材料, 而非仅取用制作所需的少量材料。</hauling_over_bills_note>
+  <hauling_over_bills_note>殖民者制作时会优先搬运一整堆材料，而非仅取用制作所需的少量材料。</hauling_over_bills_note>
   <!--EN: Allow to take any drugs from inventory-->
   <ingest_any_drugs_label>可直接使用货物栏中的药物</ingest_any_drugs_label>
   <!--EN: If it's ingestible, it should be possible to eat it without dropping on the ground-->

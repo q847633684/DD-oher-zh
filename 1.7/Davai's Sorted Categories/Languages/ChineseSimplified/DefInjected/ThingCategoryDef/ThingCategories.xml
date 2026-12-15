@@ -1,33 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: animal feed-->
-  <DavaiAnimalFeed.label>animal feed</DavaiAnimalFeed.label>
+  <DavaiAnimalFeed.label>动物饲料</DavaiAnimalFeed.label>
   <!--EN: caravan food-->
-  <DavaiCaravanFood.label>caravan food</DavaiCaravanFood.label>
+  <DavaiCaravanFood.label>远行队食物</DavaiCaravanFood.label>
   <!--EN: cigarettes-->
-  <DavaiCigarettes.label>cigarettes</DavaiCigarettes.label>
+  <DavaiCigarettes.label>香烟</DavaiCigarettes.label>
   <!--EN: components-->
-  <DavaiComponents.label>components</DavaiComponents.label>
+  <DavaiComponents.label>零部件</DavaiComponents.label>
   <!--EN: Draughts-->
-  <DavaiDraughts.label>Draughts</DavaiDraughts.label>
+  <DavaiDraughts.label>合剂</DavaiDraughts.label>
   <!--EN: drinks-->
-  <DavaiDrinks.label>drinks</DavaiDrinks.label>
+  <DavaiDrinks.label>饮品</DavaiDrinks.label>
   <!--EN: hard-->
-  <DavaiHardDrugs.label>hard</DavaiHardDrugs.label>
+  <DavaiHardDrugs.label>烈性药物</DavaiHardDrugs.label>
   <!--EN: medical-->
-  <DavaiMedicalDrugs.label>medical</DavaiMedicalDrugs.label>
+  <DavaiMedicalDrugs.label>医用药物</DavaiMedicalDrugs.label>
   <!--EN: milk-->
-  <DavaiMilk.label>milk</DavaiMilk.label>
+  <DavaiMilk.label>奶类</DavaiMilk.label>
   <!--EN: nasty meat-->
-  <DavaiNastyMeat.label>nasty meat</DavaiNastyMeat.label>
+  <DavaiNastyMeat.label>令人作呕的肉</DavaiNastyMeat.label>
   <!--EN: raw tasty-->
-  <DavaiRawTasty.label>raw tasty</DavaiRawTasty.label>
+  <DavaiRawTasty.label>美味生食</DavaiRawTasty.label>
   <!--EN: semi-manufactures-->
-  <DavaiSemimanufactures.label>semi-manufactures</DavaiSemimanufactures.label>
+  <DavaiSemimanufactures.label>半成品</DavaiSemimanufactures.label>
   <!--EN: sera-->
-  <DavaiSera.label>sera</DavaiSera.label>
+  <DavaiSera.label>血清</DavaiSera.label>
   <!--EN: social-->
-  <DavaiSocialDrugs.label>social</DavaiSocialDrugs.label>
+  <DavaiSocialDrugs.label>社交药物</DavaiSocialDrugs.label>
   <!--EN: sweets-->
-  <DavaiSweets.label>sweets</DavaiSweets.label>
+  <DavaiSweets.label>甜食</DavaiSweets.label>
 </LanguageData>

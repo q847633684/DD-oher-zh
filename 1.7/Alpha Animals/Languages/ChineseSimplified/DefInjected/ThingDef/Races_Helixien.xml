@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Helixien Slug is a genetically modified strain of the Leopard Slug, intended as a fast corpse disposal aid. Aside from the obvious size alteration, the Helixien constantly secretes a foul-smelling, corrosive gas that produces an uncomfortable, itchy sensation in living beings. This gas is mostly harmless, unless it comes into contact with decaying organic matter: it greatly accelerates corpse rotting, liberating a black putrid liquid known as "purge fluid" or corpse bile. The helixien happily feeds on this liquid sludge, although it can also feed on other organic matter if needed.\n\nThe sight of a Helixien Slug is quite revolting, and watching one wallowing in a pile of human corpses is, to say the least, a deeply traumatizing experience.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_Helixien.description>The Helixien Slug is a genetically modified strain of the Leopard Slug, intended as a fast corpse disposal aid. Aside from the obvious size alteration, the Helixien constantly secretes a foul-smelling, corrosive gas that produces an uncomfortable, itchy sensation in living beings. This gas is mostly harmless, unless it comes into contact with decaying organic matter: it greatly accelerates corpse rotting, liberating a black putrid liquid known as "purge fluid" or corpse bile. The helixien happily feeds on this liquid sludge, although it can also feed on other organic matter if needed.\n\nThe sight of a Helixien Slug is quite revolting, and watching one wallowing in a pile of human corpses is, to say the least, a deeply traumatizing experience.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Helixien.description>
+  <AA_Helixien.description>螺旋蛞蝓是豹纹蛞蝓的基因改造品系，原本旨在充当快速尸体处理帮手。除了显而易见的体型剧增外，螺旋蛞蝓还会不断分泌一种恶臭的腐蚀性气体，令活体生物感到难受发痒。这种气体大体无害，但一旦接触腐烂有机物，便会极大加速尸体腐败，释放出被称为“净化液”或尸胆汁的黑色腐臭液体。螺旋蛞蝓乐于吸食这种液态淤泥，不过必要时也能食用其他有机物。\n\n螺旋蛞蝓的模样令人作呕，亲眼目睹一只在人类尸堆里打滚，说得轻点，也是一场足以留下深刻心理阴影的经历。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_Helixien.description>
   <!--EN: helixien-->
-  <AA_Helixien.label>helixien</AA_Helixien.label>
+  <AA_Helixien.label>螺旋蛞蝓</AA_Helixien.label>
   <!--EN: body-->
-  <AA_Helixien.tools.0.label>body</AA_Helixien.tools.0.label>
+  <AA_Helixien.tools.0.label>躯体</AA_Helixien.tools.0.label>
 </LanguageData>

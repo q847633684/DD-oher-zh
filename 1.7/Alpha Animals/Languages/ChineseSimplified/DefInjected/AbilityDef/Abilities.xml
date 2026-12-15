@@ -1,99 +1,99 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Spit a glob of acidic bile that causes periodic acid burns for a long time.-->
-  <AA_AcidBolt.description>Spit a glob of acidic bile that causes periodic acid burns for a long time.</AA_AcidBolt.description>
+  <AA_AcidBolt.description>吐出一团酸性胆汁，在很长一段时间内持续造成酸液灼伤。</AA_AcidBolt.description>
   <!--EN: acidic spit-->
-  <AA_AcidBolt.label>acidic spit</AA_AcidBolt.label>
+  <AA_AcidBolt.label>酸液喷吐</AA_AcidBolt.label>
   <!--EN: Spew a corrosive, acidic bile that melts through armor and flesh, leaving a sizzling trail of destruction.-->
-  <AA_AcidicVomit.description>Spew a corrosive, acidic bile that melts through armor and flesh, leaving a sizzling trail of destruction.</AA_AcidicVomit.description>
+  <AA_AcidicVomit.description>喷出一股腐蚀性酸性胆汁，熔穿护甲与血肉，留下一道滋滋作响的毁灭痕迹。</AA_AcidicVomit.description>
   <!--EN: acidic vomit-->
-  <AA_AcidicVomit.label>acidic vomit</AA_AcidicVomit.label>
+  <AA_AcidicVomit.label>酸液呕吐</AA_AcidicVomit.label>
   <!--EN: Throw a web of sticky silk that can stun its target and cause periodic acid burns.-->
-  <AA_AcidicWeb.description>Throw a web of sticky silk that can stun its target and cause periodic acid burns.</AA_AcidicWeb.description>
+  <AA_AcidicWeb.description>喷射一张黏性蛛网，可击晕目标并持续造成酸液灼伤。</AA_AcidicWeb.description>
   <!--EN: acidic 'lisk web-->
-  <AA_AcidicWeb.label>acidic 'lisk web</AA_AcidicWeb.label>
+  <AA_AcidicWeb.label>酸性蛛网</AA_AcidicWeb.label>
   <!--EN: Throw three quills characterized by microscopic, backward-facing barbs that make them difficult to remove once embedded in flesh.-->
-  <AA_BarbedQuills.description>Throw three quills characterized by microscopic, backward-facing barbs that make them difficult to remove once embedded in flesh.</AA_BarbedQuills.description>
+  <AA_BarbedQuills.description>发射三根带有微观倒钩的尖刺，一旦刺入血肉便极难拔出。</AA_BarbedQuills.description>
   <!--EN: barbed quills-->
-  <AA_BarbedQuills.label>barbed quills</AA_BarbedQuills.label>
+  <AA_BarbedQuills.label>倒钩尖刺</AA_BarbedQuills.label>
   <!--EN: Spit a glob of venom that burns flesh and increases toxic buildup in the target. Very effective against mechanoids.-->
-  <AA_BlackHiveBolt.description>Spit a glob of venom that burns flesh and increases toxic buildup in the target. Very effective against mechanoids.</AA_BlackHiveBolt.description>
+  <AA_BlackHiveBolt.description>吐出一团毒液，灼烧血肉并增加目标的毒素积累。对机械族极其有效。</AA_BlackHiveBolt.description>
   <!--EN: vile spit-->
-  <AA_BlackHiveBolt.label>vile spit</AA_BlackHiveBolt.label>
+  <AA_BlackHiveBolt.label>剧毒喷吐</AA_BlackHiveBolt.label>
   <!--EN: Hurl a massive, psychically-charged rock that crackles with energy, exploding on impact and sending shockwaves through the air.-->
-  <AA_Bullet_Rock.description>Hurl a massive, psychically-charged rock that crackles with energy, exploding on impact and sending shockwaves through the air.</AA_Bullet_Rock.description>
+  <AA_Bullet_Rock.description>投掷一块蕴含灵能的巨石，噼啪作响的能量在撞击时猛烈爆炸，激起席卷空气的冲击波。</AA_Bullet_Rock.description>
   <!--EN: psy-charged rock-->
-  <AA_Bullet_Rock.label>psy-charged rock</AA_Bullet_Rock.label>
+  <AA_Bullet_Rock.label>灵能充能巨石</AA_Bullet_Rock.label>
   <!--EN: Launch a venomous barb that pierces flesh and delivers a potent toxin.-->
-  <AA_Bullet_VenomBarb.description>Launch a venomous barb that pierces flesh and delivers a potent toxin.</AA_Bullet_VenomBarb.description>
+  <AA_Bullet_VenomBarb.description>发射一根剧毒倒刺，穿透血肉并注入强效毒素。</AA_Bullet_VenomBarb.description>
   <!--EN: venomous barb-->
-  <AA_Bullet_VenomBarb.label>venomous barb</AA_Bullet_VenomBarb.label>
+  <AA_Bullet_VenomBarb.label>剧毒倒刺</AA_Bullet_VenomBarb.label>
   <!--EN: Launch a venomous barb that pierces flesh and delivers a potent toxin.-->
-  <AA_Bullet_VenomBarb_Minor.description>Launch a venomous barb that pierces flesh and delivers a potent toxin.</AA_Bullet_VenomBarb_Minor.description>
+  <AA_Bullet_VenomBarb_Minor.description>发射一根剧毒倒刺，穿透血肉并注入强效毒素。</AA_Bullet_VenomBarb_Minor.description>
   <!--EN: venomous barb-->
-  <AA_Bullet_VenomBarb_Minor.label>venomous barb</AA_Bullet_VenomBarb_Minor.label>
+  <AA_Bullet_VenomBarb_Minor.label>剧毒倒刺</AA_Bullet_VenomBarb_Minor.label>
   <!--EN: Fire a bolt of concentrated dark energy that burns everything it touches.-->
-  <AA_DarkBolt.description>Fire a bolt of concentrated dark energy that burns everything it touches.</AA_DarkBolt.description>
+  <AA_DarkBolt.description>发射一束浓缩的暗影能量，灼烧所触及的一切。</AA_DarkBolt.description>
   <!--EN: dark bolt-->
-  <AA_DarkBolt.label>dark bolt</AA_DarkBolt.label>
+  <AA_DarkBolt.label>暗影箭</AA_DarkBolt.label>
   <!--EN: Unleash a searing electric bolt that scorches flesh and leaves the air crackling with residual heat.-->
-  <AA_ElectricBolt.description>Unleash a searing electric bolt that scorches flesh and leaves the air crackling with residual heat.</AA_ElectricBolt.description>
+  <AA_ElectricBolt.description>释放一道炽热的电流箭，焦灼血肉，并在空气中留下噼啪作响的余热。</AA_ElectricBolt.description>
   <!--EN: electric bolt-->
-  <AA_ElectricBolt.label>electric bolt</AA_ElectricBolt.label>
+  <AA_ElectricBolt.label>电流箭</AA_ElectricBolt.label>
   <!--EN: Spit a glob of self-igniting fluid that burns its target.-->
-  <AA_FireSpit.description>Spit a glob of self-igniting fluid that burns its target.</AA_FireSpit.description>
+  <AA_FireSpit.description>吐出一团自燃液体，灼烧目标。</AA_FireSpit.description>
   <!--EN: fire spit-->
-  <AA_FireSpit.label>fire spit</AA_FireSpit.label>
+  <AA_FireSpit.label>烈焰喷吐</AA_FireSpit.label>
   <!--EN: Throw a web of sticky silk that can stun its target and cause burns.-->
-  <AA_FireWeb.description>Throw a web of sticky silk that can stun its target and cause burns.</AA_FireWeb.description>
+  <AA_FireWeb.description>喷射一张黏性蛛网，可击晕目标并造成烧伤。</AA_FireWeb.description>
   <!--EN: fire 'lisk web-->
-  <AA_FireWeb.label>fire 'lisk web</AA_FireWeb.label>
+  <AA_FireWeb.label>烈焰蛛网</AA_FireWeb.label>
   <!--EN: Exhale a cone of superheated flame that ignites flammable objects and scorches anything caught in its path.-->
-  <AA_FlameBreathAnimated.description>Exhale a cone of superheated flame that ignites flammable objects and scorches anything caught in its path.</AA_FlameBreathAnimated.description>
+  <AA_FlameBreathAnimated.description>喷出一道扇形的炽热烈焰，点燃易燃物并灼烧路径上的一切。</AA_FlameBreathAnimated.description>
   <!--EN: flame breath-->
-  <AA_FlameBreathAnimated.label>flame breath</AA_FlameBreathAnimated.label>
+  <AA_FlameBreathAnimated.label>烈焰吐息</AA_FlameBreathAnimated.label>
   <!--EN: Fire a chilling frost bolt that freezes flesh on contact and slows the target with frostbite.-->
-  <AA_FrostBolt.description>Fire a chilling frost bolt that freezes flesh on contact and slows the target with frostbite.</AA_FrostBolt.description>
+  <AA_FrostBolt.description>发射一束凛冽的寒霜箭，接触瞬间冻结血肉并以冻伤减速目标。</AA_FrostBolt.description>
   <!--EN: frost bolt-->
-  <AA_FrostBolt.label>frost bolt</AA_FrostBolt.label>
+  <AA_FrostBolt.label>寒霜箭</AA_FrostBolt.label>
   <!--EN: Throw a web of sticky silk that can stun its target and cause frostbite wounds.-->
-  <AA_FrostWeb.description>Throw a web of sticky silk that can stun its target and cause frostbite wounds.</AA_FrostWeb.description>
+  <AA_FrostWeb.description>喷射一张黏性蛛网，可击晕目标并造成冻伤。</AA_FrostWeb.description>
   <!--EN: frost 'lisk web-->
-  <AA_FrostWeb.label>frost 'lisk web</AA_FrostWeb.label>
+  <AA_FrostWeb.label>寒霜蛛网</AA_FrostWeb.label>
   <!--EN: Emit a melting gaze that causes flesh and armor to blister and liquefy under intense, focused heat.-->
-  <AA_GazeAttack.description>Emit a melting gaze that causes flesh and armor to blister and liquefy under intense, focused heat.</AA_GazeAttack.description>
+  <AA_GazeAttack.description>释放熔解凝视，在高度聚焦的炽热高温下令血肉与护甲起泡液化。</AA_GazeAttack.description>
   <!--EN: gaze attack-->
-  <AA_GazeAttack.label>gaze attack</AA_GazeAttack.label>
+  <AA_GazeAttack.label>凝视攻击</AA_GazeAttack.label>
   <!--EN: Spit a volatile glob that sticks to surfaces and detonates moments later in a burst of searing heat.-->
-  <AA_IncendiaryMote.description>Spit a volatile glob that sticks to surfaces and detonates moments later in a burst of searing heat.</AA_IncendiaryMote.description>
+  <AA_IncendiaryMote.description>吐出一团挥发性黏液，附着在表面并于片刻后在一阵炽热爆裂中引爆。</AA_IncendiaryMote.description>
   <!--EN: thermal detonating spit-->
-  <AA_IncendiaryMote.label>thermal detonating spit</AA_IncendiaryMote.label>
+  <AA_IncendiaryMote.label>热能爆裂喷吐</AA_IncendiaryMote.label>
   <!--EN: Fire a concentrated burst of pink laser energy that sears through targets with precision and speed.-->
-  <AA_LaserBullet.description>Fire a concentrated burst of pink laser energy that sears through targets with precision and speed.</AA_LaserBullet.description>
+  <AA_LaserBullet.description>发射一束集中的粉色激光能量，以极高的精度和速度灼穿目标。</AA_LaserBullet.description>
   <!--EN: laser burst-->
-  <AA_LaserBullet.label>laser burst</AA_LaserBullet.label>
+  <AA_LaserBullet.label>激光脉冲</AA_LaserBullet.label>
   <!--EN: Fire a volley of ionized plasma projectiles. Mainly used defensively.-->
-  <AA_Plasma.description>Fire a volley of ionized plasma projectiles. Mainly used defensively.</AA_Plasma.description>
+  <AA_Plasma.description>齐射一轮电离等离子弹，主要用于防御。</AA_Plasma.description>
   <!--EN: quad tesla cannon-->
-  <AA_Plasma.label>quad tesla cannon</AA_Plasma.label>
+  <AA_Plasma.label>四联特斯拉炮</AA_Plasma.label>
   <!--EN: Spit a glob of venomous bile that increases toxic buildup in the target.-->
-  <AA_PoisonBolt.description>Spit a glob of venomous bile that increases toxic buildup in the target.</AA_PoisonBolt.description>
+  <AA_PoisonBolt.description>吐出一团剧毒胆汁，增加目标的毒素积累。</AA_PoisonBolt.description>
   <!--EN: venomous spit-->
-  <AA_PoisonBolt.label>venomous spit</AA_PoisonBolt.label>
+  <AA_PoisonBolt.label>毒液喷吐</AA_PoisonBolt.label>
   <!--EN: Throw three quills characterized by microscopic, backward-facing barbs that make them difficult to remove once embedded in flesh.-->
-  <AA_Quill.description>Throw three quills characterized by microscopic, backward-facing barbs that make them difficult to remove once embedded in flesh.</AA_Quill.description>
+  <AA_Quill.description>发射三根带有微观倒钩的尖刺，一旦刺入血肉便极难拔出。</AA_Quill.description>
   <!--EN: barbed quills-->
-  <AA_Quill.label>barbed quills</AA_Quill.label>
+  <AA_Quill.label>倒钩尖刺</AA_Quill.label>
   <!--EN: Launch a venomous barb that pierces flesh and delivers a potent toxin.-->
-  <AA_RedPoisonBolt.description>Launch a venomous barb that pierces flesh and delivers a potent toxin.</AA_RedPoisonBolt.description>
+  <AA_RedPoisonBolt.description>发射一根剧毒倒刺，穿透血肉并注入强效毒素。</AA_RedPoisonBolt.description>
   <!--EN: venomous barb-->
-  <AA_RedPoisonBolt.label>venomous barb</AA_RedPoisonBolt.label>
+  <AA_RedPoisonBolt.label>剧毒倒刺</AA_RedPoisonBolt.label>
   <!--EN: Throw a web of sticky silk that can stun its target.-->
-  <AA_Web.description>Throw a web of sticky silk that can stun its target.</AA_Web.description>
+  <AA_Web.description>喷射一张黏性蛛网，可击晕目标。</AA_Web.description>
   <!--EN: 'lisk web-->
-  <AA_Web.label>'lisk web</AA_Web.label>
+  <AA_Web.label>狂野蛛网</AA_Web.label>
   <!--EN: Release a powerful blast of wind that causes blunt force trauma.-->
-  <AA_WindBolt.description>Release a powerful blast of wind that causes blunt force trauma.</AA_WindBolt.description>
+  <AA_WindBolt.description>释放一股强劲的狂风冲击，造成钝击创伤。</AA_WindBolt.description>
   <!--EN: wind blast-->
-  <AA_WindBolt.label>wind blast</AA_WindBolt.label>
+  <AA_WindBolt.label>狂风冲击</AA_WindBolt.label>
 </LanguageData>

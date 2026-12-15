@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: first tentacle-->
-  <AA_FlyTrap.corePart.parts.4.customLabel>first tentacle</AA_FlyTrap.corePart.parts.4.customLabel>
+  <AA_FlyTrap.corePart.parts.4.customLabel>第一触手</AA_FlyTrap.corePart.parts.4.customLabel>
   <!--EN: second tentacle-->
-  <AA_FlyTrap.corePart.parts.5.customLabel>second tentacle</AA_FlyTrap.corePart.parts.5.customLabel>
+  <AA_FlyTrap.corePart.parts.5.customLabel>第二触手</AA_FlyTrap.corePart.parts.5.customLabel>
   <!--EN: third tentacle-->
-  <AA_FlyTrap.corePart.parts.6.customLabel>third tentacle</AA_FlyTrap.corePart.parts.6.customLabel>
+  <AA_FlyTrap.corePart.parts.6.customLabel>第三触手</AA_FlyTrap.corePart.parts.6.customLabel>
   <!--EN: flytrap body-->
-  <AA_FlyTrap.label>flytrap body</AA_FlyTrap.label>
+  <AA_FlyTrap.label>捕蝇草躯体</AA_FlyTrap.label>
 </LanguageData>

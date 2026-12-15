@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Someone once thought that creating supersized spiders for synthread-web production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Dunealisk is a mutant variation of the Feralisk that has adapted to extremely hot climates.\n\nDunealisks attack by throwing spider webs at their prey. These huge webs stun and burn anyone they touch, allowing the Dunealisk to close in and finish the kill with their fearsome venom laced fangs.-->
-  <AA_Dunealisk.description>Someone once thought that creating supersized spiders for synthread-web production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Dunealisk is a mutant variation of the Feralisk that has adapted to extremely hot climates.\n\nDunealisks attack by throwing spider webs at their prey. These huge webs stun and burn anyone they touch, allowing the Dunealisk to close in and finish the kill with their fearsome venom laced fangs.</AA_Dunealisk.description>
+  <AA_Dunealisk.description>曾有人觉得制造巨型蜘蛛来生产合成纤维蛛网是个好主意。如今他们的母星已沦为死寂的弹珠世界——一颗被原子烈火彻底净化的星球。沙丘蛛是狂野蛛的变异种，适应了酷热气候。\n\n沙丘蛛会向猎物喷吐蛛网进行攻击。这些巨大的蛛网会击晕并灼伤任何触碰到的目标，让沙丘蛛得以逼近并用骇人的毒牙终结猎物。</AA_Dunealisk.description>
   <!--EN: dunealisk-->
-  <AA_Dunealisk.label>dunealisk</AA_Dunealisk.label>
+  <AA_Dunealisk.label>沙丘蛛</AA_Dunealisk.label>
   <!--EN: left first leg-->
-  <AA_Dunealisk.tools.0.label>left first leg</AA_Dunealisk.tools.0.label>
+  <AA_Dunealisk.tools.0.label>左前肢</AA_Dunealisk.tools.0.label>
   <!--EN: right first leg-->
-  <AA_Dunealisk.tools.1.label>right first leg</AA_Dunealisk.tools.1.label>
+  <AA_Dunealisk.tools.1.label>右前肢</AA_Dunealisk.tools.1.label>
   <!--EN: head-->
-  <AA_Dunealisk.tools.3.label>head</AA_Dunealisk.tools.3.label>
+  <AA_Dunealisk.tools.3.label>头部</AA_Dunealisk.tools.3.label>
   <!--EN: AA_ClutchmotherNotTameable-->
   <AA_DunealiskClutchMother.comps.1.message>AA_ClutchmotherNotTameable</AA_DunealiskClutchMother.comps.1.message>
   <!--EN: Someone once thought that creating supersized spiders for synthread-web production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Dunealisk is a mutant variation of the Feralisk that has adapted to extremely hot climates.\n\nDunealisks attack by throwing spider webs at their prey. These huge webs stun and burn anyone they touch, allowing the Dunealisk to close in and finish the kill with their fearsome venom laced fangs.\n\nThis Dunealisk seems to be of much larger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.-->
-  <AA_DunealiskClutchMother.description>Someone once thought that creating supersized spiders for synthread-web production was a good idea. Their home planet is now reduced to a Marble World; a world completely purged by atomic fire. The Dunealisk is a mutant variation of the Feralisk that has adapted to extremely hot climates.\n\nDunealisks attack by throwing spider webs at their prey. These huge webs stun and burn anyone they touch, allowing the Dunealisk to close in and finish the kill with their fearsome venom laced fangs.\n\nThis Dunealisk seems to be of much larger size than usual, and is carrying a clutch of eggs on its back. This sounds like a recipe for disaster if not dealt with quickly.</AA_DunealiskClutchMother.description>
+  <AA_DunealiskClutchMother.description>曾有人觉得制造巨型蜘蛛来生产合成纤维蛛网是个好主意。如今他们的母星已沦为死寂的弹珠世界——一颗被原子烈火彻底净化的星球。沙丘蛛是狂野蛛的变异种，适应了酷热气候。\n\n沙丘蛛会向猎物喷吐蛛网进行攻击。这些巨大的蛛网会击晕并灼伤任何触碰到的目标，让沙丘蛛得以逼近并用骇人的毒牙终结猎物。\n\n这只沙丘蛛的体型远超寻常，背上还驮着一窝蛛卵。若不迅速处理，必将酿成大祸。</AA_DunealiskClutchMother.description>
   <!--EN: dunealisk clutch mother-->
-  <AA_DunealiskClutchMother.label>dunealisk clutch mother</AA_DunealiskClutchMother.label>
+  <AA_DunealiskClutchMother.label>沙丘蛛母</AA_DunealiskClutchMother.label>
   <!--EN: left first leg-->
-  <AA_DunealiskClutchMother.tools.0.label>left first leg</AA_DunealiskClutchMother.tools.0.label>
+  <AA_DunealiskClutchMother.tools.0.label>左前肢</AA_DunealiskClutchMother.tools.0.label>
   <!--EN: right first leg-->
-  <AA_DunealiskClutchMother.tools.1.label>right first leg</AA_DunealiskClutchMother.tools.1.label>
+  <AA_DunealiskClutchMother.tools.1.label>右前肢</AA_DunealiskClutchMother.tools.1.label>
   <!--EN: head-->
-  <AA_DunealiskClutchMother.tools.3.label>head</AA_DunealiskClutchMother.tools.3.label>
+  <AA_DunealiskClutchMother.tools.3.label>头部</AA_DunealiskClutchMother.tools.3.label>
 </LanguageData>

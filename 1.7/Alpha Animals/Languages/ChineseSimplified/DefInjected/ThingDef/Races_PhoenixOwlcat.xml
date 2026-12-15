@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A genetically modified feline with avian characteristics, the Phoenix Owlcat was created as a durable alternative to fragile baseline cats. A loyal companion that isn't so easily hunted and slaughtered by the hostile lifeforms present on the planets of the Rim.\n\nThe ancient popular folklore of cats having nine lives was used as a pattern to create the Phoenix Owlcat: a swarm of powerful mechanites in its bloodstream is capable of saving it from up to 9 lethal wounds before being lost to decoherence.\n\nRW animal graphic inspired by original creation by RobtheDoodler (check his Deviant Art page at https://www.deviantart.com/robthedoodler!).-->
-  <AA_PhoenixOwlcat.description>A genetically modified feline with avian characteristics, the Phoenix Owlcat was created as a durable alternative to fragile baseline cats. A loyal companion that isn't so easily hunted and slaughtered by the hostile lifeforms present on the planets of the Rim.\n\nThe ancient popular folklore of cats having nine lives was used as a pattern to create the Phoenix Owlcat: a swarm of powerful mechanites in its bloodstream is capable of saving it from up to 9 lethal wounds before being lost to decoherence.\n\nRW animal graphic inspired by original creation by RobtheDoodler (check his Deviant Art page at https://www.deviantart.com/robthedoodler!).</AA_PhoenixOwlcat.description>
+  <AA_PhoenixOwlcat.description>凤凰枭猫是一种兼具鸟类特征的基因改造猫科动物，最初被创造出来作为脆弱普通家猫的耐用替代品——一位不会轻易被边缘星球上的敌对生物猎杀的忠诚伙伴。\n\n古老民间传说中“猫有九命”的说法被用作凤凰枭猫的设计蓝图：其血液中潜藏的一群强效纳米体能够在失效解相干前，最多替它挡下 9 次致命伤。\n\n《边缘世界》动物贴图灵感源自 RobtheDoodler 的原创作品（欢迎访问他的 DeviantArt 主页：https://www.deviantart.com/robthedoodler）。</AA_PhoenixOwlcat.description>
   <!--EN: phoenix owlcat-->
-  <AA_PhoenixOwlcat.label>phoenix owlcat</AA_PhoenixOwlcat.label>
+  <AA_PhoenixOwlcat.label>凤凰枭猫</AA_PhoenixOwlcat.label>
   <!--EN: left claw-->
-  <AA_PhoenixOwlcat.tools.0.label>left claw</AA_PhoenixOwlcat.tools.0.label>
+  <AA_PhoenixOwlcat.tools.0.label>左爪</AA_PhoenixOwlcat.tools.0.label>
   <!--EN: right claw-->
-  <AA_PhoenixOwlcat.tools.1.label>right claw</AA_PhoenixOwlcat.tools.1.label>
+  <AA_PhoenixOwlcat.tools.1.label>右爪</AA_PhoenixOwlcat.tools.1.label>
   <!--EN: head-->
-  <AA_PhoenixOwlcat.tools.3.label>head</AA_PhoenixOwlcat.tools.3.label>
+  <AA_PhoenixOwlcat.tools.3.label>头部</AA_PhoenixOwlcat.tools.3.label>
 </LanguageData>

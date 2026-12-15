@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Great Devourers are armoured worms known for their unquenchable appetite. Once a Great Devourer arrives, it will proceed to gorge itself on small prey, and total ecosystem collapse is almost a certainty.\n\nLuckily, they won't attack large creatures, including humans, unless provoked. Their whole name is in fact a pun, since they are not very resilient and are easily dispatched. They have however slow regenerative capabilities.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_GreatDevourer.description>Great Devourers are armoured worms known for their unquenchable appetite. Once a Great Devourer arrives, it will proceed to gorge itself on small prey, and total ecosystem collapse is almost a certainty.\n\nLuckily, they won't attack large creatures, including humans, unless provoked. Their whole name is in fact a pun, since they are not very resilient and are easily dispatched. They have however slow regenerative capabilities.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_GreatDevourer.description>
+  <AA_GreatDevourer.description>大吞噬者是一种以无尽食欲著称的装甲蠕虫。一旦大吞噬者降临，便会疯狂吞食小型猎物，几乎必然导致整个生态系统崩溃。\n\n幸运的是，只要不被激怒，它们不会攻击包括人类在内的大型生物。它们的名字其实带点反讽意味，因为它们并不算特别耐打，很容易被消灭。不过它们确实具备缓慢的再生能力。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_GreatDevourer.description>
   <!--EN: great devourer-->
-  <AA_GreatDevourer.label>great devourer</AA_GreatDevourer.label>
+  <AA_GreatDevourer.label>大吞噬者</AA_GreatDevourer.label>
   <!--EN: head-->
-  <AA_GreatDevourer.tools.1.label>head</AA_GreatDevourer.tools.1.label>
+  <AA_GreatDevourer.tools.1.label>头部</AA_GreatDevourer.tools.1.label>
 </LanguageData>

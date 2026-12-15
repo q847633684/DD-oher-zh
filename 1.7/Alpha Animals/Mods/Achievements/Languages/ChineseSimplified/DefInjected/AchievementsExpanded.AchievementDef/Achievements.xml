@@ -1,167 +1,167 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Tame a Sand Squid and make it fertilize some sand-->
-  <AA_AchievementADifferentKindOfFarming.description>Tame a Sand Squid and make it fertilize some sand</AA_AchievementADifferentKindOfFarming.description>
+  <AA_AchievementADifferentKindOfFarming.description>驯服一只沙鱿，并让它为沙地施肥</AA_AchievementADifferentKindOfFarming.description>
   <!--EN: A Different Kind of Farming-->
-  <AA_AchievementADifferentKindOfFarming.label>A Different Kind of Farming</AA_AchievementADifferentKindOfFarming.label>
+  <AA_AchievementADifferentKindOfFarming.label>别样的农耕</AA_AchievementADifferentKindOfFarming.label>
   <!--EN: Have a colonist or animal be affected by an acid burn-->
-  <AA_AchievementAcid.description>Have a colonist or animal be affected by an acid burn</AA_AchievementAcid.description>
+  <AA_AchievementAcid.description>让一名殖民者或动物受到酸液灼伤</AA_AchievementAcid.description>
   <!--EN: This is the Vat of Acid Episode-->
-  <AA_AchievementAcid.label>This is the Vat of Acid Episode</AA_AchievementAcid.label>
+  <AA_AchievementAcid.label>酸液桶那一集</AA_AchievementAcid.label>
   <!--EN: Tame an Aerofleet, let it reproduce till you have 100. Then detonate them. OK, that is optional, but come on.-->
-  <AA_AchievementAerofleet.description>Tame an Aerofleet, let it reproduce till you have 100. Then detonate them. OK, that is optional, but come on.</AA_AchievementAerofleet.description>
+  <AA_AchievementAerofleet.description>驯服一只浮空水母，让它繁殖到 100 只。然后引爆它们。好吧，引爆是可选的，但拜托了。</AA_AchievementAerofleet.description>
   <!--EN: Framerate? What Framerate?-->
-  <AA_AchievementAerofleet.label>Framerate? What Framerate?</AA_AchievementAerofleet.label>
+  <AA_AchievementAerofleet.label>帧率？什么帧率？</AA_AchievementAerofleet.label>
   <!--EN: Kill any "Lisk" Clutchmother-->
-  <AA_AchievementArachnophobia.description>Kill any "Lisk" Clutchmother</AA_AchievementArachnophobia.description>
+  <AA_AchievementArachnophobia.description>击杀任意一只“蛛母”</AA_AchievementArachnophobia.description>
   <!--EN: Arachnophobia-->
-  <AA_AchievementArachnophobia.label>Arachnophobia</AA_AchievementArachnophobia.label>
+  <AA_AchievementArachnophobia.label>蜘蛛恐惧症</AA_AchievementArachnophobia.label>
   <!--EN: Nurture an Atispec Larva into a mighty Atispec-->
-  <AA_AchievementAtispec.description>Nurture an Atispec Larva into a mighty Atispec</AA_AchievementAtispec.description>
+  <AA_AchievementAtispec.description>将一只幼虫培育为强大的成虫</AA_AchievementAtispec.description>
   <!--EN: The Longest Wait-->
-  <AA_AchievementAtispec.label>The Longest Wait</AA_AchievementAtispec.label>
+  <AA_AchievementAtispec.label>最漫长的等待</AA_AchievementAtispec.label>
   <!--EN: Tame an Angel Moth and feed it some legendary quality clothing-->
-  <AA_AchievementBetterNotWaitForIt.description>Tame an Angel Moth and feed it some legendary quality clothing</AA_AchievementBetterNotWaitForIt.description>
+  <AA_AchievementBetterNotWaitForIt.description>驯服一只天使蛾，并喂它吃下传奇品质的衣物</AA_AchievementBetterNotWaitForIt.description>
   <!--EN: Better Not Wait For It-->
-  <AA_AchievementBetterNotWaitForIt.label>Better Not Wait For It</AA_AchievementBetterNotWaitForIt.label>
+  <AA_AchievementBetterNotWaitForIt.label>最好别指望这个</AA_AchievementBetterNotWaitForIt.label>
   <!--EN: Craft a Black Insect Chitin duster. Stylish.-->
-  <AA_AchievementBlackChitin.description>Craft a Black Insect Chitin duster. Stylish.</AA_AchievementBlackChitin.description>
+  <AA_AchievementBlackChitin.description>制作一件黑虫甲风衣。相当拉风。</AA_AchievementBlackChitin.description>
   <!--EN: Black is the New Black-->
-  <AA_AchievementBlackChitin.label>Black is the New Black</AA_AchievementBlackChitin.label>
+  <AA_AchievementBlackChitin.label>黑上加黑</AA_AchievementBlackChitin.label>
   <!--EN: Kill 50 Black Hive Insectoids-->
-  <AA_AchievementBlackHive.description>Kill 50 Black Hive Insectoids</AA_AchievementBlackHive.description>
+  <AA_AchievementBlackHive.description>击杀 50 只黑巢虫族</AA_AchievementBlackHive.description>
   <!--EN: Not the Mechanoids You Are Looking For-->
-  <AA_AchievementBlackHive.label>Not the Mechanoids You Are Looking For</AA_AchievementBlackHive.label>
+  <AA_AchievementBlackHive.label>这些不是你要找的机械族</AA_AchievementBlackHive.label>
   <!--EN: Kill 150 Black Hive Insectoids. That will teach them.-->
-  <AA_AchievementBlackHiveExterminator.description>Kill 150 Black Hive Insectoids. That will teach them.</AA_AchievementBlackHiveExterminator.description>
+  <AA_AchievementBlackHiveExterminator.description>击杀 150 只黑巢虫族。这下给它们点颜色瞧瞧。</AA_AchievementBlackHiveExterminator.description>
   <!--EN: Calling Pest Control-->
-  <AA_AchievementBlackHiveExterminator.label>Calling Pest Control</AA_AchievementBlackHiveExterminator.label>
+  <AA_AchievementBlackHiveExterminator.label>呼叫除虫专家</AA_AchievementBlackHiveExterminator.label>
   <!--EN: Get at least 250 Black Insect Jelly from Black Hive invasions-->
-  <AA_AchievementBlackHiveJelly.description>Get at least 250 Black Insect Jelly from Black Hive invasions</AA_AchievementBlackHiveJelly.description>
+  <AA_AchievementBlackHiveJelly.description>在黑巢入侵中获取至少 250 份黑虫胶</AA_AchievementBlackHiveJelly.description>
   <!--EN: It's My Food Now-->
-  <AA_AchievementBlackHiveJelly.label>It's My Food Now</AA_AchievementBlackHiveJelly.label>
+  <AA_AchievementBlackHiveJelly.label>现在这是我的口粮了</AA_AchievementBlackHiveJelly.label>
   <!--EN: Tame a Bumbledrone Queen and make her create 20 Bumbledrones.-->
-  <AA_AchievementBuzzingArmy.description>Tame a Bumbledrone Queen and make her create 20 Bumbledrones.</AA_AchievementBuzzingArmy.description>
+  <AA_AchievementBuzzingArmy.description>驯服一只大黄蜂后，并让她孕育出 20 只大黄蜂无人机。</AA_AchievementBuzzingArmy.description>
   <!--EN: Buzzing Army-->
-  <AA_AchievementBuzzingArmy.label>Buzzing Army</AA_AchievementBuzzingArmy.label>
+  <AA_AchievementBuzzingArmy.label>嗡嗡大军</AA_AchievementBuzzingArmy.label>
   <!--EN: Have a colonist develop a bond with a Devilsheep. Don't expect it to be mutual.-->
-  <AA_AchievementDealWithTheDevil.description>Have a colonist develop a bond with a Devilsheep. Don't expect it to be mutual.</AA_AchievementDealWithTheDevil.description>
+  <AA_AchievementDealWithTheDevil.description>让一名殖民者与恶魔羊建立羁绊。别指望它是双向奔赴。</AA_AchievementDealWithTheDevil.description>
   <!--EN: Deal With the Devil-->
-  <AA_AchievementDealWithTheDevil.label>Deal With the Devil</AA_AchievementDealWithTheDevil.label>
+  <AA_AchievementDealWithTheDevil.label>与魔鬼交易</AA_AchievementDealWithTheDevil.label>
   <!--EN: Attack any of the "Pod" variants with enough fire to cause him permanent burn damage-->
-  <AA_AchievementDiscoInferno.description>Attack any of the "Pod" variants with enough fire to cause him permanent burn damage</AA_AchievementDiscoInferno.description>
+  <AA_AchievementDiscoInferno.description>用足够猛烈的火焰攻击任意“荚”类变体，使其遭受永久烧伤</AA_AchievementDiscoInferno.description>
   <!--EN: Disco Inferno-->
-  <AA_AchievementDiscoInferno.label>Disco Inferno</AA_AchievementDiscoInferno.label>
+  <AA_AchievementDiscoInferno.label>迪斯科炼狱</AA_AchievementDiscoInferno.label>
   <!--EN: Craft any item out of Gallatross Leather.-->
-  <AA_AchievementExtremeHauteCouture.description>Craft any item out of Gallatross Leather.</AA_AchievementExtremeHauteCouture.description>
+  <AA_AchievementExtremeHauteCouture.description>使用盖拉特罗斯皮革制作任意物品。</AA_AchievementExtremeHauteCouture.description>
   <!--EN: Extreme Haute Couture-->
-  <AA_AchievementExtremeHauteCouture.label>Extreme Haute Couture</AA_AchievementExtremeHauteCouture.label>
+  <AA_AchievementExtremeHauteCouture.label>极致高定</AA_AchievementExtremeHauteCouture.label>
   <!--EN: Tame the Legendary Gallatross-->
-  <AA_AchievementGallatross.description>Tame the Legendary Gallatross</AA_AchievementGallatross.description>
+  <AA_AchievementGallatross.description>驯服传说中的盖拉特罗斯</AA_AchievementGallatross.description>
   <!--EN: Thrumbos Schmrumbos-->
-  <AA_AchievementGallatross.label>Thrumbos Schmrumbos</AA_AchievementGallatross.label>
+  <AA_AchievementGallatross.label>敲击兽算老几</AA_AchievementGallatross.label>
   <!--EN: Acquire 200 pieces of Plant Meat-->
-  <AA_AchievementGoingVegan.description>Acquire 200 pieces of Plant Meat</AA_AchievementGoingVegan.description>
+  <AA_AchievementGoingVegan.description>获取 200 份植物肉</AA_AchievementGoingVegan.description>
   <!--EN: Going Vegan... More or Less-->
-  <AA_AchievementGoingVegan.label>Going Vegan... More or Less</AA_AchievementGoingVegan.label>
+  <AA_AchievementGoingVegan.label>改吃素食……差不多吧</AA_AchievementGoingVegan.label>
   <!--EN: Assemble a strike team of a Ray Hound, a Razorjack and a Ripper Hound-->
-  <AA_AchievementGoodestBoys.description>Assemble a strike team of a Ray Hound, a Razorjack and a Ripper Hound</AA_AchievementGoodestBoys.description>
+  <AA_AchievementGoodestBoys.description>集齐一只射线猎犬、一只剃刀狼和一只撕裂猎犬组成突击小队</AA_AchievementGoodestBoys.description>
   <!--EN: The Goodest Boys-->
-  <AA_AchievementGoodestBoys.label>The Goodest Boys</AA_AchievementGoodestBoys.label>
+  <AA_AchievementGoodestBoys.label>最乖的狗狗们</AA_AchievementGoodestBoys.label>
   <!--EN: Use an expensive Nightling Egg to create a Lavish Meal-->
-  <AA_AchievementGourmelette.description>Use an expensive Nightling Egg to create a Lavish Meal</AA_AchievementGourmelette.description>
+  <AA_AchievementGourmelette.description>使用昂贵的夜行兽蛋制作一份奢侈食物</AA_AchievementGourmelette.description>
   <!--EN: Gourmelette-->
-  <AA_AchievementGourmelette.label>Gourmelette</AA_AchievementGourmelette.label>
+  <AA_AchievementGourmelette.label>奢华煎蛋卷</AA_AchievementGourmelette.label>
   <!--EN: Have a friendly creature (like a tame Tetra slug) recharge your batteries-->
-  <AA_AchievementGreenestEnergy.description>Have a friendly creature (like a tame Tetra slug) recharge your batteries</AA_AchievementGreenestEnergy.description>
+  <AA_AchievementGreenestEnergy.description>让一只友方生物（如驯服的四极蛞蝓）为你的蓄电池充电</AA_AchievementGreenestEnergy.description>
   <!--EN: Greenest Energy-->
-  <AA_AchievementGreenestEnergy.label>Greenest Energy</AA_AchievementGreenestEnergy.label>
+  <AA_AchievementGreenestEnergy.label>最绿色的能源</AA_AchievementGreenestEnergy.label>
   <!--EN: Tame a Slurrypede-->
-  <AA_AchievementGreg.description>Tame a Slurrypede</AA_AchievementGreg.description>
+  <AA_AchievementGreg.description>驯服一只泥浆蜈蚣</AA_AchievementGreg.description>
   <!--EN: I Will Call It "Greg"-->
-  <AA_AchievementGreg.label>I Will Call It "Greg"</AA_AchievementGreg.label>
+  <AA_AchievementGreg.label>我要叫它“格雷格”</AA_AchievementGreg.label>
   <!--EN: Make a Simple meal out of Aerofleet meat-->
-  <AA_AchievementJellyfishSalad.description>Make a Simple meal out of Aerofleet meat</AA_AchievementJellyfishSalad.description>
+  <AA_AchievementJellyfishSalad.description>用浮空水母肉制作一份简单食物</AA_AchievementJellyfishSalad.description>
   <!--EN: Jellyfish salad-->
-  <AA_AchievementJellyfishSalad.label>Jellyfish salad</AA_AchievementJellyfishSalad.label>
+  <AA_AchievementJellyfishSalad.label>凉拌海蜇</AA_AchievementJellyfishSalad.label>
   <!--EN: Tame a troupe of 4 Groundrunners to mine for you-->
-  <AA_AchievementMinerBoys.description>Tame a troupe of 4 Groundrunners to mine for you</AA_AchievementMinerBoys.description>
+  <AA_AchievementMinerBoys.description>驯服一支由 4 只掘地兽组成的队伍为你采矿</AA_AchievementMinerBoys.description>
   <!--EN: Miner Boys-->
-  <AA_AchievementMinerBoys.label>Miner Boys</AA_AchievementMinerBoys.label>
+  <AA_AchievementMinerBoys.label>矿工兄弟连</AA_AchievementMinerBoys.label>
   <!--EN: Acquire a Gigantelope with Legendary carry capacity-->
-  <AA_AchievementMuffaloPlus.description>Acquire a Gigantelope with Legendary carry capacity</AA_AchievementMuffaloPlus.description>
+  <AA_AchievementMuffaloPlus.description>获得一只拥有传奇负重能力的巨羚</AA_AchievementMuffaloPlus.description>
   <!--EN: Muffalo++-->
-  <AA_AchievementMuffaloPlus.label>Muffalo++</AA_AchievementMuffaloPlus.label>
+  <AA_AchievementMuffaloPlus.label>雪牛++</AA_AchievementMuffaloPlus.label>
   <!--EN: Install a mutant arm, acquired from a Teratogenic Originator-->
-  <AA_AchievementMutantHand.description>Install a mutant arm, acquired from a Teratogenic Originator</AA_AchievementMutantHand.description>
+  <AA_AchievementMutantHand.description>安装一条从畸变起源者身上获取的变异手臂</AA_AchievementMutantHand.description>
   <!--EN: Did It Blink at Me?-->
-  <AA_AchievementMutantHand.label>Did It Blink at Me?</AA_AchievementMutantHand.label>
+  <AA_AchievementMutantHand.label>它刚才朝我眨眼了吗？</AA_AchievementMutantHand.label>
   <!--EN: Acquire any kind of Ave and install Giddy-Up 2 if you haven't-->
-  <AA_AchievementNoChocobo.description>Acquire any kind of Ave and install Giddy-Up 2 if you haven't</AA_AchievementNoChocobo.description>
+  <AA_AchievementNoChocobo.description>获得任意一种禽兽，如果还没安装 Giddy-Up 2 就赶紧装上</AA_AchievementNoChocobo.description>
   <!--EN: Not a Chocobo-->
-  <AA_AchievementNoChocobo.label>Not a Chocobo</AA_AchievementNoChocobo.label>
+  <AA_AchievementNoChocobo.label>才不是陆行鸟</AA_AchievementNoChocobo.label>
   <!--EN: Witness a plant creature dying due to lack of sunlight-->
-  <AA_AchievementNoLight.description>Witness a plant creature dying due to lack of sunlight</AA_AchievementNoLight.description>
+  <AA_AchievementNoLight.description>目睹一只植物生物因缺乏阳光而死亡</AA_AchievementNoLight.description>
   <!--EN: Wanting for the Sun-->
-  <AA_AchievementNoLight.label>Wanting for the Sun</AA_AchievementNoLight.label>
+  <AA_AchievementNoLight.label>渴望阳光</AA_AchievementNoLight.label>
   <!--EN: Kill a gargantuan Summit Crab before it pulverizes your whole colony-->
-  <AA_AchievementNoSherpaNeeded.description>Kill a gargantuan Summit Crab before it pulverizes your whole colony</AA_AchievementNoSherpaNeeded.description>
+  <AA_AchievementNoSherpaNeeded.description>在庞大的山峰蟹将你的整个殖民地碾为平地之前击杀它</AA_AchievementNoSherpaNeeded.description>
   <!--EN: No Sherpa Needed-->
-  <AA_AchievementNoSherpaNeeded.label>No Sherpa Needed</AA_AchievementNoSherpaNeeded.label>
+  <AA_AchievementNoSherpaNeeded.label>无需夏尔巴向导</AA_AchievementNoSherpaNeeded.label>
   <!--EN: Have a nocturnal or crepuscular animal-->
-  <AA_AchievementNocturnal.description>Have a nocturnal or crepuscular animal</AA_AchievementNocturnal.description>
+  <AA_AchievementNocturnal.description>拥有一只夜行性或晨昏性动物</AA_AchievementNocturnal.description>
   <!--EN: By a Moonlight Shadow-->
-  <AA_AchievementNocturnal.label>By a Moonlight Shadow</AA_AchievementNocturnal.label>
+  <AA_AchievementNocturnal.label>月光魅影</AA_AchievementNocturnal.label>
   <!--EN: Tame a Helixien slug and make it feed on human corpses-->
-  <AA_AchievementOmNomNom.description>Tame a Helixien slug and make it feed on human corpses</AA_AchievementOmNomNom.description>
+  <AA_AchievementOmNomNom.description>驯服一只螺旋蛞蝓，并让它以人类尸体为食</AA_AchievementOmNomNom.description>
   <!--EN: Om Nom Nom-->
-  <AA_AchievementOmNomNom.label>Om Nom Nom</AA_AchievementOmNomNom.label>
+  <AA_AchievementOmNomNom.label>吧唧吧唧</AA_AchievementOmNomNom.label>
   <!--EN: Get psionically nuzzled by an Animus Vox.-->
-  <AA_AchievementPsionicLove.description>Get psionically nuzzled by an Animus Vox.</AA_AchievementPsionicLove.description>
+  <AA_AchievementPsionicLove.description>被灵狐灵能依偎。</AA_AchievementPsionicLove.description>
   <!--EN: Psionic Love-->
-  <AA_AchievementPsionicLove.label>Psionic Love</AA_AchievementPsionicLove.label>
+  <AA_AchievementPsionicLove.label>灵能之爱</AA_AchievementPsionicLove.label>
   <!--EN: Harvest any exotic animal product that doesn't count as Milking or Shearing-->
-  <AA_AchievementResourceful.description>Harvest any exotic animal product that doesn't count as Milking or Shearing</AA_AchievementResourceful.description>
+  <AA_AchievementResourceful.description>收获任意不属于挤奶或剪毛的奇异动物产物</AA_AchievementResourceful.description>
   <!--EN: Resourceful-->
-  <AA_AchievementResourceful.label>Resourceful</AA_AchievementResourceful.label>
+  <AA_AchievementResourceful.label>物尽其用</AA_AchievementResourceful.label>
   <!--EN: Mine or trade at least 200 Sky Steel-->
-  <AA_AchievementSkySteel.description>Mine or trade at least 200 Sky Steel</AA_AchievementSkySteel.description>
+  <AA_AchievementSkySteel.description>开采或交易获取至少 200 份天钢</AA_AchievementSkySteel.description>
   <!--EN: It Came From Outer Space-->
-  <AA_AchievementSkySteel.label>It Came From Outer Space</AA_AchievementSkySteel.label>
+  <AA_AchievementSkySteel.label>天外来客</AA_AchievementSkySteel.label>
   <!--EN: Have an Arctic Lion stalk your colonists-->
-  <AA_AchievementStalker.description>Have an Arctic Lion stalk your colonists</AA_AchievementStalker.description>
+  <AA_AchievementStalker.description>让一只极地狮潜行跟踪你的殖民者</AA_AchievementStalker.description>
   <!--EN: Hide and Seek-->
-  <AA_AchievementStalker.label>Hide and Seek</AA_AchievementStalker.label>
+  <AA_AchievementStalker.label>捉迷藏</AA_AchievementStalker.label>
   <!--EN: Have a colonist or animal be affected by a toxic buildup that won't rot their body-->
-  <AA_AchievementToxic.description>Have a colonist or animal be affected by a toxic buildup that won't rot their body</AA_AchievementToxic.description>
+  <AA_AchievementToxic.description>让一名殖民者或动物受到不会使其尸体腐烂的毒素积累影响</AA_AchievementToxic.description>
   <!--EN: The Toxicity of My Colony-->
-  <AA_AchievementToxic.label>The Toxicity of My Colony</AA_AchievementToxic.label>
+  <AA_AchievementToxic.label>我殖民地的剧毒</AA_AchievementToxic.label>
   <!--EN: Craft any item out of Behemoth Scales.-->
-  <FF_IShallWearMidnight.description>Craft any item out of Behemoth Scales.</FF_IShallWearMidnight.description>
+  <FF_IShallWearMidnight.description>使用巨兽鳞片制作任意物品。</FF_IShallWearMidnight.description>
   <!--EN: I Shall Wear Midnight-->
-  <FF_IShallWearMidnight.label>I Shall Wear Midnight</FF_IShallWearMidnight.label>
+  <FF_IShallWearMidnight.label>我将身披午夜</FF_IShallWearMidnight.label>
   <!--EN: Tame a Murkling, Thunderox, Dark Vandal, Shadow Charger and Dusk Prowler-->
-  <FF_NightCollection.description>Tame a Murkling, Thunderox, Dark Vandal, Shadow Charger and Dusk Prowler</FF_NightCollection.description>
+  <FF_NightCollection.description>驯服一只幽暗兽、雷霆牛、暗影破坏者、暗影冲锋兽和黄昏潜行者</FF_NightCollection.description>
   <!--EN: The Night Collector-->
-  <FF_NightCollection.label>The Night Collector</FF_NightCollection.label>
+  <FF_NightCollection.label>暗夜收藏家</FF_NightCollection.label>
   <!--EN: Tame any Murkling, Thunderox, Dark Vandal, Shadow Charger or Dusk Prowler-->
-  <FF_NightVision.description>Tame any Murkling, Thunderox, Dark Vandal, Shadow Charger or Dusk Prowler</FF_NightVision.description>
+  <FF_NightVision.description>驯服任意一只幽暗兽、雷霆牛、暗影破坏者、暗影冲锋兽或黄昏潜行者</FF_NightVision.description>
   <!--EN: Night Vision-->
-  <FF_NightVision.label>Night Vision</FF_NightVision.label>
+  <FF_NightVision.label>夜视能力</FF_NightVision.label>
   <!--EN: Tame a fearsome Behemoth-->
-  <FF_NightWyrm.description>Tame a fearsome Behemoth</FF_NightWyrm.description>
+  <FF_NightWyrm.description>驯服一只可怕的巨兽</FF_NightWyrm.description>
   <!--EN: The Night Wyrm-->
-  <FF_NightWyrm.label>The Night Wyrm</FF_NightWyrm.label>
+  <FF_NightWyrm.label>暗夜巨龙</FF_NightWyrm.label>
   <!--EN: Kill a fearsome Behemoth-->
-  <FF_NightsEnd.description>Kill a fearsome Behemoth</FF_NightsEnd.description>
+  <FF_NightsEnd.description>击杀一只可怕的巨兽</FF_NightsEnd.description>
   <!--EN: Night's End-->
-  <FF_NightsEnd.label>Night's End</FF_NightsEnd.label>
+  <FF_NightsEnd.label>长夜终结</FF_NightsEnd.label>
   <!--EN: Get at least 100 Night Milk from Thunderox or Shadow Chargers-->
-  <FF_TastesLikeTheVoid.description>Get at least 100 Night Milk from Thunderox or Shadow Chargers</FF_TastesLikeTheVoid.description>
+  <FF_TastesLikeTheVoid.description>从雷霆牛或暗影冲锋兽处获取至少 100 份暗夜奶</FF_TastesLikeTheVoid.description>
   <!--EN: Tastes Like the Void-->
-  <FF_TastesLikeTheVoid.label>Tastes Like the Void</FF_TastesLikeTheVoid.label>
+  <FF_TastesLikeTheVoid.label>虚空之味</FF_TastesLikeTheVoid.label>
   <!--EN: Eat a meal containing Black Truffles dug by a Dark Vandal.-->
-  <FF_TheDiamondOfTheKitchen.description>Eat a meal containing Black Truffles dug by a Dark Vandal.</FF_TheDiamondOfTheKitchen.description>
+  <FF_TheDiamondOfTheKitchen.description>吃下一份含有由暗影破坏者挖掘出的黑松露的食物。</FF_TheDiamondOfTheKitchen.description>
   <!--EN: The Diamond of the Kitchen-->
-  <FF_TheDiamondOfTheKitchen.label>The Diamond of the Kitchen</FF_TheDiamondOfTheKitchen.label>
+  <FF_TheDiamondOfTheKitchen.label>厨房里的黑钻石</FF_TheDiamondOfTheKitchen.label>
 </LanguageData>

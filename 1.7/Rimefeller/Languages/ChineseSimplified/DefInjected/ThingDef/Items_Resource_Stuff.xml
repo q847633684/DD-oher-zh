@@ -1,33 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: napalm shell-->
-  <Bullet_Shell_Napalm.label>napalm shell</Bullet_Shell_Napalm.label>
+  <Bullet_Shell_Napalm.label>凝固汽油炮弹</Bullet_Shell_Napalm.label>
   <!--EN: Synthamide composite is a high strength light weight fire resistant spacer tech composite material, made of a polymer matrix reinforced with aramid fibres.-->
-  <FiberComposite.description>Synthamide composite is a high strength light weight fire resistant spacer tech composite material, made of a polymer matrix reinforced with aramid fibres.</FiberComposite.description>
+  <FiberComposite.description>合成酰胺复合材料是一种高强度、轻量化、防火的太空科技复合材料，由芳纶纤维增强的聚合物基体构成。</FiberComposite.description>
   <!--EN: synthamide composite-->
-  <FiberComposite.label>synthamide composite</FiberComposite.label>
+  <FiberComposite.label>合成酰胺复合材料</FiberComposite.label>
   <!--EN: Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.-->
-  <Napalm.description>Highly flammable sticky jelly used in incendiary bombs, consisting of chemfuel thickened with synthylene.</Napalm.description>
+  <Napalm.description>一种用于燃烧弹的极易燃黏性凝胶，由化合燃料与合成烯增稠混合而成。</Napalm.description>
   <!--EN: napalm-->
-  <Napalm.label>napalm</Napalm.label>
+  <Napalm.label>凝固汽油</Napalm.label>
   <!--EN: A barrel filled with crude oil, can be dumped, burned, or processed.-->
-  <OilBarrel.description>A barrel filled with crude oil, can be dumped, burned, or processed.</OilBarrel.description>
+  <OilBarrel.description>装满原油的油桶，可以倾倒、焚烧或加工。</OilBarrel.description>
   <!--EN: oil barrel-->
-  <OilBarrel.label>oil barrel</OilBarrel.label>
+  <OilBarrel.label>原油桶</OilBarrel.label>
   <!--EN: A shell filled with flammable gel and a small explosive charge. Starts fires when detonated. Can be fired from mortars. Explodes when damaged.-->
-  <Shell_Napalm.description>A shell filled with flammable gel and a small explosive charge. Starts fires when detonated. Can be fired from mortars. Explodes when damaged.</Shell_Napalm.description>
+  <Shell_Napalm.description>装满易燃凝胶和小型装药的炮弹。引爆时会引发大火。可由迫击炮发射。受损时会爆炸。</Shell_Napalm.description>
   <!--EN: napalm shell-->
-  <Shell_Napalm.label>napalm shell</Shell_Napalm.label>
+  <Shell_Napalm.label>凝固汽油炮弹</Shell_Napalm.label>
   <!--EN: Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing or to create high strength composite materials.-->
-  <Synthamide.description>Synthamide fibers are heat-resistant and strong synthetic fibers, they can be used for creating very durable clothing or to create high strength composite materials.</Synthamide.description>
+  <Synthamide.description>合成酰胺纤维是耐热且坚韧的合成纤维，可用于制作极为耐用的衣物或高强度复合材料。</Synthamide.description>
   <!--EN: synthamide-->
-  <Synthamide.label>synthamide</Synthamide.label>
+  <Synthamide.label>合成酰胺</Synthamide.label>
   <!--EN: Uncured synthamide composite, requires curing in an autoclave.-->
-  <UncuredComposite.description>Uncured synthamide composite, requires curing in an autoclave.</UncuredComposite.description>
+  <UncuredComposite.description>未固化的合成酰胺复合材料，需要在高压釜中进行固化。</UncuredComposite.description>
   <!--EN: uncured synthamide composite-->
-  <UncuredComposite.label>uncured synthamide composite</UncuredComposite.label>
+  <UncuredComposite.label>未固化的合成酰胺复合材料</UncuredComposite.label>
   <!--EN: Uncured plasteel, requires curing in an autoclave.-->
-  <UncuredPlasteel.description>Uncured plasteel, requires curing in an autoclave.</UncuredPlasteel.description>
+  <UncuredPlasteel.description>未固化的玻璃钢，需要在高压釜中进行固化。</UncuredPlasteel.description>
   <!--EN: uncured plasteel-->
-  <UncuredPlasteel.label>uncured plasteel</UncuredPlasteel.label>
+  <UncuredPlasteel.label>未固化的玻璃钢</UncuredPlasteel.label>
 </LanguageData>

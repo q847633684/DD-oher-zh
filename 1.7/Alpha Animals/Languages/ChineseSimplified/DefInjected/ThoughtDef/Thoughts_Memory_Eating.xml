@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: An absolute delicacy.-->
-  <AA_AteBlackTruffleIngredient.stages.0.description>An absolute delicacy.</AA_AteBlackTruffleIngredient.stages.0.description>
+  <AA_AteBlackTruffleIngredient.stages.0.description>绝对的珍馐美味。</AA_AteBlackTruffleIngredient.stages.0.description>
   <!--EN: ate black truffle-->
-  <AA_AteBlackTruffleIngredient.stages.0.label>ate black truffle</AA_AteBlackTruffleIngredient.stages.0.label>
+  <AA_AteBlackTruffleIngredient.stages.0.label>吃了黑松露</AA_AteBlackTruffleIngredient.stages.0.label>
   <!--EN: I had to scavenge fermented rotting vegetation to survive. This was worse than eating a corpse. The end is near.-->
-  <AA_AteHorribleRot.stages.0.description>I had to scavenge fermented rotting vegetation to survive. This was worse than eating a corpse. The end is near.</AA_AteHorribleRot.stages.0.description>
+  <AA_AteHorribleRot.stages.0.description>为了活命，我不得不捡食发酵腐烂的植物。这比吃尸体还要糟糕。末日近在眼前了。</AA_AteHorribleRot.stages.0.description>
   <!--EN: ate fermented rotting vegetation-->
-  <AA_AteHorribleRot.stages.0.label>ate fermented rotting vegetation</AA_AteHorribleRot.stages.0.label>
+  <AA_AteHorribleRot.stages.0.label>吃了发酵腐烂的植物</AA_AteHorribleRot.stages.0.label>
   <!--EN: I had to eat something that was processed in the guts of a biomechanical abomination. I haven't eaten a more disgusting meal in my whole life.-->
-  <AA_AteSuperAwfulMeal.stages.0.description>I had to eat something that was processed in the guts of a biomechanical abomination. I haven't eaten a more disgusting meal in my whole life.</AA_AteSuperAwfulMeal.stages.0.description>
+  <AA_AteSuperAwfulMeal.stages.0.description>我不得不吃下在某种生物机械怪物肠道里加工过的东西。我这辈子都没吃过这么令人作呕的饭菜。</AA_AteSuperAwfulMeal.stages.0.description>
   <!--EN: ate incredibly awful meal-->
-  <AA_AteSuperAwfulMeal.stages.0.label>ate incredibly awful meal</AA_AteSuperAwfulMeal.stages.0.label>
+  <AA_AteSuperAwfulMeal.stages.0.label>吃了极其难吃的食物</AA_AteSuperAwfulMeal.stages.0.label>
   <!--EN: I ate food with terrible wasp eggs. They burned my mouth and the burning sensation doesn't go away!.-->
-  <AA_UncomfortablyHot.stages.0.description>I ate food with terrible wasp eggs. They burned my mouth and the burning sensation doesn't go away!.</AA_UncomfortablyHot.stages.0.description>
+  <AA_UncomfortablyHot.stages.0.description>我吃了含有可怕黄蜂卵的食物。它们灼烧着我的口腔，那种火辣辣的灼痛感怎么也消不掉！</AA_UncomfortablyHot.stages.0.description>
   <!--EN: ate terrible wasp eggs-->
-  <AA_UncomfortablyHot.stages.0.label>ate terrible wasp eggs</AA_UncomfortablyHot.stages.0.label>
+  <AA_UncomfortablyHot.stages.0.label>吃了可怕的黄蜂卵</AA_UncomfortablyHot.stages.0.label>
 </LanguageData>

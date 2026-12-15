@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: left lung-->
-  <AA_ArmouredSlug.corePart.parts.1.customLabel>left lung</AA_ArmouredSlug.corePart.parts.1.customLabel>
+  <AA_ArmouredSlug.corePart.parts.1.customLabel>左肺</AA_ArmouredSlug.corePart.parts.1.customLabel>
   <!--EN: right lung-->
-  <AA_ArmouredSlug.corePart.parts.2.customLabel>right lung</AA_ArmouredSlug.corePart.parts.2.customLabel>
+  <AA_ArmouredSlug.corePart.parts.2.customLabel>右肺</AA_ArmouredSlug.corePart.parts.2.customLabel>
   <!--EN: left kidney-->
-  <AA_ArmouredSlug.corePart.parts.5.customLabel>left kidney</AA_ArmouredSlug.corePart.parts.5.customLabel>
+  <AA_ArmouredSlug.corePart.parts.5.customLabel>左肾</AA_ArmouredSlug.corePart.parts.5.customLabel>
   <!--EN: right kidney-->
-  <AA_ArmouredSlug.corePart.parts.6.customLabel>right kidney</AA_ArmouredSlug.corePart.parts.6.customLabel>
+  <AA_ArmouredSlug.corePart.parts.6.customLabel>右肾</AA_ArmouredSlug.corePart.parts.6.customLabel>
   <!--EN: metallic carapace-->
-  <AA_ArmouredSlug.corePart.parts.7.customLabel>metallic carapace</AA_ArmouredSlug.corePart.parts.7.customLabel>
+  <AA_ArmouredSlug.corePart.parts.7.customLabel>金属甲壳</AA_ArmouredSlug.corePart.parts.7.customLabel>
   <!--EN: left eye-->
-  <AA_ArmouredSlug.corePart.parts.8.parts.1.customLabel>left eye</AA_ArmouredSlug.corePart.parts.8.parts.1.customLabel>
+  <AA_ArmouredSlug.corePart.parts.8.parts.1.customLabel>左眼</AA_ArmouredSlug.corePart.parts.8.parts.1.customLabel>
   <!--EN: right eye-->
-  <AA_ArmouredSlug.corePart.parts.8.parts.2.customLabel>right eye</AA_ArmouredSlug.corePart.parts.8.parts.2.customLabel>
+  <AA_ArmouredSlug.corePart.parts.8.parts.2.customLabel>右眼</AA_ArmouredSlug.corePart.parts.8.parts.2.customLabel>
   <!--EN: armoured slug-->
-  <AA_ArmouredSlug.label>armoured slug</AA_ArmouredSlug.label>
+  <AA_ArmouredSlug.label>装甲蛞蝓</AA_ArmouredSlug.label>
 </LanguageData>

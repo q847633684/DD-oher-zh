@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A Crystalmit is a Pebblemit that has been genetically modified to feed on minerals. Crystalmits have a partly silicon-based biology, so they can derive substenance from eating scattered rocks.\n\nCrystalmits were created as a quick way of removing rock rubble from mining operations, but wild ones may prove to be a nuisance for colonies who'd rather use rocks for something useful.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_CrystalMit.description>A Crystalmit is a Pebblemit that has been genetically modified to feed on minerals. Crystalmits have a partly silicon-based biology, so they can derive substenance from eating scattered rocks.\n\nCrystalmits were created as a quick way of removing rock rubble from mining operations, but wild ones may prove to be a nuisance for colonies who'd rather use rocks for something useful.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_CrystalMit.description>
+  <AA_CrystalMit.description>晶岩寄居蟹是经过基因改造、以矿物为食的砾石寄居蟹。晶岩寄居蟹具有部分硅基生物特性，因此能通过啃食散落的岩石获取养分。\n\n晶岩寄居蟹最初被创造出来是为了快速清理采矿作业产生的碎石，但野生个体对于想把岩石留作他用的殖民地来说可能会是个麻烦。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_CrystalMit.description>
   <!--EN: crystalmit-->
-  <AA_CrystalMit.label>crystalmit</AA_CrystalMit.label>
+  <AA_CrystalMit.label>晶岩寄居蟹</AA_CrystalMit.label>
   <!--EN: head-->
-  <AA_CrystalMit.tools.1.label>head</AA_CrystalMit.tools.1.label>
+  <AA_CrystalMit.tools.1.label>头部</AA_CrystalMit.tools.1.label>
 </LanguageData>

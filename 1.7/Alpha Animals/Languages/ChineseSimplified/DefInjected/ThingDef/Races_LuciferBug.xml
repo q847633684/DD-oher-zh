@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A small insectoid, genetically modified to produce small batches of Luciferium extract every few days.\n\nEven though they are useful as a source of the dangerous drug, the fact that Luciferium is a mechanite-based drug makes luciferbugs extremely unstable, and prone to violent detonation if damaged. This detonation releases all the Luciferium accumulating on their abdomens, subjecting any nearby creatures to a dangerous drug overdose. For this reason, luciferbugs should always be kept VERY FAR AWAY from any valuable members of the colony.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_LuciferBug.description>A small insectoid, genetically modified to produce small batches of Luciferium extract every few days.\n\nEven though they are useful as a source of the dangerous drug, the fact that Luciferium is a mechanite-based drug makes luciferbugs extremely unstable, and prone to violent detonation if damaged. This detonation releases all the Luciferium accumulating on their abdomens, subjecting any nearby creatures to a dangerous drug overdose. For this reason, luciferbugs should always be kept VERY FAR AWAY from any valuable members of the colony.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_LuciferBug.description>
+  <AA_LuciferBug.description>一种经过基因改造的小型虫族，每隔几天就能产出少量魔鬼素提取物。\n\n尽管它们作为这种危险药物的来源颇具价值，但由于魔鬼素属于纳米体药物，魔鬼素甲虫极度不稳定，一旦受伤便极易剧烈爆炸。爆炸会释放腹部积聚的全部魔鬼素，使附近任何生物陷入危险的药物过量状态。因此，务必将魔鬼素甲虫安置在距离任何重要殖民者极远的地方。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_LuciferBug.description>
   <!--EN: luciferbug-->
-  <AA_LuciferBug.label>luciferbug</AA_LuciferBug.label>
+  <AA_LuciferBug.label>魔鬼素甲虫</AA_LuciferBug.label>
   <!--EN: mandibles-->
-  <AA_LuciferBug.tools.0.label>mandibles</AA_LuciferBug.tools.0.label>
+  <AA_LuciferBug.tools.0.label>上颚</AA_LuciferBug.tools.0.label>
   <!--EN: head-->
-  <AA_LuciferBug.tools.1.label>head</AA_LuciferBug.tools.1.label>
+  <AA_LuciferBug.tools.1.label>头部</AA_LuciferBug.tools.1.label>
 </LanguageData>

@@ -1,35 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Automatic-->
-  <Automatic>Automatic</Automatic>
+  <Automatic>自动</Automatic>
   <!--EN: Combat-->
-  <Combat>Combat</Combat>
+  <Combat>战斗</Combat>
   <!--EN: Colonist Driven-->
-  <DriverNeeded>Colonist Driven</DriverNeeded>
+  <DriverNeeded>殖民者驾驶</DriverNeeded>
   <!--EN: Hybrid-->
-  <Hybrid>Hybrid</Hybrid>
+  <Hybrid>混合</Hybrid>
   <!--EN: Manual-->
-  <Manual>Manual</Manual>
+  <Manual>手动</Manual>
   <!--EN: Other-->
-  <Misc>Other</Misc>
+  <Misc>其他</Misc>
   <!--EN: AI Driven-->
-  <NoDriverNeeded>AI Driven</NoDriverNeeded>
+  <NoDriverNeeded>AI驾驶</NoDriverNeeded>
   <!--EN: Disabled-->
-  <NotAllowed>Disabled</NotAllowed>
+  <NotAllowed>禁用</NotAllowed>
   <!--EN: Opportunistic-->
-  <Opportunistic>Opportunistic</Opportunistic>
+  <Opportunistic>见机行事</Opportunistic>
   <!--EN: Trader-->
-  <Trader>Trader</Trader>
+  <Trader>商队</Trader>
   <!--EN: Transport-->
-  <Transport>Transport</Transport>
+  <Transport>运输</Transport>
   <!--EN: Avoid-->
-  <VF_RoadType_Avoid>Avoid</VF_RoadType_Avoid>
+  <VF_RoadType_Avoid>避开</VF_RoadType_Avoid>
   <!--EN: Prioritize-->
-  <VF_RoadType_Prioritize>Prioritize</VF_RoadType_Prioritize>
+  <VF_RoadType_Prioritize>优先</VF_RoadType_Prioritize>
   <!--EN: Full-->
-  <VF_VehicleTracksFull>Full</VF_VehicleTracksFull>
+  <VF_VehicleTracksFull>完整</VF_VehicleTracksFull>
   <!--EN: None-->
-  <VF_VehicleTracksNone>None</VF_VehicleTracksNone>
+  <VF_VehicleTracksNone>无</VF_VehicleTracksNone>
   <!--EN: Vanilla-->
-  <VF_VehicleTracksVanilla>Vanilla</VF_VehicleTracksVanilla>
+  <VF_VehicleTracksVanilla>原版</VF_VehicleTracksVanilla>
 </LanguageData>

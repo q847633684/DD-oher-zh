@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Shock goats are domesticated cattle, renowned for their capacity to store static electricity on their bony structures, and releasing it as a defensive measure. Interestingly enough, the shock goat has characteristics common to many other Rim species, such as three pairs of eyes, and characteristics typical of Earth goats, such as the horns. This points to the conclusion that shock goats are actually a fertile cross-bred of two different creatures, created in the past by some human colony, and released in the wild for unknown reason.\n\nWhatever the mystery behind their origins, nowadays they are commonly seen in farming communities in several Rim worlds, because they produce decent amounts of milk.-->
-  <AA_ShockGoat.description>Shock goats are domesticated cattle, renowned for their capacity to store static electricity on their bony structures, and releasing it as a defensive measure. Interestingly enough, the shock goat has characteristics common to many other Rim species, such as three pairs of eyes, and characteristics typical of Earth goats, such as the horns. This points to the conclusion that shock goats are actually a fertile cross-bred of two different creatures, created in the past by some human colony, and released in the wild for unknown reason.\n\nWhatever the mystery behind their origins, nowadays they are commonly seen in farming communities in several Rim worlds, because they produce decent amounts of milk.</AA_ShockGoat.description>
+  <AA_ShockGoat.description>电击山羊是一种驯化牲畜，以能在骨骼结构中储存静电并释放自卫而闻名。有趣的是，电击山羊既具备许多边缘星域物种的共同特征（例如三对眼睛），又带有地球山羊的典型特征（例如羊角）。由此可以推断，电击山羊其实是过去某个人类殖民地培育出的两种不同生物的可育杂交种，后来因不明原因被放归野外。\n\n无论其起源有何谜团，由于产奶量不错，如今它们在多个边缘世界的农耕社区中都十分常见。</AA_ShockGoat.description>
   <!--EN: shock goat-->
-  <AA_ShockGoat.label>shock goat</AA_ShockGoat.label>
+  <AA_ShockGoat.label>电击山羊</AA_ShockGoat.label>
   <!--EN: left hoof-->
-  <AA_ShockGoat.tools.0.label>left hoof</AA_ShockGoat.tools.0.label>
+  <AA_ShockGoat.tools.0.label>左蹄</AA_ShockGoat.tools.0.label>
   <!--EN: right hoof-->
-  <AA_ShockGoat.tools.1.label>right hoof</AA_ShockGoat.tools.1.label>
+  <AA_ShockGoat.tools.1.label>右蹄</AA_ShockGoat.tools.1.label>
   <!--EN: horns-->
-  <AA_ShockGoat.tools.3.label>horns</AA_ShockGoat.tools.3.label>
+  <AA_ShockGoat.tools.3.label>羊角</AA_ShockGoat.tools.3.label>
 </LanguageData>

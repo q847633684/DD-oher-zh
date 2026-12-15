@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A flutter of small butterflies. Completely harmless.-->
-  <AA_SmallButterfly.description>A flutter of small butterflies. Completely harmless.</AA_SmallButterfly.description>
+  <AA_SmallButterfly.description>一群翩翩飞舞的小蝴蝶，完全无害。</AA_SmallButterfly.description>
   <!--EN: small butterflies-->
-  <AA_SmallButterfly.label>small butterflies</AA_SmallButterfly.label>
+  <AA_SmallButterfly.label>小蝴蝶群</AA_SmallButterfly.label>
   <!--EN: mandibles-->
-  <AA_SmallButterfly.tools.0.label>mandibles</AA_SmallButterfly.tools.0.label>
+  <AA_SmallButterfly.tools.0.label>上颚</AA_SmallButterfly.tools.0.label>
 </LanguageData>

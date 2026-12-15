@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: red slime-->
-  <AA_Filth_RedSlime.label>red slime</AA_Filth_RedSlime.label>
+  <AA_Filth_RedSlime.label>红色粘液</AA_Filth_RedSlime.label>
   <!--EN: slime-->
-  <AA_Filth_Slime.label>slime</AA_Filth_Slime.label>
+  <AA_Filth_Slime.label>粘液</AA_Filth_Slime.label>
   <!--EN: frosty air-->
-  <AA_FrostPuff.label>frosty air</AA_FrostPuff.label>
+  <AA_FrostPuff.label>寒霜雾气</AA_FrostPuff.label>
   <!--EN: ocular gas-->
-  <AA_OcularGas.label>ocular gas</AA_OcularGas.label>
+  <AA_OcularGas.label>眼球毒气</AA_OcularGas.label>
   <!--EN: red gas-->
-  <AA_RedGas.label>red gas</AA_RedGas.label>
+  <AA_RedGas.label>红色气体</AA_RedGas.label>
   <!--EN: particulate sand-->
-  <AA_SandPuff.label>particulate sand</AA_SandPuff.label>
+  <AA_SandPuff.label>扬沙颗粒</AA_SandPuff.label>
   <!--EN: aerosolized toxic ink-->
-  <AA_SmokeInk.label>aerosolized toxic ink</AA_SmokeInk.label>
+  <AA_SmokeInk.label>雾化剧毒墨汁</AA_SmokeInk.label>
 </LanguageData>

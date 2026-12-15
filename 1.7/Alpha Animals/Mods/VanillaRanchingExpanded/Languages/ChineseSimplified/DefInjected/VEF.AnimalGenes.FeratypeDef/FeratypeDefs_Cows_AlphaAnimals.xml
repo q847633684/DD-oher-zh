@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Huge insects created specifically to feed on the gigantic flowers of an utopìan Idyllic Meadow. Although based on an obviously insectoid geneline, they have been carefully designed to produce meat that is virtually indistinguishable from beef.-->
-  <AA_Bobeene.description>Huge insects created specifically to feed on the gigantic flowers of an utopìan Idyllic Meadow. Although based on an obviously insectoid geneline, they have been carefully designed to produce meat that is virtually indistinguishable from beef.</AA_Bobeene.description>
+  <AA_Bobeene.description>专为以乌托邦田园草甸上的巨型花朵为食而创造的巨型昆虫。尽管明显基于虫族基因谱系，但它们经过精心设计，产出的肉几乎与牛肉毫无二致。</AA_Bobeene.description>
   <!--EN: bobeene-->
-  <AA_Bobeene.label>bobeene</AA_Bobeene.label>
+  <AA_Bobeene.label>牛蜂</AA_Bobeene.label>
   <!--EN: A long-haired domesticated bovid that has evolved a fascinating survival mechanism involving camouflage, similar to the way a chameleon changes its skin colour in response to different stimuli.-->
-  <AA_ChameleonYak.description>A long-haired domesticated bovid that has evolved a fascinating survival mechanism involving camouflage, similar to the way a chameleon changes its skin colour in response to different stimuli.</AA_ChameleonYak.description>
+  <AA_ChameleonYak.description>一种长毛家养牛科动物，演化出了迷人的伪装生存机制，类似于变色龙根据不同刺激改变体色的方式。</AA_ChameleonYak.description>
   <!--EN: chameleon yak-->
-  <AA_ChameleonYak.label>chameleon yak</AA_ChameleonYak.label>
+  <AA_ChameleonYak.label>变色牦牛</AA_ChameleonYak.label>
   <!--EN: Peaceful herbivores bred to thrive in high radiation environments. Their ruminant digestive tract is composed of six bionic stomachs, reinforced with a lead-lined biolattice designed to extract residual radioactive material from grass cells.-->
-  <AA_Radyak.description>Peaceful herbivores bred to thrive in high radiation environments. Their ruminant digestive tract is composed of six bionic stomachs, reinforced with a lead-lined biolattice designed to extract residual radioactive material from grass cells.</AA_Radyak.description>
+  <AA_Radyak.description>为在高辐射环境中繁衍生息而培育的温顺草食动物。它们的反刍消化道由六个仿生胃组成，内衬铅质生物晶格，用于从草细胞中提取残留的放射性物质。</AA_Radyak.description>
   <!--EN: radyak-->
-  <AA_Radyak.label>radyak</AA_Radyak.label>
+  <AA_Radyak.label>辐射牦牛</AA_Radyak.label>
   <!--EN: A creature known for its mighty elongated horns, the Shadow Charger is actually rather passive, their horns only being used upon provocation or during mating. Mostly raised across the Rim for their creamy milk and abundant meat.-->
-  <AA_ShadowCharger.description>A creature known for its mighty elongated horns, the Shadow Charger is actually rather passive, their horns only being used upon provocation or during mating. Mostly raised across the Rim for their creamy milk and abundant meat.</AA_ShadowCharger.description>
+  <AA_ShadowCharger.description>暗影冲锋兽以其威武修长的巨角闻名，实际上却相当温顺，只有在受到挑衅或交配时才会动用犄角。边缘世界各处广泛饲养它们以获取香浓的奶和丰富的肉。</AA_ShadowCharger.description>
   <!--EN: shadow charger-->
-  <AA_ShadowCharger.label>shadow charger</AA_ShadowCharger.label>
+  <AA_ShadowCharger.label>暗影冲锋兽</AA_ShadowCharger.label>
   <!--EN: Farm animals with cow and goat characteristics, bred to survive in extreme environments.-->
-  <AA_SpinedGow.description>Farm animals with cow and goat characteristics, bred to survive in extreme environments.</AA_SpinedGow.description>
+  <AA_SpinedGow.description>兼具牛与山羊特征的农场动物，为在极端环境中生存而培育。</AA_SpinedGow.description>
   <!--EN: spined gow-->
-  <AA_SpinedGow.label>spined gow</AA_SpinedGow.label>
+  <AA_SpinedGow.label>刺脊羊牛</AA_SpinedGow.label>
   <!--EN: Often seen in the colder reaches of the Rim, the Thunderox are recognized by their shaggy thick fur and stumpy but effective horn. They get their name from their tendency to bray out during the dawn of thunderstorms.-->
-  <AA_Thunderox.description>Often seen in the colder reaches of the Rim, the Thunderox are recognized by their shaggy thick fur and stumpy but effective horn. They get their name from their tendency to bray out during the dawn of thunderstorms.</AA_Thunderox.description>
+  <AA_Thunderox.description>常见于边缘世界的寒冷地带，雷霆牛以蓬松厚实的毛皮和短粗却有力的犄角为特征。因常在雷暴降临前夕鸣叫而得名。</AA_Thunderox.description>
   <!--EN: thunderox-->
-  <AA_Thunderox.label>thunderox</AA_Thunderox.label>
+  <AA_Thunderox.label>雷霆牛</AA_Thunderox.label>
 </LanguageData>

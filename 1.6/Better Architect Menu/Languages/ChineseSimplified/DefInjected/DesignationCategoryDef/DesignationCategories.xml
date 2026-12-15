@@ -33,7 +33,7 @@
   <!--EN: Linkables-->
   <Ferny_Auxiliaries.label>辅助设备</Ferny_Auxiliaries.label>
   <!--EN: Build barricades for your enemies.-->
-  <Ferny_Barricades.description>为敌人建造路障</Ferny_Barricades.description>
+  <Ferny_Barricades.description>建造阻挡敌人的路障</Ferny_Barricades.description>
   <!--EN: Barricades-->
   <Ferny_Barricades.label>路障</Ferny_Barricades.label>
   <!--EN: Things that relate to bedrooms.-->
@@ -65,13 +65,13 @@
   <!--EN: Equipment-->
   <Ferny_CombatEquipment.label>作战装备</Ferny_CombatEquipment.label>
   <!--EN: Build infrastructure for your enemies.-->
-  <Ferny_CombatInfrastructure.description>为敌人建造基础设施</Ferny_CombatInfrastructure.description>
+  <Ferny_CombatInfrastructure.description>建造作战基础设施</Ferny_CombatInfrastructure.description>
   <!--EN: Infrastructure-->
   <Ferny_CombatInfrastructure.label>作战设施</Ferny_CombatInfrastructure.label>
   <!--EN: Build conealed buildings for surprising your enemies.-->
-  <Ferny_Concealed.description>建造圆锥形建筑，让敌人大吃一惊。</Ferny_Concealed.description>
+  <Ferny_Concealed.description>建造隐蔽建筑，令敌人措手不及</Ferny_Concealed.description>
   <!--EN: Concealed-->
-  <Ferny_Concealed.label>暗</Ferny_Concealed.label>
+  <Ferny_Concealed.label>隐蔽</Ferny_Concealed.label>
   <!--EN: Influence pawn behavior.-->
   <Ferny_Control.description>控制殖民者行为</Ferny_Control.description>
   <!--EN: Influence-->
@@ -93,7 +93,7 @@
   <!--EN: Frames-->
   <Ferny_DecoFrames.label>镜框</Ferny_DecoFrames.label>
   <!--EN: Manage Hanging Decorations such as signs, banners and curtains.-->
-  <Ferny_DecoHanging.description>管理悬饰例如标志、横幅、窗帘</Ferny_DecoHanging.description>
+  <Ferny_DecoHanging.description>管理悬挂装饰，例如标志、横幅和窗帘</Ferny_DecoHanging.description>
   <!--EN: Hanging-->
   <Ferny_DecoHanging.label>悬饰</Ferny_DecoHanging.label>
   <!--EN: Manage outdoor decorations.-->
@@ -105,9 +105,9 @@
   <!--EN: Plants-->
   <Ferny_DecoPlants.label>植物装饰</Ferny_DecoPlants.label>
   <!--EN: Manage rug decorations.-->
-  <Ferny_DecoRugs.description>管理铺饰</Ferny_DecoRugs.description>
+  <Ferny_DecoRugs.description>管理地垫装饰</Ferny_DecoRugs.description>
   <!--EN: Rugs-->
-  <Ferny_DecoRugs.label>铺饰</Ferny_DecoRugs.label>
+  <Ferny_DecoRugs.label>地垫</Ferny_DecoRugs.label>
   <!--EN: Things that decorate.-->
   <Ferny_Decorations.description>装饰用品</Ferny_Decorations.description>
   <!--EN: Decorate-->
@@ -121,7 +121,7 @@
   <!--EN: Enhancement-->
   <Ferny_Enhancement.label>增强</Ferny_Enhancement.label>
   <!--EN: Build explosives for your enemies.-->
-  <Ferny_Explosives.description>为敌人建造爆炸物</Ferny_Explosives.description>
+  <Ferny_Explosives.description>建造用于对付敌人的爆炸物</Ferny_Explosives.description>
   <!--EN: Explosives-->
   <Ferny_Explosives.label>爆炸物</Ferny_Explosives.label>
   <!--EN: Things that relate to agriculture.-->
@@ -133,9 +133,9 @@
   <!--EN: Filth-->
   <Ferny_Filth.label>污物</Ferny_Filth.label>
   <!--EN: Manage fires and firefoam.-->
-  <Ferny_Firefoam.description>管理防火泡沫</Ferny_Firefoam.description>
+  <Ferny_Firefoam.description>管理防火与灭火泡沫</Ferny_Firefoam.description>
   <!--EN: Firefighting-->
-  <Ferny_Firefoam.label>防火泡沫</Ferny_Firefoam.label>
+  <Ferny_Firefoam.label>消防</Ferny_Firefoam.label>
   <!--EN: Carpeted Floors.-->
   <Ferny_FloorsCarpet.description>地毯地板</Ferny_FloorsCarpet.description>
   <!--EN: Carpet-->
@@ -343,7 +343,7 @@
   <!--EN: Infrastructure-->
   <Ferny_TransportInfrastructure.label>基础设施</Ferny_TransportInfrastructure.label>
   <!--EN: Build traps for your enemies.-->
-  <Ferny_Traps.description>为敌人建造陷阱</Ferny_Traps.description>
+  <Ferny_Traps.description>为敌人布置陷阱</Ferny_Traps.description>
   <!--EN: Traps-->
   <Ferny_Traps.label>陷阱</Ferny_Traps.label>
   <!--EN: Build vehicle storage.-->
@@ -355,7 +355,7 @@
   <!--EN: Walls-->
   <Ferny_Walls.label>墙壁</Ferny_Walls.label>
   <!--EN: Build weapons for your enemies.-->
-  <Ferny_Weapons.description>为敌人建造武器</Ferny_Weapons.description>
+  <Ferny_Weapons.description>建造防御武器</Ferny_Weapons.description>
   <!--EN: Weapons-->
   <Ferny_Weapons.label>武器</Ferny_Weapons.label>
   <!--EN: Windows for walls.-->

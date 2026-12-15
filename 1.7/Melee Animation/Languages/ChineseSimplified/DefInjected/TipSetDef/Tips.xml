@@ -2,10 +2,10 @@
 <LanguageData>
   <AM_Tips.tips>
     <!--EN: Execution animations cannot be cancelled after they have started, but if either pawn is downed or killed, the animation is cancelled.-->
-    <li>Execution animations cannot be cancelled after they have started, but if either pawn is downed or killed, the animation is cancelled.</li>
+    <li>处决动画开始后无法手动取消，但若任意一方人物倒地或死亡，动画将会中止。</li>
     <!--EN: The lethality of execution animations can be adjusted in the mod settings.-->
-    <li>The lethality of execution animations can be adjusted in the mod settings.</li>
+    <li>处决动画的致命率可在模组设置中进行调整。</li>
     <!--EN: Lasso cooldown is affected by the type of lasso, the pawn's melee skill, and the pawn's manipulation.-->
-    <li>Lasso cooldown is affected by the type of lasso, the pawn's melee skill, and the pawn's manipulation.</li>
+    <li>套索冷却时间受套索类型、人物近战技能及操作能力的影响。</li>
   </AM_Tips.tips>
 </LanguageData>

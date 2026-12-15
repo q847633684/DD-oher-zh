@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Ironhusk beetles were genetically engineered by one of the myriad mining companies operating on the Rim. It's a peaceful farm animal that occasionally sheds metallic husks that can be used as steel, thus negating the need for heavy machinery in mining operations. As a downside, the beetle consumes a huge amount of wood from live trees.\n\nSadly, the mining company that created the Ironhusk beetles didn't account for this, and several planets on the Rim are now a barren ecological disaster.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_IronhuskBeetle.description>Ironhusk beetles were genetically engineered by one of the myriad mining companies operating on the Rim. It's a peaceful farm animal that occasionally sheds metallic husks that can be used as steel, thus negating the need for heavy machinery in mining operations. As a downside, the beetle consumes a huge amount of wood from live trees.\n\nSadly, the mining company that created the Ironhusk beetles didn't account for this, and several planets on the Rim are now a barren ecological disaster.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_IronhuskBeetle.description>
+  <AA_IronhuskBeetle.description>铁壳甲虫是由边缘星域众多矿业公司之一通过基因工程培育的生物。它是一种性情温顺的农场动物，偶尔会蜕下可当作钢铁使用的金属外壳，从而省去了采矿作业中对重型机械的需求。缺点是这种甲虫会消耗大量活树的木材。\n\n可悲的是，创造铁壳甲虫的矿业公司并未考虑到这一点，边缘星域的数颗星球如今已沦为荒芜的生态灾难现场。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_IronhuskBeetle.description>
   <!--EN: ironhusk beetle-->
-  <AA_IronhuskBeetle.label>ironhusk beetle</AA_IronhuskBeetle.label>
+  <AA_IronhuskBeetle.label>铁壳甲虫</AA_IronhuskBeetle.label>
   <!--EN: head-->
-  <AA_IronhuskBeetle.tools.1.label>head</AA_IronhuskBeetle.tools.1.label>
+  <AA_IronhuskBeetle.tools.1.label>头部</AA_IronhuskBeetle.tools.1.label>
 </LanguageData>

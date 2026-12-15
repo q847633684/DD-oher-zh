@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A cactus genetically modified to give it sentience. The first iteration of this creature was supposed to be a stationary tactical deterrent (the Whip Cactus), but having no intelligence or mobility crippled its effectiveness. With a little genetic engineering, it was given a mobile body, an infantile intelligence, and toxic barbs for good measure. The result backfired as commands proved ineffective. The facility was promptly overrun by the experiments; and a horde of angry cacti escaped into the wilderness.\n\nNeedleposts can derive nutrition from very small amounts of rotting vegetables, but they need a huge amount of sunlight (or equivalent) over anything else. Nights won't affect them, but a solar eclipse is usually fatal to them.-->
-  <AA_Needlepost.description>A cactus genetically modified to give it sentience. The first iteration of this creature was supposed to be a stationary tactical deterrent (the Whip Cactus), but having no intelligence or mobility crippled its effectiveness. With a little genetic engineering, it was given a mobile body, an infantile intelligence, and toxic barbs for good measure. The result backfired as commands proved ineffective. The facility was promptly overrun by the experiments; and a horde of angry cacti escaped into the wilderness.\n\nNeedleposts can derive nutrition from very small amounts of rotting vegetables, but they need a huge amount of sunlight (or equivalent) over anything else. Nights won't affect them, but a solar eclipse is usually fatal to them.</AA_Needlepost.description>
+  <AA_Needlepost.description>一株经过基因改造、被赋予知觉的仙人掌。这种生物的初代版本原本只是固定式战术威慑植物（鞭刺仙人掌），但缺乏智慧与机动性严重限制了它的效用。经过一番基因工程改造后，它获得了可移动的躯体、幼童般的智力，还顺带附赠了剧毒倒刺。结果事与愿违，指令完全失效——实验设施很快被失控实验体淹没，一群愤怒的仙人掌逃入了荒野。\n\n针刺仙人掌可以从极少量腐烂蔬菜中汲取营养，但最不可或缺的是充足的阳光（或等效光源）。夜晚不会影响它们，但日食对它们而言往往是致命的。</AA_Needlepost.description>
   <!--EN: needlepost-->
-  <AA_Needlepost.label>needlepost</AA_Needlepost.label>
+  <AA_Needlepost.label>针刺仙人掌</AA_Needlepost.label>
   <!--EN: stings-->
-  <AA_Needlepost.tools.0.label>stings</AA_Needlepost.tools.0.label>
+  <AA_Needlepost.tools.0.label>毒刺</AA_Needlepost.tools.0.label>
   <!--EN: head-->
-  <AA_Needlepost.tools.2.label>head</AA_Needlepost.tools.2.label>
+  <AA_Needlepost.tools.2.label>头部</AA_Needlepost.tools.2.label>
 </LanguageData>

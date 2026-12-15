@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Perhaps a distant offshoot or an evolutionary relative of the sleek Nightling, the Frostling is a predator adapted to extremely low temperatures. The Frostling is a nocturnal animal that preys on the strange creatures inhabiting the frozen wastes.-->
-  <AA_Frostling.description>Perhaps a distant offshoot or an evolutionary relative of the sleek Nightling, the Frostling is a predator adapted to extremely low temperatures. The Frostling is a nocturnal animal that preys on the strange creatures inhabiting the frozen wastes.</AA_Frostling.description>
+  <AA_Frostling.description>或许是矫健的夜行兽的远房分支或演化近亲，霜寒兽是一种适应了极低温度的掠食者。霜寒兽是夜行动物，以栖息于冰封荒原的奇异生物为食。</AA_Frostling.description>
   <!--EN: frostling-->
-  <AA_Frostling.label>frostling</AA_Frostling.label>
+  <AA_Frostling.label>霜寒兽</AA_Frostling.label>
   <!--EN: left claw-->
-  <AA_Frostling.tools.0.label>left claw</AA_Frostling.tools.0.label>
+  <AA_Frostling.tools.0.label>左爪</AA_Frostling.tools.0.label>
   <!--EN: right claw-->
-  <AA_Frostling.tools.1.label>right claw</AA_Frostling.tools.1.label>
+  <AA_Frostling.tools.1.label>右爪</AA_Frostling.tools.1.label>
   <!--EN: head-->
-  <AA_Frostling.tools.3.label>head</AA_Frostling.tools.3.label>
+  <AA_Frostling.tools.3.label>头部</AA_Frostling.tools.3.label>
 </LanguageData>

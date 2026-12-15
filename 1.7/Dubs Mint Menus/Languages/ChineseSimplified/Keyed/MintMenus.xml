@@ -1,34 +1,34 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Close on select-->
-  <AutoCloseArchitect>关闭选择</AutoCloseArchitect>
+  <AutoCloseArchitect>选择后关闭</AutoCloseArchitect>
   <!--EN: Closes the architect menu when a designator is selected-->
-  <AutoCloseArchitectDesc>选择指示符后关闭架构师菜单</AutoCloseArchitectDesc>
+  <AutoCloseArchitectDesc>选中规划指令后自动关闭建筑菜单</AutoCloseArchitectDesc>
   <!--EN: Auto focus search box-->
-  <AutoFocusSearch>自动对焦搜索框</AutoFocusSearch>
+  <AutoFocusSearch>自动聚焦搜索框</AutoFocusSearch>
   <!--EN: Automatically focus the search box to start typing each time the build menu is opened-->
-  <AutoFocusSearchDesc>每次打开构建菜单时自动聚焦搜索框以开始输入</AutoFocusSearchDesc>
+  <AutoFocusSearchDesc>每次打开建造菜单时自动聚焦搜索框以便直接输入</AutoFocusSearchDesc>
   <!--EN: Searchable words include:\n\nAny words in bill labels or product labels e.g. pants\n\nStuff catagories e.g. leather\n\nBody part groups e.g. head\n\nTags e.g. industrial\n\nLayers e.g. overhead-->
   <!--EN: Searchable words include:\n\nAny words in bill labels or product labels e.g. pants\n\nStuff categories e.g. leather\n\nBody part groups e.g. head\n\nTags e.g. industrial\n\nLayers e.g. overhead-->
-  <BillSearchTip>可搜索的单词包括：
+  <BillSearchTip>可搜索的关键词包括：
 
-账单标签或产品标签中的任何单词，例如裤子
+工作清单名称或产物名称中的任意词，例如“裤子”
 
-物品类别，例如皮革
+材料类别，例如“皮革”
 
-身体部位组，例如head
+身体部位组，例如“头部”
 
-标签工业
+标签，例如“工业”
 
-层开销</BillSearchTip>
+衣物层级，例如“头部覆盖”</BillSearchTip>
   <!--EN: Box Width-->
-  <BoxSizeX>箱体宽度</BoxSizeX>
+  <BoxSizeX>方框宽度</BoxSizeX>
   <!--EN: Box Height-->
-  <BoxSizeY>盒子高度</BoxSizeY>
+  <BoxSizeY>方框高度</BoxSizeY>
   <!--EN: Enable Resource pinning-->
   <EnablePinningResources>启用资源固定</EnablePinningResources>
   <!--EN: Ctrl click on things in the resource readout to pin them to the top (category mode only)-->
-  <EnablePinningResourcesTip>按住 Ctrl 键单击资源读数中的内容，将其固定到顶部（仅限类别模式）</EnablePinningResourcesTip>
+  <EnablePinningResourcesTip>按住 Ctrl 点击资源列表中的项目可将其置顶固定（仅限分类模式）</EnablePinningResourcesTip>
   <!--EN: Hide finished research projects-->
   <HideFinishedProjects>隐藏已完成的研究项目</HideFinishedProjects>
   <!--EN: Hide locked research projects-->
@@ -44,48 +44,48 @@
   <!--EN: Mint Assign Menu-->
   <Mint.AssignMenu>Mint 分配菜单</Mint.AssignMenu>
   <!--EN: Replace the default assign menu with a mint version-->
-  <Mint.AssignMenuDesc>将默认分配菜单替换为全新版本</Mint.AssignMenuDesc>
+  <Mint.AssignMenuDesc>将默认分配菜单替换为 Mint 版本</Mint.AssignMenuDesc>
   <!--EN: Bills-->
-  <Mint.Bills>账单</Mint.Bills>
+  <Mint.Bills>工作清单</Mint.Bills>
   <!--EN: Clone Bills-->
-  <Mint.CloneBills>克隆比尔</Mint.CloneBills>
+  <Mint.CloneBills>复制工作清单</Mint.CloneBills>
   <!--EN: Clone the bill stack from this worktable-->
-  <Mint.CloneWorktable>从此工作表克隆帐单堆栈</Mint.CloneWorktable>
+  <Mint.CloneWorktable>复制此工作台的工作清单列表</Mint.CloneWorktable>
   <!--EN: Clones-->
-  <Mint.Clones>克隆</Mint.Clones>
+  <Mint.Clones>已复制模板</Mint.Clones>
   <!--EN: Confirm delete clone-->
-  <Mint.ConfirmDeleteTemplate>确认删除克隆</Mint.ConfirmDeleteTemplate>
+  <Mint.ConfirmDeleteTemplate>确认删除模板</Mint.ConfirmDeleteTemplate>
   <!--EN: Delete Template-->
   <Mint.DeleteTemplate>删除模板</Mint.DeleteTemplate>
   <!--EN: Mint Gear Menu (Experimental)-->
   <!--EN: Mint Gear Menu-->
-  <Mint.GearMenu>薄荷装备菜单（实验性）</Mint.GearMenu>
+  <Mint.GearMenu>Mint 装备菜单</Mint.GearMenu>
   <!--EN: Activate a button to open a gear management menu which allows you to drag and drop available gear onto any pawn-->
-  <Mint.GearMenuDesc>激活按钮以打开齿轮管理菜单，该菜单允许您将可用齿轮拖放到任何 pawn 上</Mint.GearMenuDesc>
+  <Mint.GearMenuDesc>启用一个按钮以打开装备管理菜单，可将可用装备拖放到任意殖民者身上</Mint.GearMenuDesc>
   <!--EN: Main button visible-->
   <Mint.GearMenuVisible>主按钮可见</Mint.GearMenuVisible>
   <!--EN: Paste bill stack to table-->
-  <Mint.PasteTemplateTip>将帐单堆栈粘贴到表格</Mint.PasteTemplateTip>
+  <Mint.PasteTemplateTip>将工作清单列表粘贴到工作台</Mint.PasteTemplateTip>
   <!--EN: Rename-->
   <Mint.RenameTemplateTip>重命名</Mint.RenameTemplateTip>
   <!--EN: Select a bench to add a bill-->
-  <Mint.SelectABenchToAddBills>选择一个长凳以添加账单</Mint.SelectABenchToAddBills>
+  <Mint.SelectABenchToAddBills>选择一个工作台以添加工作清单</Mint.SelectABenchToAddBills>
   <!--EN: Setup-->
   <Mint.Setup>设置</Mint.Setup>
   <!--EN: Show ingredient icons-->
-  <Mint.ShowBillIngredientIcons>显示成分图标</Mint.ShowBillIngredientIcons>
+  <Mint.ShowBillIngredientIcons>显示原料图标</Mint.ShowBillIngredientIcons>
   <!--EN: Show work to make icons-->
-  <Mint.ShowBillWorkIcons>展示制作图标的作品</Mint.ShowBillWorkIcons>
+  <Mint.ShowBillWorkIcons>显示制作工作量图标</Mint.ShowBillWorkIcons>
   <!--EN: Show mint bills main button-->
-  <Mint.ShowMintBillsButton>显示铸币钞票主按钮</Mint.ShowMintBillsButton>
+  <Mint.ShowMintBillsButton>显示 Mint 工作清单主按钮</Mint.ShowMintBillsButton>
   <!--EN: Show the mint bills button on the main tabs list along the bottom of the screen-->
-  <Mint.ShowMintBillsButtonTip>在屏幕底部的主选项卡列表上显示铸币按钮</Mint.ShowMintBillsButtonTip>
+  <Mint.ShowMintBillsButtonTip>在屏幕底部的主选项卡栏中显示 Mint 工作清单按钮</Mint.ShowMintBillsButtonTip>
   <!--EN: Bills-->
-  <MintBills>账单</MintBills>
+  <MintBills>工作清单</MintBills>
   <!--EN: Build menu-->
-  <MintBuildMenu>构建菜单</MintBuildMenu>
+  <MintBuildMenu>建造菜单</MintBuildMenu>
   <!--EN: Dubs Mods Discord-->
-  <MintDiscord>配音 Mod 不和谐</MintDiscord>
+  <MintDiscord>Dubs 模组 Discord</MintDiscord>
   <!--EN: Support Links-->
   <MintHelpLinks>支持链接</MintHelpLinks>
   <!--EN: List width-->
@@ -95,30 +95,30 @@
   <!--EN: Reset All-->
   <MintResetAll>全部重置</MintResetAll>
   <!--EN: Mint Resource Readout-->
-  <MintResourceReadout>造币厂资源读数</MintResourceReadout>
+  <MintResourceReadout>Mint 资源列表</MintResourceReadout>
   <!--EN: Mint wheel-->
-  <MintWheel>薄荷轮</MintWheel>
+  <MintWheel>Mint 环形菜单</MintWheel>
   <!--EN: Mint Wheel {0}/{1} Ctrl+Click to assign-->
-  <MintWheelDesc>薄荷轮 {0}/{1} Ctrl+单击进行分配</MintWheelDesc>
+  <MintWheelDesc>Mint 环形菜单 {0}/{1}（Ctrl+点击以分配）</MintWheelDesc>
   <!--EN: Click designators in the architect menu to add them to the wheel\nDrag and drop to arrange in the wheel-->
-  <MintWheelEditMode>单击架构师菜单中的指示符将其添加到轮子中
-拖放以在轮子中进行排列</MintWheelEditMode>
+  <MintWheelEditMode>点击建筑菜单中的规划指令将其添加到环形菜单
+拖放以调整环形菜单中的排列顺序</MintWheelEditMode>
   <!--EN: Mint Wheel Menu-->
-  <MintWheelMenu>薄荷轮菜单</MintWheelMenu>
+  <MintWheelMenu>Mint 环形菜单</MintWheelMenu>
   <!--EN: Open the Mint wheel on right click instead of opening the architect menu-->
-  <MintWheelRightClickDesc>右键单击打开 Mint 轮，而不是打开建筑师菜单</MintWheelRightClickDesc>
+  <MintWheelRightClickDesc>右键点击时打开 Mint 环形菜单，而非打开建筑菜单</MintWheelRightClickDesc>
   <!--EN: Mint Wheel on right click-->
-  <MintWheelonrightclick>右键单击薄荷轮</MintWheelonrightclick>
+  <MintWheelonrightclick>右键打开 Mint 环形菜单</MintWheelonrightclick>
   <!--EN: Mint Menus Wiki-->
-  <MintWiki>薄荷菜单维基</MintWiki>
+  <MintWiki>Mint 菜单 Wiki</MintWiki>
   <!--EN: Override architect tab-->
-  <OverrideArchitectTab>覆盖架构师选项卡</OverrideArchitectTab>
+  <OverrideArchitectTab>覆盖建筑选项卡</OverrideArchitectTab>
   <!--EN: Make the mint build menu the default architect tab (hold ctrl for default)-->
-  <OverrideArchitectTabDesc>将 mint 构建菜单设置为默认的架构选项卡（按住 ctrl 进行默认设置）</OverrideArchitectTabDesc>
+  <OverrideArchitectTabDesc>将 Mint 建造菜单设为默认建筑选项卡（按住 Ctrl 可打开原版）</OverrideArchitectTabDesc>
   <!--EN: Override research tab-->
   <OverrideResearchTab>覆盖研究选项卡</OverrideResearchTab>
   <!--EN: Make the mint research menu the default research tab (hold ctrl for default)-->
-  <OverrideResearchTabDesc>将薄荷研究菜单设置为默认研究选项卡（按住 ctrl 进行默认设置）</OverrideResearchTabDesc>
+  <OverrideResearchTabDesc>将 Mint 研究菜单设为默认研究选项卡（按住 Ctrl 可打开原版）</OverrideResearchTabDesc>
   <!--EN: Pinned-->
   <PinnedRes>已固定</PinnedRes>
   <!--EN: Project stopped-->
@@ -126,9 +126,9 @@
   <!--EN: Queue-->
   <QueueResearchProj>队列</QueueResearchProj>
   <!--EN: Mint Plant Menu-->
-  <ReplacePlantMenu>薄荷植物菜单</ReplacePlantMenu>
+  <ReplacePlantMenu>Mint 植物菜单</ReplacePlantMenu>
   <!--EN: Open the mint plant menu instead of vanilla drop down, if disabled you can ctrl click to open the mint menu instead-->
-  <ReplacePlantMenuTip>打开薄荷植物菜单而不是香草下拉菜单，如果禁用，您可以按住 Ctrl 键单击来打开薄荷菜单</ReplacePlantMenuTip>
+  <ReplacePlantMenuTip>打开 Mint 植物菜单以替代原版下拉列表；若禁用，可按住 Ctrl 点击来打开 Mint 菜单</ReplacePlantMenuTip>
   <!--EN: Research Completion Mode-->
   <ResearchCompletionMode>研究完成模式</ResearchCompletionMode>
   <!--EN: Research-->
@@ -138,127 +138,132 @@
   <!--EN: Row Height-->
   <RowHeight>行高</RowHeight>
   <!--EN: Hide resource readout-->
-  <ShowHideResourceList>隐藏资源读数</ShowHideResourceList>
+  <ShowHideResourceList>隐藏资源列表</ShowHideResourceList>
   <!--EN: Hide the resource readout on the left of the screen-->
-  <ShowHideResourceListTip>隐藏屏幕左侧的资源读数</ShowHideResourceListTip>
+  <ShowHideResourceListTip>隐藏屏幕左侧的资源列表</ShowHideResourceListTip>
   <!--EN: Target Project: {0}-->
   <TargetProject>目标项目：{0}</TargetProject>
   <!--EN: Top Offset-->
   <TopOffset>顶部偏移</TopOffset>
   <!--EN: Unlocks Things-->
-  <UnlockedThings>解锁事物</UnlockedThings>
+  <UnlockedThings>解锁内容</UnlockedThings>
   <!--EN: Add bar-->
-  <Mint.AddBar>Add bar</Mint.AddBar>
+  <Mint.AddBar>添加工具栏</Mint.AddBar>
   <!--EN: Add a ring of slots.-->
-  <Mint.AddRingTip>Add a ring of slots.</Mint.AddRingTip>
+  <Mint.AddRingTip>增加一圈槽位。</Mint.AddRingTip>
   <!--EN: Click designators in the architect or Mint build menu to add them, or click one already on the wheel to take it off. Click a button first to put the next designators in front of it.\nDrag buttons to swap them, right-click to take one off.-->
-  <Mint.AutoWheelEditMode>Click designators in the architect or Mint build menu to add them, or click one already on the wheel to take it off. Click a button first to put the next designators in front of it.\nDrag buttons to swap them, right-click to take one off.</Mint.AutoWheelEditMode>
+  <Mint.AutoWheelEditMode>点击建筑菜单或 Mint 建造菜单中的规划指令即可添加，或点击环形菜单中已有的指令将其移除。先点击某个按钮可将后续添加的指令插入其前方。
+拖动按钮可交换位置，右键点击可移除。</Mint.AutoWheelEditMode>
   <!--EN: Add a column.-->
-  <Mint.BarAddColumnTip>Add a column.</Mint.BarAddColumnTip>
+  <Mint.BarAddColumnTip>增加一列。</Mint.BarAddColumnTip>
   <!--EN: Add a row.-->
-  <Mint.BarAddRowTip>Add a row.</Mint.BarAddRowTip>
+  <Mint.BarAddRowTip>增加一行。</Mint.BarAddRowTip>
   <!--EN: Bigger buttons.-->
-  <Mint.BarBiggerTip>Bigger buttons.</Mint.BarBiggerTip>
+  <Mint.BarBiggerTip>放大按钮。</Mint.BarBiggerTip>
   <!--EN: Bar {0}: {1}x{2}-->
-  <Mint.BarLabel>Bar {0}: {1}x{2}</Mint.BarLabel>
+  <Mint.BarLabel>工具栏 {0}：{1}x{2}</Mint.BarLabel>
   <!--EN: Drag to move the bar.-->
-  <Mint.BarMoveTip>Drag to move the bar.</Mint.BarMoveTip>
+  <Mint.BarMoveTip>拖动以移动工具栏。</Mint.BarMoveTip>
   <!--EN: Remove the right column.-->
-  <Mint.BarRemoveColumnTip>Remove the right column.</Mint.BarRemoveColumnTip>
+  <Mint.BarRemoveColumnTip>移除最右侧一列。</Mint.BarRemoveColumnTip>
   <!--EN: Remove the bottom row.-->
-  <Mint.BarRemoveRowTip>Remove the bottom row.</Mint.BarRemoveRowTip>
+  <Mint.BarRemoveRowTip>移除最下方一行。</Mint.BarRemoveRowTip>
   <!--EN: Click a slot, then click designators in the architect or Mint build menu to fill it.\nDrag slots to rearrange them, right-click to clear one. Drag a bar by its title.-->
-  <Mint.BarSetupHelp>Click a slot, then click designators in the architect or Mint build menu to fill it.\nDrag slots to rearrange them, right-click to clear one. Drag a bar by its title.</Mint.BarSetupHelp>
+  <Mint.BarSetupHelp>先点击一个槽位，再点击建筑菜单或 Mint 建造菜单中的规划指令将其填入。
+拖动槽位可重新排列，右键点击可清空槽位。拖动工具栏标题可移动位置。</Mint.BarSetupHelp>
   <!--EN: Set up designator bars-->
-  <Mint.BarSetupTip>Set up designator bars</Mint.BarSetupTip>
+  <Mint.BarSetupTip>设置规划指令栏</Mint.BarSetupTip>
   <!--EN: Smaller buttons.-->
-  <Mint.BarSmallerTip>Smaller buttons.</Mint.BarSmallerTip>
+  <Mint.BarSmallerTip>缩小按钮。</Mint.BarSmallerTip>
   <!--EN: Differences only-->
-  <Mint.CompareDifferencesOnly>Differences only</Mint.CompareDifferencesOnly>
+  <Mint.CompareDifferencesOnly>仅显示差异</Mint.CompareDifferencesOnly>
   <!--EN: No differences-->
-  <Mint.CompareNoDifferences>No differences</Mint.CompareNoDifferences>
+  <Mint.CompareNoDifferences>无差异</Mint.CompareNoDifferences>
   <!--EN: Dialog-->
-  <Mint.CompletionModeDialog>Dialog</Mint.CompletionModeDialog>
+  <Mint.CompletionModeDialog>弹窗</Mint.CompletionModeDialog>
   <!--EN: Letter-->
-  <Mint.CompletionModeLetter>Letter</Mint.CompletionModeLetter>
+  <Mint.CompletionModeLetter>信件</Mint.CompletionModeLetter>
   <!--EN: Disallow building {0}?-->
-  <Mint.ConfirmDisallowBuilding>Disallow building {0}?</Mint.ConfirmDisallowBuilding>
+  <Mint.ConfirmDisallowBuilding>禁止建造 {0}？</Mint.ConfirmDisallowBuilding>
   <!--EN: Delete this bar and its buttons?-->
-  <Mint.DeleteBarConfirm>Delete this bar and its buttons?</Mint.DeleteBarConfirm>
+  <Mint.DeleteBarConfirm>删除此工具栏及其所有按钮？</Mint.DeleteBarConfirm>
   <!--EN: Delete this bar.-->
-  <Mint.DeleteBarTip>Delete this bar.</Mint.DeleteBarTip>
+  <Mint.DeleteBarTip>删除此工具栏。</Mint.DeleteBarTip>
   <!--EN: Designator bars-->
-  <Mint.DesignatorBars>Designator bars</Mint.DesignatorBars>
+  <Mint.DesignatorBars>规划指令栏</Mint.DesignatorBars>
   <!--EN: Rows of designator buttons that stay on screen. Set them up with the cog that shows when the mouse is over a bar.-->
-  <Mint.DesignatorBarsTip>Rows of designator buttons that stay on screen. Set them up with the cog that shows when the mouse is over a bar.</Mint.DesignatorBarsTip>
+  <Mint.DesignatorBarsTip>常驻屏幕的规划指令按钮栏。鼠标悬停在工具栏上时，可通过显示的齿轮图标进行设置。</Mint.DesignatorBarsTip>
   <!--EN: Click a slot, then click designators in the architect or Mint build menu to fill it. With no slot chosen, a click adds to the first empty slot, or takes a designator already on the wheel off.\nDrag slots to swap them, right-click to clear one.-->
-  <Mint.FixedWheelEditMode>Click a slot, then click designators in the architect or Mint build menu to fill it. With no slot chosen, a click adds to the first empty slot, or takes a designator already on the wheel off.\nDrag slots to swap them, right-click to clear one.</Mint.FixedWheelEditMode>
+  <Mint.FixedWheelEditMode>先点击一个槽位，再点击建筑菜单或 Mint 建造菜单中的规划指令将其填入。未选中槽位时，点击会添加到首个空槽位，或移除环形菜单中已有的指令。
+拖动槽位可交换位置，右键点击可清空。</Mint.FixedWheelEditMode>
   <!--EN: Pin this category to the top of the list-->
-  <Mint.PinCategoryTip>Pin this category to the top of the list</Mint.PinCategoryTip>
+  <Mint.PinCategoryTip>将此分类固定到列表顶部</Mint.PinCategoryTip>
   <!--EN: Pin this building and compare it with the building under the mouse. Shift+click any building to pin it.-->
-  <Mint.PinCompareBuildingTip>Pin this building and compare it with the building under the mouse. Shift+click any building to pin it.</Mint.PinCompareBuildingTip>
+  <Mint.PinCompareBuildingTip>固定此建筑并与鼠标悬停的建筑进行对比。按住 Shift 点击任意建筑即可固定。</Mint.PinCompareBuildingTip>
   <!--EN: Pin the last hovered bill and compare it with the bill under the mouse-->
-  <Mint.PinCompareTip>Pin the last hovered bill and compare it with the bill under the mouse</Mint.PinCompareTip>
+  <Mint.PinCompareTip>固定上一个悬停的工作清单，并与当前鼠标悬停的工作清单进行对比</Mint.PinCompareTip>
   <!--EN: Projects - Shift click to queue-->
-  <Mint.ProjectsShiftClickToQueue>Projects - Shift click to queue</Mint.ProjectsShiftClickToQueue>
+  <Mint.ProjectsShiftClickToQueue>研究项目 - Shift+点击加入队列</Mint.ProjectsShiftClickToQueue>
   <!--EN: Current-->
-  <Mint.QueueCurrent>Current</Mint.QueueCurrent>
+  <Mint.QueueCurrent>当前</Mint.QueueCurrent>
   <!--EN: Step {0}/{1}-->
-  <Mint.QueueStep>Step {0}/{1}</Mint.QueueStep>
+  <Mint.QueueStep>步骤 {0}/{1}</Mint.QueueStep>
   <!--EN: Remove the outer ring.-->
-  <Mint.RemoveRingTip>Remove the outer ring.</Mint.RemoveRingTip>
+  <Mint.RemoveRingTip>移除最外圈。</Mint.RemoveRingTip>
   <!--EN: Tabs-->
-  <Mint.ResearchTabs>Tabs</Mint.ResearchTabs>
+  <Mint.ResearchTabs>选项卡</Mint.ResearchTabs>
   <!--EN: Search-->
-  <Mint.Search>Search</Mint.Search>
+  <Mint.Search>搜索</Mint.Search>
   <!--EN: Set up bars-->
-  <Mint.SetUpBars>Set up bars</Mint.SetUpBars>
+  <Mint.SetUpBars>设置工具栏</Mint.SetUpBars>
   <!--EN: Show as a grid-->
-  <Mint.ShowAsGrid>Show as a grid</Mint.ShowAsGrid>
+  <Mint.ShowAsGrid>以网格显示</Mint.ShowAsGrid>
   <!--EN: Show as a list-->
-  <Mint.ShowAsList>Show as a list</Mint.ShowAsList>
+  <Mint.ShowAsList>以列表显示</Mint.ShowAsList>
   <!--EN: Show designator bars-->
-  <Mint.ShowDesignatorBars>Show designator bars</Mint.ShowDesignatorBars>
+  <Mint.ShowDesignatorBars>显示规划指令栏</Mint.ShowDesignatorBars>
   <!--EN: Oops, something went wrong!-->
-  <Mint.SomethingWentWrong>Oops, something went wrong!</Mint.SomethingWentWrong>
+  <Mint.SomethingWentWrong>哎呀，出错了！</Mint.SomethingWentWrong>
   <!--EN: Sort by stat-->
-  <Mint.SortByStat>Sort by stat</Mint.SortByStat>
+  <Mint.SortByStat>按属性排序</Mint.SortByStat>
   <!--EN: Colonist bar-->
-  <Mint.SortColonistBar>Colonist bar</Mint.SortColonistBar>
+  <Mint.SortColonistBar>殖民者栏</Mint.SortColonistBar>
   <!--EN: Default order-->
-  <Mint.SortDefault>Default order</Mint.SortDefault>
+  <Mint.SortDefault>默认排序</Mint.SortDefault>
   <!--EN: Sort the buildings on show by a stat and show each one's value. Pick the same stat again to reverse the order. With no category selected, every category is ranked together and buildings without the stat are left out.-->
-  <Mint.SortTip>Sort the buildings on show by a stat and show each one's value. Pick the same stat again to reverse the order. With no category selected, every category is ranked together and buildings without the stat are left out.</Mint.SortTip>
+  <Mint.SortTip>按某项属性对当前显示的建筑进行排序并显示各自数值。再次选择同一属性可反转排序。未选择分类时，所有分类将一起排序，且不含该属性的建筑会被隐藏。</Mint.SortTip>
   <!--EN: Weapon-->
-  <Mint.SortWeapon>Weapon</Mint.SortWeapon>
+  <Mint.SortWeapon>武器</Mint.SortWeapon>
   <!--EN: {0}, highest first-->
-  <Mint.SortedByHigh>{0}, highest first</Mint.SortedByHigh>
+  <Mint.SortedByHigh>{0}，从高到低</Mint.SortedByHigh>
   <!--EN: {0}, lowest first-->
-  <Mint.SortedByLow>{0}, lowest first</Mint.SortedByLow>
+  <Mint.SortedByLow>{0}，从低到高</Mint.SortedByLow>
   <!--EN: Button size: {0}-->
-  <Mint.WheelButtonSize>Button size: {0}</Mint.WheelButtonSize>
+  <Mint.WheelButtonSize>按钮大小：{0}</Mint.WheelButtonSize>
   <!--EN: Columns: {0}-->
-  <Mint.WheelColumns>Columns: {0}</Mint.WheelColumns>
+  <Mint.WheelColumns>列数：{0}</Mint.WheelColumns>
   <!--EN: The Mint wheel is full. Add a ring in the wheel's setup.-->
-  <Mint.WheelFull>The Mint wheel is full. Add a ring in the wheel's setup.</Mint.WheelFull>
+  <Mint.WheelFull>Mint 环形菜单已满。请在环形菜单设置中增加一圈。</Mint.WheelFull>
   <!--EN: Rows: {0}-->
-  <Mint.WheelGridRows>Rows: {0}</Mint.WheelGridRows>
+  <Mint.WheelGridRows>行数：{0}</Mint.WheelGridRows>
   <!--EN: Layout-->
-  <Mint.WheelLayout>Layout</Mint.WheelLayout>
+  <Mint.WheelLayout>布局</Mint.WheelLayout>
   <!--EN: Grid-->
-  <Mint.WheelLayoutGrid>Grid</Mint.WheelLayoutGrid>
+  <Mint.WheelLayoutGrid>网格</Mint.WheelLayoutGrid>
   <!--EN: Wheel: rings around the mouse.\nGrid: rows and columns around the mouse.-->
-  <Mint.WheelLayoutTip>Wheel: rings around the mouse.\nGrid: rows and columns around the mouse.</Mint.WheelLayoutTip>
+  <Mint.WheelLayoutTip>环形：围绕鼠标呈圆环排列。
+网格：围绕鼠标呈行列排列。</Mint.WheelLayoutTip>
   <!--EN: Wheel-->
-  <Mint.WheelLayoutWheel>Wheel</Mint.WheelLayoutWheel>
+  <Mint.WheelLayoutWheel>环形</Mint.WheelLayoutWheel>
   <!--EN: Rings: {0}-->
-  <Mint.WheelRings>Rings: {0}</Mint.WheelRings>
+  <Mint.WheelRings>环数：{0}</Mint.WheelRings>
   <!--EN: Size-->
-  <Mint.WheelSizing>Size</Mint.WheelSizing>
+  <Mint.WheelSizing>尺寸模式</Mint.WheelSizing>
   <!--EN: Auto-->
-  <Mint.WheelSizingAuto>Auto</Mint.WheelSizingAuto>
+  <Mint.WheelSizingAuto>自动</Mint.WheelSizingAuto>
   <!--EN: Fixed-->
-  <Mint.WheelSizingFixed>Fixed</Mint.WheelSizingFixed>
+  <Mint.WheelSizingFixed>固定</Mint.WheelSizingFixed>
   <!--EN: Fixed: a set number of slots that keep their place, empty ones shown.\nAuto: the wheel or grid grows as you add buttons.-->
-  <Mint.WheelSizingTip>Fixed: a set number of slots that keep their place, empty ones shown.\nAuto: the wheel or grid grows as you add buttons.</Mint.WheelSizingTip>
+  <Mint.WheelSizingTip>固定：槽位数量固定且位置不变，空槽位也会显示。
+自动：环形或网格会随添加的按钮数量自动扩展。</Mint.WheelSizingTip>
 </LanguageData>

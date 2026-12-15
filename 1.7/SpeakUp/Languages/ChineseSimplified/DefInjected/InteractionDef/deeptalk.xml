@@ -98,7 +98,7 @@
     <!--EN: r_logentry(INITIATOR_childhood==ShipBoy89)-&gt;[ship_child]-->
     <li>r_logentry(INITIATOR_childhood==ShipBoy89)-&gt;[ship_child]</li>
     <!--EN: r_logentry(INITIATOR_childhood==MilitaryCadet46)-&gt;[military_cadet]-->
-    <li>r_logentry(INITIATOR_childhood==MilitaryCadet46)-&gt;[军装_cadet]</li>
+    <li>r_logentry(INITIATOR_childhood==MilitaryCadet46)-&gt;[military_cadet]</li>
     <!--EN: r_logentry(INITIATOR_childhood==PoliticalCaptive7)-&gt;[political_captive]-->
     <li>r_logentry(INITIATOR_childhood==PoliticalCaptive7)-&gt;[political_captive]</li>
     <!--EN: r_logentry(INITIATOR_childhood==Delinquent13)-&gt;[delinquent]-->
@@ -430,23 +430,23 @@
     <!--EN: ship_child-&gt;Growing up with the starships crafting crew was like having another family.-->
     <li>ship_child-&gt;在星舰制作人员的陪同下长大，就像拥有了另一个家庭一样。</li>
     <!--EN: military_cadet-&gt;As a child I was enlisted to become a soldier with my peers. While it sounds bad, sometimes they let us escape and roam the wider world.-->
-    <li>军装_cadet-&gt;小时候，我和同龄人一起被招募成为一名士兵。虽然听起来很糟糕，但有时他们会让我们逃跑，在更广阔的世界游荡。</li>
+    <li>military_cadet-&gt;小时候，我和同龄人一起被征召成为士兵。虽然听起来很糟糕，但有时他们会让我们溜出去，在更广阔的世界里游荡。</li>
     <!--EN: military_cadet-&gt;I was a military cadet [recipient]. That is all.-->
-    <li>军装_cadet-&gt;我曾是一个军装候补生[RECIPIENT_nameDef]。仅此而已。</li>
+    <li>military_cadet-&gt;我曾是一名军校学员，[RECIPIENT_nameDef]。仅此而已。</li>
     <!--EN: military_cadet-&gt;Starting at a young age I was taught the intricacies of being a soldier. Duty, weapons, pain, and victory were drilled into our personalities.-->
-    <li>军装_cadet-&gt;从年轻的时候开始，我就被教导了作为一名士兵的复杂性。职责，武器,疼痛,我们的性格中体会了胜利。</li>
+    <li>military_cadet-&gt;从很小的时候起，我就被教导作为一名士兵的种种门道。职责、武器、痛苦与胜利都被刻进了我们的性格里。</li>
     <!--EN: political_captive-&gt;A rival family held me for ransom for a large part of my childhood. It was quite lonely.-->
     <li>political_captive-&gt;一个敌对的家庭在我童年的很大一部分时间里抱着我索取赎金。那感觉很孤独。</li>
     <!--EN: political_captive-&gt;During my time being held for ransom by a rival family, I studied martial arts and any other book I could get my hands on.-->
     <li>political_captive-&gt;在我被一个敌对的家庭勒索赎金期间，我学习了武术和任何其他我能拿到的书。</li>
     <!--EN: political_captive-&gt;Have you ever been a political pawn [recipient]? They treat you surprisingly well until they don't need you anymore...-->
-    <li>political_captive-&gt;你当过政治家吗pawn[RECIPIENT_nameDef]？他们对你出奇的好，直到不再需要你...</li>
+    <li>political_captive-&gt;你当过政治棋子吗，[RECIPIENT_nameDef]？他们对你出奇地好，直到不再需要你为止……</li>
     <!--EN: delinquent-&gt;I was always a rule breaker, [recipient]. I spent more time in jail than out.-->
     <li>delinquent-&gt;我一直是个破坏规则的人,[RECIPIENT_nameDef]。我在监狱里度过的时间比在外面的时间还多。</li>
     <!--EN: delinquent-&gt;I failed an attempt to escape prison just once, after that they forced me into military service.-->
     <li>delinquent-&gt;我一次越狱的尝试失败了，之后他们强迫我喜欢军装服务。</li>
     <!--EN: delinquent-&gt;I'd much rather have spent more of my childhood breaking laws than serving in the military.-->
-    <li>delinquent-&gt;我宁愿在童年时违法的时间比在军装没有。</li>
+    <li>delinquent-&gt;我宁愿童年时多干点违法的事，也不愿在军队里服役。</li>
     <!--EN: delinquent-&gt;I was nearly always in prison, where [delinquent_comment1]-->
     <li>delinquent-&gt;我几乎总是在监狱里，在[delinquent_comment1]</li>
     <!--EN: delinquent_comment1(INITIATOR_trait==masochist,INITIATOR_opinion&gt;=25,priority=1)-&gt;I was physically abused so much, I eventually grew to love it!-->
@@ -588,7 +588,7 @@
     <!--EN: r_logentry(INITIATOR_trait==optimist)-&gt;Life is what you make of it — so make it good, today!-->
     <li>r_logentry(INITIATOR_trait==optimist)-&gt; 生活是你利用它创造的 -- 所以今天就让它变得美好吧!</li>
     <!--EN: r_logentry(INITIATOR_trait==teetotaler)-&gt;I don't know its meaning — but I know it should be free of drugs.-->
-    <li>r_logentry(INITIATOR_trait==teetotaler)-&gt; 我不知道它的含义-但我知道它应该是免费的药物没有。</li>
+    <li>r_logentry(INITIATOR_trait==teetotaler)-&gt;我不知道生命的意义是什么——但我知道它应该远离成瘾品。</li>
     <!--EN: r_logentry(INITIATOR_trait==chemical interest)-&gt;A nice beer and smokeleaf!-->
     <li>r_logentry(INITIATOR_trait==chemical interest)-&gt; 不错的啤酒和大麻!</li>
     <!--EN: r_logentry(INITIATOR_trait==chemical fascination)-&gt;A line of yayo and some psychite tea!-->
@@ -614,7 +614,7 @@
     <!--EN: r_logentry(INITIATOR_trait==body purist)-&gt;Life is about making sure we maximize our natural capabilities.-->
     <li>r_logentry(INITIATOR_trait==body purist)-&gt; 生命是关于确保我们最大化我们的自然能力。</li>
     <!--EN: r_logentry(INITIATOR_trait==greedy)-&gt;Money, power, sex — these are what give meaning to our lives!-->
-    <li>r_logentry(INITIATOR_trait==greedy)-&gt; 金钱，权力,性交-这就是赋予我们生命意义的东西!</li>
+    <li>r_logentry(INITIATOR_trait==greedy)-&gt;金钱、权力、欢爱——这些才是赋予我们生命意义的东西！</li>
     <!--EN: r_logentry(INITIATOR_trait==ascetic)-&gt;We live to revere the Cosmos — and the Cosmos lives to give meaning to our existence.-->
     <li>r_logentry(INITIATOR_trait==ascetic)-&gt; 我们活着是为了敬畏宇宙，宇宙活着是为了赋予我们的存在以意义。</li>
     <!--EN: r_logentry(INITIATOR_trait==ascetic)-&gt;Freedom from suffering and having clear judgement — this is our ultimate goal.-->

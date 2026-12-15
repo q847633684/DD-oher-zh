@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Overgrown Colossus is a very strange beast. This gargantuan beast is one of the few creatures in the Rim that wasn't directly created by man's scientific curiosity, arising naturally in some remote swamp-filled planet, albeit from some original forgotten terran creature.\n\nIt seems to be reptilian in nature, with cold blood, a slow metabolism, and a very weird body plan: it has six legs, two intertwined spines and six eyes. It has a symbiotic relationship with vegetation, with several small trees growing on its back. These trees do photosynthesis and help provide nutrients for the Colossus.\n\nWhen tamed, the Overgrown Colossus can be periodically "trimmed" to obtain wood.\n\nBased on concept art by Arvalis: https://www.deviantart.com/arvalis/art/Overgrown-Colossus-Concept-Art-144699628-->
-  <AA_OvergrownColossus.description>The Overgrown Colossus is a very strange beast. This gargantuan beast is one of the few creatures in the Rim that wasn't directly created by man's scientific curiosity, arising naturally in some remote swamp-filled planet, albeit from some original forgotten terran creature.\n\nIt seems to be reptilian in nature, with cold blood, a slow metabolism, and a very weird body plan: it has six legs, two intertwined spines and six eyes. It has a symbiotic relationship with vegetation, with several small trees growing on its back. These trees do photosynthesis and help provide nutrients for the Colossus.\n\nWhen tamed, the Overgrown Colossus can be periodically "trimmed" to obtain wood.\n\nBased on concept art by Arvalis: https://www.deviantart.com/arvalis/art/Overgrown-Colossus-Concept-Art-144699628</AA_OvergrownColossus.description>
+  <AA_OvergrownColossus.description>繁茂巨像是一种极其奇异的巨兽。这头庞然大物是边缘星域极少数并非直接诞生于人类科学好奇心的生物，而是在某颗偏远沼泽星球上自然演化而来——尽管其源头仍是某种早已被遗忘的地球生物。\n\n它似乎属于爬行类生物，冷血、新陈代谢缓慢，身体结构极其怪异：长有六条腿、两条交织的脊柱以及六只眼睛。它与植被形成了共生关系，背上生长着数棵小树。这些树木进行光合作用，协助为巨像提供养分。\n\n驯服后，可以定期对繁茂巨像进行“修剪”以获取木材。\n\n原型概念图：Arvalis（https://www.deviantart.com/arvalis/art/Overgrown-Colossus-Concept-Art-144699628）。</AA_OvergrownColossus.description>
   <!--EN: overgrown colossus-->
-  <AA_OvergrownColossus.label>overgrown colossus</AA_OvergrownColossus.label>
+  <AA_OvergrownColossus.label>繁茂巨像</AA_OvergrownColossus.label>
   <!--EN: head-->
-  <AA_OvergrownColossus.tools.1.label>head</AA_OvergrownColossus.tools.1.label>
+  <AA_OvergrownColossus.tools.1.label>头部</AA_OvergrownColossus.tools.1.label>
 </LanguageData>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: dusk prowler-->
-  <AA_DuskProwler.label>dusk prowler</AA_DuskProwler.label>
+  <AA_DuskProwler.label>暮光潜行者</AA_DuskProwler.label>
   <!--EN: dusk prowler puppy-->
-  <AA_DuskProwler.lifeStages.0.label>dusk prowler puppy</AA_DuskProwler.lifeStages.0.label>
+  <AA_DuskProwler.lifeStages.0.label>暮光潜行者幼崽</AA_DuskProwler.lifeStages.0.label>
   <!--EN: dusk prowler puppies-->
-  <AA_DuskProwler.lifeStages.0.labelPlural>dusk prowler puppies</AA_DuskProwler.lifeStages.0.labelPlural>
+  <AA_DuskProwler.lifeStages.0.labelPlural>暮光潜行者幼崽</AA_DuskProwler.lifeStages.0.labelPlural>
 </LanguageData>

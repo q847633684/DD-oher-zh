@@ -1,27 +1,27 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This pawn's effectiveness in melee duels. This stat value is compared against the opponents, and influcenes the outcome of the duel.-->
-  <AM_DuelAbility.description>This pawn's effectiveness in melee duels. This stat value is compared against the opponents, and influcenes the outcome of the duel.</AM_DuelAbility.description>
+  <AM_DuelAbility.description>该人物在近战决斗中的实力。此数值会与对手进行比较，从而影响决斗结果。</AM_DuelAbility.description>
   <!--EN: Melee Duel Ability-->
-  <AM_DuelAbility.label>Melee Duel Ability</AM_DuelAbility.label>
+  <AM_DuelAbility.label>近战决斗能力</AM_DuelAbility.label>
   <!--EN: The cooldown, measured in seconds, between melee executions. Affected by pawn melee skill and other factors.-->
-  <AM_ExecutionCooldown.description>The cooldown, measured in seconds, between melee executions. Affected by pawn melee skill and other factors.</AM_ExecutionCooldown.description>
+  <AM_ExecutionCooldown.description>两次近战处决之间的冷却时间（以秒计）。受人物近战技能及其他因素影响。</AM_ExecutionCooldown.description>
   <!--EN: Execution Cooldown-->
-  <AM_ExecutionCooldown.label>Execution Cooldown</AM_ExecutionCooldown.label>
+  <AM_ExecutionCooldown.label>处决冷却</AM_ExecutionCooldown.label>
   <!--EN: The cooldown, measured in seconds, between lasso uses. Affected by lasso type and pawn health status.-->
-  <AM_GrappleCooldown.description>The cooldown, measured in seconds, between lasso uses. Affected by lasso type and pawn health status.</AM_GrappleCooldown.description>
+  <AM_GrappleCooldown.description>两次使用套索之间的冷却时间（以秒计）。受套索类型和人物健康状况影响。</AM_GrappleCooldown.description>
   <!--EN: Lasso Cooldown-->
-  <AM_GrappleCooldown.label>Lasso Cooldown</AM_GrappleCooldown.label>
+  <AM_GrappleCooldown.label>套索冷却</AM_GrappleCooldown.label>
   <!--EN: The maximum distance from which an enemy can be lassoed by this pawn.\nAffected by the equipped lasso type.-->
-  <AM_GrappleRadius.description>The maximum distance from which an enemy can be lassoed by this pawn.\nAffected by the equipped lasso type.</AM_GrappleRadius.description>
+  <AM_GrappleRadius.description>该人物可使用套索套住敌人的最大距离。\n受所装备套索类型的影响。</AM_GrappleRadius.description>
   <!--EN: Max Lasso Distance-->
-  <AM_GrappleRadius.label>Max Lasso Distance</AM_GrappleRadius.label>
+  <AM_GrappleRadius.label>最大套索距离</AM_GrappleRadius.label>
   <!--EN: The speed of ensnaring and then reeling in an enemy using a lasso.\nHigher values mean that it takes less time to grab and pull the target into melee range.\nThis is NOT the lasso cooldown.-->
-  <AM_GrappleSpeed.description>The speed of ensnaring and then reeling in an enemy using a lasso.\nHigher values mean that it takes less time to grab and pull the target into melee range.\nThis is NOT the lasso cooldown.</AM_GrappleSpeed.description>
+  <AM_GrappleSpeed.description>使用套索套住并将敌人拉近的速度。\n数值越高，将目标拉入近战范围所需时间越短。\n此项并非套索冷却时间。</AM_GrappleSpeed.description>
   <!--EN: Lasso Reel Speed-->
-  <AM_GrappleSpeed.label>Lasso Reel Speed</AM_GrappleSpeed.label>
+  <AM_GrappleSpeed.label>套索拉回速度</AM_GrappleSpeed.label>
   <!--EN: This pawn's lethality when performing executions. This value represents the chance to kill when performing execution animations, including when winning a duel.-->
-  <AM_Lethality.description>This pawn's lethality when performing executions. This value represents the chance to kill when performing execution animations, including when winning a duel.</AM_Lethality.description>
+  <AM_Lethality.description>该人物进行处决时的致命率。此数值代表播放处决动画（包括赢得决斗时）直接击杀目标的概率。</AM_Lethality.description>
   <!--EN: Melee Lethality-->
-  <AM_Lethality.label>Melee Lethality</AM_Lethality.label>
+  <AM_Lethality.label>近战致命率</AM_Lethality.label>
 </LanguageData>

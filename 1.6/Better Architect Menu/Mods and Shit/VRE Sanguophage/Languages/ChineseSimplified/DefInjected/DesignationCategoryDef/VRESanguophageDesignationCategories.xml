@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Manage hemogen.-->
-  <Ferny_HemogenNetwork.description>Manage hemogen.</Ferny_HemogenNetwork.description>
+  <Ferny_HemogenNetwork.description>管理血原。</Ferny_HemogenNetwork.description>
   <!--EN: Hemogen-->
-  <Ferny_HemogenNetwork.label>Hemogen</Ferny_HemogenNetwork.label>
+  <Ferny_HemogenNetwork.label>血原</Ferny_HemogenNetwork.label>
 </LanguageData>

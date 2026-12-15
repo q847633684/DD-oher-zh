@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: An extremely large, genetically-engineered worm. Despite its incredibly intimidating size and arsenal, these huge creatures are rather quite peaceful. It was once part of the worker caste of an artificial ecosystem of insectoids designed to fight mechanoid invasions. It carried and moved things that its little cousins cannot.\n\nWhile generally peaceful, if provoked, it becomes a terrifying force that can rival those of mechanoid Centipedes.\n\n<color=#E5E54C>Gameplay effect:</color> Originally, the Mammoth Worm was specifically bred as a living siege engine to destroy mechanoid structures, and as such it can be extremely effective against structures.\n\nCauses additional damage when fighting against mechanoids.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_MammothWorm.description>An extremely large, genetically-engineered worm. Despite its incredibly intimidating size and arsenal, these huge creatures are rather quite peaceful. It was once part of the worker caste of an artificial ecosystem of insectoids designed to fight mechanoid invasions. It carried and moved things that its little cousins cannot.\n\nWhile generally peaceful, if provoked, it becomes a terrifying force that can rival those of mechanoid Centipedes.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; Originally, the Mammoth Worm was specifically bred as a living siege engine to destroy mechanoid structures, and as such it can be extremely effective against structures.\n\nCauses additional damage when fighting against mechanoids.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_MammothWorm.description>
+  <AA_MammothWorm.description>一种极其庞大的基因工程蠕虫。尽管体型与武装令人望而生畏，这些庞然大物其实相当温顺。它曾是专为对抗机械族入侵而设计的人造虫族生态系统中的工虫阶级，负责搬运那些体型较小的同类无法移动的重物。\n\n虽然平时温顺，但一旦被激怒，它便会化作足以匹敌机械蜈蚣的恐怖力量。\n\n&lt;color=#E5E54C&gt;游戏机制效果：&lt;/color&gt;猛犸蠕虫最初被专门培育为摧毁机械族建筑的活体攻城器械，因此对建筑具有极高的破坏力。\n\n对抗机械族时造成额外伤害。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_MammothWorm.description>
   <!--EN: mammoth worm-->
-  <AA_MammothWorm.label>mammoth worm</AA_MammothWorm.label>
+  <AA_MammothWorm.label>猛犸蠕虫</AA_MammothWorm.label>
   <!--EN: body-->
-  <AA_MammothWorm.tools.0.label>body</AA_MammothWorm.tools.0.label>
+  <AA_MammothWorm.tools.0.label>躯体</AA_MammothWorm.tools.0.label>
   <!--EN: tusks-->
-  <AA_MammothWorm.tools.1.label>tusks</AA_MammothWorm.tools.1.label>
+  <AA_MammothWorm.tools.1.label>獠牙</AA_MammothWorm.tools.1.label>
 </LanguageData>

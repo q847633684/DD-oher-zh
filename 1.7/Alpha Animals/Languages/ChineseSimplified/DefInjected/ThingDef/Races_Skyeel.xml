@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: The Arcturan Sky Eel is a weird space-borne creature that inhabits the asteroids of a system's asteroid belt. They are usually not found on a planet's surface, unless they are somehow brought to it. The body of a sky eel is surprisingly light, and they have no problems flying through a terrestrial atmosphere. They also have electricity based defense mechanisms, and a faint regenerative ability.\n\nSky eels require very little sustenance, and they can be trained as simple, if somewhat affectionate, pets. As a floating creature, Sky Eels ignore terrain movement costs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_Skyeel.description>The Arcturan Sky Eel is a weird space-borne creature that inhabits the asteroids of a system's asteroid belt. They are usually not found on a planet's surface, unless they are somehow brought to it. The body of a sky eel is surprisingly light, and they have no problems flying through a terrestrial atmosphere. They also have electricity based defense mechanisms, and a faint regenerative ability.\n\nSky eels require very little sustenance, and they can be trained as simple, if somewhat affectionate, pets. As a floating creature, Sky Eels ignore terrain movement costs.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Skyeel.description>
+  <AA_Skyeel.description>大角星天鳗是一种栖息于恒星系小行星带中的奇异太空生物。除非被人为带到地面，否则通常不会出现在行星表面。天鳗的身躯出奇轻盈，在行星大气层中飞行毫无障碍。它们还具备电击防御机制和微弱的再生能力。\n\n天鳗食量极小，可以训练成简单但还算粘人的宠物。作为漂浮生物，天鳗无视地形移动消耗。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_Skyeel.description>
   <!--EN: arcturan sky eel-->
-  <AA_Skyeel.label>arcturan sky eel</AA_Skyeel.label>
+  <AA_Skyeel.label>大角星天鳗</AA_Skyeel.label>
   <!--EN: head-->
-  <AA_Skyeel.tools.1.label>head</AA_Skyeel.tools.1.label>
+  <AA_Skyeel.tools.1.label>头部</AA_Skyeel.tools.1.label>
 </LanguageData>

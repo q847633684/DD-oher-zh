@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: Build aquariums.-->
-  <Ferny_Aquarium.description>Build aquariums.</Ferny_Aquarium.description>
+  <Ferny_Aquarium.description>建造水族箱。</Ferny_Aquarium.description>
   <!--EN: Aquarium-->
-  <Ferny_Aquarium.label>Aquarium</Ferny_Aquarium.label>
+  <Ferny_Aquarium.label>水族箱</Ferny_Aquarium.label>
 </LanguageData>

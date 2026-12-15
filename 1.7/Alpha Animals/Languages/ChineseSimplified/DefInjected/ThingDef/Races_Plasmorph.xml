@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: This bizarre, mutant snail has a very strange way of defending itself against predators. Inside its armoured shell made of iron sulphide, specialized organs along the Plasmorph's body generate an electric discharge similar to those found in electric eels. This discharge is very low voltage, not powerful enough to damage most creatures. However, the Plasmorph uses it as a spark to ignite its own flammable spit, and lob it at its prey.\n\nSuch a strange mechanism is surely not natural, but what was its intended purpose is a mystery lost to the ages.-->
-  <AA_Plasmorph.description>This bizarre, mutant snail has a very strange way of defending itself against predators. Inside its armoured shell made of iron sulphide, specialized organs along the Plasmorph's body generate an electric discharge similar to those found in electric eels. This discharge is very low voltage, not powerful enough to damage most creatures. However, the Plasmorph uses it as a spark to ignite its own flammable spit, and lob it at its prey.\n\nSuch a strange mechanism is surely not natural, but what was its intended purpose is a mystery lost to the ages.</AA_Plasmorph.description>
+  <AA_Plasmorph.description>这只古怪的变异蜗牛有着极为奇特的御敌方式。在由硫化铁构成的装甲外壳内，等离子蜗牛体内的特化器官能产生类似电鳗的放电。这种放电电压极低，不足以直接伤害大多数生物。然而，等离子蜗牛会将其当作火花，点燃自己喷出的易燃唾液并抛向猎物。\n\n如此奇特的机制绝非自然演化而成，但创造它原本的目的早已湮没在历史长河中。</AA_Plasmorph.description>
   <!--EN: plasmorph-->
-  <AA_Plasmorph.label>plasmorph</AA_Plasmorph.label>
+  <AA_Plasmorph.label>等离子蜗牛</AA_Plasmorph.label>
   <!--EN: eyestalk-->
-  <AA_Plasmorph.tools.0.label>eyestalk</AA_Plasmorph.tools.0.label>
+  <AA_Plasmorph.tools.0.label>眼柄</AA_Plasmorph.tools.0.label>
 </LanguageData>

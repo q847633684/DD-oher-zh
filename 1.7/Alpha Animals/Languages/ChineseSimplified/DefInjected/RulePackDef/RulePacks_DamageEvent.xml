@@ -2,20 +2,20 @@
 <LanguageData>
   <AA_DamageEvent_Crushing.rulePack.rulesStrings>
     <!--EN: damage_source->A [grinding] summit crab [crushed]-->
-    <li>damage_source-&gt;A [grinding] summit crab [crushed]</li>
+    <li>damage_source-&gt;一只[grinding]山峰蟹[crushed]</li>
     <!--EN: destroyed_present(p=3)->tearing off-->
-    <li>destroyed_present(p=3)-&gt;tearing off</li>
+    <li>destroyed_present(p=3)-&gt;扯断了</li>
     <!--EN: grinding->stampeding-->
-    <li>grinding-&gt;stampeding</li>
+    <li>grinding-&gt;狂奔的</li>
     <!--EN: grinding->passing-->
-    <li>grinding-&gt;passing</li>
+    <li>grinding-&gt;路过的</li>
     <!--EN: grinding(p=10)->-->
     <li>grinding(p=10)-&gt;</li>
     <!--EN: crushed(p=8)->crushed-->
-    <li>crushed(p=8)-&gt;crushed</li>
+    <li>crushed(p=8)-&gt;碾压了</li>
     <!--EN: crushed->pulverized-->
-    <li>crushed-&gt;pulverized</li>
+    <li>crushed-&gt;碾碎了</li>
     <!--EN: crushed->squashed-->
-    <li>crushed-&gt;squashed</li>
+    <li>crushed-&gt;压扁了</li>
   </AA_DamageEvent_Crushing.rulePack.rulesStrings>
 </LanguageData>

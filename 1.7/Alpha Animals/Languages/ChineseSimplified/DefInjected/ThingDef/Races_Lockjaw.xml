@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <!--EN: A very large animal native to this planet’s tropical regions. Nicknamed Lockjaws both for their incredibly strong bite force and for the disease they transmit, which afflicts its victims with a moderate facial paralysis that makes eating extremely uncomfortable.\n\nDespite having a guillotine for a mouth, the Lockjaw does not seem to be an overly aggressive creature; Preferring to prey on the local wildlife rather than the local populace.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).-->
-  <AA_Lockjaw.description>A very large animal native to this planet’s tropical regions. Nicknamed Lockjaws both for their incredibly strong bite force and for the disease they transmit, which afflicts its victims with a moderate facial paralysis that makes eating extremely uncomfortable.\n\nDespite having a guillotine for a mouth, the Lockjaw does not seem to be an overly aggressive creature; Preferring to prey on the local wildlife rather than the local populace.\n\nArt by Feroxiious (check her Instagram at https://www.instagram.com/feroxiious/).</AA_Lockjaw.description>
+  <AA_Lockjaw.description>栖息于这颗星球热带地区的一种极大型动物。因其惊人的咬合力与传播的疾病而得名“锁颚兽”——该疾病会使受害者出现中度面部麻痹，令进食变得极其痛苦。\n\n尽管长着一张宛如断头台般的大嘴，锁颚兽的攻击性却并不算过分强烈，它更倾向于捕食当地野生动物而非当地居民。\n\n美术：Feroxiious（欢迎访问她的 Instagram：https://www.instagram.com/feroxiious/）。</AA_Lockjaw.description>
   <!--EN: lockjaw-->
-  <AA_Lockjaw.label>lockjaw</AA_Lockjaw.label>
+  <AA_Lockjaw.label>锁颚兽</AA_Lockjaw.label>
   <!--EN: head-->
-  <AA_Lockjaw.tools.1.label>head</AA_Lockjaw.tools.1.label>
+  <AA_Lockjaw.tools.1.label>头部</AA_Lockjaw.tools.1.label>
 </LanguageData>
