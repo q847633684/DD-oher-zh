@@ -2,74 +2,87 @@
 <ModMetaData>
 	<name>DD-个人汉化-ZH</name>
 	<author>dayday</author>
-	<supportedVersions>
-		<li>1.5</li>
-		<li>1.6</li>
-	</supportedVersions>
 	<packageId>other.CHT.DD</packageId>
-	<modDependencies>
-		<li><packageId>dubwise.dubsperformanceanalyzer.steam</packageId><displayName>Dubs Performance Analyzer</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>dubwise.dubsappareltweaks</packageId><displayName>Dubs Apparel Tweaks</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>dubwise.dubsmintmenus</packageId><displayName>Dubs Mint Menus</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-
-		<li><packageId>owlchemist.simplefx.smoke2</packageId><displayName>Simple FX Smoke 2</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>owlchemist.simplefx.splashes</packageId><displayName>Simple FX Splashes</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>atlas.simplefx.vapor.revaporized</packageId><displayName>Simple FX Vapor Revaporized</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>owlchemist.toggleableoverlays</packageId><displayName>Toggleable Overlays</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>owlchemist.toggleablereadouts</packageId><displayName>Toggleable Readouts</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>owlchemist.ceilingutilities</packageId><displayName>Ceiling Utilities</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>owlchemist.fridgeutilities</packageId><displayName>Fridge Utilities</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>owlchemist.wallutilities</packageId><displayName>Wall Utilities</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>owlchemist.scatteredflames</packageId><displayName>Scattered Flames</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>owlchemist.permeableterrain</packageId><displayName>Permeable Terrain</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-
-		<li><packageId>malistaticy.underwhere</packageId><displayName>Under Where</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>lucifer.realisticrooms</packageId><displayName>Realistic Rooms</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>co.uk.epicguru.meleeanimation</packageId><displayName>Melee Animation</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-		<li><packageId>jaxe.bubbles</packageId><displayName>Bubbles</displayName><steamWorkshopUrl>https://steamcommunity.com/workshop/browse/?appid=294100</steamWorkshopUrl></li>
-	</modDependencies>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
 	<loadAfter>
-		<li>dubwise.dubsperformanceanalyzer.steam</li>
-		<li>dubwise.dubsappareltweaks</li>
-		<li>dubwise.dubsmintmenus</li>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>Ludeon.RimWorld.Ideology</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>Ludeon.RimWorld.Anomaly</li>
+		<li>Ludeon.RimWorld.Odyssey</li>
 
-		<li>owlchemist.simplefx.smoke2</li>
-		<li>owlchemist.simplefx.splashes</li>
-		<li>atlas.simplefx.vapor.revaporized</li>
-		<li>owlchemist.toggleableoverlays</li>
-		<li>owlchemist.toggleablereadouts</li>
-		<li>owlchemist.ceilingutilities</li>
-		<li>owlchemist.fridgeutilities</li>
-		<li>owlchemist.wallutilities</li>
-		<li>owlchemist.scatteredflames</li>
-		<li>owlchemist.permeableterrain</li>
+		<!-- Dubs 系列 -->
+		<li>Dubwise.DubsPaintShop</li>
+		<li>Dubwise.DubsApparelTweaks</li>
+		<li>Dubwise.DubsBadHygiene</li>
+		<li>Dubwise.DubsBadHygiene.Lite</li>
+		<li>Dubwise.DubsCentralHeating</li>
+		<li>Dubwise.DubsMintMenus</li>
+		<li>Dubwise.DubsPerformanceAnalyzer.steam</li>
+		<li>Dubwise.DubsPerformanceAnalyzer</li>
+		<li>Dubwise.Rimatomics</li>
+		<li>Dubwise.Rimefeller</li>
+		<li>Dubwise.DubsSkylights</li>
 
-		<li>malistaticy.underwhere</li><!-- 正常-->
-		<li>lucifer.realisticrooms</li><!-- 正常-->
-		<li>mehni.pickupandhaul</li><!-- 不进行添加-->
-		<li>co.uk.epicguru.meleeanimation</li><!-- 正常-->
-		<li>jaxe.bubbles</li><!-- 正常-->
-		<li>jpt.speakup</li><!-- 正常-->
-	 </loadAfter>
-    <description>
-		目前支援MOD:
-		mod-Armor Racks
-		mod-Better Pawn Control
-		mod-Character Editor
-		mod-Clean Pathfinding 2
-		mod-Door Mat
-		mod-Dubs Bad Hygiene
-		mod-Dubs Skylights
-		mod-Pick Up And Haul
-		mod-Realistic Rooms Rewritten
-		mod-RPG Style Inventory
-		mod-ear Up And Go
-		mod-Smart Medicine
-		mod-Smoked meat
-		mod-SpeakUp
-		mod-We Are United
-		mod-What's That Mod
-		mod-While You're Up
-	</description>
+		<!-- 内容与分类模组 -->
+		<li>sarg.alphaanimals</li>
+		<li>davai.sortedcategories</li>
 
+		<!-- 框架、界面与性能模组 -->
+		<li>adaptive.storage.framework</li>
+		<li>sbz.NeatStorage</li>
+		<li>MRK.architectmenuoptimizer</li>
+		<li>ferny.BetterArchitect</li>
+		<li>void.charactereditor</li>
+		<li>ilyvion.loadingprogress</li>
+		<li>owlchemist.midsaversaver</li>
+		<li>vr.missilegirl</li>
+		<li>imranfish.xmlextensions</li>
+
+		<!-- 玩法、动画与社交模组 -->
+		<li>jaxe.bubbles</li>
+		<li>Keshash.LayeredWallDestruction</li>
+		<li>co.uk.epicguru.meleeanimation</li>
+		<li>mehni.pickupandhaul</li>
+		<li>Mlie.ShowMeYourHands</li>
+		<li>jpt.speakup</li>
+		<li>SmashPhil.VehicleFramework</li>
+		<li>Sl4vP0weR.WeAreUnited</li>
+		<li>com.yayo.yayoAni.continued</li>
+		<li>Nals.FacialAnimation</li>
+	</loadAfter>
+	<description>RimWorld 1.7 个人整合简体中文汉化包，通过 LoadFolders.xml 按已启用模组自动按需加载，无需全部订阅。
+
+当前支持模组（1.7）：
+- Adaptive Storage Framework
+- Alpha Animals（含兼容补丁）
+- Architect Menu Optimizer
+- Character Editor
+- Davai's Sorted Categories（含兼容补丁）
+- Dub's Paint Shop
+- Dubs Apparel Tweaks
+- Dubs Bad Hygiene
+- Dubs Central Heating
+- Dubs Mint Menus
+- Dubs Performance Analyzer
+- Dubs Rimatomics
+- Interaction Bubbles
+- Layered Wall Destruction（含 CE 兼容）
+- Loading Progress
+- Melee Animation
+- Mid-saver Saver (Mid)
+- Missile Girl - Performance Mod
+- Pick Up And Haul
+- Rimefeller
+- Show Me Your Hands
+- SpeakUp
+- Vehicle Framework（含文化 DLC 兼容）
+- We Are United
+- XML Extensions
+- Yayo's Animation (Continued)
+- [NL] Facial Animation - WIP
+- [sbz] Neat Storage</description>
 </ModMetaData>

@@ -1,6 +1,135 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
-		<v1.6>
-			<li>/</li>
-		</v1.6>
+	<v1.6>
+		<li>/</li>
+
+		<!-- Better Architect Menu 及其兼容补丁 -->
+		<li IfModActive="ferny.BetterArchitect">1.6/Better Architect Menu</li>
+		<li IfModActiveAll="ferny.BetterArchitect,Ludeon.RimWorld.Biotech">1.6/Better Architect Menu/Mods and Shit/Biotech</li>
+		<li IfModActiveAll="ferny.BetterArchitect,sarg.alphaimplants">1.6/Better Architect Menu/Mods and Shit/Alpha Implants</li>
+		<li IfModActiveAll="ferny.BetterArchitect,hlx.ultratechalteredcarbon">1.6/Better Architect Menu/Mods and Shit/Altered Carbon</li>
+		<li IfModActiveAll="ferny.BetterArchitect,nightmare.aquariums">1.6/Better Architect Menu/Mods and Shit/Aquariums</li>
+		<li IfModActiveAll="ferny.BetterArchitect,3HSTltd.Weapons.Plasma">1.6/Better Architect Menu/Mods and Shit/Bill Doors' Plasma Weapons</li>
+		<li IfModActiveAll="ferny.BetterArchitect,cruelmoose.biop">1.6/Better Architect Menu/Mods and Shit/Bioferrite Pipes</li>
+		<li IfModActiveAll="ferny.BetterArchitect,aoba.tent">1.6/Better Architect Menu/Mods and Shit/Camping Tent</li>
+		<li IfModActiveAll="ferny.BetterArchitect,vr.fantasy.biotech">1.6/Better Architect Menu/Mods and Shit/Fantasy Biotech</li>
+		<li IfModActiveAll="ferny.BetterArchitect,vemp.pipenetwork">1.6/Better Architect Menu/Mods and Shit/Milk Pipe Network</li>
+		<li IfModActiveAll="ferny.BetterArchitect,json.retractabledefenses">1.6/Better Architect Menu/Mods and Shit/Retractable Defenses</li>
+		<li IfModActiveAll="ferny.BetterArchitect,zal.spaceports">1.6/Better Architect Menu/Mods and Shit/Rimsential Spaceports</li>
+		<li IfModActiveAll="ferny.BetterArchitect,guy762.mm.kotorcore">1.6/Better Architect Menu/Mods and Shit/Star Wars KotOR Resources and Materials</li>
+		<li IfModActiveAll="ferny.BetterArchitect,nbnw.steelpipenetwork">1.6/Better Architect Menu/Mods and Shit/Steel Pipe Network</li>
+		<li IfModActiveAll="ferny.BetterArchitect,ushanka.luciferiumexpansion">1.6/Better Architect Menu/Mods and Shit/Ushankas Luciferium Expansion</li>
+		<li IfModActiveAll="ferny.BetterArchitect,vanillaexpanded.vchemfuele">1.6/Better Architect Menu/Mods and Shit/VE Chemfuel</li>
+		<li IfModActiveAll="ferny.BetterArchitect,bambaryla.vcepu">1.6/Better Architect Menu/Mods and Shit/VE Chemfuel Unofficial Expansion</li>
+		<li IfModActiveAll="ferny.BetterArchitect,vanillaexpanded.gravship">1.6/Better Architect Menu/Mods and Shit/VE Gravship</li>
+		<li IfModActiveAll="ferny.BetterArchitect,vanillaexpanded.helixiengas">1.6/Better Architect Menu/Mods and Shit/VE Helixien Gas</li>
+		<li IfModActiveAll="ferny.BetterArchitect,vanillaexpanded.vnutriente">1.6/Better Architect Menu/Mods and Shit/VE Nutrient Paste</li>
+		<li IfModActiveAll="ferny.BetterArchitect,bigbarza.vqegenerator.pipecompat">1.6/Better Architect Menu/Mods and Shit/VQE Generator Pipe Network Compat</li>
+		<li IfModActiveAll="ferny.BetterArchitect,vanillaracesexpanded.android">1.6/Better Architect Menu/Mods and Shit/VRE Androids</li>
+		<li IfModActiveAll="ferny.BetterArchitect,vanillaracesexpanded.sanguophage">1.6/Better Architect Menu/Mods and Shit/VRE Sanguophage</li>
+		<li IfModActiveAll="ferny.BetterArchitect,nbnw.woodlogpipenetwork">1.6/Better Architect Menu/Mods and Shit/WoodLog Pipe Network</li>
+
+		<!-- Owlchemist 系列 -->
+		<li IfModActive="owlchemist.simplefx.smoke2">1.6/Simple FX/Smoke</li>
+		<li IfModActive="owlchemist.simplefx.splashes">1.6/Simple FX/Splashes</li>
+		<li IfModActive="atlas.simplefx.vapor.revaporized">1.6/Simple FX/Vapor</li>
+		<li IfModActive="owlchemist.toggleableoverlays">1.6/Toggleable/Overlays</li>
+		<li IfModActive="owlchemist.toggleablereadouts">1.6/Toggleable/Readouts</li>
+		<li IfModActive="owlchemist.ceilingutilities">1.6/Simple Utilities Ceiling</li>
+		<li IfModActive="owlchemist.fridgeutilities">1.6/Simple Utilities Fridge</li>
+		<li IfModActive="owlchemist.wallutilities">1.6/Simple Utilities Wall</li>
+		<li IfModActive="owlchemist.scatteredflames">1.6/Scattered Flames</li>
+		<li IfModActive="owlchemist.permeableterrain">1.6/Permeable Terrain</li>
+		<li IfModActive="owlchemist.moonlight">1.6/Moonlight</li>
+		<li IfModActive="owlchemist.giddyup,MemeGoddess.GiddyUp">1.6/Giddy-Up 2</li>
+
+		<!-- 其他 1.6 模组 -->
+		<li IfModActive="jaxe.bubbles">1.6/Bubbles</li>
+		<li IfModActive="avilmask.CommonSense">1.6/Common Sense</li>
+		<li IfModActive="Keshash.LayeredWallDestruction">1.6/Layered Wall Destruction</li>
+		<li IfModActiveAll="Keshash.LayeredWallDestruction,CETeam.CombatExtended">1.6/Layered Wall Destruction/CombatExtended</li>
+		<li IfModActive="co.uk.epicguru.meleeanimation">1.6/Melee Animation</li>
+		<li IfModActive="lucifer.realisticrooms">1.6/Realistic Rooms Rewritten</li>
+		<li IfModActive="malistaticy.underwhere">1.6/Under Where</li>
+		<li IfModActive="com.yayo.yayoAni.continued">1.6/Yayo's Animation</li>
+	</v1.6>
+
+	<v1.7>
+		<li>/</li>
+
+		<!-- Dubs 系列 -->
+		<li IfModActive="Dubwise.DubsPaintShop">1.7/Dub's Paint Shop</li>
+		<li IfModActive="Dubwise.DubsApparelTweaks">1.7/Dubs Apparel Tweaks</li>
+		<li IfModActive="Dubwise.DubsBadHygiene,Dubwise.DubsBadHygiene.Lite">1.7/Dubs Bad Hygiene</li>
+		<li IfModActive="Dubwise.DubsCentralHeating">1.7/Dubs Central Heating</li>
+		<li IfModActive="Dubwise.DubsMintMenus">1.7/Dubs Mint Menus</li>
+		<li IfModActive="Dubwise.DubsPerformanceAnalyzer.steam,Dubwise.DubsPerformanceAnalyzer">1.7/Dubs Performance Analyzer</li>
+		<li IfModActive="Dubwise.Rimatomics">1.7/Dubs Rimatomics</li>
+		<li IfModActive="Dubwise.Rimefeller">1.7/Rimefeller</li>
+		<!-- 1.7/Dubs Skylights 当前目录内误放了 Dubs Mint Menus 文件，替换正确文件后再取消下方注释 -->
+		<!-- <li IfModActive="Dubwise.DubsSkylights">1.7/Dubs Skylights</li> -->
+
+		<!-- Alpha Animals 及其兼容补丁 -->
+		<li IfModActive="sarg.alphaanimals">1.7/Alpha Animals</li>
+		<li IfModActiveAll="sarg.alphaanimals,vanillaexpanded.achievements">1.7/Alpha Animals/Mods/Achievements</li>
+		<li IfModActiveAll="sarg.alphaanimals,BiomesTeam.BiomesIslands">1.7/Alpha Animals/Mods/BiomesIslands</li>
+		<li IfModActiveAll="sarg.alphaanimals,VanillaExpanded.VPsycastsE">1.7/Alpha Animals/Mods/VanillaPsycastsExpanded</li>
+		<li IfModActiveAll="sarg.alphaanimals,VanillaExpanded.VPsycastsE_steam">1.7/Alpha Animals/Mods/VanillaPsycastsExpanded</li>
+		<li IfModActiveAll="sarg.alphaanimals,vanillaexpanded.ranching">1.7/Alpha Animals/Mods/VanillaRanchingExpanded</li>
+		<li IfModActiveAll="sarg.alphaanimals,OskarPotocki.VFE.Insectoid2">1.7/Alpha Animals/Mods/VFEInsectoids2</li>
+		<li IfModActiveAll="sarg.alphaanimals,VanillaStorytellersExpanded.WinstonWave">1.7/Alpha Animals/Mods/Winston</li>
+
+		<!-- Davai's Sorted Categories 及其兼容补丁 -->
+		<li IfModActive="davai.sortedcategories">1.7/Davai's Sorted Categories</li>
+		<li IfModActiveAll="davai.sortedcategories,thevillain.animalfoodsextended">1.7/Davai's Sorted Categories/Mods/AnimalFoodsExtended</li>
+		<li IfModActiveAll="davai.sortedcategories,Ludeon.RimWorld.Biotech">1.7/Davai's Sorted Categories/Mods/Biotech</li>
+		<li IfModActiveAll="davai.sortedcategories,argon.vcemp">1.7/Davai's Sorted Categories/Mods/CarnivoreVegetarianMeals</li>
+		<li IfModActiveAll="davai.sortedcategories,dankpyon.medieval.overhaul">1.7/Davai's Sorted Categories/Mods/MedievalOverhaul</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.vanillaanimalsexpanded">1.7/Davai's Sorted Categories/Mods/VAnimalsE</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.vbrewe">1.7/Davai's Sorted Categories/Mods/VBrewingE</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.vcooke">1.7/Davai's Sorted Categories/Mods/VCookingE</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.vcookebakery">1.7/Davai's Sorted Categories/Mods/VCookingEBakery</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.vcookestews">1.7/Davai's Sorted Categories/Mods/VCookingEStews</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.vcookesushi">1.7/Davai's Sorted Categories/Mods/VCookingESushi</li>
+		<li IfModActiveAll="davai.sortedcategories,oskarpotocki.vfe.classical">1.7/Davai's Sorted Categories/Mods/VFactionsEClassical</li>
+		<li IfModActiveAll="davai.sortedcategories,oskarpotocki.vfe.insectoid2">1.7/Davai's Sorted Categories/Mods/VFactionsEInsectoids</li>
+		<li IfModActiveAll="davai.sortedcategories,oskarpotocki.vfe.mechanoid">1.7/Davai's Sorted Categories/Mods/VFactionsEMechanoids</li>
+		<li IfModActiveAll="davai.sortedcategories,oskarpotocki.vfe.medieval2">1.7/Davai's Sorted Categories/Mods/VFactionsEMedieval</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.vgeneticse">1.7/Davai's Sorted Categories/Mods/VGeneticsE</li>
+		<li IfModActiveAll="davai.sortedcategories,moxie.nutrientpellets.kotobike">1.7/Davai's Sorted Categories/Mods/VNutrientPasteENutrientPellets</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.vplantsemore">1.7/Davai's Sorted Categories/Mods/VPlantsEMorePlants</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.vplantsemushrooms">1.7/Davai's Sorted Categories/Mods/VPlantsEMushrooms</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaracesexpanded.sanguophage">1.7/Davai's Sorted Categories/Mods/VRacesESanguophage</li>
+		<li IfModActiveAll="davai.sortedcategories,vanillaexpanded.recycling">1.7/Davai's Sorted Categories/Mods/VRecyclingE</li>
+		<li IfModActiveAll="davai.sortedcategories,vvenchov.vvnewharvest">1.7/Davai's Sorted Categories/Mods/VVNewHarvest</li>
+		<li IfModActiveAll="davai.sortedcategories,mlie.yayoscombat3">1.7/Davai's Sorted Categories/Mods/YayoCombat</li>
+
+		<!-- 框架、界面与性能模组 -->
+		<li IfModActive="adaptive.storage.framework">1.7/Adaptive Storage Framework</li>
+		<li IfModActive="sbz.NeatStorage">1.7/[sbz] Neat Storage</li>
+		<li IfModActive="MRK.architectmenuoptimizer">1.7/Architect Menu Optimizer</li>
+		<!-- 1.7/Better Architect Menu 当前为空目录，补充汉化文件后再取消下方注释 -->
+		<!-- <li IfModActive="ferny.BetterArchitect">1.7/Better Architect Menu</li> -->
+		<li IfModActive="void.charactereditor">1.7/Character Editor</li>
+		<li IfModActive="void.charactereditor">1.7/Character Editor/v1.7</li>
+		<li IfModActive="ilyvion.loadingprogress">1.7/Loading Progress/Common</li>
+		<li IfModActive="owlchemist.midsaversaver">1.7/Mid</li>
+		<li IfModActive="vr.missilegirl">1.7/Missile Girl - Performance Mod</li>
+		<li IfModActive="vr.missilegirl">1.7/Missile Girl - Performance Mod/Common</li>
+		<li IfModActive="imranfish.xmlextensions">1.7/XML Extensions</li>
+
+		<!-- 玩法、动画与社交模组 -->
+		<li IfModActive="jaxe.bubbles">1.7/Interaction Bubbles</li>
+		<li IfModActive="Keshash.LayeredWallDestruction">1.7/Layered Wall Destruction</li>
+		<li IfModActiveAll="Keshash.LayeredWallDestruction,CETeam.CombatExtended">1.7/Layered Wall Destruction/CombatExtended</li>
+		<li IfModActive="co.uk.epicguru.meleeanimation">1.7/Melee Animation</li>
+		<li IfModActive="mehni.pickupandhaul">1.7/Pick Up And Haul</li>
+		<li IfModActive="Mlie.ShowMeYourHands">1.7/Show Me Your Hands</li>
+		<li IfModActive="jpt.speakup">1.7/SpeakUp</li>
+		<li IfModActive="SmashPhil.VehicleFramework">1.7/Vehicle Framework</li>
+		<li IfModActiveAll="SmashPhil.VehicleFramework,Ludeon.RimWorld.Ideology">1.7/Vehicle Framework/Compatibility/Ideology</li>
+		<li IfModActive="Sl4vP0weR.WeAreUnited">1.7/We Are United</li>
+		<li IfModActive="com.yayo.yayoAni.continued">1.7/Yayo's Animation</li>
+		<li IfModActive="Nals.FacialAnimation">1.7/[NL] Facial Animation - WIP</li>
+	</v1.7>
 </loadFolders>
